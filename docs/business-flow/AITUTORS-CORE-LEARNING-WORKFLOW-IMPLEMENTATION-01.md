@@ -112,7 +112,7 @@
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
 | QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
-| DeepTutor practice/worksheet/paper | 8 passed |
+| DeepTutor practice/worksheet/paper | 10 passed |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
 | 真实评分持久化 | mastery_learning_evidence=2、errors=1、repetition_states=1 |
@@ -161,7 +161,7 @@ asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验�
   - 更新 repetition_state 与 review_queue。
 - `POST /api/question-notebook/practice/qcore/paper/submit`
   - 输入 `question_id/revision_id/answers/confidence`；
-  - 若需要 OCR，可由拍照识别适配器提供 `answers`；当前 API 本身不绑定 OCR 实现。
+  - 也可由 `ocr-submit` 直接调用 PaddleOCR-VL-1.6 并提取显式答案；见 5.3。
 
 **真实集成验证**（临时 8811 + 当前代码 18006，临时 home）：
 
@@ -174,7 +174,28 @@ asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验�
   - path state：`evidence=2`、`errors=1`、`repetition_states=1`
 - 测试：`test_paper_grading_api.py` 2 passed；DeepTutor 相关套件 8 passed。
 
-**明确未完成**：还没有把真实手写/公式照片 OCR 接到 `answers`；当前评分 API 需要一个可信的答案识别结果输入。拍照识别适配器是下一步，不得把手工填答案冒充照片识别。
+**明确未完成**：PaddleOCR 已接通并验证显式答案；整页多题、手写解题过程、公式步骤、多页归并仍需版面/题号/区域解析。不得把单题显式答案测试冒充完整纸笔答卷识别。
+
+### 5.3 PaddleOCR-VL-1.6 作答照片闭环
+
+新增 `POST /api/question-notebook/practice/qcore/paper/ocr-submit`：
+
+- 直接调用 TSC `/api/search/photo`（PaddleOCR-VL-1.6）；
+- 从 OCR 文本提取显式答案（“答案：B”/“答：B”/只含 A-D 的短答复）；
+- 送入 `grade_answers`；
+- 成功判分后写 Attempt/LearningEvidence/ErrorRecord/SRS；
+- 无明确答案标记或置信度不足 → `needs_review`，不写学习记录。
+
+**真实验证**：
+
+- 真实图片 OCR：`PaddleOCR-VL-1.6`，20.5s，返回 `答案：A`。
+- 当前代码临时后端 18008 + QCore 8811 + 临时 home：
+  - 上传“答案：B”图片（数学 single_choice 正确答案 B）→ 200；
+  - `status=correct`、`wrote=true`、`answer=B`、`ocr_engine=PaddleOCR-VL-1.6`；
+  - knowledge_point_id 返回；
+- 单测：`test_paper_grading_api.py` 4 passed（correct/incorrect/low confidence/no answer marker）。
+
+**边界**：当前提取的是显式答案；整页多题、手写过程、公式步骤、多页归并仍需版面/题号/区域解析。PaddleOCR 已接通，不是“缺适配器”。
 
 ## 6. Git 固化
 

@@ -48,16 +48,17 @@
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
         "POST /qcore/paper/submit with recognized answers",
-        "real correct B -> correct; wrong A -> incorrect; wrote=true",
+        "POST /qcore/paper/ocr-submit calls PaddleOCR-VL-1.6 via TSC",
+        "real image 答案：B -> correct; answer=B; wrote=true",
         "temp mastery store: learning_evidence=2, errors=1, repetition_states=1",
-        "needs_review below confidence 0.5; no write"
+        "needs_review below confidence 0.5 or without explicit answer; no write"
       ],
-      "limitation": "no handwriting/formula photo OCR adapter yet; caller must supply recognized answers"
+      "limitation": "explicit answer only; full-page multi-question/handwriting-process/multi-page merge not implemented"
     }
   ],
   "not_implemented": [
-    "handwritten answer photo capture and OCR",
-    "page/question/answer-region detection",
+    "full-page multi-question layout/answer-region parsing",
+    "handwriting process/formula-step analysis",
     "asset-map allowlist rebuild for 92 missing published assets",
     "Book/curriculum consumption",
     "TSC support for 64/169 question types",
