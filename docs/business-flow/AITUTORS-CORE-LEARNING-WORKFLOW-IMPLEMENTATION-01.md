@@ -180,8 +180,8 @@ asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验�
 
 | 仓库 | 提交 |
 |---|---|
-| Root `AITutors` | `96b30c92e` 功能与文档；`dbadc7eb7` DeepTutor gitlink |
-| DeepTutor | `be361d160` QCore teaching content / knowledge chips / worksheet PDF |
+| Root `AITutors` | `96b30c92e` / `dbadc7eb7` / `cd7f50882` / `9d628ff24` |
+| DeepTutor | `be361d160` / `60f6b9bfe` |
 | Preprocessing | 未修改，仍 `3a5e822` |
 
 未 push；未把 `_acl_reports`、`data-gym-cache`、lock 文件、预存 MIMO 文档混入提交。工作区仍有既有 `AGENTS.md`、`Preprocessing` 修改与未跟踪数据。
