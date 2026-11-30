@@ -112,7 +112,7 @@
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
 | QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
-| DeepTutor practice/worksheet/paper | 10 passed |
+| DeepTutor practice/worksheet/paper | 12 passed |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
 | 真实评分持久化 | mastery_learning_evidence=2、errors=1、repetition_states=1 |
@@ -174,7 +174,7 @@ asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验�
   - path state：`evidence=2`、`errors=1`、`repetition_states=1`
 - 测试：`test_paper_grading_api.py` 2 passed；DeepTutor 相关套件 8 passed。
 
-**明确未完成**：PaddleOCR 已接通并验证显式答案；整页多题、手写解题过程、公式步骤、多页归并仍需版面/题号/区域解析。不得把单题显式答案测试冒充完整纸笔答卷识别。
+**明确未完成**：整页单页 OCR 已接通并验证；跨页/跨照片归并、手写解题过程/公式步骤分析、题号区域坐标仍未实现。不得把两个 block 的测试冒充完整多页答卷识别。
 
 ### 5.3 PaddleOCR-VL-1.6 作答照片闭环
 
@@ -196,6 +196,27 @@ asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验�
 - 单测：`test_paper_grading_api.py` 4 passed（correct/incorrect/low confidence/no answer marker）。
 
 **边界**：当前提取的是显式答案；整页多题、手写过程、公式步骤、多页归并仍需版面/题号/区域解析。PaddleOCR 已接通，不是“缺适配器”。
+
+### 5.4 整卷 OCR 与逐题评分
+
+新增 `POST /api/question-notebook/practice/qcore/paper/ocr-sheet`：
+
+1. PaddleOCR-VL-1.6 整页 OCR；
+2. 按 `1. / 2. / …` 题号切块；
+3. 每块用 TSC `/api/search/text` 匹配 QCore；
+4. 从块内提取显式答案；
+5. 逐题判分并写 Attempt/LearningEvidence/Error/SRS；
+6. 匹配低置信度或答案缺失的题返回 needs_review，不写。
+
+**真实整页验证**：
+
+- 生成含 2 道题的整页图片（同一 QCore 题，答案 A / B）；
+- PaddleOCR-VL-1.6 返回 2 个 block；
+- TSC 匹配同一 `question_id`（score 0.76 / 0.7585）；
+- 结果：第 1 题 `correct`，第 2 题 `incorrect`，两题都 `wrote=true`；
+- 临时 mastery：`learning_evidence=2`、`errors=1`、`repetition_states=1`。
+
+**边界**：当前按题号行切块；跨页/跨照片归并、手写过程/公式步骤分析仍未实现。整卷 OCR 已接通。
 
 ## 6. Git 固化
 

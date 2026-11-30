@@ -49,15 +49,16 @@
       "evidence": [
         "POST /qcore/paper/submit with recognized answers",
         "POST /qcore/paper/ocr-submit calls PaddleOCR-VL-1.6 via TSC",
-        "real image 答案：B -> correct; answer=B; wrote=true",
+        "POST /qcore/paper/ocr-sheet splits by question numbers and grades each block",
+        "real two-block sheet: correct + incorrect, both wrote=true",
         "temp mastery store: learning_evidence=2, errors=1, repetition_states=1",
         "needs_review below confidence 0.5 or without explicit answer; no write"
       ],
-      "limitation": "explicit answer only; full-page multi-question/handwriting-process/multi-page merge not implemented"
+      "limitation": "single-page numbered blocks; cross-page/photo merge and handwriting process/formula-step analysis not implemented"
     }
   ],
   "not_implemented": [
-    "full-page multi-question layout/answer-region parsing",
+    "cross-page/cross-photo answer-sheet merge",
     "handwriting process/formula-step analysis",
     "asset-map allowlist rebuild for 92 missing published assets",
     "Book/curriculum consumption",
@@ -67,12 +68,15 @@
   "tests": {
     "qcore_strict_adapter": "469 passed, 1 pre-existing q14 failure",
     "qcore_student_api_mapping": "18 passed",
-    "deeptutor_practice_worksheet_paper": "8 passed",
+    "deeptutor_practice_worksheet_paper": "12 passed",
     "next_typecheck": "exit 0",
-    "current_backend_integration": "detail 200; worksheet 200; PDF 200"
+    "current_backend_integration": "detail 200; worksheet 200; PDF 200; single photo OCR correct; two-block sheet correct+incorrect"
   },
   "runtime": {
-    "temporary_ports_stopped": [8811, 18005],
+    "temporary_ports_stopped": [
+      8811,
+      18005
+    ],
     "existing_8002_untouched": true,
     "v01_usable_modified": false
   }
