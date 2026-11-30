@@ -112,9 +112,10 @@
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
 | QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
-| DeepTutor practice/worksheet | 6 passed |
+| DeepTutor practice/worksheet/paper | 8 passed |
 | DeepTutor web typecheck | exit 0 |
-| 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200 |
+| 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
+| 真实评分持久化 | mastery_learning_evidence=2、errors=1、repetition_states=1 |
 | PDF 真实题目 | 4253 bytes，`%PDF-`，1 page |
 
 ## 4. 运行/回滚
@@ -122,7 +123,8 @@
 - 临时 QCore 8811、DeepTutor 18005 已停止；现有 8002/8820/8821 未修改。
 - 新增文件：
   - `Question Core/strict_adapter/knowledge_map.py`
-  - `Question Core/runs/qcore_knowledge_map_v1/mappings.jsonl`
+  - `Question Core/data/knowledge_map/question_knowledge_v1.jsonl`
+  - `Question Core/strict_adapter/rebuild_ui_maps.py`
   - `DeepTutor/deeptutor/services/worksheet/pdf.py`
   - `DeepTutor/deeptutor/services/worksheet/__init__.py`
   - `DeepTutor/tests/test_worksheet_api.py`
@@ -130,6 +132,49 @@
 - 修改：QCore student_api/server、DT practice/client/types/QCorePracticeView/practice page。
 - 无数据库 migration；映射为文件派生，可回滚删除/替换。
 - 未修改 V0.1-usable；manifest hash 未变。
+
+## 5. 补全：qid-map 重建与纸笔评分
+
+### 5.1 当前 qid-map 已重建
+
+- `Question Core/strict_adapter/rebuild_ui_maps.py`
+  - 从当前 QCore published 快照生成 `qid-map-current.json`；
+  - 169 题 → 169 entries，**169/169 命中**（原 qid-map 为 9 条旧 ID，0 命中）；
+  - 字段：source_document_id / subject / printed_number / revision_id / published。
+- `DeepTutor/web/lib/qcore-adapter/client.ts` 已切换到 current map。
+- 旧 qid-map 保留作历史，不删除。
+
+asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验；92 个文件存在于生产 run 但未进入 8812 allowlist，仍显示 unresolved。
+
+### 5.2 纸笔评分与学习证据
+
+新增：
+
+- `deeptutor/services/practice/paper_grading.py`
+  - 客观题：single/multi choice 确定性比较；fill/grammar 归一化比较；
+  - 复杂/主观题返回 `needs_review`，不伪造分数；
+  - 识别置信度 <0.5 时直接 `needs_review`，不写入。
+- `deeptutor/services/practice/qc_learning.py::record_graded_submission`
+  - 写 QuizAttempt（result/is_correct）；
+  - 写 LearningEvidence（result/quality/knowledge_point_id）；
+  - 错误/部分正确写 ErrorRecord；
+  - 更新 repetition_state 与 review_queue。
+- `POST /api/question-notebook/practice/qcore/paper/submit`
+  - 输入 `question_id/revision_id/answers/confidence`；
+  - 若需要 OCR，可由拍照识别适配器提供 `answers`；当前 API 本身不绑定 OCR 实现。
+
+**真实集成验证**（临时 8811 + 当前代码 18006，临时 home）：
+
+- 数学 single_choice（答案 B）：
+  - 提交 B → `correct`，`wrote=true`，attempt/version/due_at 返回；
+  - 提交 A → `incorrect`，`wrote=true`，ErrorRecord 写入。
+- 临时 mastery.sqlite3：
+  - `mastery_learning_evidence=2`
+  - `mastery_events=3`
+  - path state：`evidence=2`、`errors=1`、`repetition_states=1`
+- 测试：`test_paper_grading_api.py` 2 passed；DeepTutor 相关套件 8 passed。
+
+**明确未完成**：还没有把真实手写/公式照片 OCR 接到 `answers`；当前评分 API 需要一个可信的答案识别结果输入。拍照识别适配器是下一步，不得把手工填答案冒充照片识别。
 
 ## 6. Git 固化
 

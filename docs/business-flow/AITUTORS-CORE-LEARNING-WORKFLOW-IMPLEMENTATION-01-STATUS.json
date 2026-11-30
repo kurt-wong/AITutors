@@ -33,13 +33,32 @@
         "no Worksheet master entity"
       ],
       "limitation": "text/options only; no embedded images; no real print/scan roundtrip"
+    },
+    {
+      "id": "qid-map-current",
+      "status": "IMPLEMENTED_AND_TESTED",
+      "evidence": [
+        "169 current published questions -> 169 qid entries, 169/169 overlap",
+        "DeepTutor client now imports qid-map-current.json"
+      ],
+      "limitation": "asset-map only 93/185 verified; 92 assets absent from 8812 allowlist"
+    },
+    {
+      "id": "paper-grading",
+      "status": "IMPLEMENTED_AND_TESTED",
+      "evidence": [
+        "POST /qcore/paper/submit with recognized answers",
+        "real correct B -> correct; wrong A -> incorrect; wrote=true",
+        "temp mastery store: learning_evidence=2, errors=1, repetition_states=1",
+        "needs_review below confidence 0.5; no write"
+      ],
+      "limitation": "no handwriting/formula photo OCR adapter yet; caller must supply recognized answers"
     }
   ],
   "not_implemented": [
     "handwritten answer photo capture and OCR",
-    "page/question/answer-region detection and grading",
-    "LearningEvidence/ErrorRecord/SRS/Mastery from new paper workflow",
-    "qid-map/asset-map rebuild for current 169 questions",
+    "page/question/answer-region detection",
+    "asset-map allowlist rebuild for 92 missing published assets",
     "Book/curriculum consumption",
     "TSC support for 64/169 question types",
     "browser E2E on current code"
@@ -47,7 +66,7 @@
   "tests": {
     "qcore_strict_adapter": "469 passed, 1 pre-existing q14 failure",
     "qcore_student_api_mapping": "18 passed",
-    "deeptutor_practice_worksheet": "6 passed",
+    "deeptutor_practice_worksheet_paper": "8 passed",
     "next_typecheck": "exit 0",
     "current_backend_integration": "detail 200; worksheet 200; PDF 200"
   },
