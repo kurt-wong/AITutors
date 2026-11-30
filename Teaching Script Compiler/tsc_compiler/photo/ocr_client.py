@@ -69,7 +69,9 @@ def image_to_pdf(image_bytes: bytes) -> bytes:
 
 def _session(settings: Settings) -> requests.Session:
     session = requests.Session()
-    session.verify = False
+    # Never disable certificate verification by default. A private CA must be
+    # supplied explicitly via TSC_OCR_CA_BUNDLE.
+    session.verify = settings.ocr_ca_bundle or True
     if settings.ocr_proxy:
         session.proxies = {"http": settings.ocr_proxy, "https": settings.ocr_proxy}
     return session

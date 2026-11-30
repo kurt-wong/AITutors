@@ -1,0 +1,25 @@
+{
+  "run_id": "AITUTORS-CODE-AUDIT-2026-11-30-01",
+  "coverage_statement": "Scoped standard audit of project-owned code and the AITutors-specific DeepTutor integration. DeepTutor upstream (30k+ Python files) was not audited line-by-line; only changed/security-relevant integration surfaces were reviewed. No target code was executed.",
+  "units": [
+    {"id": "qcore-contracts-state", "surface": "Question Core contracts / state machine", "status": "covered", "notes": "Read state.py, question.py, candidate.py; transition rules and publish binding reviewed."},
+    {"id": "qcore-persistence", "surface": "Question Core persistence", "status": "covered", "notes": "Read config, engine, repository, models constraints; append_state_snapshot race/transition behavior reviewed."},
+    {"id": "qcore-student-api", "surface": "QCore Student API + deployment server", "status": "covered", "notes": "Read student_api.py, student_api_server.py; visibility enforcement and reader path reviewed."},
+    {"id": "qcore-adapter", "surface": "Strict adapter admission/mapper/extract", "status": "partial", "notes": "Admission and business invariants read; 4.4k-line mapper reviewed selectively (grep + targeted reads), not full semantic line audit."},
+    {"id": "preprocessing-ocr", "surface": "Preprocessing OCR runners / watcher", "status": "covered", "notes": "TLS/proxy/token handling, subprocess use, retry behavior reviewed."},
+    {"id": "preprocessing-knowledge", "surface": "Chapter-driven knowledge pipeline", "status": "covered", "notes": "chapter_build.py and assemble_chapter.py reviewed; defects confirmed by measured output counts."},
+    {"id": "tsc-api", "surface": "Teaching Script Compiler API/auth/OCR client", "status": "covered", "notes": "api.py, auth.py, config.py, ocr_client.py read end-to-end."},
+    {"id": "interactive-lesson", "surface": "Interactive Lesson frontend", "status": "partial", "notes": "Source components reviewed for unsafe HTML/URL handling; built dist bundles excluded."},
+    {"id": "deeptutor-auth-proxy", "surface": "DeepTutor auth middleware / Next proxy / qcore-teach", "status": "covered", "notes": "proxy.ts, proxy-policy.ts, auth router and qcore-teach route handlers read."},
+    {"id": "deeptutor-practice-proxy", "surface": "DeepTutor qcore practice proxies", "status": "covered", "notes": "practice.py qcore proxy/acceptance/candidate routes and module auth policy read."},
+    {"id": "deeptutor-upstream", "surface": "DeepTutor upstream internals", "status": "out_of_scope", "notes": "Vendored fork; not audited beyond changed integration files."},
+    {"id": "infra-secrets", "surface": "Repository secrets/config/CI", "status": "partial", "notes": "Tracked secrets scan and .env handling reviewed; deployment secrets not accessible."}
+  ],
+  "gaps": [
+    "No dynamic exploit execution: findings are source-verified, not runtime-reproduced.",
+    "Deployment topology (AUTH_ENABLED, reverse proxy exposure, service binding) is external and recorded as needs_validation where decisive.",
+    "DeepTutor upstream 30k+ Python files are out of scope.",
+    "Strict adapter mapper (4.4k lines) only partially reviewed.",
+    "No expert review of the domain data (questions/answers) itself."
+  ]
+}

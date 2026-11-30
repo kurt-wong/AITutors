@@ -162,6 +162,131 @@ class TestStudentApp:
         assert r.status_code == 200
         assert r.json()["answers"] == []
 
+    def test_client_submitted_flag_is_not_proof(self, monkeypatch):
+        import hashlib
+        import hmac
+        import time
+
+        from fastapi.testclient import TestClient
+
+        monkeypatch.setenv("QCORE_SUBMISSION_SECRET", "test-secret")
+        agg = _aggregate("student_after_submit", published=True)
+        client = TestClient(create_student_app(lambda: [agg]))
+        qid = str(agg.identity.question_id)
+        rid = str(agg.published_revision().revision_id)
+
+        r = client.get(f"/student/questions/{qid}")
+        assert r.status_code == 200
+        assert r.json()["answers"] == []
+
+        r = client.get(f"/student/questions/{qid}?submitted=true")
+        assert r.status_code == 200
+        assert r.json()["answers"] == []
+
+        expires_at = int(time.time()) + 60
+        payload = f"{qid}|{rid}|{expires_at}"
+        signature = hmac.new(
+            b"test-secret", payload.encode("utf-8"), hashlib.sha256
+        ).hexdigest()
+        r = client.get(
+            f"/student/questions/{qid}",
+            headers={"X-QCore-Submission-Token": f"v1.{expires_at}.{signature}"},
+        )
+        assert r.status_code == 200
+        assert r.json()["answers"] != []
+
+    def test_teaching_content_header_returns_answers(self):
+        from fastapi.testclient import TestClient
+
+        agg = _aggregate("review_only", published=True)
+        client = TestClient(
+            create_student_app(
+                lambda: [agg],
+                knowledge_reader=lambda qid: [
+                    {"node_id": "kfch:test", "role": "primary", "confidence": 0.8}
+                ],
+            )
+        )
+        qid = str(agg.identity.question_id)
+        r = client.get(
+            f"/student/questions/{qid}",
+            headers={"X-QCore-Teaching-Content": "true"},
+        )
+        assert r.status_code == 200
+        body = r.json()
+        assert body["teaching_content"] is True
+        assert body["answer_visible"] is True
+        assert body["answers"] != []
+        assert body["explanation_blocks"] != []
+        assert body["knowledge_mappings"][0]["node_id"] == "kfch:test"
+
+    def test_list_paginates_and_passes_bounds(self):
+        from fastapi.testclient import TestClient
+
+        agg = _aggregate("review_only", published=True)
+        seen: list[tuple[int, int]] = []
+
+        def reader(limit: int, offset: int):
+            seen.append((limit, offset))
+            return [agg]
+
+        client = TestClient(create_student_app(reader))
+        r = client.get("/student/questions?limit=7&offset=3")
+        assert r.status_code == 200
+        assert seen == [(7, 3)]
+        assert r.json()["limit"] == 7
+        assert r.json()["offset"] == 3
+
+    def test_detail_uses_one_reader(self):
+        from fastapi.testclient import TestClient
+
+        agg = _aggregate("review_only", published=True)
+        seen: list[str] = []
+
+        def one_reader(question_id: str):
+            seen.append(question_id)
+            return agg
+
+        client = TestClient(create_student_app(lambda: [agg], one_reader))
+        r = client.get(f"/student/questions/{agg.identity.question_id}")
+        assert r.status_code == 200
+        assert seen == [str(agg.identity.question_id)]
+
+    def test_primary_instance_is_deterministic(self):
+        from question_core.contracts.v1 import QuestionInstance
+
+        agg = _aggregate("public", published=True)
+        base = agg.instances[0]
+        first = QuestionInstance(
+            question_id=agg.identity.question_id,
+            revision_id=base.revision_id,
+            source_document_id="paper",
+            printed_number="1",
+            ordinal=1,
+        )
+        second = QuestionInstance(
+            question_id=agg.identity.question_id,
+            revision_id=base.revision_id,
+            source_document_id="paper",
+            printed_number="2",
+            ordinal=2,
+        )
+        variants = [
+            QuestionAggregate(
+                identity=agg.identity,
+                revisions=agg.revisions,
+                instances=(first, second),
+                state_history=agg.state_history,
+            ),
+            QuestionAggregate(
+                identity=agg.identity,
+                revisions=agg.revisions,
+                instances=(second, first),
+                state_history=agg.state_history,
+            ),
+        ]
+        assert [build_student_list([v])[0]["printed_number"] for v in variants] == ["1", "1"]
+
 
 class TestInternalPublishedBundle:
     """服务端答案通道：令牌保护、只发已发布 Revision。"""

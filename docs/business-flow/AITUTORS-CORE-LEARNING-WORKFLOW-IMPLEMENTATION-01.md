@@ -1,0 +1,149 @@
+# AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01
+
+- 日期：2026-11-30
+- 状态：**PARTIALLY IMPLEMENTED / CURRENT-BACKEND INTEGRATION TESTED**
+- 原则：QCore 仍是唯一题目事实源；不改 V0.1-usable；不重开安全整改；不引入 Worksheet 主实体。
+
+## 1. 本轮实际落地
+
+### 1.1 QCore 教学事实开放 + DT 渐进呈现
+
+**实现**
+
+- `Question Core/strict_adapter/student_api.py`
+  - 新增 `X-QCore-Teaching-Content` 服务间 header；
+  - 带该 header 时返回 answers / explanation_blocks，即使 revision visibility 为 `review_only`；
+  - 默认公开 Student API 行为不变；
+  - 返回 `teaching_content: true`。
+- `DeepTutor/deeptutor/api/routers/practice.py`
+  - QCore 详情代理固定携带 `X-QCore-Teaching-Content: true`；
+  - 提交 token 与教学 header 同时携带。
+- `DeepTutor/web/components/qcore/QCorePracticeView.tsx`
+  - 初始仍只显示题干/材料/选项；
+  - 用户点击“查看答案”后渲染 QCore answers / explanation blocks；
+  - 知识关联 chips 显示 `canonical_name · role`；
+  - 不再使用“review_only 无答案”硬编码文案。
+
+**真实验证**
+
+- 当前代码临时后端（端口 18005，临时 `DEEPTUTOR_HOME`）+ 临时 QCore 8811：
+  - `GET /api/question-notebook/practice/qcore/proxy/student/questions/0354...`
+  - 返回 `answers=1`、`explanation_blocks=8`、`knowledge_mappings=3`、`teaching_content=true`。
+
+### 1.2 Question → Knowledge 最小映射
+
+**实现**
+
+- `Question Core/strict_adapter/knowledge_map.py`
+  - 从 QCore 当前 published revision 提取题干/答案/详解；
+  - 从 `v0.1_usable/knowledge_nodes` 读取 9 科节点；
+  - 按 canonical_name/alias 词面命中生成候选；
+  - 输出 `role`（primary/secondary/supporting）、`confidence`、`evidence_quote`、`mapping_version`；
+  - 低置信度保留为候选，不伪造确定映射；无命中显式 `no_match`。
+- 生成产物：`Question Core/runs/qcore_knowledge_map_v1/mappings.jsonl`
+- `Question Core/strict_adapter/student_api_server.py`
+  - 加载映射文件；详情 teaching 响应附加 `knowledge_mappings`。
+- `DeepTutor/web/lib/qcore-adapter/client.ts` / `types.ts`
+  - 消费 `knowledge_mappings`；
+- `QCorePracticeView` 显示知识关联 chips。
+
+**真实统计（当前 169 道 published）**
+
+- 题目数：169
+- 有映射：**161**（95.3%）
+- 无匹配：**8**
+- 映射行：**447**
+- 角色：primary 161 / secondary 149 / supporting 137
+- 置信度：0.5–0.7（词面候选，不等同于人工确认）
+
+**明确限制**
+
+- 这是**词面候选映射**，不是最终学科质量映射；存在把“解释中出现的词”当成考查点的风险。
+- 当前为文件派生映射，不是 QCore 正式 DB 表；未做 migration。
+- 8 题无匹配需要后续语义映射。
+- 映射质量需人工抽样；本轮只做了 evidence offset 修正和样例检查。
+
+### 1.3 纸笔组卷 PDF
+
+**实现**
+
+- `DeepTutor/deeptutor/services/worksheet/pdf.py`
+  - A4 可打印 PDF，中文 CID 字体；
+  - 题干、材料、选项、作答横线；
+  - 每题保留 `question_id + revision_id + order + page` sidecar；
+  - 无 Worksheet/WorksheetItem 主实体。
+- `DeepTutor/deeptutor/api/routers/practice.py`
+  - `POST /qcore/worksheets`：从 QCore 取题（最多 30），生成 PDF；
+  - `GET /qcore/worksheets/{id}.pdf`：下载；
+  - sidecar 存 `question_id/revision_id/page/order`。
+- `DeepTutor/web/app/(workspace)/learning/practice/qcore/page.tsx`
+  - 新增“下载纸笔练习卷（前 30 题）”按钮。
+
+**真实验证**
+
+- 当前代码临时后端 18005：
+  - POST `/api/question-notebook/practice/qcore/worksheets` → 200；
+  - 返回 `worksheet_id`、`page_count=1`、`questions[0].question_id/revision_id`；
+  - GET PDF → 200，`4253` bytes，`%PDF-`。
+- 组件单测：`tests/test_worksheet_api.py` 1 passed。
+
+**明确限制**
+
+- PDF 目前只渲染文本题干/选项，不嵌入题目图片；图片题 PDF 会缺图。
+- 没有真实打印/扫描/拍照回收验证。
+- 没有作答区域坐标，只有题目顺序/页码 sidecar。
+
+## 2. 本轮未完成（不是“没调查”，是明确的工程缺口）
+
+| 缺口 | 原因 | 影响 |
+|---|---|---|
+| 作答照片上传 + 手写/公式识别 + 评分 | TSC 现有 OCR 只处理印刷题面，没有手写识别/页面题号-作答区域提取/评分服务 | 纸笔闭环只到“生成并打印 PDF”，没有“回收并评分” |
+| LearningEvidence/ErrorRecord/SRS/Mastery 由新流程驱动 | 需要先有作答识别与评分事实；当前 10 条旧 attempt 仍全部 ungraded、旧题 ID | 学习分析仍是旧数据/占位 |
+| qid-map / asset-map 重建 | 静态映射 9 条旧 ID、0/169 命中；asset 93/185 | 练习页 subject/paper “未映射”、92 张图 unresolved |
+| QCore 六科 vs 九科知识 | QCore 当前只有数学/物理/化学/生物/英语/语文题目 | 历史/地理/政治无题可映射 |
+| TSC 64/169 题型无教学脚本 | TSC 只支持 single_choice/multi_choice/fill_blank | reading/essay/short_answer 等不能进入 lesson |
+| Book/课程层 | `/api/books` 空，library 0 | QCore 题目没有 Book 消费 |
+| 前端 3782 / 浏览器 E2E | 前端未启动；只有 Next typecheck + API + TestClient | 未做真实浏览器点击验收 |
+| 当前 8002/TSC 进程版本 | 8002 启动 11-25，TSC 11-26，代码 11-30 | 线上旧进程不包含本轮代码；必须重启后再验收 |
+
+## 3. 测试结果
+
+| 套件 | 结果 |
+|---|---|
+| QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
+| QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
+| DeepTutor practice/worksheet | 6 passed |
+| DeepTutor web typecheck | exit 0 |
+| 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200 |
+| PDF 真实题目 | 4253 bytes，`%PDF-`，1 page |
+
+## 4. 运行/回滚
+
+- 临时 QCore 8811、DeepTutor 18005 已停止；现有 8002/8820/8821 未修改。
+- 新增文件：
+  - `Question Core/strict_adapter/knowledge_map.py`
+  - `Question Core/runs/qcore_knowledge_map_v1/mappings.jsonl`
+  - `DeepTutor/deeptutor/services/worksheet/pdf.py`
+  - `DeepTutor/deeptutor/services/worksheet/__init__.py`
+  - `DeepTutor/tests/test_worksheet_api.py`
+  - `Question Core/tests/strict_adapter/test_knowledge_map.py`
+- 修改：QCore student_api/server、DT practice/client/types/QCorePracticeView/practice page。
+- 无数据库 migration；映射为文件派生，可回滚删除/替换。
+- 未修改 V0.1-usable；manifest hash 未变。
+
+## 5. 结论
+
+本轮完成了两个真实可用切片：
+
+1. **QCore 教学事实可被 DT 消费，DT 只在用户查看时呈现答案/详解，并显示知识关联候选。**
+2. **可从 QCore 当前题生成可打印 PDF 练习卷，并保留题目身份/页序 sidecar。**
+
+但“纸笔作答照片 → 手写/公式识别 → 题目/作答匹配 → 评分 → LearningEvidence/ErrorRecord/SRS/Mastery”仍未实现；当前系统还不能称为完整学习闭环。
+
+下一轮最短路径：
+
+1. 先重建 qid-map/asset-map（解决当前题“未映射”和图片缺失）。
+2. 在 PDF sidecar 基础上做页面/题号/区域检测，接印刷 OCR + 手写 OCR。
+3. 客观题先做确定性评分，主观题输出 needs_review + 讲解，不伪造分数。
+4. 评分结果写 qc_learning_evidence/qc_error_records，再投影 Mastery。
+5. 启动当前代码的 3782/8002，做真实浏览器 E2E。

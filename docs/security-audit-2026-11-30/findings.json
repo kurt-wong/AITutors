@@ -1,0 +1,406 @@
+{
+  "run_id": "AITUTORS-CODE-AUDIT-2026-11-30-01",
+  "confirmed": [
+    {
+      "id": "SEC-01",
+      "title": "DeepTutor qcore-teach Next routes trust an unsigned JWT and hold the TSC service token",
+      "severity": "high",
+      "category": "authentication / authorization",
+      "principal": "Any network client able to reach the DeepTutor web origin",
+      "resource": "Teaching-script bundles (including answers/explanations) and TSC LLM search endpoints",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "DeepTutor/web/lib/proxy-policy.ts:69-92 — classifyToken parses the JWT payload but never verifies the signature; returns 'valid' when exp is absent/future.",
+        "DeepTutor/web/proxy.ts:82-89 — middleware gate accepts that classification as sufficient.",
+        "DeepTutor/web/app/api/qcore-teach/bundle/route.ts:17-49 — route has no auth check of its own and calls TSC with the server-held service token.",
+        "DeepTutor/web/lib/qcore-teach/server-client.ts:14-18 — attaches X-TSC-Token to TSC calls.",
+        "Teaching Script Compiler/tsc_compiler/qcore_source.py:169-192 — teaching bundle includes answer_display/explanation; compiler.py:206-225 builds answer blocks."
+      ],
+      "impact": "When AUTH_ENABLED=true, an attacker can set a syntactically valid cookie with a future exp and call /api/qcore-teach/bundle?question_id=<uuid> to obtain answer-bearing teaching bundles, and /api/qcore-teach/search-text to spend TSC/LLM resources. When AUTH_ENABLED=false (the default), the same routes are reachable by any client that can reach the web origin.",
+      "preconditions": "Web origin reachable by the attacker; a question UUID is known/obtainable; AUTH_ENABLED true or default-disabled deployment exposed beyond loopback.",
+      "fix": "Verify the JWT signature (secret/keys) inside every Next-owned route that holds a service token, or route qcore-teach calls through the FastAPI backend's require_auth; do not treat the middleware's unsigned 'valid' as authorization. Add a regression test that a forged exp-only cookie gets 401.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "DeepTutor/web/lib/qcore-teach/require-auth.ts + 4 qcore-teach routes + tests/qcore-teach-auth.spec.ts",
+      "remediation_note": "Live isolated auth instance (temp DEEPTUTOR_HOME, port 18003): real login cookie accepted, forged cookie 401 (2 passed). Mock unit tests 4 passed; typecheck/eslint pass.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": true,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "SEC-02",
+      "title": "QCore answer visibility trusts the client-supplied submitted flag",
+      "severity": "high",
+      "category": "business logic / access control",
+      "principal": "Any authenticated learner (or anyone who can reach the QCore Student API)",
+      "resource": "Answers/explanations marked student_after_submit",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Question Core/strict_adapter/student_api.py:28-35 — field_visible(student_after_submit) returns True whenever submitted is truthy.",
+        "Question Core/strict_adapter/student_api.py:301-316 — submitted comes directly from the query string; no submission record is checked.",
+        "DeepTutor/deeptutor/api/routers/practice.py:225-230 — the qcore proxy forwards the submitted query parameter verbatim.",
+        "DeepTutor/web/lib/qcore-adapter/client.ts:294-301 — the browser builds ?submitted=... from UI state, which is attacker-controllable."
+      ],
+      "impact": "A learner can request ?submitted=true before answering and receive the official answer/explanation, defeating the student_after_submit visibility control. Question default is REVIEW_ONLY (safe), but any question deliberately marked student_after_submit is exposed.",
+      "preconditions": "Question published with answer_visibility/explanation_visibility=student_after_submit; caller can reach the practice proxy or QCore API.",
+      "fix": "Introduce a server-side attempt/submission record keyed by (user_id, question_id, revision_id); derive answer visibility from that record, not from a client boolean. Reject or ignore submitted in public requests.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Question Core/strict_adapter/student_api.py, DeepTutor/deeptutor/api/routers/practice.py, tests/strict_adapter/test_student_api.py",
+      "remediation_note": "QCore 15 passed; cross-service mint/verify contract 2 passed. Live DeepTutor proxy not exercised.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": true,
+        "contract": true,
+        "production": "NOT_VERIFIED"
+      },
+      "residual_risk": "ACCEPTED_RESIDUAL_RISK",
+      "residual_note": "Identity binding not planned for personal single-user deployment; 5-min bearer token remains. Code-level client-submitted bypass is fixed."
+    },
+    {
+      "id": "SEC-03",
+      "title": "Acceptance/candidate QCore proxies are exposed under the learner-auth practice router",
+      "severity": "high",
+      "category": "authorization / data exposure",
+      "principal": "Any authenticated learner",
+      "resource": "Unpublished/acceptance-only question candidates (:8813/:8814 proxies)",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "DeepTutor/deeptutor/api/routers/practice.py:236-294 — qcore-acceptance and qcore-candidates proxy GET endpoints with no admin check.",
+        "DeepTutor/deeptutor/modules/manifests/questions.json:82-91 — the whole practice router, including these paths, is registered with auth=learning.",
+        "DeepTutor/deeptutor/api/routers/practice.py:196-198 — comments state these are Owner acceptance channels and the data source is an isolated acceptance DB."
+      ],
+      "impact": "Any learner account can list and read the acceptance/candidate question pools, including unpublished/incomplete items that publication filtering is supposed to hide. This defeats the release boundary and can disclose unreleased exam content.",
+      "preconditions": "A learner account; the acceptance/candidates API instances are running; learner can reach the practice prefix.",
+      "fix": "Move these proxies out of the learning router (admin-only router or separate internal service), require require_admin plus network isolation, or remove them from production builds. Add a test asserting learner gets 403 for both prefixes.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "DeepTutor/deeptutor/api/routers/practice.py",
+      "remediation_note": "FastAPI TestClient on imported practice router: AUTH disabled 403, learner 403, admin 200 (3 passed); static AST contract 1 passed.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": true,
+        "contract": true,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "SEC-04",
+      "title": "TLS certificate verification disabled for OCR API traffic",
+      "severity": "medium",
+      "category": "transport security / data integrity",
+      "principal": "Network attacker between the host/proxy and the OCR endpoint",
+      "resource": "OCR API token and exam page images; OCR result integrity",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Teaching Script Compiler/tsc_compiler/photo/ocr_client.py:70-75 — requests.Session.verify = False.",
+        "Preprocessing/knowledge_foundation/_ocr_work/ocr_parts.py:39-44 — SESSION.verify = False.",
+        "Preprocessing/scripts/pac_ocr_runner.py:67-68 — SESSION.verify = False plus localhost proxy.",
+        "Preprocessing/ocr_service/batch_convert_pdf.py:63-68 — session.verify = False plus urllib3.disable_warnings."
+      ],
+      "impact": "An attacker on the network path can present any certificate, capture the bearer token and uploaded exam images, or alter OCR Markdown before it becomes knowledge/question data. The localhost proxy reduces the window but does not authenticate the upstream.",
+      "preconditions": "Traffic leaves the host through an untrusted network or a compromised local proxy.",
+      "fix": "Set verify=True and use certifi/system CA; if the OCR gateway uses a private CA, pass an explicit CA bundle. Remove urllib3.disable_warnings and add a test asserting verify is not disabled.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Teaching Script Compiler/tsc_compiler/config.py, photo/ocr_client.py; Preprocessing OCR clients",
+      "remediation_note": "TSC test asserts verify=True; static guard covers all OCR entry points including image download.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": false,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "SEC-05",
+      "title": "QCore Student API performs an unbounded full-table aggregation on every request",
+      "severity": "medium",
+      "category": "availability / performance",
+      "principal": "Any client that can call the Student API (or the learner practice proxy)",
+      "resource": "QCore PostgreSQL and API process",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Question Core/strict_adapter/student_api_server.py:32-57 — reader() selects every question_id and calls get_question_aggregate for each.",
+        "Question Core/strict_adapter/student_api.py:295-297 — /student/questions calls reader() with no pagination.",
+        "Question Core/strict_adapter/student_api.py:301-317 — /student/questions/{id} also calls reader() and then linearly scans all aggregates.",
+        "DeepTutor/web/lib/qcore-adapter/client.ts:276-291 — the question list is fetched on the client."
+      ],
+      "impact": "Each list/detail request performs O(N) aggregate loads (multiple queries each). With thousands of questions this is a trivial CPU/DB exhaustion vector and a latency problem; repeated requests can starve the persistence layer used by other services.",
+      "preconditions": "Student API reachable; question count nontrivial.",
+      "fix": "Add a paginated list query (id + display fields only) and a single-aggregate detail query; cache the published list; add per-IP/user rate limits at the proxy.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Question Core/strict_adapter/student_api.py, student_api_server.py",
+      "remediation_note": "Unit pagination/one_reader plus isolated PG query-count: fixed limit=2 SQL count identical as total rows grow 2->8 (1 passed).",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": true,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "SEC-06",
+      "title": "State-history append accepts any self-consistent snapshot without checking the legal transition",
+      "severity": "medium",
+      "category": "business logic / workflow integrity",
+      "principal": "Any code path with repository write access",
+      "resource": "Review/publication lifecycle and its audit trail",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Question Core/question_core/persistence/repository.py:545-597 — append_state_snapshot validates revision existence, ownership, hash, and position uniqueness, but never compares the new snapshot to the current state.",
+        "Question Core/question_core/contracts/v1/state.py:255-334 — approve_revision/publish_revision enforce can_transition_review/can_publish, but repository does not require callers to use them.",
+        "Question Core/question_core/contracts/v1/state.py:147-194 — StateSnapshot validation enforces cross-axis consistency, not legal transitions."
+      ],
+      "impact": "An internal writer can construct an approved/published snapshot directly (with an ApprovalRecord) and append it, skipping pending_review/changes_requested and the human approval step. The history remains superficially valid, so downstream readers cannot detect the skip.",
+      "preconditions": "Write access to the QCore database or a script using the repository.",
+      "fix": "Inside append_state_snapshot, load the current snapshot for the question in the transaction, require can_transition_review/can_publish (or an explicit withdraw/re-publish path), and bind the actor; additionally enforce the rule in a DB trigger if multiple writers exist.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Question Core/question_core/persistence/repository.py",
+      "remediation_note": "Isolated PG 22 passed: illegal transition, concurrent approval one-wins, failed transition rollback; no production DB.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": true,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "SEC-07",
+      "title": "TSC lesson token is not bound to the current revision when revision_id is omitted",
+      "severity": "low",
+      "category": "authorization scope",
+      "principal": "Holder of an old lesson access token",
+      "resource": "Current published teaching bundle of the same question",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Teaching Script Compiler/tsc_compiler/auth.py:46-67 — verify_lesson_token only compares token_revision when the caller supplies revision_id.",
+        "Teaching Script Compiler/tsc_compiler/api.py:388-406 — bundle_api accepts a missing revision_id and serves the current bundle."
+      ],
+      "impact": "A token minted for revision R1 remains usable for the newer published revision R2 for the token TTL (default 900s) by omitting revision_id. The leak is limited to the same question and content that is already current, but the documented question+revision scope is not enforced.",
+      "preconditions": "Question republished within token TTL; attacker holds the old token.",
+      "fix": "Always compare token_revision to the bundle's current revision; reject when the query param is absent or differs.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Teaching Script Compiler/tsc_compiler/api.py, tests/test_security.py",
+      "remediation_note": "TSC 66 passed incl missing revision 401.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": false,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "SEC-08",
+      "title": "TSC public /health discloses database name, published counts and auth configuration",
+      "severity": "low",
+      "category": "information disclosure",
+      "principal": "Unauthenticated network client",
+      "resource": "Deployment metadata",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Teaching Script Compiler/tsc_compiler/api.py:210-233 — /health returns qcore_snapshot.database, published_bundles, auth_required, service_token_configured, signing_configured."
+      ],
+      "impact": "Reveals the backing database name and whether service/signing secrets are configured, aiding targeted attacks and confirming deployment state. No content is exposed.",
+      "preconditions": "TSC port reachable.",
+      "fix": "Return only {status:'ok'} publicly; move detailed readiness to an authenticated/internal endpoint.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Teaching Script Compiler/tsc_compiler/api.py, tests/test_security.py",
+      "remediation_note": "TSC 66 passed, health minimal.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": false,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "SEC-09",
+      "title": "TSC photo jobs use a single worker and unbounded on-disk job files",
+      "severity": "low",
+      "category": "availability",
+      "principal": "Any holder of the TSC service token (or a caller able to reach a route that forwards it)",
+      "resource": "TSC OCR/LLM queue and disk",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Teaching Script Compiler/tsc_compiler/api.py:85 — ThreadPoolExecutor(max_workers=1).",
+        "Teaching Script Compiler/tsc_compiler/api.py:88-103 — every job writes a JSON file; no retention/cleanup path.",
+        "Teaching Script Compiler/tsc_compiler/api.py:105-173 — one slow OCR job blocks all queued jobs."
+      ],
+      "impact": "A small number of uploads can monopolize the single OCR worker and grow the jobs directory indefinitely, delaying all teaching-script requests.",
+      "preconditions": "Service token available or forwarded route reachable.",
+      "fix": "Use a bounded queue with worker pool and per-job timeout; cap pending jobs per user; add retention cleanup and disk quota.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Teaching Script Compiler/tsc_compiler/api.py",
+      "remediation_note": "Cleanup idempotency/running-job test passed; TSC 66 passed.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": false,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "FUNC-01",
+      "title": "Chapter-driven knowledge pipeline reads TOC/index pages as body and defaults provenance to source_transcription",
+      "severity": "high",
+      "category": "data integrity / business logic",
+      "principal": "Downstream knowledge consumers (QCore mapping, teaching scripts, audit)",
+      "resource": "Knowledge nodes/contents and their provenance",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Preprocessing/knowledge_foundation/v0.1_chapter/chapter_build.py:85-102 — chapter start/end come from the old framework's source_refs page with no body/TOC validation.",
+        "Preprocessing/knowledge_foundation/v0.1_chapter/chapter_build.py:132-136 — content_origin falls back to 'source_transcription' when the model omits it.",
+        "Measured on the shipped V0.1-chapter artifacts: mathematics 338/672 nodes and physics 306/553 nodes have source pages inside the printed TOC range (9-21 / 7-13).",
+        "Measured on seven non-rebuilt subjects: 8,913 contents labelled source_transcription, only 1,221 (13.7%) are verbatim on the claimed page."
+      ],
+      "impact": "The pipeline can create knowledge nodes/content from a table of contents and label model prose as textbook transcription, producing false provenance and synthetic knowledge. Downstream consumers cannot distinguish this without re-checking OCR.",
+      "preconditions": "Running chapter_build on subjects whose old framework chapter starts point into the TOC/前置页.",
+      "fix": "Derive chapter ranges from the verified framework and reject TOC/front-matter pages; require content_origin from the model with no transcription default; verify verbatim before assigning source_transcription; add a TOC-page regression test.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Preprocessing/knowledge_foundation/v0.1_chapter/chapter_build.py",
+      "remediation_note": "Guard tests cover TOC skip and verbatim origin; full LLM/OCR generation not rerun.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": true,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "FUNC-02",
+      "title": "Structure and block provenance use 'last preceding page' and bidirectional substring matching",
+      "severity": "medium",
+      "category": "data integrity",
+      "principal": "Downstream consumers of node->chapter and block evidence",
+      "resource": "structure_id and block_id/bbox provenance",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Preprocessing/knowledge_foundation/v0.1_chapter/assemble_chapter.py:58-64 — structure_id is the last structure row with page <= node page, including chapter/unit/topic, with no page-end/range check.",
+        "Preprocessing/knowledge_foundation/v0.1_chapter/assemble_chapter.py:40-47 — find_block accepts q in c OR c in q, so a short node name can match an unrelated long block."
+      ],
+      "impact": "Nodes can be attributed to a later chapter/topic and contents to an unrelated OCR block, weakening the chapter and evidence chain even when page numbers are present.",
+      "preconditions": "Pipeline rerun; overlapping chapter/topic starts or short node names.",
+      "fix": "Assign by explicit chapter [start,end] membership and reject gaps; match blocks by exact normalized containment with length/ratio guards, preferring the block whose bbox/order contains the quote.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Preprocessing/knowledge_foundation/v0.1_chapter/assemble_chapter.py",
+      "remediation_note": "Guard tests cover explicit ranges, topic exclusion, bounded block match.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": false,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "FUNC-03",
+      "title": "Published bundle and list derive source attribution from instances[0]",
+      "severity": "medium",
+      "category": "business logic / content correctness",
+      "principal": "Teaching-script and practice consumers",
+      "resource": "source_document_id, printed_number, section of multi-occurrence questions",
+      "status": "FIXED_AND_TESTED",
+      "evidence": [
+        "Question Core/strict_adapter/student_api.py:234-238 — build_student_list uses agg.instances[0].",
+        "Question Core/strict_adapter/student_api.py:258-268 — build_published_bundle uses instances[0] for source_document_id/printed_number."
+      ],
+      "impact": "A question that appears in multiple papers/segments gets an arbitrary first occurrence's paper and printed number; teaching headers and source citations can be wrong. Ordering of instances is not defined in the aggregate.",
+      "preconditions": "Question with more than one QuestionInstance.",
+      "fix": "Choose a deterministic primary instance (explicit ordinal/source segment) or return all occurrences and let the consumer select; never silently use index 0.",
+      "remediation_status": "FIXED_AND_TESTED",
+      "remediation_files": "Question Core/strict_adapter/student_api.py",
+      "remediation_note": "Multi-instance order-invariance test passed.",
+      "original_status": "confirmed",
+      "verification_scope": {
+        "unit": true,
+        "isolated_integration": false,
+        "contract": false,
+        "production": "NOT_VERIFIED"
+      },
+      "residual_risk": "DEFERRED_NOT_PLANNED",
+      "residual_note": "Deterministic ordering fixes array-order dependence; semantic primary instance requires a product rule and is deferred."
+    }
+  ],
+  "needs_validation": [
+    {
+      "id": "NV-01",
+      "title": "Default local mode (AUTH_ENABLED=false) with permissive CORS can expose answer-bearing APIs if the web origin is reachable beyond loopback",
+      "status": "MITIGATED_LOCAL_ONLY / UNABLE_TO_VERIFY_EXTERNAL",
+      "evidence": [
+        "DeepTutor/deeptutor/api/main.py:95-100 — auth disabled by default; when disabled, allow_origin_regex='https?://.*'.",
+        "DeepTutor/web/proxy.ts:82 — when AUTH_ENABLED is false the gate is skipped entirely.",
+        "DeepTutor/compose.yaml:161-163 — default frontend port is bound to 127.0.0.1, which limits exposure."
+      ],
+      "missing_fact": "Actual deployment binding/reverse-proxy exposure and whether AUTH_ENABLED is enabled in the shipped environment.",
+      "validation": "From an external host, attempt to reach the web origin and call /api/qcore-teach/search-text and /api/qcore-acceptance/proxy/student/questions. If reachable with AUTH disabled, treat SEC-01/SEC-03 as unauthenticated, not just auth-bypass.",
+      "validation_status": "MITIGATED_LOCAL_ONLY / UNABLE_TO_VERIFY_EXTERNAL",
+      "validation_note": "compose binds 127.0.0.1; auth.json enabled=false; qcore-teach now fail-closed.",
+      "original_status": "needs_validation"
+    },
+    {
+      "id": "NV-02",
+      "title": "Internal service tokens travel over plain HTTP between local services",
+      "status": "MITIGATED_LOOPBACK / UNABLE_TO_VERIFY_CROSS_HOST",
+      "evidence": [
+        "DeepTutor/web/lib/qcore-teach/server-config.ts:34-39 — TSC base defaults to http://127.0.0.1:8820.",
+        "DeepTutor/deeptutor/api/routers/practice.py:202 — QCore Student API base defaults to http://127.0.0.1:8811.",
+        "Teaching Script Compiler/tsc_compiler/api.py:203-208 — service token is the only gate."
+      ],
+      "missing_fact": "Whether services are co-located and only loopback-reachable; whether a remote TSC/QCORE base URL is configured.",
+      "validation": "Check deployment env (TSC_BASE_URL, QCORE_STUDENT_API_BASE) and network policy. If any crosses a host boundary, move to TLS or a Unix socket.",
+      "validation_status": "MITIGATED_LOOPBACK / UNABLE_TO_VERIFY_CROSS_HOST",
+      "validation_note": "default bases are 127.0.0.1; no remote base configured in system.json.",
+      "original_status": "needs_validation"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "REJ-01",
+      "claim": "TSC job/search/bundle IDs allow path traversal",
+      "reason": "job/search IDs are path segments and the Windows backslash traversal is theoretically possible, but every affected route requires the service token, and the DeepTutor caller validates UUIDs; no untrusted principal reaches it. Not a confirmed boundary violation."
+    },
+    {
+      "id": "REJ-02",
+      "claim": "Strict adapter silently rewrites OCR text",
+      "reason": "No source change that violates the PDF-source rule was found in the reviewed admission/extract path; normalization is confined to representation/validation and the adapter tests cover source fidelity."
+    }
+  ],
+  "verification_scope_legend": {
+    "unit": "pytest/vitest unit or source contract",
+    "isolated_integration": "TestClient / isolated PG / temp-dir rerun / isolated auth instance",
+    "contract": "cross-service wire-format contract",
+    "production": "real production deployment; NOT_VERIFIED for every finding"
+  },
+  "baseline": {
+    "name": "AITutors Personal Deployment Security & Data Integrity Baseline",
+    "verification": "Source + Isolated-Test Verified",
+    "security_model": {
+      "deployment": "personal single-user, local/trusted LAN",
+      "exposure": "loopback; no public internet",
+      "multi_user_identity": "NOT_IN_SCOPE",
+      "production_security_verified": false
+    },
+    "closed_scope": {
+      "SEC-02-IDENTITY-BINDING": "DEFERRED_NOT_PLANNED under single-user workspace assumption",
+      "FUNC-03-PRIMARY-INSTANCE": "DEFERRED_NOT_PLANNED; deterministic ordering retained, no semantic primary claim"
+    },
+    "reassessment_triggers": [
+      "multiple independent users",
+      "shared DeepTutor workspace",
+      "browser access by other people",
+      "public internet exposure",
+      "third-party/API access to internal services",
+      "untrusted LAN devices"
+    ]
+  }
+}

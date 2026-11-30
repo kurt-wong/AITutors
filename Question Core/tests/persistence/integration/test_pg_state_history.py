@@ -49,6 +49,16 @@ def _not_ready_snapshot(revision) -> StateSnapshot:
     )
 
 
+def _pending_snapshot(revision) -> StateSnapshot:
+    return StateSnapshot(
+        revision_id=revision.revision_id,
+        content_hash=revision.content_hash,
+        completeness=Completeness.COMPLETE,
+        review=ReviewState.PENDING_REVIEW,
+        publication=PublicationState.UNPUBLISHED,
+    )
+
+
 def _approved_snapshot(revision) -> StateSnapshot:
     content_hash = revision.content_hash
     approval = ApprovalRecord(
@@ -71,7 +81,7 @@ def _approved_snapshot(revision) -> StateSnapshot:
 class TestStateHistoryAuthority:
     def _saved_revision(self, engine, clean_db):
         revision = make_rich_revision(QID, revision_number=1, revision_id=RID)
-        initial = _not_ready_snapshot(revision)
+        initial = _pending_snapshot(revision)
         aggregate = QuestionAggregate(
             identity=make_identity(QID),
             revisions=(revision,),
@@ -106,7 +116,7 @@ class TestStateHistoryAuthority:
         assert revision_current.review == ReviewState.APPROVED
         # history still retains the initial not_ready snapshot
         assert [s.review for s in history] == [
-            ReviewState.NOT_READY,
+            ReviewState.PENDING_REVIEW,
             ReviewState.APPROVED,
         ]
         assert history[0] == initial
@@ -197,7 +207,7 @@ class TestStateHistoryAuthority:
         with session_scope(engine) as session:
             history = QuestionCoreRepository(session).list_state_history(QID)
         assert len(history) == 2
-        assert history[0].review == ReviewState.NOT_READY
+        assert history[0].review == ReviewState.PENDING_REVIEW
         assert history[1].review == ReviewState.APPROVED
         with engine.connect() as conn:
             positions = conn.execute(
@@ -208,6 +218,73 @@ class TestStateHistoryAuthority:
                 {"qid": QID},
             ).scalars().all()
         assert positions == [0, 1]
+
+    def test_illegal_not_ready_to_approved_rejected(self, engine, clean_db):
+        from question_core.persistence import PersistenceError
+
+        revision = make_rich_revision(QID, revision_number=1, revision_id=RID)
+        initial = _not_ready_snapshot(revision)
+        aggregate = QuestionAggregate(
+            identity=make_identity(QID),
+            revisions=(revision,),
+            instances=(make_instance(QID, revision.revision_id),),
+            state_history=(initial,),
+        )
+        with session_scope(engine) as session:
+            QuestionCoreRepository(session).save_question_aggregate(aggregate)
+        with pytest.raises(PersistenceError):
+            with session_scope(engine) as session:
+                QuestionCoreRepository(session).append_state_snapshot(
+                    QID, _approved_snapshot(revision)
+                )
+        with session_scope(engine) as session:
+            assert QuestionCoreRepository(session).list_state_history(QID) == (initial,)
+
+    def test_concurrent_approval_one_wins(self, engine, clean_db):
+        import threading
+
+        revision, initial = self._saved_revision(engine, clean_db)
+        approved = _approved_snapshot(revision)
+        barrier = threading.Barrier(2)
+        results: list[str] = []
+
+        def worker() -> None:
+            with session_scope(engine) as session:
+                barrier.wait(timeout=10)
+                try:
+                    QuestionCoreRepository(session).append_state_snapshot(QID, approved)
+                    results.append("ok")
+                except Exception as exc:  # noqa: BLE001 - race outcome is asserted
+                    results.append(type(exc).__name__)
+
+        threads = [threading.Thread(target=worker) for _ in range(2)]
+        for thread in threads:
+            thread.start()
+        for thread in threads:
+            thread.join(timeout=20)
+
+        assert results.count("ok") == 1, results
+        with session_scope(engine) as session:
+            history = QuestionCoreRepository(session).list_state_history(QID)
+        assert [s.review for s in history] == [
+            ReviewState.PENDING_REVIEW,
+            ReviewState.APPROVED,
+        ]
+        assert history[0] == initial
+
+    def test_failed_transition_rolls_back_without_partial_state(self, engine, clean_db):
+        from question_core.persistence import PersistenceError
+
+        revision, initial = self._saved_revision(engine, clean_db)
+        with pytest.raises(PersistenceError):
+            with session_scope(engine) as session:
+                QuestionCoreRepository(session).append_state_snapshot(
+                    QID, _not_ready_snapshot(revision)
+                )
+        with session_scope(engine) as session:
+            repo = QuestionCoreRepository(session)
+            assert repo.list_state_history(QID) == (initial,)
+            assert repo.get_current_state(QID) == initial
 
     def test_unknown_question_append_rejected(self, engine, clean_db):
         from question_core.persistence import NotFoundError
@@ -416,7 +493,7 @@ class TestNoHistoryMeansNone:
         with session_scope(engine) as session:
             repo = QuestionCoreRepository(session)
             repo.save_question_aggregate(aggregate)
-            first = _not_ready_snapshot(revision)
+            first = _pending_snapshot(revision)
             second = _approved_snapshot(revision)
             repo.append_state_snapshot(QID, first)
             repo.append_state_snapshot(QID, second)

@@ -32,11 +32,18 @@ def test_api_requires_service_token(settings) -> None:
     assert ok.headers["cache-control"] == "no-store"
 
 
-def test_health_is_public_and_reports_auth(settings) -> None:
+def test_health_is_public_and_does_not_leak_internals(settings) -> None:
     client = TestClient(create_app(secured(settings)))
     body = client.get("/health").json()
-    assert body["auth_required"] is True
-    assert body["service_token_configured"] is True
+    assert body == {"status": "ok"}
+    assert "database" not in body
+    assert "service_token_configured" not in body
+
+
+def test_ocr_client_verifies_tls_by_default(settings) -> None:
+    from tsc_compiler.photo.ocr_client import _session
+
+    assert _session(settings).verify is True
 
 
 def test_missing_service_token_configuration_fails_closed(settings) -> None:
@@ -68,7 +75,12 @@ def test_lesson_token_is_scoped_and_expires(settings) -> None:
         params={"revision_id": bundle["revision_id"], "access_token": token},
     )
     assert ok.status_code == 200
-    # ...but not another question, another revision, or an expired token.
+    # ...but not another question, another revision, an omitted revision, or an expired token.
+    missing_revision = client.get(
+        f"/api/teaching-bundles/{bundle['question_id']}",
+        params={"access_token": token},
+    )
+    assert missing_revision.status_code == 401
     other = client.get(
         "/api/teaching-bundles/00000000-0000-0000-0000-000000000000",
         params={"revision_id": bundle["revision_id"], "access_token": token},

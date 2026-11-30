@@ -1,0 +1,59 @@
+{
+  "definition_A": "v0.1_chapter; origin=source_transcription; body verbatim on declared page",
+  "definition_B": "v0.1_usable; all formal contents; origin_verified=verbatim_on_page",
+  "A": {
+    "total": 8913,
+    "verbatim": 1221,
+    "rate_pct": 13.7
+  },
+  "B": {
+    "total": 10816,
+    "verbatim": 1543,
+    "rate_pct": 14.27
+  },
+  "mixed_B_numerator_over_A_denominator_pct": 17.31,
+  "per_subject": {
+    "化学": {
+      "chapter_transcription": 1083,
+      "chapter_verbatim": 76,
+      "usable_contents": 1423,
+      "usable_verbatim": 154
+    },
+    "历史": {
+      "chapter_transcription": 2043,
+      "chapter_verbatim": 296,
+      "usable_contents": 2716,
+      "usable_verbatim": 375
+    },
+    "地理": {
+      "chapter_transcription": 1086,
+      "chapter_verbatim": 92,
+      "usable_contents": 1233,
+      "usable_verbatim": 130
+    },
+    "政治": {
+      "chapter_transcription": 2004,
+      "chapter_verbatim": 407,
+      "usable_contents": 2395,
+      "usable_verbatim": 443
+    },
+    "生物": {
+      "chapter_transcription": 1333,
+      "chapter_verbatim": 151,
+      "usable_contents": 1433,
+      "usable_verbatim": 224
+    },
+    "英语": {
+      "chapter_transcription": 958,
+      "chapter_verbatim": 165,
+      "usable_contents": 773,
+      "usable_verbatim": 90
+    },
+    "语文": {
+      "chapter_transcription": 406,
+      "chapter_verbatim": 34,
+      "usable_contents": 843,
+      "usable_verbatim": 127
+    }
+  }
+}

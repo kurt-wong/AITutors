@@ -27,6 +27,11 @@ from ..contracts.v1 import (
     Revision,
     StateSnapshot,
 )
+from ..contracts.v1.common import PublicationState, ReviewState
+from ..contracts.v1.state import (
+    publication_transition_allowed,
+    review_transition_allowed,
+)
 from .exceptions import (
     ContractViolationError,
     DuplicateCandidateError,
@@ -581,6 +586,53 @@ class QuestionCoreRepository:
                 f"match revision {snapshot.revision_id} content_hash "
                 f"{revision_row.content_hash}"
             )
+        # Serialize lifecycle writes for this question, then enforce the legal
+        # transition against the state read in the same transaction.  Without
+        # this check any repository caller could append an approved/published
+        # snapshot and skip the review workflow.
+        self.session.execute(
+            select(QuestionRow).where(QuestionRow.question_id == question_id).with_for_update()
+        )
+        current = self.get_current_state(question_id)
+        if current is None:
+            if (
+                snapshot.review not in (ReviewState.NOT_READY, ReviewState.PENDING_REVIEW)
+                or snapshot.publication != PublicationState.UNPUBLISHED
+            ):
+                raise PersistenceError(
+                    "initial state must be not_ready/pending_review and unpublished"
+                )
+        elif current.revision_id == snapshot.revision_id:
+            if snapshot.review != current.review and not review_transition_allowed(
+                current.review, snapshot.review
+            ):
+                raise PersistenceError(
+                    f"illegal review transition {current.review} -> {snapshot.review}"
+                )
+            if (
+                snapshot.publication != current.publication
+                and not publication_transition_allowed(
+                    current.publication, snapshot.publication
+                )
+            ):
+                raise PersistenceError(
+                    f"illegal publication transition {current.publication} -> {snapshot.publication}"
+                )
+            if (
+                snapshot.review == current.review
+                and snapshot.publication == current.publication
+            ):
+                raise PersistenceError("state snapshot is a duplicate of the current state")
+        else:
+            # A new Revision must start its own lifecycle; it never inherits the
+            # previous Revision's approval/publication.
+            if (
+                snapshot.review not in (ReviewState.NOT_READY, ReviewState.PENDING_REVIEW)
+                or snapshot.publication != PublicationState.UNPUBLISHED
+            ):
+                raise PersistenceError(
+                    "a new revision must start not_ready/pending_review and unpublished"
+                )
         current_max = self.session.execute(
             select(func.max(StateHistoryRow.position)).where(
                 StateHistoryRow.question_id == question_id

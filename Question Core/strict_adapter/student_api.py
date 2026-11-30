@@ -15,14 +15,45 @@
 
 from __future__ import annotations
 
+import hashlib
+import hmac
 import os
 import re
 import secrets
+import time
 from typing import Callable
 
 from fastapi import FastAPI, Header, HTTPException, Query
 
 VISIBILITY_RANK = {"review_only": 0, "student_after_submit": 1, "public": 2}
+
+
+def submission_token_valid(
+    token: str | None, question_id: str, revision_id: str
+) -> bool:
+    """Verify a short-lived server-issued proof that the caller submitted.
+
+    The token is minted by the trusted practice backend (which checks the
+    caller's own submission record) and authenticated with a shared secret.
+    The client ``submitted`` boolean is never accepted as proof.
+    """
+    secret = os.environ.get("QCORE_SUBMISSION_SECRET", "")
+    if not secret or not token:
+        return False
+    parts = token.split(".")
+    if len(parts) != 3 or parts[0] != "v1":
+        return False
+    try:
+        expires_at = int(parts[1])
+    except ValueError:
+        return False
+    if expires_at < int(time.time()):
+        return False
+    payload = f"{question_id}|{revision_id}|{expires_at}"
+    expected = hmac.new(
+        secret.encode("utf-8"), payload.encode("utf-8"), hashlib.sha256
+    ).hexdigest()
+    return secrets.compare_digest(expected, parts[2])
 
 
 def field_visible(visibility: str, submitted: bool) -> bool:
@@ -181,8 +212,14 @@ def _answers_public(answers) -> list[dict]:
     return out
 
 
-def build_student_detail(aggregate, submitted: bool) -> dict | None:
-    """已发布 revision 的学生视图；未发布返回 None。"""
+def build_student_detail(aggregate, submitted: bool, include_teaching_content: bool = False) -> dict | None:
+    """已发布 revision 的学生视图；未发布返回 None。
+
+    ``include_teaching_content`` is a server-to-server teaching channel: it
+    returns answers/explanations even when the revision's visibility is
+    review_only. Presentation timing is the consumer's responsibility; the
+    public student API default remains unchanged.
+    """
     rev = aggregate.published_revision()
     if rev is None:
         return None
@@ -197,18 +234,19 @@ def build_student_detail(aggregate, submitted: bool) -> dict | None:
         # body material_ids、material 行区）——可选字段，学生可见内容零变化；
         # DT 渲染器据以按源行序合并 materials/bodies（修复 Q19/语文材料顺序错位）。
         "content": _content_public(rev.content, with_order_meta=True),
-        "answer_visible": field_visible(
+        "answer_visible": include_teaching_content or field_visible(
             rev.answer_visibility.value
             if hasattr(rev.answer_visibility, "value")
             else rev.answer_visibility,
             submitted,
         ),
-        "explanation_visible": field_visible(
+        "explanation_visible": include_teaching_content or field_visible(
             rev.explanation_visibility.value
             if hasattr(rev.explanation_visibility, "value")
             else rev.explanation_visibility,
             submitted,
         ),
+        "teaching_content": bool(include_teaching_content),
     }
     if detail["answer_visible"]:
         detail["answers"] = _answers_public(rev.answers)
@@ -225,13 +263,29 @@ def build_student_detail(aggregate, submitted: bool) -> dict | None:
     return detail
 
 
+def _primary_instance(agg):
+    """Deterministic primary occurrence; never depend on DB/JSON array order."""
+    if not agg.instances:
+        return None
+    return sorted(
+        agg.instances,
+        key=lambda i: (
+            str(i.source_document_id),
+            str(i.paper_segment_id or ""),
+            int(i.ordinal or 1),
+            str(i.printed_number or ""),
+            str(i.instance_id),
+        ),
+    )[0]
+
+
 def build_student_list(aggregates) -> list[dict]:
     out = []
     for agg in aggregates:
         rev = agg.published_revision()
         if rev is None:
             continue
-        inst = agg.instances[0] if agg.instances else None
+        inst = _primary_instance(agg)
         out.append(
             {
                 "question_id": str(agg.identity.question_id),
@@ -255,7 +309,7 @@ def build_published_bundle(aggregate) -> dict | None:
     rev = aggregate.published_revision()
     if rev is None:
         return None
-    inst = aggregate.instances[0] if aggregate.instances else None
+    inst = _primary_instance(aggregate)
     content = rev.content
     return {
         "question_id": str(aggregate.identity.question_id),
@@ -288,31 +342,68 @@ def build_published_bundle(aggregate) -> dict | None:
     }
 
 
-def create_student_app(reader: Callable[[], list]) -> FastAPI:
-    """reader() → 全部 QuestionAggregate（数据库读取由调用方提供）。"""
+def create_student_app(
+    reader: Callable[..., list],
+    one_reader: Callable[[str], object] | None = None,
+    knowledge_reader: Callable[[str], list] | None = None,
+) -> FastAPI:
+    """reader(limit, offset) → page of aggregates; one_reader(id) → one aggregate."""
     app = FastAPI(title="qcore-student-api", version="0.1.0")
 
     @app.get("/student/questions")
-    def list_questions() -> dict:
-        aggs = reader()
+    def list_questions(
+        limit: int = Query(default=50, ge=1, le=100),
+        offset: int = Query(default=0, ge=0),
+    ) -> dict:
+        try:
+            aggs = reader(limit, offset)
+        except TypeError:
+            # Backward-compatible test double that accepts no arguments.
+            aggs = reader()
         items = build_student_list(aggs)
-        return {"count": len(items), "questions": items}
+        return {"count": len(items), "limit": limit, "offset": offset, "questions": items}
 
     @app.get("/student/questions/{question_id}")
     def get_question(
         question_id: str,
-        submitted: bool = Query(default=False),
+        submission_token: str | None = Header(
+            default=None, alias="X-QCore-Submission-Token"
+        ),
+        teaching_content: str | None = Header(
+            default=None, alias="X-QCore-Teaching-Content"
+        ),
     ) -> dict:
-        aggs = reader()
+        include_teaching = (teaching_content or "").strip().lower() == "true"
+        if one_reader is not None:
+            try:
+                agg = one_reader(question_id)
+            except Exception:  # noqa: BLE001 — not-found/invalid id become 404
+                agg = None
+            aggs = [agg] if agg is not None else []
+        else:
+            aggs = reader()
         for agg in aggs:
             if str(agg.identity.question_id) == question_id:
-                detail = build_student_detail(agg, submitted)
+                published = agg.published_revision()
+                submitted = bool(
+                    published is not None
+                    and submission_token_valid(
+                        submission_token,
+                        question_id,
+                        str(published.revision_id),
+                    )
+                )
+                detail = build_student_detail(
+                    agg, submitted, include_teaching_content=include_teaching
+                )
                 if detail is None:
                     # 未发布：不得泄漏存在性之外的任何内容
                     raise HTTPException(
                         status_code=404,
                         detail="question not available",
                     )
+                if include_teaching and knowledge_reader is not None:
+                    detail["knowledge_mappings"] = knowledge_reader(question_id)
                 return detail
         raise HTTPException(status_code=404, detail="question not available")
 

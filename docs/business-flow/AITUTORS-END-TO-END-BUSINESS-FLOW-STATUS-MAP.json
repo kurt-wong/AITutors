@@ -1,0 +1,206 @@
+{
+  "run_id": "AITUTORS-END-TO-END-BUSINESS-FLOW-ACCEPTANCE-01",
+  "date": "2026-11-30",
+  "mode": "read_only",
+  "summary": {
+    "PASS": 2,
+    "PARTIAL": 7,
+    "BLOCKED": 6,
+    "NOT_IMPLEMENTED": 1,
+    "MISSING": 1,
+    "NOT_RUNNING": 1,
+    "p0_blockers": 7,
+    "p1_gaps": 7,
+    "p2_gaps": 1
+  },
+  "stages": [
+    {
+      "id": "S01-PDF-OCR-MANIFEST",
+      "status": "PARTIAL",
+      "priority": null,
+      "evidence": [
+        "runs/qcore_six_subject_accept_01/input: 12 PDFs",
+        "QCore evidence: 796 records; source Markdown hash verified for one biology source"
+      ],
+      "gap": "Not re-run end-to-end this round; existing artifact/hash evidence only."
+    },
+    {
+      "id": "S02-MANIFEST-CANDIDATE-QCORE",
+      "status": "PASS",
+      "priority": null,
+      "evidence": [
+        "qcore_candidates=193, qcore_revisions=193, qcore_state_history=585",
+        "latest states: 169 published/approved/complete, 6 not_ready/incomplete"
+      ],
+      "gap": "6 incomplete questions remain unpublished (expected)."
+    },
+    {
+      "id": "S03-QCORE-STUDENT-DT",
+      "status": "PASS",
+      "priority": null,
+      "evidence": [
+        "read-only Student API :8811 returned 169",
+        "DeepTutor :8002 proxy returned 169",
+        "sample detail: 4 bodies, 2 assets, answers hidden review_only"
+      ],
+      "gap": "Requires temporary :8811; web frontend :3782 not running."
+    },
+    {
+      "id": "S04-QID-METADATA",
+      "status": "BLOCKED",
+      "priority": "P0",
+      "evidence": [
+        "qid-map-g4.json entries=9",
+        "current published=169, overlap=0",
+        "9 map question_ids all missing from current QCore"
+      ],
+      "gap": "Practice page cannot map current questions to subject/paper/revision metadata."
+    },
+    {
+      "id": "S05-ASSET-MAP",
+      "status": "PARTIAL",
+      "priority": "P1",
+      "evidence": [
+        "published distinct assets=185",
+        "asset-map-175 entries=93, matched 93, unmapped 92",
+        "mapped sample asset served 200 image/jpeg by :8812"
+      ],
+      "gap": "92 published assets unresolved in DeepTutor."
+    },
+    {
+      "id": "S06-QUESTION-KNOWLEDGE",
+      "status": "NOT_IMPLEMENTED",
+      "priority": "P0",
+      "evidence": [
+        "QCore DB has no question_knowledge/node mapping table",
+        "AITUTORS-QCORE-DEEPTUTOR-KNOWLEDGE-CONTRACT-V1.json status=design_only",
+        "AITUTORS-QCORE-DEEPTUTOR-KNOWLEDGE-CORE-V1.json status=core_only_no_schema_implementation"
+      ],
+      "gap": "No QuestionNodeMapping / primary-secondary-supporting roles / mapping_version."
+    },
+    {
+      "id": "S07-KNOWLEDGE-CONSUMPTION",
+      "status": "BLOCKED",
+      "priority": "P0",
+      "evidence": [
+        "v0.1_usable: 7230 nodes / 12744 contents / 5056 relations / 9 subjects",
+        "no v0.1_usable or kfch: references in QCore or DeepTutor Python",
+        "DeepTutor mastery path source_grounded=false, one handcrafted KP"
+      ],
+      "gap": "Knowledge baseline is offline asset, not consumed by runtime."
+    },
+    {
+      "id": "S08-PRACTICE-ATTEMPT",
+      "status": "PARTIAL",
+      "priority": "P0",
+      "evidence": [
+        "qc_quiz_attempts=10, qc_learning_evidence=10, qc_repetition_state=6",
+        "all 6 distinct attempt question_ids are MISSING from current QCore"
+      ],
+      "gap": "Learning identity chain points to old question IDs; current 169 questions have zero real attempts."
+    },
+    {
+      "id": "S09-GRADING-ERRORS",
+      "status": "BLOCKED",
+      "priority": "P0",
+      "evidence": [
+        "all 10 evidence rows result=ungraded, grade_reason=review_only_no_reference",
+        "qc_error_records=0, assessment_attempts=0",
+        "all 193 revisions answer_visibility/explanation_visibility=review_only"
+      ],
+      "gap": "No official grading, answer release, error records, or correctness."
+    },
+    {
+      "id": "S10-SRS",
+      "status": "PARTIAL",
+      "priority": "P1",
+      "evidence": [
+        "qc_repetition_state=6 with due_at/interval/ease",
+        "practice/summary total=0; analytics 30 days all zero"
+      ],
+      "gap": "SRS exists only for stale/self-report QCore data and is not in unified summary."
+    },
+    {
+      "id": "S11-EVIDENCE-MASTERY",
+      "status": "BLOCKED",
+      "priority": "P0",
+      "evidence": [
+        "mastery_paths=1 (qcore-practice)",
+        "mastery_learning_evidence=0; mastery 0; path has 1 handcrafted KP",
+        "mastery_events=14 but no projected mastery evidence"
+      ],
+      "gap": "Learning evidence is not projected into mastery."
+    },
+    {
+      "id": "S12-MASTERY-RECOMMENDATION",
+      "status": "BLOCKED",
+      "priority": "P0",
+      "evidence": [
+        "/api/mastery-paths/progress: 1 path, 1 KP, avg_mastery=0, next action=probe"
+      ],
+      "gap": "No data-grounded recommendation or learning path."
+    },
+    {
+      "id": "S13-BOOK-LIBRARY",
+      "status": "MISSING",
+      "priority": "P1",
+      "evidence": [
+        "/api/books -> books=[]",
+        "library_files=0; notebooks statistics total=0"
+      ],
+      "gap": "QCore content not present in Book/curriculum layer."
+    },
+    {
+      "id": "S14-QCORE-PRACTICE-AGGREGATION",
+      "status": "BLOCKED",
+      "priority": "P1",
+      "evidence": [
+        "practice/summary total=0, mistakes=0, due=0",
+        "practice/analytics all 30 days zero",
+        "qc_* has 10 attempts/evidence and 6 repetition states"
+      ],
+      "gap": "QCore learning data is not included in notebook practice aggregation."
+    },
+    {
+      "id": "S15-TSC-LESSON",
+      "status": "PARTIAL",
+      "priority": "P1",
+      "evidence": [
+        "TSC catalog=169, matches current published revisions exactly (0 missing/0 stale)",
+        "bundle single_choice returns 200; lesson page 200",
+        "supported types only single_choice/multi_choice/fill_blank = 105/169",
+        "64 unsupported: short_answer 43, reading 11, essay 4, seven_to_five 2, cloze 2, grammar_fill 2"
+      ],
+      "gap": "Teaching lesson does not cover 64 published questions."
+    },
+    {
+      "id": "S16-PHOTO-SEARCH",
+      "status": "PARTIAL",
+      "priority": "P2",
+      "evidence": [
+        "TSC jobs=40: 32 succeeded, 6 OCR failed, 2 search failed",
+        "decisions: 14 high_confidence, 14 low_confidence, 4 ambiguous"
+      ],
+      "gap": "No persistence from photo search into practice/notebook/attempt."
+    },
+    {
+      "id": "S17-FRONTEND",
+      "status": "NOT_RUNNING",
+      "priority": "P1",
+      "evidence": [
+        "127.0.0.1:3782 not listening; only 8002/8820/8821/8812/8811 temporary"
+      ],
+      "gap": "No browser-level end-to-end acceptance."
+    },
+    {
+      "id": "S18-RUNTIME-VERSION",
+      "status": "PARTIAL",
+      "priority": "P1",
+      "evidence": [
+        "8002 process start 2026-11-25; TSC start 2026-11-26; current code 2026-11-30",
+        "TSC /health still returns old auth fields (current code returns only status)"
+      ],
+      "gap": "Running services predate current worktree; restart before production acceptance."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "run_id": "AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01",
+  "date": "2026-11-30",
+  "status": "PARTIALLY_IMPLEMENTED_CURRENT_BACKEND_TESTED",
+  "implemented": [
+    {
+      "id": "answer-teaching-channel",
+      "status": "IMPLEMENTED_AND_TESTED",
+      "evidence": [
+        "QCore X-QCore-Teaching-Content returns answers/explanation for published review_only revisions",
+        "DeepTutor proxy sends header; live current backend detail returned 1 answer / 8 explanation blocks",
+        "QCorePracticeView reveals answers only after user action"
+      ]
+    },
+    {
+      "id": "question-knowledge-map-v1",
+      "status": "IMPLEMENTED_CANDIDATE",
+      "evidence": [
+        "169 published; 161 mapped; 8 no_match; 447 mapping rows",
+        "roles primary=161 secondary=149 supporting=137",
+        "evidence_quote/confidence/mapping_version present",
+        "QCore detail returns knowledge_mappings; DT renders chips"
+      ],
+      "limitation": "lexical candidate mapping, file-backed derived artifact, no DB migration; quality not manually validated"
+    },
+    {
+      "id": "worksheet-pdf",
+      "status": "IMPLEMENTED_AND_TESTED",
+      "evidence": [
+        "POST /api/question-notebook/practice/qcore/worksheets 200",
+        "GET PDF 200, 4253 bytes, %PDF-",
+        "sidecar question_id/revision_id/order/page",
+        "no Worksheet master entity"
+      ],
+      "limitation": "text/options only; no embedded images; no real print/scan roundtrip"
+    }
+  ],
+  "not_implemented": [
+    "handwritten answer photo capture and OCR",
+    "page/question/answer-region detection and grading",
+    "LearningEvidence/ErrorRecord/SRS/Mastery from new paper workflow",
+    "qid-map/asset-map rebuild for current 169 questions",
+    "Book/curriculum consumption",
+    "TSC support for 64/169 question types",
+    "browser E2E on current code"
+  ],
+  "tests": {
+    "qcore_strict_adapter": "469 passed, 1 pre-existing q14 failure",
+    "qcore_student_api_mapping": "18 passed",
+    "deeptutor_practice_worksheet": "6 passed",
+    "next_typecheck": "exit 0",
+    "current_backend_integration": "detail 200; worksheet 200; PDF 200"
+  },
+  "runtime": {
+    "temporary_ports_stopped": [8811, 18005],
+    "existing_8002_untouched": true,
+    "v01_usable_modified": false
+  }
+}

@@ -18,6 +18,7 @@ aitutors* 保护库由 config.py 拒绝连接）：
 """
 from __future__ import annotations
 
+import json
 import os
 import sys
 from pathlib import Path
@@ -29,34 +30,80 @@ for _p in (str(_QC_ROOT), str(_QC_ROOT / "strict_adapter")):
         sys.path.insert(0, _p)
 
 
-def _list_question_ids(session) -> list[UUID]:
+def _list_question_ids(session, limit: int = 50, offset: int = 0) -> list[UUID]:
     from sqlalchemy import text
 
-    rows = session.execute(text("select question_id from qcore_questions order by question_id"))
+    rows = session.execute(
+        text(
+            "select question_id from qcore_questions "
+            "order by question_id limit :limit offset :offset"
+        ),
+        {"limit": limit, "offset": offset},
+    )
     return [UUID(str(r[0])) for r in rows]
+
+
+def make_knowledge_reader(path: str | None = None):
+    """Read the derived QuestionNodeMapping artifact; absent file -> empty list."""
+    default = _QC_ROOT / "data" / "knowledge_map" / "question_knowledge_v1.jsonl"
+    target = Path(path or os.environ.get("QCORE_KNOWLEDGE_MAP", str(default)))
+    mapping: dict[str, list] = {}
+    if target.is_file():
+        for line in target.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            mapping[str(row.get("question_id"))] = row.get("mappings") or []
+
+    def knowledge_reader(question_id: str) -> list:
+        return mapping.get(str(question_id), [])
+
+    return knowledge_reader
+
+
+def make_readers(engine):
+    """Build the list/detail readers for one engine (importable for tests)."""
+    from question_core.persistence import (
+        NotFoundError,
+        QuestionCoreRepository,
+        session_scope,
+    )
+
+    def reader(limit: int = 50, offset: int = 0):
+        out = []
+        with session_scope(engine) as session:
+            repo = QuestionCoreRepository(session)
+            for qid in _list_question_ids(session, limit=limit, offset=offset):
+                out.append(repo.get_question_aggregate(qid))
+        return out
+
+    def one_reader(question_id: str):
+        try:
+            qid = UUID(str(question_id))
+        except (TypeError, ValueError):
+            return None
+        try:
+            with session_scope(engine) as session:
+                return QuestionCoreRepository(session).get_question_aggregate(qid)
+        except NotFoundError:
+            return None
+
+    return reader, one_reader
 
 
 def main() -> int:
     from question_core.persistence import (
         DatabaseSettings,
-        QuestionCoreRepository,
         create_db_engine,
-        session_scope,
     )
     from strict_adapter.student_api import create_student_app
 
     settings = DatabaseSettings.from_env()
     engine = create_db_engine(settings)
+    reader, one_reader = make_readers(engine)
+    knowledge_reader = make_knowledge_reader()
 
-    def reader():
-        out = []
-        with session_scope(engine) as session:
-            repo = QuestionCoreRepository(session)
-            for qid in _list_question_ids(session):
-                out.append(repo.get_question_aggregate(qid))
-        return out
-
-    app = create_student_app(reader)
+    app = create_student_app(reader, one_reader, knowledge_reader)
 
     # 部署层跨源配置（供 DeepTutor web 本地开发源消费）；不触碰路由/响应契约。
     from fastapi.middleware.cors import CORSMiddleware

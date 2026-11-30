@@ -67,6 +67,29 @@ def _auth_error(status: int, detail: str) -> JSONResponse:
     )
 
 
+def cleanup_jobs(
+    jobs_dir: Path,
+    uploads_dir: Path,
+    retention_s: int = 24 * 3600,
+    now: float | None = None,
+) -> None:
+    """Delete terminal jobs older than the retention window (idempotent)."""
+    current = time.time() if now is None else now
+    for path in jobs_dir.glob("*.json"):
+        try:
+            if current - path.stat().st_mtime < retention_s:
+                continue
+            job = json.loads(path.read_text(encoding="utf-8"))
+            if job.get("status") in ("queued", "running"):
+                continue
+            upload_name = job.get("file")
+            path.unlink(missing_ok=True)
+            if upload_name:
+                (uploads_dir / str(upload_name)).unlink(missing_ok=True)
+        except (OSError, ValueError):
+            continue
+
+
 def create_app(settings: Settings) -> FastAPI:
     ensure_dirs(settings)
     app = FastAPI(title="teaching-script-compiler", version="1.1.0")
@@ -82,8 +105,12 @@ def create_app(settings: Settings) -> FastAPI:
     uploads_dir = settings.data_dir / "photo" / "uploads"
     jobs_dir.mkdir(parents=True, exist_ok=True)
     uploads_dir.mkdir(parents=True, exist_ok=True)
-    executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="tsc-ocr")
+    executor = ThreadPoolExecutor(max_workers=2, thread_name_prefix="tsc-ocr")
     job_lock = threading.Lock()
+    job_retention_s = 24 * 3600
+
+    def cleanup_old_jobs() -> None:
+        cleanup_jobs(jobs_dir, uploads_dir, job_retention_s)
 
     def job_path(job_id: str) -> Path:
         return jobs_dir / f"{job_id}.json"
@@ -189,11 +216,14 @@ def create_app(settings: Settings) -> FastAPI:
                 return await call_next(request)
             token = request.query_params.get("access_token", "")
             if token:
+                revision_id = request.query_params.get("revision_id")
+                if not revision_id:
+                    return _auth_error(401, "lesson token requires revision_id")
                 ok, reason = verify_lesson_token(
                     settings.signing_secret,
                     token,
                     question_id,
-                    request.query_params.get("revision_id"),
+                    revision_id,
                 )
                 if ok:
                     return await call_next(request)
@@ -209,28 +239,8 @@ def create_app(settings: Settings) -> FastAPI:
 
     @app.get("/health")
     def health() -> dict[str, Any]:
-        meta = load_meta(settings)
-        scripts_index = settings.data_dir / "scripts" / "index.json"
-        script_count = 0
-        if scripts_index.is_file():
-            try:
-                script_count = len(json.loads(scripts_index.read_text(encoding="utf-8")))
-            except json.JSONDecodeError:
-                script_count = 0
-        return {
-            "status": "ok",
-            "auth_required": settings.require_auth,
-            "service_token_configured": bool(settings.service_token),
-            "signing_configured": bool(settings.signing_secret),
-            "qcore_snapshot": {
-                "built_at": meta.get("built_at"),
-                "database": meta.get("database"),
-                "read_only_transaction": meta.get("read_only_transaction"),
-                "published_bundles": (meta.get("counts") or {}).get("published_bundles"),
-            },
-            "scripts_cached": script_count,
-            "llm_rerank": settings.llm_rerank,
-        }
+        # Public liveness only: no database name, counts, or auth configuration.
+        return {"status": "ok"}
 
     @app.get("/api/catalog")
     def catalog(subject: str | None = Query(default=None)) -> JSONResponse:
@@ -288,6 +298,7 @@ def create_app(settings: Settings) -> FastAPI:
             "ocr_timeout_s": settings.ocr_timeout_s,
         }
         with job_lock:
+            cleanup_old_jobs()
             write_job(job)
         executor.submit(run_job, job_id, content, upload_path.name, use_llm)
         return _no_store(JSONResponse(job, status_code=202))
