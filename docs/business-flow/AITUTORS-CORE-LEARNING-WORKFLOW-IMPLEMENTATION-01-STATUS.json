@@ -55,12 +55,20 @@
         "needs_review below confidence 0.5 or without explicit answer; no write"
       ],
       "limitation": "single-page numbered blocks; cross-page/photo merge and handwriting process/formula-step analysis not implemented"
+    },
+    {
+      "id": "tsc-complex-answer-fallback",
+      "status": "IMPLEMENTED_AND_TESTED",
+      "evidence": [
+        "composite/reading/essay flattened to structured fill answer",
+        "TSC 66 passed"
+      ],
+      "limitation": "presentation fallback; subjective auto-grading still needs_review"
     }
   ],
   "not_implemented": [
     "handwriting process/formula-step analysis",
     "Book/curriculum consumption",
-    "TSC support for 64/169 question types",
     "browser E2E on current code"
   ],
   "tests": {
@@ -68,7 +76,8 @@
     "qcore_student_api_mapping": "18 passed",
     "deeptutor_practice_worksheet_paper": "13 passed",
     "next_typecheck": "exit 0",
-    "current_backend_integration": "detail 200; worksheet 200; PDF 200; single photo OCR correct; two-block sheet correct+incorrect"
+    "current_backend_integration": "detail 200; worksheet 200; PDF 200; single photo OCR correct; two-block sheet correct+incorrect",
+    "tsc": "66 passed"
   },
   "runtime": {
     "temporary_ports_stopped": [

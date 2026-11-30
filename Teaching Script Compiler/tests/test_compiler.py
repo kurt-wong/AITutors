@@ -77,11 +77,11 @@ def test_long_explanation_never_splits_numbers() -> None:
     assert any("2550" in chunk for chunk in chunks)
 
 
-def test_composite_answer_is_rejected() -> None:
+def test_composite_answer_is_taught_as_structured_answer() -> None:
     bundle = make_bundle(answer_type="composite", answer_value=[{"sub": "x"}], answer_display=None)
-    with pytest.raises(CompileError) as exc:
-        compile_script(bundle, allowlist={}, asset_base="http://assets.local")
-    assert exc.value.code == "ANSWER_NOT_SIMPLE"
+    script = compile_script(bundle, allowlist={}, asset_base="http://assets.local")
+    assert script["final_answer"]["display"]
+    assert script["final_answer"]["answer_type"] == "fill_blank"
 
 
 def test_fill_blank_alternatives() -> None:

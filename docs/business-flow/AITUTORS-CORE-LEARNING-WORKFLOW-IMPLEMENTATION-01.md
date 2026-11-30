@@ -113,6 +113,7 @@
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
 | QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
 | DeepTutor practice/worksheet/paper | 13 passed |
+| TSC compiler | 66 passed |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
 | 真实评分持久化 | mastery_learning_evidence=2、errors=1、repetition_states=1 |
@@ -225,6 +226,12 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 测试：两页同 sheet_id 上传后聚合 `pages=2 / graded=2`（1 passed）。
 
 **边界**：跨页题目切分（一题跨两页）仍不处理；当前只做页级归并。
+
+### 5.6 TSC 复合/主观题教学兜底
+
+`tsc_compiler/compiler.py::_answer_payload` 不再对 composite/reading/essay 抛 `ANSWER_NOT_SIMPLE`；将子答案/ statements 扁平化为结构化 fill answer，保留 QCore 原始归属，只改变教学呈现。TSC 测试 66 passed。
+
+这是“可生成教学脚本”的兜底，不代表主观题自动评分；主观题仍在 paper 评分中 `needs_review`。
 
 ## 6. Git 固化
 

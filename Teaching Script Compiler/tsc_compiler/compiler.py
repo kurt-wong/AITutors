@@ -458,12 +458,37 @@ def _answer_payload(answer: dict[str, Any]) -> dict[str, Any]:
     answer ownership).
     """
     answer_type = str(answer.get("answer_type") or "")
-    if answer_type not in {"single_choice", "multi_choice", "fill_blank"}:
-        raise CompileError(
-            "ANSWER_NOT_SIMPLE",
-            f"answer_type={answer_type!r} is not a scalar answer; the pilot "
-            "only teaches single_choice / multi_choice / fill_blank revisions",
-        )
+    supported = {"single_choice", "multi_choice", "fill_blank"}
+    original_answer_type = answer_type
+    if answer_type not in supported:
+        # Composite/reading/essay: teach the answer facts as a structured fill
+        # answer rather than refusing the whole question. Ownership remains in
+        # QCore; this is a presentation fallback, not a new grading rule.
+        values: list[str] = []
+
+        def collect(value: Any) -> None:
+            if isinstance(value, str) and value.strip():
+                values.append(value.strip())
+            elif isinstance(value, list):
+                for item in value:
+                    collect(item)
+            elif isinstance(value, dict):
+                if value.get("value_text"):
+                    collect(value.get("value_text"))
+                elif value.get("answer_value") is not None:
+                    collect(value.get("answer_value"))
+                for statement in value.get("statements") or []:
+                    collect(statement)
+
+        collect(answer.get("answer_value"))
+        if not values:
+            collect(answer.get("statements"))
+        if not values and answer.get("answer_display"):
+            values = [str(answer["answer_display"])]
+        if not values:
+            raise CompileError("EMPTY_ANSWER", "typed answer has no scalar value")
+        answer = {**answer, "answer_value": values, "answer_type": "fill_blank"}
+        answer_type = "fill_blank"
     raw_value = answer.get("answer_value")
     alternatives: list[str] = []
     if isinstance(raw_value, str):
