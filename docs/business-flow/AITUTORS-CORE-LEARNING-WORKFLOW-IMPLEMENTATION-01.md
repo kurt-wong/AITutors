@@ -230,8 +230,8 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 
 | 仓库 | 提交 |
 |---|---|
-| Root `AITutors` | `96b30c92e` / `dbadc7eb7` / `cd7f50882` / `9d628ff24` |
-| DeepTutor | `be361d160` / `60f6b9bfe` |
+| Root `AITutors` | `96b30c92e` / `dbadc7eb7` / `cd7f50882` / `9d628ff24` / `222abc52b` / `acf2e3f74` / `0615be215` / `3b35098` / `d94f49735` |
+| DeepTutor | `be361d160` / `60f6b9bfe` / `b63c3db0c` / `624cc370e` / `40b1ee787` / `5b4dd14f3` |
 | Preprocessing | 未修改，仍 `3a5e822` |
 
 未 push；未把 `_acl_reports`、`data-gym-cache`、lock 文件、预存 MIMO 文档混入提交。工作区仍有既有 `AGENTS.md`、`Preprocessing` 修改与未跟踪数据。
