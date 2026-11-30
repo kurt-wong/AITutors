@@ -131,7 +131,26 @@
 - 无数据库 migration；映射为文件派生，可回滚删除/替换。
 - 未修改 V0.1-usable；manifest hash 未变。
 
-## 5. 结论
+## 6. Git 固化
+
+| 仓库 | 提交 |
+|---|---|
+| Root `AITutors` | `96b30c92e` 功能与文档；`dbadc7eb7` DeepTutor gitlink |
+| DeepTutor | `be361d160` QCore teaching content / knowledge chips / worksheet PDF |
+| Preprocessing | 未修改，仍 `3a5e822` |
+
+未 push；未把 `_acl_reports`、`data-gym-cache`、lock 文件、预存 MIMO 文档混入提交。工作区仍有既有 `AGENTS.md`、`Preprocessing` 修改与未跟踪数据。
+
+## 7. 最终状态
+
+- `IMPLEMENTED`：答案教学通道、Question→Knowledge 候选映射、纸笔 PDF 组卷。
+- `INTEGRATION_TESTED`：当前代码临时 QCore 8811 + DeepTutor 18005，详情 200、worksheet 200、PDF 200。
+- `E2E_TESTED`：仅后端/PDF；**未完成浏览器与真实纸笔拍照评分 E2E**。
+- `REGRESSION_TESTED`：QCore 469 passed / 1 既有 q14；DeepTutor 6 passed；Next typecheck 0。
+- `GIT_SOLIDIFIED`：是（上述 commit）。
+- `MIMO_REVIEW_READY`：**否**，纸笔照片评分与 Mastery 闭环仍未完成。
+
+## 8. 结论
 
 本轮完成了两个真实可用切片：
 
