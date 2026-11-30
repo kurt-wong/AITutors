@@ -112,7 +112,7 @@
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
 | QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
-| DeepTutor practice/worksheet/paper | 12 passed |
+| DeepTutor practice/worksheet/paper | 13 passed |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
 | 真实评分持久化 | mastery_learning_evidence=2、errors=1、repetition_states=1 |
@@ -144,7 +144,7 @@
 - `DeepTutor/web/lib/qcore-adapter/client.ts` 已切换到 current map。
 - 旧 qid-map 保留作历史，不删除。
 
-asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验；92 个文件存在于生产 run 但未进入 8812 allowlist，仍显示 unresolved。
+asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-block 资产，按既有 allowlist 规则（`rule: allow iff referenced by kind==image block inside student-visible content; answer-area excluded`）主动排除，不应在题目呈现中暴露。
 
 ### 5.2 纸笔评分与学习证据
 
@@ -217,6 +217,14 @@ asset-map 仍只有 **93/185** 个 published asset 通过 8812 allowlist 校验�
 - 临时 mastery：`learning_evidence=2`、`errors=1`、`repetition_states=1`。
 
 **边界**：当前按题号行切块；跨页/跨照片归并、手写过程/公式步骤分析仍未实现。整卷 OCR 已接通。
+
+### 5.5 多页作答批次
+
+`ocr-sheet` 支持可选 `sheet_id` + `page`，按页写入 `data/paper_sheets/<sheet_id>/page-N.json`；`GET /qcore/paper/sheets/{sheet_id}` 聚合多页结果。这是轻量批次标识，不是 Worksheet 主实体。
+
+测试：两页同 sheet_id 上传后聚合 `pages=2 / graded=2`（1 passed）。
+
+**边界**：跨页题目切分（一题跨两页）仍不处理；当前只做页级归并。
 
 ## 6. Git 固化
 
