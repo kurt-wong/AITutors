@@ -105,6 +105,7 @@ function Start-RuntimeProcess(
     [string]$WorkingDirectory
 ) {
     Start-Process -FilePath $Executable -ArgumentList $Arguments `
+        -WindowStyle Hidden `
         -WorkingDirectory $WorkingDirectory `
         -RedirectStandardOutput (Join-Path $LogDir "start_$Name.log") `
         -RedirectStandardError (Join-Path $LogDir "start_$Name.err") `

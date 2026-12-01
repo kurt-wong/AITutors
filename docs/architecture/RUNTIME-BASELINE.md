@@ -63,6 +63,9 @@ $env:QCORE_DATABASE_URL = '<qcore postgres url with dbname>'
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1
 ```
 
+The launcher starts the four Python and two Node processes hidden; do not close
+their windows as a way to stop the stack. Use `-Stop` instead.
+
 Stop:
 
 ```powershell
