@@ -43,7 +43,8 @@ def text_of(value) -> str:
     if isinstance(value, list):
         return "\n".join(text_of(v) for v in value)
     if isinstance(value, dict):
-        return "\n".join(text_of(v) for k, v in value.items() if k not in {"locators", "source", "visibility"})
+        keys = ("text", "value_text", "content", "answer_display", "stem", "title", "question", "answer")
+        return "\n".join(text_of(value[k]) for k in keys if value.get(k) is not None)
     return ""
 
 

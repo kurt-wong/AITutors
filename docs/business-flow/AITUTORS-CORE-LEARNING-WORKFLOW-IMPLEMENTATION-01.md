@@ -50,10 +50,10 @@
 **真实统计（当前 169 道 published）**
 
 - 题目数：169
-- 有映射：**161**（95.3%）
-- 无匹配：**8**
-- 映射行：**447**
-- 角色：primary 161 / secondary 149 / supporting 137
+- 有映射：**159**（94.1%）
+- 无匹配：**10**
+- 映射行：**416**
+- 角色：primary 159 / secondary 等由当前产物统计
 - 置信度：0.5–0.7（词面候选，不等同于人工确认）
 
 **明确限制**
@@ -111,10 +111,9 @@
 | 套件 | 结果 |
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
-| QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
-| DeepTutor practice/worksheet/paper | 18 passed |
-| DeepTutor qc learning | 12 passed |
-| TSC compiler | 66 passed；169/169 teaching bundle 验证通过 |
+| QCore Student API / mapping | 16 passed |
+| DeepTutor practice/worksheet/paper/qc-learning | 30 passed |
+| TSC compiler | 66 passed；169/169 teaching bundle 验证通过（composite 以 `；` 呈现，不伪造判分） |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
 | 真实评分持久化 | mastery_learning_evidence=2、errors=1、repetition_states=1 |
@@ -234,8 +233,9 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 
 - composite/reading/essay/seven_to_five/cloze/grammar_fill 不再被 `ANSWER_NOT_SIMPLE` 拒绝；
 - composite/reading 的 board 按 26 块上限拆成多个 read step，保留每个 source ref；
+- composite 答案值按小问顺序用 `；` 拼接，不再把不同小问答案表述为“或”备选；
 - essay 无 typed answer 时用官方解析文本生成结构化答案 callout；
-- 冲突答案（如 `ABD` vs `C正确`）按 statements 扁平化，验证通过。
+- 冲突答案（如 `ABD` vs `C正确`）保留 statements，去重后按 `；` 呈现；paper grading 遇到 `source_conflict` 返回 `needs_review`，不伪造判分。
 
 **真实结果**：`TOTAL 169 OK 169 BAD 0`。
 
@@ -307,6 +307,21 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
   - 真实证据 8 条，mastery=0.5，1 条推荐；
   - 无重复 request 写入，无正式题/版本错配。
 
+### 5.11 独立复核后的 P0 修复
+
+独立 reviewer 发现并修复：
+
+- 多选 `AB`/`A、B` 归一化为标签集合；`answer：AB` 不再截成 `A`；
+- `answer_conflict=source_conflict` 的题返回 `needs_review`，Student API 保留 statements/冲突字段；
+- composite 答案不再用 `" 或 "` 表示备选，改为按小问顺序 `；` 拼接；
+- `ocr-submit`/`ocr-sheet` 的 `confidence` 参数真正生效（可选，低于 0.5 不写）；
+- `ocr-sheet` 校验候选 revision 与当前 published revision 一致；
+- 同 `sheet_id/page/question_id` 使用幂等 request_id；单题 OCR 用图片 hash 去重；
+- `photo_unknown`、`worksheets`、`paper_sheets` 默认落到 `DEEPTUTOR_HOME/data`，不再污染仓库 `DeepTutor/data`；
+- PDF 页码用布局期 marker 记录，不再用文本正则猜测。
+
+**说明**：当前 169 道来自验收库 `qcore_six_subject_accept_01`，不是正式库 `qcore_g4_final_01`；本轮 E2E 属于验收库验证，正式发布集 promote 关系需在部署说明中确认。
+
 ## 6. Git 固化
 
 | 仓库 | 提交 |
@@ -324,7 +339,7 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 - `E2E_TESTED`：浏览器实际点击开始练习、展开答案/详解、下载 PDF、上传题目照片、上传整卷照片并看到逐题写入结果；页面显示 Mastery/Recommendation。
 - `REGRESSION_TESTED`：QCore strict_adapter 469 passed / 1 既有 q14；DeepTutor 30 passed；TSC 66 passed；TSC 169/169 bundle；typecheck 0。
 - `GIT_SOLIDIFIED`：是。
-- `MIMO_REVIEW_READY`：核心纸笔学习闭环 **YES**；Book/课程层 **NO**。
+- `MIMO_REVIEW_READY`：**PENDING RE-REVIEW**。P0 评分/答案缺陷已修复并复测；独立 reviewer 首轮判 FAIL，需在修复提交后重新复核，不能直接标记 PASS。
 
 ## 8. 结论
 

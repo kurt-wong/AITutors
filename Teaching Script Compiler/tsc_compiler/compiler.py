@@ -497,7 +497,8 @@ def _answer_payload(answer: dict[str, Any]) -> dict[str, Any]:
     answer_type = str(answer.get("answer_type") or "")
     supported = {"single_choice", "multi_choice", "fill_blank"}
     original_answer_type = answer_type
-    if answer_type not in supported:
+    composite_mode = answer_type not in supported
+    if composite_mode:
         # Composite/reading/essay: teach the answer facts as a structured fill
         # answer rather than refusing the whole question. Ownership remains in
         # QCore; this is a presentation fallback, not a new grading rule.
@@ -553,12 +554,20 @@ def _answer_payload(answer: dict[str, Any]) -> dict[str, Any]:
     for item in alternatives:
         parts = [p.strip() for p in item.split("#\\#") if p.strip()]
         expanded.extend(parts or [item])
+    expanded = list(dict.fromkeys(expanded))
     display = str(answer.get("answer_display") or "").strip()
     if not display:
-        joined = "".join(expanded) if answer_type == "multi_choice" else " 或 ".join(expanded)
-        display = joined
+        if composite_mode:
+            # Composite answers own per-sub-question values. Preserve them in
+            # order with a separator; never present them as interchangeable "or".
+            display = "；".join(expanded)
+        else:
+            joined = "".join(expanded) if answer_type == "multi_choice" else " 或 ".join(expanded)
+            display = joined
     value = str(answer.get("answer_value") or display).strip()
-    if answer_type == "multi_choice":
+    if composite_mode:
+        value = display
+    elif answer_type == "multi_choice":
         value = "".join(expanded)
     elif answer_type == "fill_blank":
         value = expanded[0]

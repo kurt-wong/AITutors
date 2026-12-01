@@ -1,16 +1,14 @@
-"""Student-facing read API with strict visibility enforcement.
+"""Student-facing read API.
 
-新建最小学生读取 API（FastAPI）。规则（契约 Visibility 语义）：
+Rules:
 
-* 未发布（无 PUBLISHED revision）的 Question 对学生完全不可见。
-* 已发布：题干/选项/材料/图片（content）可见。
-* 答案 / 解析 / 证据按各自 visibility 枚举控制：
-  ``review_only`` 对学生永不返回；``student_after_submit`` 仅在
-  ``submitted=true`` 时返回；``public`` 返回。
-* 响应脱敏：不暴露 ingestion/idempotency/content_hash/内部 note/证据定位符
-  等内部字段。
-
-不复用 ARCHIVE V3 的 student_questions 路由——本模块为当前架构新写。
+* Unpublished questions are not visible.
+* Published questions return content.
+* Answers, explanations and knowledge mappings are teaching content and are
+  returned for every published revision. Consumers decide presentation timing;
+  ``review_only`` is not a student-access gate anymore.
+* Responses omit ingestion/idempotency/content_hash/internal notes/evidence
+  locators.
 """
 
 from __future__ import annotations
@@ -57,7 +55,11 @@ def submission_token_valid(
 
 
 def field_visible(visibility: str, submitted: bool) -> bool:
-    """review_only → 永不；student_after_submit → 仅提交后；public → 总是。"""
+    """Legacy field-level visibility helper (not used by student detail).
+
+    Kept for callers that still need the raw revision-policy semantics; the
+    student view deliberately treats answers/explanations as teaching content.
+    """
     rank = VISIBILITY_RANK.get(visibility, 0)
     if rank >= 2:
         return True
@@ -207,6 +209,18 @@ def _answers_public(answers) -> list[dict]:
                 "answer_display": d["answer_display"],
                 "grading_rule": d["grading_rule"],
                 "completeness": d["completeness"],
+                "answer_conflict": d.get("answer_conflict"),
+                "statements": [
+                    {
+                        "statement_id": s.get("statement_id"),
+                        "value_text": s.get("value_text"),
+                        "sub_label": s.get("sub_label"),
+                        "slot_index": s.get("slot_index"),
+                        "source_region": s.get("source_region"),
+                        "note": s.get("note"),
+                    }
+                    for s in (d.get("statements") or [])
+                ],
             }
         )
     return out

@@ -1,7 +1,7 @@
 {
   "run_id": "AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01",
   "date": "2026-12-01",
-  "status": "POST_RECOVERY_VERIFIED",
+  "status": "POST_RECOVERY_VERIFIED_PENDING_MIMO",
   "implemented": [
     {
       "id": "answer-teaching-content",
@@ -17,12 +17,11 @@
       "id": "question-knowledge-map-v1",
       "status": "IMPLEMENTED_CANDIDATE",
       "evidence": [
-        "169 published; 161 mapped; 8 no_match; 447 mapping rows",
-        "roles primary=161 secondary=149 supporting=137",
-        "evidence_quote/confidence/mapping_version present",
+        "169 published; 159 mapped; 10 explicit no_match; 416 mapping rows",
+        "lexical candidate mapping with evidence_quote/confidence/mapping_version",
         "QCore detail returns knowledge_mappings; DT renders chips"
       ],
-      "limitation": "lexical candidate mapping, file-backed derived artifact; 8 questions remain explicit no_match rather than fabricated"
+      "limitation": "provisional lexical mapping; 10 no_match; not manually validated; not a strict path gate"
     },
     {
       "id": "worksheet-pdf",
@@ -57,7 +56,11 @@
         "needs_review returns process_text, process_steps and official explanation_blocks",
         "real two-block sheet: correct + incorrect, both wrote=true",
         "real knowledge_point_id from QCore knowledge_mappings",
-        "needs_review below confidence 0.5 or without explicit answer; no write"
+        "needs_review below confidence 0.5 or without explicit answer; no write",
+        "multi_choice AB is normalized to label set",
+        "source_conflict returns needs_review",
+        "ocr confidence is honored when supplied",
+        "sheet_id/page/question_id idempotency and revision guard"
       ],
       "limitation": "automatic cross-page text merge not implemented; continuation text is preserved for review; process steps are deterministic excerpts, not formula semantics"
     },
@@ -85,11 +88,11 @@
       "id": "tsc-all-types",
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
-        "all 9 question types generate valid scripts",
-        "169/169 current published teaching bundles pass validation",
-        "TSC 66 passed"
+        "all 9 question types compile",
+        "169/169 bundle validation",
+        "composite answers use per-sub values joined by ；, not \"或\""
       ],
-      "limitation": "teaching bundle presentation; subjective auto-grading still needs_review"
+      "limitation": "composite per-sub answer is concatenated for presentation; grading remains needs_review"
     }
   ],
   "not_implemented": [
@@ -101,7 +104,7 @@
     "qcore_student_api_mapping": "16 passed",
     "deeptutor_practice_worksheet_paper_qc": "30 passed",
     "next_typecheck": "exit 0",
-    "current_backend_integration": "detail 200 with answers; worksheet 200; PDF 200; real question-photo match; real unmatched Unknown Session; two-block sheet correct+incorrect; paged list 169",
+    "current_backend_integration": "detail 200 with answers; worksheet 200; PDF 200; real question-photo match; real unmatched Unknown Session; two-question sheet correct+incorrect; paged list 169",
     "browser_e2e": "169 questions; answer reveal; PDF popup; question-photo Unknown; sheet upload wrote=true; mastery/recommendations visible",
     "tsc": "66 passed; 169/169 bundles valid"
   },
@@ -119,13 +122,14 @@
       "deeptutor": 18010,
       "web": 3782
     },
+    "database": "qcore_six_subject_accept_01",
     "browser_e2e": [
-      "169 questions rendered",
-      "start practice -> Check and reveal answer -> QCore answer/explanation visible",
-      "worksheet button -> popup PDF 200 application/pdf",
-      "question photo upload -> Unknown Session without learning record",
-      "whole-sheet photo upload -> two per-question results, both wrote=true",
-      "mastery and recommendation panel visible"
+      "169 questions",
+      "answer reveal",
+      "PDF popup 200 application/pdf",
+      "question photo Unknown Session",
+      "whole-sheet upload two results wrote=true",
+      "mastery/recommendation visible"
     ],
     "data_integrity": {
       "qcore_questions": 175,
@@ -133,11 +137,11 @@
       "published_state_questions": 169,
       "qcore_evidence_records": 796,
       "test_learning_evidence": 8,
-      "test_learning_errors": 4,
       "test_mastery": 0.5,
       "recommendations": 1,
-      "isolated_test_home": "D:\\Project\\AITutors\\DeepTutor\\data_e2e",
-      "production_8002_untouched": true
-    }
-  }
+      "isolated_test_home": "D:\\Project\\AITutors\\DeepTutor\\data_e2e"
+    },
+    "reviewer": "first independent review FAIL; P0 fixes applied; re-review pending"
+  },
+  "mimo_review": "PENDING_RE_REVIEW"
 }

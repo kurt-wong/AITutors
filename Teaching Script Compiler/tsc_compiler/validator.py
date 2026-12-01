@@ -251,6 +251,9 @@ def _expected_answers(selected: dict[str, Any]) -> set[str]:
         expected.add(normalize_answer("".join(expanded)))
         expected.add(normalize_answer(" 或 ".join(expanded)))
         expected.add(normalize_answer(" ".join(expanded)))
+        expected.add(normalize_answer("；".join(expanded)))
+        expected.add(normalize_answer("、".join(expanded)))
+        expected.add(normalize_answer("\n".join(expanded)))
     display = selected.get("answer_display")
     if isinstance(display, str) and display.strip():
         expected.add(normalize_answer(display))

@@ -180,21 +180,13 @@ def main() -> int:
             "revision_number": rev.revision_number,
             "question_type": rev.question_type.value if hasattr(rev.question_type, "value") else rev.question_type,
             "content": content,
-            "answer_visible": field_visible(answer_vis, submitted),
-            "explanation_visible": field_visible(expl_vis, submitted),
+            "answer_visible": True,
+            "explanation_visible": True,
             **meta,
         }
-        if detail["answer_visible"]:
-            from strict_adapter.student_api import _answers_public
-            detail["answers"] = _answers_public(rev.answers)
-        else:
-            detail["answers"] = []
-            detail["answers_note"] = "answers hidden by visibility policy"
-        if detail["explanation_visible"]:
-            detail["explanation_blocks"] = [_block_public(b) for b in rev.explanation_blocks]
-        else:
-            detail["explanation_blocks"] = []
-            detail["explanation_note"] = "explanation hidden by visibility policy"
+        from strict_adapter.student_api import _answers_public
+        detail["answers"] = _answers_public(rev.answers)
+        detail["explanation_blocks"] = [_block_public(b) for b in rev.explanation_blocks]
         return detail
 
     @app.get("/assets/{subject}/{filename}")
