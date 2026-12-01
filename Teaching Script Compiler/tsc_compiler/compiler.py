@@ -557,9 +557,17 @@ def _answer_payload(answer: dict[str, Any]) -> dict[str, Any]:
     display = str(answer.get("answer_display") or "").strip()
     if not display:
         if composite_mode:
-            # Composite answers own per-sub-question values. Preserve them in
-            # order with a separator; never present them as interchangeable "or".
-            display = "；".join(expanded)
+            # Composite answers own per-sub-question values. Preserve labels and
+            # order; never present them as interchangeable "or".
+            statements = [
+                (str(s.get("sub_label") or f"({i})"), str(s.get("value_text") or "").strip())
+                for i, s in enumerate(answer.get("statements") or [], 1)
+                if isinstance(s, dict) and str(s.get("value_text") or "").strip()
+            ]
+            if statements:
+                display = "；".join(f"{label}{value}" for label, value in statements)
+            else:
+                display = "；".join(expanded)
         else:
             joined = "".join(expanded) if answer_type == "multi_choice" else " 或 ".join(expanded)
             display = joined

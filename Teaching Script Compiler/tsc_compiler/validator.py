@@ -254,6 +254,15 @@ def _expected_answers(selected: dict[str, Any]) -> set[str]:
         expected.add(normalize_answer("；".join(expanded)))
         expected.add(normalize_answer("、".join(expanded)))
         expected.add(normalize_answer("\n".join(expanded)))
+        statements = [
+            (str(s.get("sub_label") or f"({i})"), str(s.get("value_text") or "").strip())
+            for i, s in enumerate(selected.get("statements") or [], 1)
+            if isinstance(s, dict) and str(s.get("value_text") or "").strip()
+        ]
+        if statements:
+            expected.add(
+                normalize_answer("；".join(f"{label}{value}" for label, value in statements))
+            )
     display = selected.get("answer_display")
     if isinstance(display, str) and display.strip():
         expected.add(normalize_answer(display))
