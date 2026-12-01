@@ -162,5 +162,28 @@
     "Physical print/scan not independently verified; browser software E2E is verified.",
     "short_answer display repetition is a non-blocking presentation defect.",
     "Acceptance DB qcore_six_subject_accept_01 differs from formal qcore_g4_final_01."
-  ]
+  ],
+  "git": {
+    "root": {
+      "branch": "main",
+      "head": "dc2a8c1ee",
+      "remote": "origin/main",
+      "pushed": true
+    },
+    "deeptutor": {
+      "branch": "aitutor/deeptutor-integration",
+      "head": "333dc859d",
+      "remote": "fork/aitutor/deeptutor-integration",
+      "pushed": true
+    },
+    "preprocessing": {
+      "branch": "main",
+      "head": "3a5e822",
+      "remote": "origin/main",
+      "pushed": false,
+      "note": "pre-existing worktree changes; not part of this round"
+    },
+    "gitlink_deeptutor": "333dc859d",
+    "gitlink_preprocessing": "3a5e822"
+  }
 }

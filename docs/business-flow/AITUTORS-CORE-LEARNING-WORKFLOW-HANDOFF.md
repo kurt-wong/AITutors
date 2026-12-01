@@ -96,13 +96,16 @@ Set-Location 'D:\Project\AITutors\Teaching Script Compiler'
 
 ## 4. Git state at handoff
 
-- Root: `cae41a0fe` (before handoff commit), branch `main`, remote `origin`.
-- DeepTutor: `333dc859d`, branch `aitutor/deeptutor-integration`, remote `fork`.
-- Preprocessing: `3a5e822`, remote `origin`; working tree has pre-existing modifications, not pushed.
+- Root: `dc2a8c1ee`, branch `main`, remote `origin/main` **pushed** (same hash).
+- DeepTutor: `333dc859d`, branch `aitutor/deeptutor-integration`, remote `fork` **pushed** (same hash).
+- Preprocessing: `3a5e822`, remote `origin/main` same hash; working tree has pre-existing modifications, **not pushed**.
 - Submodule pointers:
   - DeepTutor `333dc859d`
   - Preprocessing `3a5e822`
-- This handoff commit is pushed after creation; do not mix untracked test/recovery files.
+- Push evidence:
+  - `09a82c572..dc2a8c1ee main -> main`
+  - `e7d525a88..333dc859d HEAD -> aitutor/deeptutor-integration`
+- This handoff commit is pushed; do not mix untracked test/recovery files.
 
 ## 5. Accepted boundaries
 
