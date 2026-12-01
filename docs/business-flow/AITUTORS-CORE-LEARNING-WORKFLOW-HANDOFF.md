@@ -96,7 +96,7 @@ Set-Location 'D:\Project\AITutors\Teaching Script Compiler'
 
 ## 4. Git state at handoff
 
-- Root: `dc2a8c1ee`, branch `main`, remote `origin/main` **pushed** (same hash).
+- Root: `b96e14735`（handoff commit；pushed）, branch `main`, remote `origin/main` same hash.
 - DeepTutor: `333dc859d`, branch `aitutor/deeptutor-integration`, remote `fork` **pushed** (same hash).
 - Preprocessing: `3a5e822`, remote `origin/main` same hash; working tree has pre-existing modifications, **not pushed**.
 - Submodule pointers:

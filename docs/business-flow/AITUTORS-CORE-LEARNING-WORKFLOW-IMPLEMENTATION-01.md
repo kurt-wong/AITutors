@@ -331,7 +331,7 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 
 | 仓库 | 提交 |
 |---|---|
-| Root `AITutors` | `dc2a8c1ee`（MIMO PASS handoff）/ `c3a4e8708` / `58f1b4491` / `a9bde1566` / `7f87b1f04`；更早见 Git |
+| Root `AITutors` | `b96e14735`（handoff）/ `dc2a8c1ee` / `c3a4e8708` / `58f1b4491` / `a9bde1566` / `7f87b1f04`；更早见 Git |
 | DeepTutor | `333dc859d` / `4ba51a154` / `a4abf7bb2` / `473d6a720` |
 | Preprocessing | 未修改，仍 `3a5e822` |
 
