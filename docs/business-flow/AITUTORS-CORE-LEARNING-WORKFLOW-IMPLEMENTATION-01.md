@@ -50,9 +50,9 @@
 **真实统计（当前 169 道 published）**
 
 - 题目数：169
-- 有映射：**159**（94.1%）
-- 无匹配：**10**
-- 映射行：**416**
+- 有映射：**162**（95.9%）
+- 无匹配：**7**
+- 映射行：**439**
 - 角色：primary 159 / secondary 等由当前产物统计
 - 置信度：0.5–0.7（词面候选，不等同于人工确认）
 
@@ -60,7 +60,7 @@
 
 - 这是**词面候选映射**，不是最终学科质量映射；存在把“解释中出现的词”当成考查点的风险。
 - 当前为文件派生映射，不是 QCore 正式 DB 表；未做 migration。
-- 8 题无匹配需要后续语义映射。
+- 7 题无匹配需要后续语义映射。
 - 映射质量需人工抽样；本轮只做了 evidence offset 修正和样例检查。
 
 ### 1.3 纸笔组卷 PDF
@@ -320,7 +320,7 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 - `photo_unknown`、`worksheets`、`paper_sheets` 默认落到 `DEEPTUTOR_HOME/data`，不再污染仓库 `DeepTutor/data`；
 - PDF 页码用布局期 marker 记录，不再用文本正则猜测。
 
-**说明**：当前 169 道来自验收库 `qcore_six_subject_accept_01`，不是正式库 `qcore_g4_final_01`；本轮 E2E 属于验收库验证，正式发布集 promote 关系需在部署说明中确认。
+**说明**：第一轮独立复核判 FAIL；第二轮复核又发现 composite 去重与 knowledge_map 题干提取回归，已再次修复并重新生成映射/169 bundle。当前仍未宣称 MIMO PASS；需第三轮独立复核确认。当前 169 道来自验收库 `qcore_six_subject_accept_01`，不是正式库 `qcore_g4_final_01`；本轮 E2E 属于验收库验证，正式发布集 promote 关系需在部署说明中确认。
 
 ## 6. Git 固化
 

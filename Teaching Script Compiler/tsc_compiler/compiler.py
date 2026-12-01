@@ -497,7 +497,7 @@ def _answer_payload(answer: dict[str, Any]) -> dict[str, Any]:
     answer_type = str(answer.get("answer_type") or "")
     supported = {"single_choice", "multi_choice", "fill_blank"}
     original_answer_type = answer_type
-    composite_mode = answer_type not in supported
+    composite_mode = answer_type not in supported or len(answer.get("statements") or []) > 1
     if composite_mode:
         # Composite/reading/essay: teach the answer facts as a structured fill
         # answer rather than refusing the whole question. Ownership remains in
@@ -554,7 +554,6 @@ def _answer_payload(answer: dict[str, Any]) -> dict[str, Any]:
     for item in alternatives:
         parts = [p.strip() for p in item.split("#\\#") if p.strip()]
         expanded.extend(parts or [item])
-    expanded = list(dict.fromkeys(expanded))
     display = str(answer.get("answer_display") or "").strip()
     if not display:
         if composite_mode:

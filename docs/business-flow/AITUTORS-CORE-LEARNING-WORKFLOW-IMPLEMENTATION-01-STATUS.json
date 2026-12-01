@@ -17,11 +17,11 @@
       "id": "question-knowledge-map-v1",
       "status": "IMPLEMENTED_CANDIDATE",
       "evidence": [
-        "169 published; 159 mapped; 10 explicit no_match; 416 mapping rows",
-        "lexical candidate mapping with evidence_quote/confidence/mapping_version",
+        "169 published; 162 mapped; 7 explicit no_match; 439 mapping rows",
+        "content bodies/materials/options participate in lexical evidence",
         "QCore detail returns knowledge_mappings; DT renders chips"
       ],
-      "limitation": "provisional lexical mapping; 10 no_match; not manually validated; not a strict path gate"
+      "limitation": "provisional lexical mapping; 7 no_match; not manually validated; not a strict path gate"
     },
     {
       "id": "worksheet-pdf",
@@ -60,7 +60,10 @@
         "multi_choice AB is normalized to label set",
         "source_conflict returns needs_review",
         "ocr confidence is honored when supplied",
-        "sheet_id/page/question_id idempotency and revision guard"
+        "sheet_id/page/question_id idempotency and revision guard",
+        "composite answer_type returns needs_review",
+        "source_conflict returns needs_review",
+        "multi-choice AB normalized"
       ],
       "limitation": "automatic cross-page text merge not implemented; continuation text is preserved for review; process steps are deterministic excerpts, not formula semantics"
     },
@@ -71,7 +74,8 @@
         "POST /qcore/photo/question performs PaddleOCR and TSC text match",
         "real photo matched 1bdf75e1-... at 0.7226, returned teaching facts",
         "unrelated photo returned low_confidence + unknown_session_id",
-        "created_learning_record=false; question photo never creates error records"
+        "created_learning_record=false; question photo never creates error records",
+        "Unknown Session GET/rematch available"
       ]
     },
     {
@@ -89,10 +93,10 @@
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
         "all 9 question types compile",
-        "169/169 bundle validation",
-        "composite answers use per-sub values joined by ；, not \"或\""
+        "169/169 bundle validation after recompute",
+        "composite per-sub values retained in order; no global dedupe; joined with ；"
       ],
-      "limitation": "composite per-sub answer is concatenated for presentation; grading remains needs_review"
+      "limitation": "composite answer is a presentation join, not per-sub auto-grading"
     }
   ],
   "not_implemented": [
@@ -141,7 +145,7 @@
       "recommendations": 1,
       "isolated_test_home": "D:\\Project\\AITutors\\DeepTutor\\data_e2e"
     },
-    "reviewer": "first independent review FAIL; P0 fixes applied; re-review pending"
+    "reviewer": "first FAIL; second FAIL (composite/knowledge regression); fixes applied; third independent review pending"
   },
-  "mimo_review": "PENDING_RE_REVIEW"
+  "mimo_review": "PENDING_THIRD_REVIEW"
 }

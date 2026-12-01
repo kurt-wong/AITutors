@@ -43,8 +43,24 @@ def text_of(value) -> str:
     if isinstance(value, list):
         return "\n".join(text_of(v) for v in value)
     if isinstance(value, dict):
-        keys = ("text", "value_text", "content", "answer_display", "stem", "title", "question", "answer")
-        return "\n".join(text_of(value[k]) for k in keys if value.get(k) is not None)
+        for key in ("text", "value_text", "answer_display", "stem", "title", "question"):
+            if value.get(key) is not None:
+                return text_of(value[key])
+        parts: list[str] = []
+        for key in (
+            "content",
+            "answer_value",
+            "statements",
+            "bodies",
+            "stem_blocks",
+            "materials",
+            "blocks",
+            "options",
+            "cells",
+        ):
+            if value.get(key) is not None:
+                parts.append(text_of(value[key]))
+        return "\n".join(p for p in parts if p)
     return ""
 
 
