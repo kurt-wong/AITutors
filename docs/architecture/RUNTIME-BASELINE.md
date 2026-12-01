@@ -30,6 +30,9 @@ $env:TSC_BASE_URL = 'http://127.0.0.1:8820'
 
 # DeepTutor
 $env:DEEPTUTOR_HOME = 'D:\Project\AITutors\DeepTutor\data_e2e'  # required; use a dedicated dir
+$env:TEMP = 'D:\Project\AITutors\DeepTutor\runs\tmp'            # writable SQLite temp
+$env:TMP = $env:TEMP
+$env:SQLITE_TMPDIR = $env:TEMP
 $env:AUTH_ENABLED = 'false'                                     # personal/trusted LAN
 $env:QCORE_STUDENT_API_BASE = 'http://127.0.0.1:8811'
 $env:TSC_BASE_URL = 'http://127.0.0.1:8820'
@@ -67,6 +70,9 @@ Start-Process $py -ArgumentList 'run_tsc_server.py','--port','8820' `
 
 # DeepTutor backend
 $env:DEEPTUTOR_HOME='D:\Project\AITutors\DeepTutor\data_e2e'
+$env:TEMP='D:\Project\AITutors\DeepTutor\runs\tmp'
+$env:TMP=$env:TEMP
+$env:SQLITE_TMPDIR=$env:TEMP
 $env:AUTH_ENABLED='false'
 $env:QCORE_STUDENT_API_BASE='http://127.0.0.1:8811'
 $env:TSC_BASE_URL='http://127.0.0.1:8820'
@@ -139,7 +145,8 @@ Historical `DeepTutor/data/...` artifacts are retained but not automatically use
 3. `TSC_SERVICE_TOKEN` missing → `/api/search/text` and `/api/search/photo` return 503.
 4. QCore DB env missing/mismatch → Student API cannot start or serves the wrong dataset.
 5. Stale Next dev bundle → browser keeps old `NEXT_PUBLIC_API_BASE` (often `:8002`) and shows draft/session errors. Start with a fresh `DEEPTUTOR_NEXT_DIST_DIR=.next_run` and explicit `NEXT_PUBLIC_API_BASE=http://127.0.0.1:18010`; close old browser tabs.
-6. `psycopg2` missing → use `DeepTutor/.venv` (it has `psycopg2-binary` installed).
+6. `C:\Users\<user>\AppData\Local\Temp` is not writable → SQLite queries that need a temp file fail with `unable to open database file`, especially image/message lineage. Set `TEMP`, `TMP` and `SQLITE_TMPDIR` to a writable project directory such as `D:\Project\AITutors\DeepTutor\runs\tmp` before starting DeepTutor.
+7. `psycopg2` missing → use `DeepTutor/.venv` (it has `psycopg2-binary` installed).
 6. Next dev cannot spawn under constrained sandbox/low-integrity shell → start as a normal user process with a writable cwd.
 7. Port already in use → stop the old process and verify ownership/working directory before restart.
 
