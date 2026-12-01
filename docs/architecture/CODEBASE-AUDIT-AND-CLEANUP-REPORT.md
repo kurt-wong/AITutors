@@ -105,8 +105,14 @@ No service was left running after the audit; 8811/8820/18010/3782 are not listen
    - Replaces the temporary `C:\Windows\Temp\run_tsc_8820.py` used in earlier verification.
    - Uses `create_app(load_settings())`.
 2. Corrected stale QCore adapter comments that referred to `qid-map-g4` / `qcore_g4_final_01`; active source is `qid-map-current.json` and the verified acceptance snapshot.
-3. Added architecture/runtime/audit documents (this report set).
-4. No business logic changes, no schema changes, no data migration, no V0.1-usable changes, no security re-opening.
+3. Fixed printable worksheet rendering in `deeptutor/services/worksheet/pdf.py`:
+   - LaTeX/Markdown is converted to printable Unicode/ReportLab sub/superscript text;
+   - duplicate option labels (`A. A.`) are stripped from display;
+   - QCore table blocks render as real tables;
+   - image blocks are constrained to 85mm × 80mm with aspect ratio preserved;
+   - separator-only `---` lines are omitted.
+4. Added architecture/runtime/audit documents (this report set).
+5. No business logic changes, no schema changes, no data migration, no V0.1-usable changes, no security re-opening.
 
 ## 5. Cleanup decisions
 
