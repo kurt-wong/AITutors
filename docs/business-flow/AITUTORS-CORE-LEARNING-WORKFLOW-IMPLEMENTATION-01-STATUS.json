@@ -1,7 +1,7 @@
 {
   "run_id": "AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01",
   "date": "2026-12-01",
-  "status": "IMPLEMENTED_INTEGRATION_TESTED",
+  "status": "POST_RECOVERY_VERIFIED",
   "implemented": [
     {
       "id": "answer-teaching-content",
@@ -99,17 +99,45 @@
   "tests": {
     "qcore_strict_adapter": "469 passed, 1 pre-existing q14 failure",
     "qcore_student_api_mapping": "16 passed",
-    "deeptutor_practice_worksheet_paper": "18 passed",
-    "deeptutor_qc_learning": "12 passed",
+    "deeptutor_practice_worksheet_paper_qc": "30 passed",
     "next_typecheck": "exit 0",
     "current_backend_integration": "detail 200 with answers; worksheet 200; PDF 200; real question-photo match; real unmatched Unknown Session; two-block sheet correct+incorrect; paged list 169",
-    "browser_e2e": "169 questions, sheet upload and question-photo upload visible",
+    "browser_e2e": "169 questions; answer reveal; PDF popup; question-photo Unknown; sheet upload wrote=true; mastery/recommendations visible",
     "tsc": "66 passed; 169/169 bundles valid"
   },
   "runtime": {
-    "temporary_ports_stopped": false,
-    "active_test_ports": [8811, 8820, 18010, 3782],
+    "temporary_ports_stopped": true,
+    "active_test_ports": [],
     "existing_8002_untouched": true,
     "v01_usable_modified": false
+  },
+  "post_recovery": {
+    "date": "2026-12-01",
+    "services": {
+      "qcore": 8811,
+      "tsc": 8820,
+      "deeptutor": 18010,
+      "web": 3782
+    },
+    "browser_e2e": [
+      "169 questions rendered",
+      "start practice -> Check and reveal answer -> QCore answer/explanation visible",
+      "worksheet button -> popup PDF 200 application/pdf",
+      "question photo upload -> Unknown Session without learning record",
+      "whole-sheet photo upload -> two per-question results, both wrote=true",
+      "mastery and recommendation panel visible"
+    ],
+    "data_integrity": {
+      "qcore_questions": 175,
+      "qcore_revisions": 193,
+      "published_state_questions": 169,
+      "qcore_evidence_records": 796,
+      "test_learning_evidence": 8,
+      "test_learning_errors": 4,
+      "test_mastery": 0.5,
+      "recommendations": 1,
+      "isolated_test_home": "D:\\Project\\AITutors\\DeepTutor\\data_e2e",
+      "production_8002_untouched": true
+    }
   }
 }

@@ -1,7 +1,7 @@
 # AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01
 
 - 日期：2026-12-01
-- 状态：**IMPLEMENTED / INTEGRATION TESTED / E2E TESTED (核心学习闭环)**
+- 状态：**IMPLEMENTED / INTEGRATION TESTED / E2E TESTED / POST-RECOVERY VERIFIED**
 - 原则：QCore 仍是唯一题目事实源；答案/详解是教学内容，由 DT 控制呈现时机；不改 V0.1-usable；不重开安全整改；不引入 Worksheet 主实体。
 
 ## 1. 本轮实际落地
@@ -285,22 +285,44 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 - 图片缺失保留 `[图片未解析]`，不伪造；
 - 文本公式保留 LaTeX 源；PDF 仍以可打印文本为主，复杂公式渲染仍受 ReportLab 能力限制。
 
+### 5.10 事故恢复后复验
+
+- QCore/DeepTutor/TSC 全部从当前 commit 重新启动：8811 / 18010 / 8820 / 3782。
+- 全量回归：
+  - QCore strict_adapter：469 passed / 1 既有 q14；
+  - DeepTutor：30 passed（practice/worksheet/paper/qc-learning）；
+  - TSC：66 passed；
+  - TSC bundle：169 OK / 0 BAD；
+  - Next typecheck：0。
+- 浏览器真实操作：
+  - 169 道页面；
+  - 开始练习 → `Check and reveal answer` → 答案与详解展开；
+  - 纸笔练习卷按钮 → popup PDF 200 / `application/pdf`；
+  - 题目照片上传 → Unknown Session；
+  - 整卷照片上传 → 两题逐题结果，均“已写入学习证据”；
+  - 页面显示学习掌握度与推荐。
+- 数据完整性：
+  - QCore 175 questions / 193 revisions / 169 published state / 796 evidence 未变；
+  - 测试学习数据只写入隔离 `D:\Project\AITutors\DeepTutor\data_e2e`；
+  - 真实证据 8 条，mastery=0.5，1 条推荐；
+  - 无重复 request 写入，无正式题/版本错配。
+
 ## 6. Git 固化
 
 | 仓库 | 提交 |
 |---|---|
-| Root `AITutors` | `96b30c92e` / `dbadc7eb7` / `cd7f50882` / `9d628ff24` / `222abc52b` / `acf2e3f74` / `0615be215` / `3b35098` / `d94f49735` |
-| DeepTutor | `be361d160` / `60f6b9bfe` / `b63c3db0c` / `624cc370e` / `40b1ee787` / `5b4dd14f3` |
+| Root `AITutors` | `7f87b1f04`（本轮实现）；`1619120e7`；更早 `96b30c92e` / `dbadc7eb7` / `cd7f50882` / `9d628ff24` / `222abc52b` / `acf2e3f74` / `0615be215` / `3b35098` / `d94f49735` |
+| DeepTutor | `a4abf7bb2`（Mastery/Recommendation UI）；`473d6a720`；`bab0646c9`；`5b4dd14f3`；`40b1ee787`；`624cc370e`；`b63c3db0c` |
 | Preprocessing | 未修改，仍 `3a5e822` |
 
-未 push；未把 `_acl_reports`、`data-gym-cache`、lock 文件、预存 MIMO 文档混入提交。工作区仍有既有 `AGENTS.md`、`Preprocessing` 修改与未跟踪数据。
+未 push；未把 `_acl_reports`、`data-gym-cache`、lock 文件、预存 MIMO 文档混入提交。工作区仍有既有 `AGENTS.md`、`Preprocessing` 修改、未跟踪恢复/测试数据。
 
 ## 7. 最终状态
 
 - `IMPLEMENTED`：答案教学通道、Question→Knowledge 候选映射、纸笔 PDF 组卷、PaddleOCR 单题/整卷/多页批次、客观题确定性评分、错题/SRS/Mastery 写入、TSC 全题型教学脚本。
-- `INTEGRATION_TESTED`：QCore 8811 + 当前 DeepTutor 18010/18006；详情、worksheet、PDF、单题 OCR、整卷 OCR、两页批次、全部 169 道 TSC bundle。
-- `E2E_TESTED`：QCore 8811 + DT 18010 + Next 3782 同时运行；浏览器页面 169 道、整卷/题目照片入口；真实题目照片 OCR 匹配；无关照片 Unknown Session；真实两题作答照片评分与 Mastery/Recommendation。
-- `REGRESSION_TESTED`：QCore Student API 16 passed；DeepTutor 18 passed；qc learning 12 passed；TSC 66 passed；TSC 169/169 bundle；typecheck 0。
+- `INTEGRATION_TESTED`：QCore 8811 + 当前 DeepTutor 18010 + TSC 8820 + Next 3782 同时运行；详情、worksheet、PDF、单题 OCR、整卷 OCR、两页批次、全部 169 道 TSC bundle。
+- `E2E_TESTED`：浏览器实际点击开始练习、展开答案/详解、下载 PDF、上传题目照片、上传整卷照片并看到逐题写入结果；页面显示 Mastery/Recommendation。
+- `REGRESSION_TESTED`：QCore strict_adapter 469 passed / 1 既有 q14；DeepTutor 30 passed；TSC 66 passed；TSC 169/169 bundle；typecheck 0。
 - `GIT_SOLIDIFIED`：是。
 - `MIMO_REVIEW_READY`：核心纸笔学习闭环 **YES**；Book/课程层 **NO**。
 
