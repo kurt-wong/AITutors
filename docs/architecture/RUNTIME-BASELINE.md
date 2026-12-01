@@ -50,7 +50,7 @@ $env:NEXT_PUBLIC_QCORE_ASSET_BASE = 'http://127.0.0.1:8812'
 - Unset: data at `<cwd>/data/...`.
 - `DeepTutor/data` is rejected as a runtime home by `validate_runtime_home`.
 - The Next config also resolves `data/user/settings` from `DEEPTUTOR_HOME`, not from the checkout root, so frontend and backend read the same settings.
-- Stale builds are archived as `web/.next.legacy-20261201` and `web/.next-deeptutor.legacy-20261201`; the canonical dist is `web/.next_run`.
+- Stale builds are archived as `web/.next.legacy-20261201`, `web/.next-deeptutor.legacy-20261201` and `web/.next_run.legacy-20261202`; the canonical dist is `web/.next_run`.
 
 ## 3. Canonical start
 

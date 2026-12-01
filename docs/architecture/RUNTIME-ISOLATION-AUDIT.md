@@ -49,7 +49,7 @@ The web directory contained three independent builds:
 |---|---:|---|---|
 | `.next` | 6.2 GB | mtime 2026-12-01 00:08 | renamed to `.next.legacy-20261201` |
 | `.next-deeptutor` | 1.35 GB | mtime 2026-11-07 | renamed to `.next-deeptutor.legacy-20261201` |
-| `.next_run` | 1.43 GB | current audit build | **active** |
+| `.next_run` | 1.43 GB | old audit build | renamed to `.next_run.legacy-20261202`; a fresh `.next_run` was compiled for the current process |
 
 The stale directories were **moved, not deleted**. The canonical launcher always sets `DEEPTUTOR_NEXT_DIST_DIR=.next_run`, so a default `next dev` cannot pick up the old build.
 
