@@ -79,7 +79,10 @@ Start-Process $py -ArgumentList '-m','uvicorn','deeptutor.api.main:app','--host'
 $env:DEEPTUTOR_API_BASE_URL='http://127.0.0.1:18010'
 $env:BACKEND_PORT='18010'
 $env:AUTH_ENABLED='false'
+$env:NEXT_PUBLIC_API_BASE='http://127.0.0.1:18010'
+$env:NEXT_PUBLIC_AUTH_ENABLED='false'
 $env:NEXT_PUBLIC_QCORE_ASSET_BASE='http://127.0.0.1:8812'
+$env:DEEPTUTOR_NEXT_DIST_DIR='.next_run'
 Start-Process 'C:\Program Files\nodejs\node.exe' `
   -ArgumentList 'node_modules/next/dist/bin/next','dev','-p','3782' `
   -WorkingDirectory 'D:\Project\AITutors\DeepTutor\web'
@@ -135,7 +138,8 @@ Historical `DeepTutor/data/...` artifacts are retained but not automatically use
 2. `DEEPTUTOR_HOME=DeepTutor/data` → rejected by `validate_runtime_home`.
 3. `TSC_SERVICE_TOKEN` missing → `/api/search/text` and `/api/search/photo` return 503.
 4. QCore DB env missing/mismatch → Student API cannot start or serves the wrong dataset.
-5. `psycopg2` missing → use `DeepTutor/.venv` (it has `psycopg2-binary` installed).
+5. Stale Next dev bundle → browser keeps old `NEXT_PUBLIC_API_BASE` (often `:8002`) and shows draft/session errors. Start with a fresh `DEEPTUTOR_NEXT_DIST_DIR=.next_run` and explicit `NEXT_PUBLIC_API_BASE=http://127.0.0.1:18010`; close old browser tabs.
+6. `psycopg2` missing → use `DeepTutor/.venv` (it has `psycopg2-binary` installed).
 6. Next dev cannot spawn under constrained sandbox/low-integrity shell → start as a normal user process with a writable cwd.
 7. Port already in use → stop the old process and verify ownership/working directory before restart.
 
