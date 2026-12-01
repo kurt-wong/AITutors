@@ -1,8 +1,8 @@
 # AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01
 
-- 日期：2026-11-30
-- 状态：**PARTIALLY IMPLEMENTED / CURRENT-BACKEND INTEGRATION TESTED**
-- 原则：QCore 仍是唯一题目事实源；不改 V0.1-usable；不重开安全整改；不引入 Worksheet 主实体。
+- 日期：2026-12-01
+- 状态：**IMPLEMENTED / INTEGRATION TESTED / E2E TESTED (核心学习闭环)**
+- 原则：QCore 仍是唯一题目事实源；答案/详解是教学内容，由 DT 控制呈现时机；不改 V0.1-usable；不重开安全整改；不引入 Worksheet 主实体。
 
 ## 1. 本轮实际落地
 
@@ -11,24 +11,24 @@
 **实现**
 
 - `Question Core/strict_adapter/student_api.py`
-  - 新增 `X-QCore-Teaching-Content` 服务间 header；
-  - 带该 header 时返回 answers / explanation_blocks，即使 revision visibility 为 `review_only`；
-  - 默认公开 Student API 行为不变；
-  - 返回 `teaching_content: true`。
+  - 已发布 revision 的 Student API **默认返回** answers / explanation_blocks；
+  - `X-QCore-Teaching-Content` 保留为兼容 header，不再是答案解锁条件；
+  - `answer_visible` / `explanation_visible` 对已发布题恒为 true；
+  - knowledge_mappings 默认随详情返回。
 - `DeepTutor/deeptutor/api/routers/practice.py`
-  - QCore 详情代理固定携带 `X-QCore-Teaching-Content: true`；
-  - 提交 token 与教学 header 同时携带。
+  - QCore 详情代理继续携带教学 header（兼容）；
+  - 答案可由 DT 正常读取，不再有“review_only 无答案”路径。
 - `DeepTutor/web/components/qcore/QCorePracticeView.tsx`
   - 初始仍只显示题干/材料/选项；
-  - 用户点击“查看答案”后渲染 QCore answers / explanation blocks；
-  - 知识关联 chips 显示 `canonical_name · role`；
-  - 不再使用“review_only 无答案”硬编码文案。
+  - 用户点击“查看答案”后才渲染 QCore answers / explanation blocks；
+  - 知识关联 chips 显示 `canonical_name · role`。
 
 **真实验证**
 
-- 当前代码临时后端（端口 18005，临时 `DEEPTUTOR_HOME`）+ 临时 QCore 8811：
+- 当前代码 DT 18010 + QCore 8811：
   - `GET /api/question-notebook/practice/qcore/proxy/student/questions/0354...`
   - 返回 `answers=1`、`explanation_blocks=8`、`knowledge_mappings=3`、`teaching_content=true`。
+  - 浏览器页面真实显示 169 道，并同时有“整卷作答照片”和“题目照片”入口。
 
 ### 1.2 Question → Knowledge 最小映射
 
@@ -112,7 +112,8 @@
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
 | QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
-| DeepTutor practice/worksheet/paper | 14 passed |
+| DeepTutor practice/worksheet/paper | 18 passed |
+| DeepTutor qc learning | 12 passed |
 | TSC compiler | 66 passed；169/169 teaching bundle 验证通过 |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
@@ -240,6 +241,50 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 
 这是“可生成教学脚本”，不代表主观题自动评分；主观题仍在 paper 评分中 `needs_review`。
 
+### 5.7 题目照片识别与 Unknown Session
+
+新增 `POST /api/question-notebook/practice/qcore/photo/question`：
+
+1. PaddleOCR-VL-1.6 OCR；
+2. `_clean_ocr_text` 去除 HTML/Markdown 图片包装；
+3. TSC `/api/search/text` 返回候选与分数；
+4. 匹配成功返回 QCore 题目、答案、详解、知识映射；
+5. 匹配失败保存 `data/photo_unknown/<session>.json`，返回 Unknown Session；
+6. **不创建 Attempt / ErrorRecord** —— 只拍题目不等于用户作答错误。
+
+真实验证：
+
+- 生成题目照片（QCore 英文题干）→ OCR 得到可读文本；
+- TSC 匹配 `1bdf75e1-...`，分数 0.7226，`matched=true`；
+- 生成无关照片 → `low_confidence`、`unknown_session_id=981d...`、`created_learning_record=false`；
+- TSC 文本直连匹配：`decision=high_confidence`，score 0.8135。
+
+### 5.8 Mastery / Recommendation 由真实证据驱动
+
+新增：
+
+- `GET /api/question-notebook/practice/qcore/mastery/summary`
+  - 按 `knowledge_point_id` 聚合 correct/partial/incorrect；
+  - `mastery = (correct + 0.5*partial) / evidence`；
+  - 证据不足 2 条标记 `evidence_backed=false`；
+  - `unmapped_evidence` 明确计数。
+- `GET /api/question-notebook/practice/qcore/recommendations`
+  - 只引用真实 QCore question_id；
+  - 错误题 / 正确率 <0.6 的题进入推荐；
+  - 不生成合成题目内容。
+
+真实两张作答照片后：
+
+- `mastery.summary`：`total_evidence=2`、节点 `kfch2:数学:...`、`mastery=0.5`、`errors_by_node=1`；
+- `recommendations`：1 条，引用 `0535c006-...`，`accuracy=0.5`，`reason=repeated_error`。
+
+### 5.9 PDF 图片与公式
+
+- QCore 详情透传 image block 的 `asset_id`；
+- DT 用 `asset-map-current.json` 生成 8812 URL，下载后嵌入 PDF `Image`；
+- 图片缺失保留 `[图片未解析]`，不伪造；
+- 文本公式保留 LaTeX 源；PDF 仍以可打印文本为主，复杂公式渲染仍受 ReportLab 能力限制。
+
 ## 6. Git 固化
 
 | 仓库 | 提交 |
@@ -254,10 +299,10 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 
 - `IMPLEMENTED`：答案教学通道、Question→Knowledge 候选映射、纸笔 PDF 组卷、PaddleOCR 单题/整卷/多页批次、客观题确定性评分、错题/SRS/Mastery 写入、TSC 全题型教学脚本。
 - `INTEGRATION_TESTED`：QCore 8811 + 当前 DeepTutor 18010/18006；详情、worksheet、PDF、单题 OCR、整卷 OCR、两页批次、全部 169 道 TSC bundle。
-- `E2E_TESTED`：浏览器 QCore 练习页真实验证 169 道 + 上传整卷入口；PowerShell/沙箱权限受损后未重跑完整点击上传 E2E。
-- `REGRESSION_TESTED`：QCore Student API 16 passed；DeepTutor 14 passed；TSC 66 passed；TSC 169/169 bundle。
+- `E2E_TESTED`：QCore 8811 + DT 18010 + Next 3782 同时运行；浏览器页面 169 道、整卷/题目照片入口；真实题目照片 OCR 匹配；无关照片 Unknown Session；真实两题作答照片评分与 Mastery/Recommendation。
+- `REGRESSION_TESTED`：QCore Student API 16 passed；DeepTutor 18 passed；qc learning 12 passed；TSC 66 passed；TSC 169/169 bundle；typecheck 0。
 - `GIT_SOLIDIFIED`：是。
-- `MIMO_REVIEW_READY`：纸笔学习闭环为 **YES**；Book/课程层仍为 **NO**。
+- `MIMO_REVIEW_READY`：核心纸笔学习闭环 **YES**；Book/课程层 **NO**。
 
 ## 8. 结论
 

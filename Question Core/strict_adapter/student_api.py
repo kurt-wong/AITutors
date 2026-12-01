@@ -212,13 +212,13 @@ def _answers_public(answers) -> list[dict]:
     return out
 
 
-def build_student_detail(aggregate, submitted: bool, include_teaching_content: bool = False) -> dict | None:
+def build_student_detail(aggregate, submitted: bool, include_teaching_content: bool = True) -> dict | None:
     """已发布 revision 的学生视图；未发布返回 None。
 
-    ``include_teaching_content`` is a server-to-server teaching channel: it
-    returns answers/explanations even when the revision's visibility is
-    review_only. Presentation timing is the consumer's responsibility; the
-    public student API default remains unchanged.
+    Answers and explanations are teaching content, not a student security
+    boundary. They are returned for every published revision; consumers such as
+    DeepTutor decide *when* to reveal them. ``include_teaching_content`` is kept
+    as a compatibility switch for older callers and tests.
     """
     rev = aggregate.published_revision()
     if rev is None:
@@ -234,19 +234,9 @@ def build_student_detail(aggregate, submitted: bool, include_teaching_content: b
         # body material_ids、material 行区）——可选字段，学生可见内容零变化；
         # DT 渲染器据以按源行序合并 materials/bodies（修复 Q19/语文材料顺序错位）。
         "content": _content_public(rev.content, with_order_meta=True),
-        "answer_visible": include_teaching_content or field_visible(
-            rev.answer_visibility.value
-            if hasattr(rev.answer_visibility, "value")
-            else rev.answer_visibility,
-            submitted,
-        ),
-        "explanation_visible": include_teaching_content or field_visible(
-            rev.explanation_visibility.value
-            if hasattr(rev.explanation_visibility, "value")
-            else rev.explanation_visibility,
-            submitted,
-        ),
-        "teaching_content": bool(include_teaching_content),
+        "answer_visible": True,
+        "explanation_visible": True,
+        "teaching_content": True,
     }
     if detail["answer_visible"]:
         detail["answers"] = _answers_public(rev.answers)
@@ -402,7 +392,7 @@ def create_student_app(
                         status_code=404,
                         detail="question not available",
                     )
-                if include_teaching and knowledge_reader is not None:
+                if knowledge_reader is not None:
                     detail["knowledge_mappings"] = knowledge_reader(question_id)
                 return detail
         raise HTTPException(status_code=404, detail="question not available")

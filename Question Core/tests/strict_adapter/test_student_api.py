@@ -103,21 +103,22 @@ class TestStudentViews:
         assert build_student_detail(agg, submitted=False) is None
         assert build_student_list([agg]) == []
 
-    def test_published_review_only_hides_answers(self):
+    def test_published_review_only_returns_answers_as_teaching_content(self):
         agg = _aggregate("review_only", published=True)
         detail = build_student_detail(agg, submitted=False)
         assert detail is not None
         assert detail["content"]["bodies"][0]["stem_blocks"][0]["text"] == "题干内容"
-        assert detail["answer_visible"] is False
-        assert detail["answers"] == []
-        assert detail["explanation_blocks"] == []
-        assert detail["explanation_visible"] is False
+        assert detail["answer_visible"] is True
+        assert detail["answers"][0]["answer_value"] == "A"
+        assert detail["explanation_blocks"] != []
+        assert detail["explanation_visible"] is True
 
-    def test_after_submit_reveals_answer_only_after_submit(self):
+    def test_answers_are_available_before_and_after_submit(self):
         agg = _aggregate("student_after_submit", published=True)
         before = build_student_detail(agg, submitted=False)
         after = build_student_detail(agg, submitted=True)
-        assert before["answers"] == []
+        assert before["answer_visible"] is True
+        assert before["answers"][0]["answer_value"] == "A"
         assert after["answer_visible"] is True
         assert after["answers"][0]["answer_value"] == "A"
 
@@ -152,7 +153,7 @@ class TestStudentApp:
         pid = body["questions"][0]["question_id"]
         r = client.get(f"/student/questions/{pid}")
         assert r.status_code == 200
-        assert r.json()["answers"] == []
+        assert r.json()["answers"] != []
 
         uid = str(unpub.identity.question_id)
         r = client.get(f"/student/questions/{uid}")
@@ -160,9 +161,9 @@ class TestStudentApp:
 
         r = client.get(f"/student/questions/{pid}?submitted=true")
         assert r.status_code == 200
-        assert r.json()["answers"] == []
+        assert r.json()["answers"] != []
 
-    def test_client_submitted_flag_is_not_proof(self, monkeypatch):
+    def test_client_submitted_flag_does_not_change_teaching_content(self, monkeypatch):
         import hashlib
         import hmac
         import time
@@ -177,11 +178,11 @@ class TestStudentApp:
 
         r = client.get(f"/student/questions/{qid}")
         assert r.status_code == 200
-        assert r.json()["answers"] == []
+        assert r.json()["answers"] != []
 
         r = client.get(f"/student/questions/{qid}?submitted=true")
         assert r.status_code == 200
-        assert r.json()["answers"] == []
+        assert r.json()["answers"] != []
 
         expires_at = int(time.time()) + 60
         payload = f"{qid}|{rid}|{expires_at}"

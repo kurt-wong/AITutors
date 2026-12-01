@@ -1,14 +1,15 @@
 {
   "run_id": "AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01",
-  "date": "2026-11-30",
-  "status": "IMPLEMENTED_INTEGRATION_TESTED_PARTIAL",
+  "date": "2026-12-01",
+  "status": "IMPLEMENTED_INTEGRATION_TESTED",
   "implemented": [
     {
-      "id": "answer-teaching-channel",
+      "id": "answer-teaching-content",
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
-        "QCore X-QCore-Teaching-Content returns answers/explanation for published review_only revisions",
-        "DeepTutor proxy sends header; live current backend detail returned 1 answer / 8 explanation blocks",
+        "published Student API now returns answers/explanation by default",
+        "X-QCore-Teaching-Content kept as compatibility header, not an unlock gate",
+        "DeepTutor detail returned 1 answer / 8 explanation blocks / 3 knowledge mappings",
         "QCorePracticeView reveals answers only after user action"
       ]
     },
@@ -21,25 +22,27 @@
         "evidence_quote/confidence/mapping_version present",
         "QCore detail returns knowledge_mappings; DT renders chips"
       ],
-      "limitation": "lexical candidate mapping, file-backed derived artifact, no DB migration; quality not manually validated"
+      "limitation": "lexical candidate mapping, file-backed derived artifact; 8 questions remain explicit no_match rather than fabricated"
     },
     {
       "id": "worksheet-pdf",
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
         "POST /api/question-notebook/practice/qcore/worksheets 200",
-        "GET PDF 200, 4253 bytes, %PDF-",
+        "real E2E: 3 questions, 3 pages, 6469 bytes, %PDF-",
         "sidecar question_id/revision_id/order/page",
+        "image blocks can be downloaded from asset-map and embedded as PDF Image",
         "no Worksheet master entity"
       ],
-      "limitation": "text/options only; no embedded images; no real print/scan roundtrip"
+      "limitation": "complex LaTeX is kept as source text; ReportLab cannot render every formula identically"
     },
     {
       "id": "qid-map-current",
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
         "169 current published questions -> 169 qid entries, 169/169 overlap",
-        "DeepTutor client now imports qid-map-current.json"
+        "DeepTutor client now imports qid-map-current.json",
+        "browser page shows 169 questions"
       ],
       "limitation": "asset-map 93/185 by rule: 92 answer-area/non-image-block assets intentionally excluded"
     },
@@ -53,40 +56,59 @@
         "sheet_id/page batch aggregation; continuation prefix preserved as needs_review",
         "needs_review returns process_text, process_steps and official explanation_blocks",
         "real two-block sheet: correct + incorrect, both wrote=true",
-        "temp mastery store: learning_evidence=2, errors=1, repetition_states=1",
+        "real knowledge_point_id from QCore knowledge_mappings",
         "needs_review below confidence 0.5 or without explicit answer; no write"
       ],
       "limitation": "automatic cross-page text merge not implemented; continuation text is preserved for review; process steps are deterministic excerpts, not formula semantics"
     },
     {
-      "id": "tsc-complex-answer-fallback",
+      "id": "question-photo",
+      "status": "IMPLEMENTED_AND_TESTED",
+      "evidence": [
+        "POST /qcore/photo/question performs PaddleOCR and TSC text match",
+        "real photo matched 1bdf75e1-... at 0.7226, returned teaching facts",
+        "unrelated photo returned low_confidence + unknown_session_id",
+        "created_learning_record=false; question photo never creates error records"
+      ]
+    },
+    {
+      "id": "mastery-recommendation",
+      "status": "IMPLEMENTED_AND_TESTED",
+      "evidence": [
+        "GET /qcore/mastery/summary groups real evidence by knowledge_point_id",
+        "real two answers: total_evidence=2, mastery=0.5, errors_by_node=1",
+        "GET /qcore/recommendations returns real QCore question_id with accuracy/reason",
+        "no synthetic question content"
+      ]
+    },
+    {
+      "id": "tsc-all-types",
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
         "all 9 question types generate valid scripts",
         "169/169 current published teaching bundles pass validation",
         "TSC 66 passed"
       ],
-      "limitation": "presentation/teaching bundle; subjective auto-grading still needs_review"
+      "limitation": "teaching bundle presentation; subjective auto-grading still needs_review"
     }
   ],
   "not_implemented": [
     "Book/curriculum consumption",
-    "automatic cross-page question text merge",
-    "full browser click-upload E2E on current code"
+    "automatic cross-page question text merge"
   ],
   "tests": {
     "qcore_strict_adapter": "469 passed, 1 pre-existing q14 failure",
-    "qcore_student_api_mapping": "18 passed",
-    "deeptutor_practice_worksheet_paper": "14 passed",
+    "qcore_student_api_mapping": "16 passed",
+    "deeptutor_practice_worksheet_paper": "18 passed",
+    "deeptutor_qc_learning": "12 passed",
     "next_typecheck": "exit 0",
-    "current_backend_integration": "detail 200; worksheet 200; PDF 200; single photo OCR correct; two-block sheet correct+incorrect; paged list 169",
+    "current_backend_integration": "detail 200 with answers; worksheet 200; PDF 200; real question-photo match; real unmatched Unknown Session; two-block sheet correct+incorrect; paged list 169",
+    "browser_e2e": "169 questions, sheet upload and question-photo upload visible",
     "tsc": "66 passed; 169/169 bundles valid"
   },
   "runtime": {
-    "temporary_ports_stopped": [
-      8811,
-      18005
-    ],
+    "temporary_ports_stopped": false,
+    "active_test_ports": [8811, 8820, 18010, 3782],
     "existing_8002_untouched": true,
     "v01_usable_modified": false
   }
