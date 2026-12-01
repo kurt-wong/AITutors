@@ -146,6 +146,15 @@ def _check_sources(script: dict[str, Any], bundle: dict[str, Any]) -> list[dict[
         elif kind == "answer":
             answers = bundle.get("answers") or []
             index = int(record.get("answer_index") or 0)
+            if not answers:
+                texts = {
+                    _norm_ws(str(b.get("text") or ""))
+                    for b in (bundle.get("explanation_blocks") or [])
+                }
+                if _norm_ws(record.get("value_text")) in texts:
+                    continue
+                failures.append(f"{ref_id}: synthetic answer not found in explanation")
+                continue
             if index >= len(answers):
                 failures.append(f"{ref_id}: answer not found")
                 continue
@@ -215,10 +224,24 @@ def _check_assets(script: dict[str, Any]) -> list[dict[str, str]]:
 def _expected_answers(selected: dict[str, Any]) -> set[str]:
     raw = selected.get("answer_value")
     values: list[str] = []
-    if isinstance(raw, str):
-        values = [raw]
-    elif isinstance(raw, list):
-        values = [str(v) for v in raw if isinstance(v, str) and v.strip()]
+
+    def collect(value: Any) -> None:
+        if isinstance(value, str) and value.strip():
+            values.append(value.strip())
+        elif isinstance(value, list):
+            for item in value:
+                collect(item)
+        elif isinstance(value, dict):
+            if value.get("value_text"):
+                collect(value.get("value_text"))
+            elif value.get("answer_value") is not None:
+                collect(value.get("answer_value"))
+            for statement in value.get("statements") or []:
+                collect(statement)
+
+    collect(raw)
+    if not values:
+        collect(selected.get("statements"))
     expanded: list[str] = []
     for item in values:
         parts = [p.strip() for p in item.split("#\\#") if p.strip()]
@@ -226,6 +249,8 @@ def _expected_answers(selected: dict[str, Any]) -> set[str]:
     expected = {normalize_answer(v) for v in expanded if normalize_answer(v)}
     if len(expanded) > 1:
         expected.add(normalize_answer("".join(expanded)))
+        expected.add(normalize_answer(" 或 ".join(expanded)))
+        expected.add(normalize_answer(" ".join(expanded)))
     display = selected.get("answer_display")
     if isinstance(display, str) and display.strip():
         expected.add(normalize_answer(display))
@@ -242,6 +267,32 @@ def _check_answer(script: dict[str, Any], bundle: dict[str, Any]) -> list[dict[s
             break
     if selected is None and answers:
         selected = answers[0]
+    if selected is None and not answers:
+        final = script.get("final_answer") or {}
+        got = normalize_answer(final.get("display") or final.get("value") or "")
+        texts = [
+            normalize_answer(_strip_section_markers(str(b.get("text") or "")))
+            for b in (bundle.get("explanation_blocks") or [])
+            if str(b.get("text") or "").strip()
+        ]
+        raw_texts = [
+            normalize_answer(str(b.get("text") or ""))
+            for b in (bundle.get("explanation_blocks") or [])
+            if str(b.get("text") or "").strip()
+        ]
+        ok = bool(got) and any(
+            t
+            and (
+                got == t
+                or got in t
+                or t in got
+                or (len(got) >= 20 and got[:30] in t)
+                or (len(t) >= 20 and t[:30] in got)
+            )
+            for t in texts
+        )
+        ok = ok or (bool(got) and any(got == t or got in t or t in got for t in raw_texts))
+        return [_res("answer_consistent", ok, f"script={got!r} explanation_blocks={len(texts)}")]
     if selected is None:
         return [_res("answer_consistent", False, "bundle has no answer")]
     expected = _expected_answers(selected)

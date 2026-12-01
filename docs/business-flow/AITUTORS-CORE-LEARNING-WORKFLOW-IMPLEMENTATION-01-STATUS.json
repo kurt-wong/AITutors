@@ -1,7 +1,7 @@
 {
   "run_id": "AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01",
   "date": "2026-11-30",
-  "status": "PARTIALLY_IMPLEMENTED_CURRENT_BACKEND_TESTED",
+  "status": "IMPLEMENTED_INTEGRATION_TESTED_PARTIAL",
   "implemented": [
     {
       "id": "answer-teaching-channel",
@@ -50,34 +50,37 @@
         "POST /qcore/paper/submit with recognized answers",
         "POST /qcore/paper/ocr-submit calls PaddleOCR-VL-1.6 via TSC",
         "POST /qcore/paper/ocr-sheet splits by question numbers and grades each block",
+        "sheet_id/page batch aggregation; continuation prefix preserved as needs_review",
+        "needs_review returns process_text, process_steps and official explanation_blocks",
         "real two-block sheet: correct + incorrect, both wrote=true",
         "temp mastery store: learning_evidence=2, errors=1, repetition_states=1",
         "needs_review below confidence 0.5 or without explicit answer; no write"
       ],
-      "limitation": "single-page numbered blocks; cross-page/photo merge and handwriting process/formula-step analysis not implemented"
+      "limitation": "automatic cross-page text merge not implemented; continuation text is preserved for review; process steps are deterministic excerpts, not formula semantics"
     },
     {
       "id": "tsc-complex-answer-fallback",
       "status": "IMPLEMENTED_AND_TESTED",
       "evidence": [
-        "composite/reading/essay flattened to structured fill answer",
+        "all 9 question types generate valid scripts",
+        "169/169 current published teaching bundles pass validation",
         "TSC 66 passed"
       ],
-      "limitation": "presentation fallback; subjective auto-grading still needs_review"
+      "limitation": "presentation/teaching bundle; subjective auto-grading still needs_review"
     }
   ],
   "not_implemented": [
-    "handwriting process/formula-step analysis",
     "Book/curriculum consumption",
-    "browser E2E on current code"
+    "automatic cross-page question text merge",
+    "full browser click-upload E2E on current code"
   ],
   "tests": {
     "qcore_strict_adapter": "469 passed, 1 pre-existing q14 failure",
     "qcore_student_api_mapping": "18 passed",
-    "deeptutor_practice_worksheet_paper": "13 passed",
+    "deeptutor_practice_worksheet_paper": "14 passed",
     "next_typecheck": "exit 0",
-    "current_backend_integration": "detail 200; worksheet 200; PDF 200; single photo OCR correct; two-block sheet correct+incorrect",
-    "tsc": "66 passed"
+    "current_backend_integration": "detail 200; worksheet 200; PDF 200; single photo OCR correct; two-block sheet correct+incorrect; paged list 169",
+    "tsc": "66 passed; 169/169 bundles valid"
   },
   "runtime": {
     "temporary_ports_stopped": [

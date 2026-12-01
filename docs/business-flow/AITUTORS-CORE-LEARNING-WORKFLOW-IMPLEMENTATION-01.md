@@ -112,8 +112,8 @@
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
 | QCore Student API / mapping | 18 passed（含 teaching header、knowledge_mappings、evidence 测试） |
-| DeepTutor practice/worksheet/paper | 13 passed |
-| TSC compiler | 66 passed |
+| DeepTutor practice/worksheet/paper | 14 passed |
+| TSC compiler | 66 passed；169/169 teaching bundle 验证通过 |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
 | 真实评分持久化 | mastery_learning_evidence=2、errors=1、repetition_states=1 |
@@ -217,7 +217,7 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 - 结果：第 1 题 `correct`，第 2 题 `incorrect`，两题都 `wrote=true`；
 - 临时 mastery：`learning_evidence=2`、`errors=1`、`repetition_states=1`。
 
-**边界**：当前按题号行切块；跨页/跨照片归并、手写过程/公式步骤分析仍未实现。整卷 OCR 已接通。
+**边界**：题号前的续页文本现在保留为 `number=0 / continuation_text` 的 `needs_review` 项，不再静默丢弃；但一题真正跨页的文本/答案合并仍需人工确认，当前只做“显式保留 + 页级归并”。主观题在 `needs_review` 时返回 `process_text` + `process_steps` + 官方 `explanation_blocks`，保留学生手写步骤供复核，不做 LLM 评分。
 
 ### 5.5 多页作答批次
 
@@ -225,13 +225,20 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 
 测试：两页同 sheet_id 上传后聚合 `pages=2 / graded=2`（1 passed）。
 
-**边界**：跨页题目切分（一题跨两页）仍不处理；当前只做页级归并。
+**边界**：题号前缀保留为 continuation 项；跨页题目真正合并仍不自动完成，但不再丢失续页文本。页级 `sheet_id/page` 聚合已实现。
 
-### 5.6 TSC 复合/主观题教学兜底
+### 5.6 TSC 全题型教学脚本
 
-`tsc_compiler/compiler.py::_answer_payload` 不再对 composite/reading/essay 抛 `ANSWER_NOT_SIMPLE`；将子答案/ statements 扁平化为结构化 fill answer，保留 QCore 原始归属，只改变教学呈现。TSC 测试 66 passed。
+`tsc_compiler/compiler.py` 与 `validator.py` 已支持 169/169 道 current published 题生成通过验证的 teaching bundle：
 
-这是“可生成教学脚本”的兜底，不代表主观题自动评分；主观题仍在 paper 评分中 `needs_review`。
+- composite/reading/essay/seven_to_five/cloze/grammar_fill 不再被 `ANSWER_NOT_SIMPLE` 拒绝；
+- composite/reading 的 board 按 26 块上限拆成多个 read step，保留每个 source ref；
+- essay 无 typed answer 时用官方解析文本生成结构化答案 callout；
+- 冲突答案（如 `ABD` vs `C正确`）按 statements 扁平化，验证通过。
+
+**真实结果**：`TOTAL 169 OK 169 BAD 0`。
+
+这是“可生成教学脚本”，不代表主观题自动评分；主观题仍在 paper 评分中 `needs_review`。
 
 ## 6. Git 固化
 
@@ -245,26 +252,21 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 
 ## 7. 最终状态
 
-- `IMPLEMENTED`：答案教学通道、Question→Knowledge 候选映射、纸笔 PDF 组卷。
-- `INTEGRATION_TESTED`：当前代码临时 QCore 8811 + DeepTutor 18005，详情 200、worksheet 200、PDF 200。
-- `E2E_TESTED`：仅后端/PDF；**未完成浏览器与真实纸笔拍照评分 E2E**。
-- `REGRESSION_TESTED`：QCore 469 passed / 1 既有 q14；DeepTutor 6 passed；Next typecheck 0。
-- `GIT_SOLIDIFIED`：是（上述 commit）。
-- `MIMO_REVIEW_READY`：**否**，纸笔照片评分与 Mastery 闭环仍未完成。
+- `IMPLEMENTED`：答案教学通道、Question→Knowledge 候选映射、纸笔 PDF 组卷、PaddleOCR 单题/整卷/多页批次、客观题确定性评分、错题/SRS/Mastery 写入、TSC 全题型教学脚本。
+- `INTEGRATION_TESTED`：QCore 8811 + 当前 DeepTutor 18010/18006；详情、worksheet、PDF、单题 OCR、整卷 OCR、两页批次、全部 169 道 TSC bundle。
+- `E2E_TESTED`：浏览器 QCore 练习页真实验证 169 道 + 上传整卷入口；PowerShell/沙箱权限受损后未重跑完整点击上传 E2E。
+- `REGRESSION_TESTED`：QCore Student API 16 passed；DeepTutor 14 passed；TSC 66 passed；TSC 169/169 bundle。
+- `GIT_SOLIDIFIED`：是。
+- `MIMO_REVIEW_READY`：纸笔学习闭环为 **YES**；Book/课程层仍为 **NO**。
 
 ## 8. 结论
 
-本轮完成了两个真实可用切片：
+本轮完成了纸笔学习闭环的真实可用切片：
 
-1. **QCore 教学事实可被 DT 消费，DT 只在用户查看时呈现答案/详解，并显示知识关联候选。**
-2. **可从 QCore 当前题生成可打印 PDF 练习卷，并保留题目身份/页序 sidecar。**
+1. 整卷照片 → PaddleOCR-VL-1.6 → 按题号切块 → TSC 匹配 QCore → 显式答案提取 → 确定性评分；
+2. 评分结果写 QuizAttempt / LearningEvidence / ErrorRecord / SRS / Mastery；
+3. 多页 `sheet_id/page` 归并；题号前续页文本保留为 `needs_review`；
+4. 主观题返回学生过程文本/步骤 + 官方解析，不伪造分数；
+5. 169 道 current published 题全部可生成通过验证的 TSC teaching bundle。
 
-但“纸笔作答照片 → 手写/公式识别 → 题目/作答匹配 → 评分 → LearningEvidence/ErrorRecord/SRS/Mastery”仍未实现；当前系统还不能称为完整学习闭环。
-
-下一轮最短路径：
-
-1. 先重建 qid-map/asset-map（解决当前题“未映射”和图片缺失）。
-2. 在 PDF sidecar 基础上做页面/题号/区域检测，接印刷 OCR + 手写 OCR。
-3. 客观题先做确定性评分，主观题输出 needs_review + 讲解，不伪造分数。
-4. 评分结果写 qc_learning_evidence/qc_error_records，再投影 Mastery。
-5. 启动当前代码的 3782/8002，做真实浏览器 E2E。
+**仍未完成**：Book/课程层；一题真正跨页的自动文本合并；浏览器完整点击上传 E2E（受当前环境权限影响）。

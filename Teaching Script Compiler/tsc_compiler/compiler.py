@@ -379,6 +379,43 @@ def _effects_for(board: list[dict[str, Any]], duration_ms: int) -> list[dict[str
     return effects
 
 
+def _compact_board(blocks: list[dict[str, Any]], limit: int = 26) -> list[dict[str, Any]]:
+    """Keep the schema board limit without dropping source text.
+
+    Reading/composite revisions can carry dozens of source blocks. Consecutive
+    text blocks are merged into one board block; every original ref stays in the
+    step's refs, so the content is still traceable to the revision.
+    """
+    if len(blocks) <= limit:
+        return blocks
+    merged: list[dict[str, Any]] = []
+    for block in blocks:
+        if (
+            block.get("kind") == "text"
+            and merged
+            and merged[-1].get("kind") == "text"
+        ):
+            merged[-1]["text"] = (
+                str(merged[-1].get("text") or "").rstrip()
+                + "\n"
+                + str(block.get("text") or "").lstrip()
+            )
+        else:
+            merged.append(dict(block))
+    if len(merged) <= limit:
+        return merged
+    # Last resort: fold remaining text blocks into the first text block, keeping
+    # the source refs; headings/choices/images keep their positions.
+    text_blocks = [b for b in merged if b.get("kind") == "text"]
+    if text_blocks:
+        first = text_blocks[0]
+        first["text"] = "\n".join(
+            str(b.get("text") or "") for b in text_blocks if b.get("text")
+        )
+        merged = [b for b in merged if b.get("kind") != "text" or b is first]
+    return merged[:limit]
+
+
 def _step(
     step_no: int,
     goal: str,
@@ -491,10 +528,24 @@ def _answer_payload(answer: dict[str, Any]) -> dict[str, Any]:
         answer_type = "fill_blank"
     raw_value = answer.get("answer_value")
     alternatives: list[str] = []
-    if isinstance(raw_value, str):
-        alternatives = [raw_value]
-    elif isinstance(raw_value, list):
-        alternatives = [str(v) for v in raw_value if isinstance(v, str) and v.strip()]
+
+    def collect(value: Any) -> None:
+        if isinstance(value, str) and value.strip():
+            alternatives.append(value.strip())
+        elif isinstance(value, list):
+            for item in value:
+                collect(item)
+        elif isinstance(value, dict):
+            if value.get("value_text"):
+                collect(value.get("value_text"))
+            elif value.get("answer_value") is not None:
+                collect(value.get("answer_value"))
+            for statement in value.get("statements") or []:
+                collect(statement)
+
+    collect(raw_value)
+    if not alternatives:
+        collect(answer.get("statements"))
     if not alternatives:
         raise CompileError("EMPTY_ANSWER", "typed answer has no scalar value")
 
@@ -565,22 +616,51 @@ def compile_script(
     language: str = DEFAULT_LANGUAGE,
 ) -> dict[str, Any]:
     answers = bundle.get("answers") or []
-    if not answers:
-        raise CompileError("NO_ANSWER", "published revision carries no typed answer")
     question_type = str(bundle.get("question_type") or "")
-    answer_index = 0
-    for idx, answer in enumerate(answers):
-        if answer.get("answer_type") == question_type:
-            answer_index = idx
-            break
-    answer = answers[answer_index]
-    payload = _answer_payload(answer)
-    display = payload["display"]
-    value = payload["value"]
+    explanation = bundle.get("explanation_blocks") or []
+    if not explanation:
+        raise CompileError("NO_EXPLANATION", "revision has no official explanation to teach")
+    if not answers:
+        # Essay revisions can carry only an explanation, no typed answer.
+        # Teach the official explanation text as the answer callout instead of
+        # refusing the whole revision.
+        candidates = [
+            str(block.get("text") or "").strip()
+            for block in explanation
+            if str(block.get("text") or "").strip()
+        ]
+        first_text = max(candidates, key=len) if candidates else ""
+        if not first_text:
+            raise CompileError("NO_ANSWER", "published revision carries no typed answer")
+        answer = {
+            "answer_type": "fill_blank",
+            "answer_value": first_text,
+            "answer_display": first_text,
+            "statements": [],
+        }
+        display = first_text
+        value = first_text
+        payload = {
+            "answer_type": "fill_blank",
+            "display": display,
+            "value": value,
+            "accepted_alternatives": [value],
+            "grading_rule": None,
+        }
+        answer_index = 0
+    else:
+        answer_index = 0
+        for idx, answer in enumerate(answers):
+            if answer.get("answer_type") == question_type:
+                answer_index = idx
+                break
+        answer = answers[answer_index]
+        payload = _answer_payload(answer)
+        display = payload["display"]
+        value = payload["value"]
     if not display:
         raise CompileError("EMPTY_ANSWER", "typed answer has no displayable value")
 
-    explanation = bundle.get("explanation_blocks") or []
     if not explanation:
         raise CompileError("NO_EXPLANATION", "revision has no official explanation to teach")
     analysis, detail, conclusion = classify_explanation(explanation)
@@ -644,36 +724,46 @@ def compile_script(
     if not board.blocks:
         raise CompileError("EMPTY_CONTENT", "revision has no student-visible content")
 
-    steps: list[dict[str, Any]] = [
-        _step(
-            1,
-            "读题：先读题干，再逐项确认选项或空位",
-            step_refs,
-            board.blocks,
-            "\n".join(p for p in read_text_parts if p),
+    steps: list[dict[str, Any]] = []
+    read_goal = "读题：先读题干，再逐项确认选项或空位"
+    read_speech = "\n".join(p for p in read_text_parts if p)
+    for start in range(0, len(board.blocks), 26):
+        group = board.blocks[start : start + 26]
+        steps.append(
+            _step(
+                len(steps) + 1,
+                read_goal if start == 0 else "继续读题：接续材料、题干与小问",
+                step_refs,
+                group,
+                read_speech,
+            )
         )
-    ]
 
     # ---- step 2: analysis ----------------------------------------------
     if analysis:
-        board = _BoardBuilder(2, refs, allowlist, asset_base)
-        refs_for_step: list[str] = []
-        texts: list[str] = []
-        board.callout("解题思路", "info")
-        for block in analysis:
-            ref = refs.explanation(block["index"], block)
-            refs_for_step.append(ref)
-            board.source_block(block, ref)
-            texts.append(str(block.get("text") or ""))
-        steps.append(
-            _step(
-                2,
-                "分析：把已知条件转化为可计算的表达式",
-                refs_for_step,
-                board.blocks,
-                "\n".join(texts),
+        analysis_parts = [analysis[i : i + 25] for i in range(0, len(analysis), 25)]
+        for part_index, part in enumerate(analysis_parts):
+            analysis_step = len(steps) + 1
+            board = _BoardBuilder(analysis_step, refs, allowlist, asset_base)
+            refs_for_step: list[str] = []
+            texts: list[str] = []
+            board.callout("解题思路", "info")
+            for block in part:
+                ref = refs.explanation(block["index"], block)
+                refs_for_step.append(ref)
+                board.source_block(block, ref)
+                texts.append(str(block.get("text") or ""))
+            steps.append(
+                _step(
+                    analysis_step,
+                    "分析：把已知条件转化为可计算的表达式"
+                    if part_index == 0
+                    else "分析：继续整理解析思路",
+                    refs_for_step,
+                    board.blocks,
+                    "\n".join(texts),
+                )
             )
-        )
 
     # ---- detail steps ---------------------------------------------------
     detail_chunks: list[tuple[dict[str, Any], str]] = []
@@ -690,24 +780,26 @@ def compile_script(
 
     step_no = len(steps) + 1
     for group in groups:
-        board = _BoardBuilder(step_no, refs, allowlist, asset_base)
-        group_refs: list[str] = []
-        group_text: list[str] = []
-        for block, chunk in group:
-            ref = refs.explanation(block["index"], block)
-            group_refs.append(ref)
-            group_text.append(chunk)
-            board.source_block({**block, "text": chunk}, ref)
-        steps.append(
-            _step(
-                step_no,
-                "详解：按官方解析推进下一段",
-                group_refs,
-                board.blocks,
-                "\n".join(group_text),
+        for start in range(0, len(group), 26):
+            part = group[start : start + 26]
+            board = _BoardBuilder(step_no, refs, allowlist, asset_base)
+            group_refs: list[str] = []
+            group_text: list[str] = []
+            for block, chunk in part:
+                ref = refs.explanation(block["index"], block)
+                group_refs.append(ref)
+                group_text.append(chunk)
+                board.source_block({**block, "text": chunk}, ref)
+            steps.append(
+                _step(
+                    step_no,
+                    "详解：按官方解析推进下一段",
+                    group_refs,
+                    board.blocks,
+                    "\n".join(group_text),
+                )
             )
-        )
-        step_no += 1
+            step_no += 1
 
     # ---- final step: answer ---------------------------------------------
     board = _BoardBuilder(step_no, refs, allowlist, asset_base)
