@@ -1,7 +1,7 @@
 {
   "run_id": "AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01",
   "date": "2026-12-01",
-  "status": "POST_RECOVERY_VERIFIED_PENDING_MIMO",
+  "status": "MIMO_PASS_WITHIN_SCOPE",
   "implemented": [
     {
       "id": "answer-teaching-content",
@@ -145,11 +145,22 @@
       "recommendations": 1,
       "isolated_test_home": "D:\\Project\\AITutors\\DeepTutor\\data_e2e"
     },
-    "reviewer": "first FAIL; second FAIL (composite/knowledge regression); fixes applied; third independent review pending",
+    "reviewer": "MIMO PASS within scope",
     "path_probe": "DEEPTUTOR_HOME unset -> cwd/data/{worksheets,paper_sheets}; set -> home/data/...; historical DeepTutor/data artifacts remain untracked",
     "script_rebuild": "169 script.json refreshed at 16:43; data/qcore/bundles is input and remains 11-26",
     "sensitive_files_tracked": false,
     "python_runtime": "tests run with DeepTutor .venv; system Python still partial, not used"
   },
-  "mimo_review": "PENDING_THIRD_REVIEW"
+  "mimo_review": "PASS_WITHIN_SCOPE",
+  "handoff_document": "docs/business-flow/AITUTORS-CORE-LEARNING-WORKFLOW-HANDOFF.md",
+  "reservations": [
+    "Knowledge mapping is provisional: 162/169 mapped, 7 no_match, 439 rows, confidence 0.5-0.7; no strict gate.",
+    "DEEPTUTOR_HOME must be set in production; unset writes to cwd/data.",
+    "Objective deterministic grading only; subjective/composite goes needs_review.",
+    "Tests use DeepTutor .venv; system Python is partial.",
+    "Pre-existing q14 attribution failure remains.",
+    "Physical print/scan not independently verified; browser software E2E is verified.",
+    "short_answer display repetition is a non-blocking presentation defect.",
+    "Acceptance DB qcore_six_subject_accept_01 differs from formal qcore_g4_final_01."
+  ]
 }

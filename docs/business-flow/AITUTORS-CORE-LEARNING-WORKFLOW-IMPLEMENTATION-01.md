@@ -1,7 +1,7 @@
 # AITUTORS-CORE-LEARNING-WORKFLOW-IMPLEMENTATION-01
 
 - 日期：2026-12-01
-- 状态：**IMPLEMENTED / INTEGRATION TESTED / E2E TESTED / POST-RECOVERY VERIFIED**
+- 状态：**MIMO PASS · WITHIN SCOPE / POST-RECOVERY VERIFIED**
 - 原则：QCore 仍是唯一题目事实源；答案/详解是教学内容，由 DT 控制呈现时机；不改 V0.1-usable；不重开安全整改；不引入 Worksheet 主实体。
 
 ## 1. 本轮实际落地
@@ -344,7 +344,7 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 - `E2E_TESTED`：浏览器实际点击开始练习、展开答案/详解、下载 PDF、上传题目照片、上传整卷照片并看到逐题写入结果；页面显示 Mastery/Recommendation。
 - `REGRESSION_TESTED`：QCore strict_adapter 469 passed / 1 既有 q14；DeepTutor 30 passed；TSC 66 passed；TSC 169/169 bundle；typecheck 0。
 - `GIT_SOLIDIFIED`：是。
-- `MIMO_REVIEW_READY`：**PENDING RE-REVIEW**。P0 评分/答案缺陷已修复并复测；独立 reviewer 首轮判 FAIL，需在修复提交后重新复核，不能直接标记 PASS。
+- `MIMO_REVIEW_READY`：**PASS · WITHIN SCOPE**。保留项与部署边界见 [HANDOFF](<docs/business-flow/AITUTORS-CORE-LEARNING-WORKFLOW-HANDOFF.md>)。
 
 ## 8. 结论
 
