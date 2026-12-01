@@ -111,8 +111,8 @@
 | 套件 | 结果 |
 |---|---|
 | QCore strict_adapter | 469 passed, 1 failed（既有 q14 attribution，未改该文件） |
-| QCore Student API / mapping | 16 passed |
-| DeepTutor practice/worksheet/paper/qc-learning | 30 passed |
+| QCore Student API / mapping | 独立复跑 18 passed（DSH 子集 16） |
+| DeepTutor practice/worksheet/paper/qc-learning | 独立复跑 36 passed（DSH 子集 30） |
 | TSC compiler | 66 passed；169/169 teaching bundle 验证通过（composite 以 `；` 呈现，不伪造判分） |
 | DeepTutor web typecheck | exit 0 |
 | 真实当前后端集成 | detail 200（1 answer / 8 explanation / 3 mappings）；worksheet 200 + PDF 200；paper B/A correct/incorrect 200 |
@@ -317,17 +317,22 @@ asset-map 为 **93/185 student-visible**；其余 92 个是答案区/非 image-b
 - `ocr-submit`/`ocr-sheet` 的 `confidence` 参数真正生效（可选，低于 0.5 不写）；
 - `ocr-sheet` 校验候选 revision 与当前 published revision 一致；
 - 同 `sheet_id/page/question_id` 使用幂等 request_id；单题 OCR 用图片 hash 去重；
-- `photo_unknown`、`worksheets`、`paper_sheets` 默认落到 `DEEPTUTOR_HOME/data`，不再污染仓库 `DeepTutor/data`；
+- `photo_unknown`、`worksheets`、`paper_sheets` 默认落到 `DEEPTUTOR_HOME/data`；**未设置 `DEEPTUTOR_HOME` 时仍落到当前工作目录的 `./data/`**，不是绝对隔离；
+- 实测：不设置时写 `cwd/data/worksheets`、`cwd/data/paper_sheets`；设置时写 `home/data/...`。旧 `DeepTutor/data/photo_unknown`、`data/worksheets`、`data/paper_sheets` 历史产物仍保留，未混入提交；
 - PDF 页码用布局期 marker 记录，不再用文本正则猜测。
 
 **说明**：第一轮独立复核判 FAIL；第二轮复核又发现 composite 去重与 knowledge_map 题干提取回归，已再次修复并重新生成映射/169 bundle。当前仍未宣称 MIMO PASS；需第三轮独立复核确认。当前 169 道来自验收库 `qcore_six_subject_accept_01`，不是正式库 `qcore_g4_final_01`；本轮 E2E 属于验收库验证，正式发布集 promote 关系需在部署说明中确认。
+
+- `photo_unknown` GET/rematch 与写路径共享 `QCORE_UNKNOWN_PHOTO_DIR`，不再读写不一致；
+- 以 `c3a4e8708` 的 compiler 强制重编译 169 题，生成 `data/scripts/**/script.json` 共 169 个，mtime 为 2026-12-01 16:43；`data/qcore/bundles/*.json` 是输入目录，保持 11-26，不是本次生成物；
+- 敏感/临时文件核验：`data/user/settings/auth.json`、`_recovery/`、`DeepTutor/data/photo_unknown`、`data/worksheets`、`data/paper_sheets` 均未被 Git 跟踪。
 
 ## 6. Git 固化
 
 | 仓库 | 提交 |
 |---|---|
-| Root `AITutors` | `7f87b1f04`（本轮实现）；`1619120e7`；更早 `96b30c92e` / `dbadc7eb7` / `cd7f50882` / `9d628ff24` / `222abc52b` / `acf2e3f74` / `0615be215` / `3b35098` / `d94f49735` |
-| DeepTutor | `a4abf7bb2`（Mastery/Recommendation UI）；`473d6a720`；`bab0646c9`；`5b4dd14f3`；`40b1ee787`；`624cc370e`；`b63c3db0c` |
+| Root `AITutors` | `c3a4e8708` / `58f1b4491` / `a9bde1566` / `7f87b1f04`；更早见 Git |
+| DeepTutor | `333dc859d` / `4ba51a154` / `a4abf7bb2` / `473d6a720` |
 | Preprocessing | 未修改，仍 `3a5e822` |
 
 未 push；未把 `_acl_reports`、`data-gym-cache`、lock 文件、预存 MIMO 文档混入提交。工作区仍有既有 `AGENTS.md`、`Preprocessing` 修改、未跟踪恢复/测试数据。

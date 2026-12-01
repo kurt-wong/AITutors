@@ -105,12 +105,12 @@
   ],
   "tests": {
     "qcore_strict_adapter": "469 passed, 1 pre-existing q14 failure",
-    "qcore_student_api_mapping": "16 passed",
-    "deeptutor_practice_worksheet_paper_qc": "30 passed",
+    "qcore_student_api_mapping": "independent 18 passed (DSH subset 16)",
+    "deeptutor_practice_worksheet_paper_qc": "independent 36 passed (DSH subset 30)",
     "next_typecheck": "exit 0",
     "current_backend_integration": "detail 200 with answers; worksheet 200; PDF 200; real question-photo match; real unmatched Unknown Session; two-question sheet correct+incorrect; paged list 169",
     "browser_e2e": "169 questions; answer reveal; PDF popup; question-photo Unknown; sheet upload wrote=true; mastery/recommendations visible",
-    "tsc": "66 passed; 169/169 bundles valid"
+    "tsc": "66 passed; current compiler force-rebuilt 169/169 script.json at 2026-12-01 16:43"
   },
   "runtime": {
     "temporary_ports_stopped": true,
@@ -145,7 +145,11 @@
       "recommendations": 1,
       "isolated_test_home": "D:\\Project\\AITutors\\DeepTutor\\data_e2e"
     },
-    "reviewer": "first FAIL; second FAIL (composite/knowledge regression); fixes applied; third independent review pending"
+    "reviewer": "first FAIL; second FAIL (composite/knowledge regression); fixes applied; third independent review pending",
+    "path_probe": "DEEPTUTOR_HOME unset -> cwd/data/{worksheets,paper_sheets}; set -> home/data/...; historical DeepTutor/data artifacts remain untracked",
+    "script_rebuild": "169 script.json refreshed at 16:43; data/qcore/bundles is input and remains 11-26",
+    "sensitive_files_tracked": false,
+    "python_runtime": "tests run with DeepTutor .venv; system Python still partial, not used"
   },
   "mimo_review": "PENDING_THIRD_REVIEW"
 }
