@@ -49,8 +49,32 @@ $env:NEXT_PUBLIC_QCORE_ASSET_BASE = 'http://127.0.0.1:8812'
 - Set: data at `<DEEPTUTOR_HOME>/data/...`.
 - Unset: data at `<cwd>/data/...`.
 - `DeepTutor/data` is rejected as a runtime home by `validate_runtime_home`.
+- The Next config also resolves `data/user/settings` from `DEEPTUTOR_HOME`, not from the checkout root, so frontend and backend read the same settings.
+- Stale builds are archived as `web/.next.legacy-20261201` and `web/.next-deeptutor.legacy-20261201`; the canonical dist is `web/.next_run`.
 
-## 3. Start
+## 3. Canonical start
+
+Use the single AITutors launcher. It pins the runtime home, ports, Next dist,
+API base and writable temp directory, so old `.next` builds and the old `:8002`
+setting cannot leak into the active process.
+
+```powershell
+$env:QCORE_DATABASE_URL = '<qcore postgres url with dbname>'
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1
+```
+
+Stop:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1 -Stop
+```
+
+Details: `docs/architecture/RUNTIME-ISOLATION-AUDIT.md`.
+
+The manual commands below are **reference only**; do not use them as a second
+startup path.
+
+### Reference-only manual launch
 
 ```powershell
 $py = 'D:\Project\AITutors\DeepTutor\.venv\Scripts\python.exe'
