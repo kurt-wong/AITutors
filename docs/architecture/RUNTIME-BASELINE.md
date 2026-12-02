@@ -16,6 +16,19 @@
 | QCore asset server | Root `Question Core/strict_adapter/asset_whitelist_server.py` | 8812 | optional for images |
 | Interactive Lesson | `Interactive Lesson/` | 8821 | optional, not required for paper loop |
 
+Student entries:
+
+```text
+http://127.0.0.1:3782/student/chat
+http://127.0.0.1:3782/student/papers
+http://127.0.0.1:3782/student/settings
+```
+
+Paper Library uses the existing MinIO (`:59000`), PostgreSQL (`:55432`, schema
+`aitutors_library`) and Redis services; no new infrastructure is started.
+MinIO credentials are read from the gitignored `DeepTutor/.env.paper` by the
+canonical launcher.
+
 ## 2. Required environment
 
 ```powershell

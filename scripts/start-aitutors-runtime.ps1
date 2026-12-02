@@ -73,6 +73,20 @@ if ($busy.Count -gt 0) {
 
 New-Item -ItemType Directory -Force -Path $LogDir, $TempDir | Out-Null
 
+# Local-only infrastructure credentials (gitignored). No secrets in this file.
+$paperEnv = Join-Path $DtDir '.env.paper'
+if (Test-Path -LiteralPath $paperEnv) {
+    foreach ($line in Get-Content -LiteralPath $paperEnv -Encoding utf8) {
+        $trimmed = $line.Trim()
+        if (-not $trimmed -or $trimmed.StartsWith('#')) { continue }
+        $idx = $trimmed.IndexOf('=')
+        if ($idx -le 0) { continue }
+        $key = $trimmed.Substring(0, $idx).Trim()
+        $value = $trimmed.Substring($idx + 1).Trim()
+        [Environment]::SetEnvironmentVariable($key, $value, 'Process')
+    }
+}
+
 $tokenLine = Get-Content -LiteralPath (Join-Path $TscDir '.env.local') -Encoding utf8 |
     Where-Object { $_ -like 'TSC_SERVICE_TOKEN=*' } |
     Select-Object -First 1
