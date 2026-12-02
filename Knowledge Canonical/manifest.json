@@ -1,0 +1,166 @@
+{
+  "baseline": {
+    "generated_at": "2026-11-30T08:01:02.423522+00:00",
+    "manifest_declared_status": "closure_completed_pending_mimo",
+    "manifest_sha256": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea",
+    "path": "D:\\Project\\AITutors\\Preprocessing\\knowledge_foundation\\v0.1_usable",
+    "verified": true,
+    "version": "V0.1-usable"
+  },
+  "counts": {
+    "contents": 12744,
+    "nodes": 7230,
+    "quarantine_records_excluded": 3210,
+    "relations": 5056
+  },
+  "exclusions": {
+    "notes": "quarantine/ and auxiliary/ are never loaded into the canonical layer",
+    "quarantine_rows": 3210,
+    "weak_relations": 808
+  },
+  "files": {
+    "canonical_nodes.jsonl": {
+      "rows": 7230,
+      "sha256": "a044c1f3a61e5ed6cec64092d08290e16189b2131cce62e81788713a253ba7d2"
+    },
+    "canonical_relations.jsonl": {
+      "rows": 5056,
+      "sha256": "8fcfc3446ad88a01a9c7293861b09b6683bd00f30412c54747dd800bb0e71e57"
+    }
+  },
+  "layer_status": "candidate",
+  "layer_version": "KFC-0.1",
+  "node_categories": {
+    "experiment": 88,
+    "knowledge": 6163,
+    "method": 979
+  },
+  "node_status": {
+    "candidate": 7199,
+    "uncertain": 30,
+    "unresolved": 1
+  },
+  "node_types": {
+    "application": 115,
+    "concept": 4678,
+    "condition": 3,
+    "constant": 2,
+    "event": 160,
+    "experiment": 88,
+    "formula": 188,
+    "institution": 131,
+    "language_rule": 89,
+    "law": 72,
+    "method": 830,
+    "model": 112,
+    "principle": 209,
+    "process": 257,
+    "property": 187,
+    "reaction": 12,
+    "skill": 34,
+    "text_type": 27,
+    "theorem": 36
+  },
+  "prerequisite_review": {
+    "all_source_evidence": true,
+    "count": 90,
+    "direction_review_required": 90,
+    "note": "baseline has no direction contract for prerequisite; sampled pairs show inconsistent direction, so every prerequisite stays review-gated",
+    "path_eligible": 0,
+    "source_evidence_count": 90
+  },
+  "qcore_mapping": {
+    "distinct_node_ids": 283,
+    "distinct_resolved": 283,
+    "mapped_questions": 162,
+    "no_match_questions": 7,
+    "node_refs": 439,
+    "path": "D:\\Project\\AITutors\\Question Core\\data\\knowledge_map\\question_knowledge_v1.jsonl",
+    "roles": {
+      "primary": 162,
+      "secondary": 144,
+      "supporting": 133
+    },
+    "rows": 169,
+    "sha256": "bb7417a60469b067a0e73f0decb8afae7fa9ed2bde00976d5523dba866a10e3f",
+    "unresolved_sample": []
+  },
+  "queries": {
+    "canonical_query": "python -m knowledge_canonical.cli stats",
+    "entrypoint": "knowledge_canonical.query.CanonicalStore"
+  },
+  "relation_canonical_types": {
+    "contains": 1781,
+    "is_a": 313,
+    "prerequisite": 90,
+    "related": 2872
+  },
+  "relation_evidence_level": {
+    "semantic_derived": 298,
+    "source_evidence": 4758
+  },
+  "relation_mapping": {
+    "applies_to": {
+      "canonical": "related",
+      "swap": false
+    },
+    "contrasts_with": {
+      "canonical": "related",
+      "swap": false
+    },
+    "depends_on": {
+      "canonical": "related",
+      "swap": false
+    },
+    "derives_from": {
+      "canonical": "related",
+      "swap": false
+    },
+    "explains": {
+      "canonical": "related",
+      "swap": false
+    },
+    "has_part": {
+      "canonical": "contains",
+      "swap": false
+    },
+    "is_a": {
+      "canonical": "is_a",
+      "swap": false
+    },
+    "part_of": {
+      "canonical": "contains",
+      "swap": true
+    },
+    "prerequisite": {
+      "canonical": "prerequisite",
+      "swap": false
+    },
+    "related_to": {
+      "canonical": "related",
+      "swap": false
+    }
+  },
+  "relation_original_types": {
+    "applies_to": 691,
+    "contrasts_with": 217,
+    "depends_on": 58,
+    "derives_from": 222,
+    "explains": 55,
+    "has_part": 322,
+    "is_a": 313,
+    "part_of": 1459,
+    "prerequisite": 90,
+    "related_to": 1629
+  },
+  "relation_status": {
+    "candidate": 5056
+  },
+  "source_policy": {
+    "auxiliary_excluded": true,
+    "path_eligible_requires": "prerequisite AND source_evidence AND status=confirmed AND direction review passed",
+    "quarantine_excluded": true,
+    "read_only": true,
+    "status_promotion": "none"
+  }
+}

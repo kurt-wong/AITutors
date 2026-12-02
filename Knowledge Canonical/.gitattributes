@@ -1,0 +1,6 @@
+# Canonical JSONL hashes are content hashes; keep line endings LF so a fresh
+# checkout reproduces `manifest.files` exactly on every platform.
+*.jsonl text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf

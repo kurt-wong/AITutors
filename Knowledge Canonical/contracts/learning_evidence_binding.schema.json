@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KFC Learning-Evidence Binding v0.1",
+  "description": "Future read-only binding from P1 learning evidence to QCore question and canonical knowledge nodes. The canonical layer validates shape only.",
+  "type": "object",
+  "required": [
+    "question_id",
+    "revision_id",
+    "evidence_id",
+    "result",
+    "gradable",
+    "node_ids",
+    "roles",
+    "mapping_version",
+    "binding_version"
+  ],
+  "properties": {
+    "question_id": { "type": "string", "minLength": 1 },
+    "revision_id": { "type": "string", "minLength": 1 },
+    "evidence_id": { "type": "string", "minLength": 1 },
+    "result": { "enum": ["correct", "incorrect", "partial", "ungraded"] },
+    "gradable": { "type": "boolean" },
+    "node_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": { "enum": ["primary", "secondary", "supporting"] }
+    },
+    "mapping_version": { "type": "string", "minLength": 1 },
+    "binding_version": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": false,
+  "if": { "properties": { "result": { "const": "ungraded" } } },
+  "then": { "properties": { "gradable": { "const": false } } }
+}
