@@ -1,0 +1,12 @@
+{
+  "accepted_prerequisites": 7,
+  "all_anchored": true,
+  "cycle_edges": [],
+  "decisions": {
+    "needs_review": 8,
+    "rule_accepted_prerequisite": 7,
+    "rule_accepted_related": 3
+  },
+  "errors": [],
+  "path_eligible": 7
+}

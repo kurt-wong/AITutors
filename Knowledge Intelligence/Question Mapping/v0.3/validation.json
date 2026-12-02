@@ -1,0 +1,19 @@
+{
+  "accepted_questions": 22,
+  "all_anchored": true,
+  "errors": [],
+  "invalid": 0,
+  "mapped_questions": 22,
+  "needs_review": 2,
+  "no_match": 1,
+  "roles": {
+    "primary": 22,
+    "secondary": 21,
+    "supporting": 22
+  },
+  "statuses": {
+    "needs_review": 2,
+    "no_match": 1,
+    "rule_accepted": 22
+  }
+}

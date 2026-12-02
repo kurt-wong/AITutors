@@ -106,6 +106,89 @@
     "sha256": "0f575767e9fb6fd49535ba825dadc8639c88813c17a33e5e09385932fd0f22f3",
     "version": "KI-CONSUMER-0.1"
   },
-  "generated_at": "2026-12-02T16:19:26.345899+00:00",
+  "generated_at": "2026-12-02T22:25:00.539702+00:00",
+  "increments": {
+    "knowledge_relations": [
+      {
+        "acceptance_status": "rule_accepted",
+        "asset_version": "KR-0.3",
+        "counts": {
+          "accepted_prerequisites": 7,
+          "decisions": {
+            "needs_review": 8,
+            "rule_accepted_prerequisite": 7,
+            "rule_accepted_related": 3
+          },
+          "path_eligible": 7
+        },
+        "input_asset_versions": {
+          "knowledge_canonical": "KFC-0.1",
+          "knowledge_relations": "KR-0.2"
+        },
+        "input_hashes": {
+          "knowledge_canonical_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+          "kr_0_2_manifest": "84117bfeaee130de3a7ccb49766b9cc657832b937871abbe7ea7a9ca8ae4d177",
+          "kr_0_2_results": "fb6ec8e907b38ac269c9e34ead73d898fed9fc859ac9ae33c8b190f3560dd6fc",
+          "kr_0_2_rulebook": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679"
+        },
+        "manifest_sha256": "32719e2d2bcbb5c51ace4e9e4b7d635eb5276186989e5044643729bd6c31f658",
+        "model_name": "qwythos-9b:latest",
+        "model_provider": "ollama",
+        "model_version": "771170c6cdcdbff59e8ff74f9bd50c79eef09af249034375e7cc9f2d7a12451e",
+        "output_hash": "ac0e1a2993cbde4db4d748066f9a25c2ed38e71004fd529fd6804f143c655e11",
+        "path": "Knowledge Intelligence/Knowledge Relations/v0.3",
+        "prompt_hash": "a24543af059074a0f03fa03da8c2c65e75a5f452378b1c27cfdeffee42f6190c",
+        "prompt_version": "KRP-0.3",
+        "rulebook_hash": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679",
+        "rulebook_version": "KR-0.2",
+        "validation_status": "passed"
+      }
+    ],
+    "question_mapping": [
+      {
+        "acceptance_status": "rule_accepted",
+        "asset_version": "QKM-0.3",
+        "counts": {
+          "accepted_questions": 22,
+          "invalid": 0,
+          "mapped_questions": 22,
+          "needs_review": 2,
+          "no_match": 1,
+          "roles": {
+            "primary": 22,
+            "secondary": 21,
+            "supporting": 22
+          },
+          "statuses": {
+            "needs_review": 2,
+            "no_match": 1,
+            "rule_accepted": 22
+          }
+        },
+        "input_asset_versions": {
+          "knowledge_canonical": "KFC-0.1",
+          "question_mapping": "QKM-0.2"
+        },
+        "input_hashes": {
+          "knowledge_canonical_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+          "qkm_0_2_inputs": "868570f35d4f1d36ec8dd813829568b5f48c5bc547dc7fb97d2643cd8ce1cc80",
+          "qkm_0_2_manifest": "974ac40c10b918f543a598d871246dae1a8c0fcecd49e82df51c3972575a1b7c",
+          "qkm_0_2_results": "100d8dbaf1c9a11ad747f93012ca751d944191cbd5ad7ee57ea1396572b7838b",
+          "qkm_0_2_rulebook": "f48158795f8f7b39fc0b9d13a97a88411a3541536c9e430e7d5a031a2917d4a3"
+        },
+        "manifest_sha256": "7a618bdab7789926069a04b2c8f1a0f0a1bd0db6fd23672a74d6caf709cb9ff1",
+        "model_name": "qwythos-9b:latest",
+        "model_provider": "ollama",
+        "model_version": "771170c6cdcdbff59e8ff74f9bd50c79eef09af249034375e7cc9f2d7a12451e",
+        "output_hash": "153cf6944ec2d9c474af38c7fd197c23b5857778bdd4061ce164c61685d683d3",
+        "path": "Knowledge Intelligence/Question Mapping/v0.3",
+        "prompt_hash": "fbefbabd85796f2035bf8822ef03ee3d96f23b744dfb6386d3ec3ae2a6cca086",
+        "prompt_version": "QKMP-0.3",
+        "rulebook_hash": "f48158795f8f7b39fc0b9d13a97a88411a3541536c9e430e7d5a031a2917d4a3",
+        "rulebook_version": "QKM-0.2",
+        "validation_status": "passed"
+      }
+    ]
+  },
   "index_version": "KI-INDEX-0.1"
 }

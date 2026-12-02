@@ -1,0 +1,54 @@
+{
+  "acceptance_status": "rule_accepted",
+  "accepted_prerequisites": 7,
+  "all_anchored": true,
+  "asset_type": "knowledge_relations",
+  "asset_version": "KR-0.3",
+  "cycle_edges": [],
+  "decisions": {
+    "needs_review": 8,
+    "rule_accepted_prerequisite": 7,
+    "rule_accepted_related": 3
+  },
+  "files": {
+    "results": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\v0.3\\results.jsonl",
+      "sha256": "ac0e1a2993cbde4db4d748066f9a25c2ed38e71004fd529fd6804f143c655e11"
+    },
+    "step1": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\v0.3\\raw\\step1.jsonl",
+      "sha256": "c4d252bb6937fde77c652b5366163ccd4381d0c02f6217e9dc2b2af1e4b53721"
+    },
+    "step2": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\v0.3\\raw\\step2.jsonl",
+      "sha256": "135f43c1cd536b101ccc5adf583b8500b6b6c0d157b860ad4a706ea87cd065ee"
+    },
+    "validation": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\v0.3\\validation.json",
+      "sha256": "010f3a5a7f977051d5392c711036676edd510ef257dc2139aa675d49b4446827"
+    }
+  },
+  "generated_at": "2026-12-02T16:47:15.818443+00:00",
+  "input_asset_versions": {
+    "knowledge_canonical": "KFC-0.1",
+    "knowledge_relations": "KR-0.2"
+  },
+  "input_hashes": {
+    "knowledge_canonical_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+    "kr_0_2_manifest": "84117bfeaee130de3a7ccb49766b9cc657832b937871abbe7ea7a9ca8ae4d177",
+    "kr_0_2_results": "fb6ec8e907b38ac269c9e34ead73d898fed9fc859ac9ae33c8b190f3560dd6fc",
+    "kr_0_2_rulebook": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679"
+  },
+  "model_name": "qwythos-9b:latest",
+  "model_provider": "ollama",
+  "model_version": "771170c6cdcdbff59e8ff74f9bd50c79eef09af249034375e7cc9f2d7a12451e",
+  "output_hash": "ac0e1a2993cbde4db4d748066f9a25c2ed38e71004fd529fd6804f143c655e11",
+  "path_eligible": 7,
+  "processed_records": 18,
+  "prompt_hash": "a24543af059074a0f03fa03da8c2c65e75a5f452378b1c27cfdeffee42f6190c",
+  "prompt_version": "KRP-0.3",
+  "rulebook_hash": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679",
+  "rulebook_version": "KR-0.2",
+  "target_records": 18,
+  "validation_status": "passed"
+}

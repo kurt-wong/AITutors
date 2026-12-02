@@ -1,0 +1,906 @@
+{
+  "asset": "KI-43-ROOT-CAUSE-0.1",
+  "method": "programmatic quote-vs-source comparison; model explanation is not used as root-cause evidence",
+  "counts": {
+    "total": 43,
+    "kr": 18,
+    "qkm": 25
+  },
+  "rows": [
+    {
+      "record_type": "kr",
+      "record_id": "kfcr2:9bcadb74c7fa0bd6",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "依次求极差、决定组距与组数、将数据分组、列频率分布表、画频率分布直方图的过程。",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.23,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr2:9f791c9a14679ed3",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "与酸奶制作同为乳酸发酵但原料和产品不同。",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.129,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr2:afc9f2d35e3f0c24",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.0,
+      "failure_reason": "empty_quote"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr2:e1ca78a0648b2518",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "解决给值求角问题的一般步骤：①根据所给值求待求角的某个三角函数值",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": true,
+      "best_ratio": 1.0,
+      "failure_reason": "model_requested_review_despite_verbatim_quote"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr2:f12186d6fc1d4b12",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.0,
+      "failure_reason": "empty_quote"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:04c25b6fd4dd00c6",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "在工人运动发展、马克思主义传播、各地共产党早期组织建立和共产国际帮助下，1921年7月23日中共一大召开，标志中国共产党成立。",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.179,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:222a85ed85d31438",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "需先确定实验式，再利用相对分子质量等条件求出分子式。",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.256,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:2e722ed38ddd30a8",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "与文艺复兴、宗教改革同属近代思想解放潮流但诉求不同",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.517,
+      "failure_reason": "quote_partially_rewritten"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:3a41a0dcd0d1f2dc",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.0,
+      "failure_reason": "empty_quote"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:41ce40988082f664",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "随铁犁牛耕推广而出现并逐渐取代集体劳作，中国战国时期形成",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.415,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:4adc2045133175d2",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "与文艺复兴、宗教改革和启蒙运动相区别又相互促进",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.393,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:57e7eadf9ddd38a3",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "先去除细胞壁获得原生质体",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.611,
+      "failure_reason": "quote_partially_rewritten"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:7b9bc21e2052a574",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "以国共合作为基础",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.462,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:816283e63f3ef67f",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "在一定条件下的可逆反应中，正反应速率与逆反应速率相等、反应物和生成物浓度均不再改变的表观静止状态。",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.667,
+      "failure_reason": "quote_partially_rewritten"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:c7cab0f3ba451934",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "与文艺复兴和启蒙运动同属近代思想解放潮流但诉求不同",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.174,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:ed4b85a402a5f8ec",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "与文艺复兴、宗教改革同属近代思想解放潮流，但批判对象和理论建树不同。",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.478,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:f22a3c4f2eccbbff",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "在一定条件下的可逆反应体系中，当正反应速率和逆反应速率相等时，反应物的浓度和生成物的浓度均保持不变",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.99,
+      "failure_reason": "quote_paraphrased"
+    },
+    {
+      "record_type": "kr",
+      "record_id": "kfcr:fbd87fecc3f0251c",
+      "v0_2_status": "needs_review",
+      "v0_2_quote": "以植物细胞全能性为原理，经脱分化和再分化完成，要求无菌操作并控制适宜激素比例。",
+      "source_field": "kfc_relation.evidence_refs",
+      "evidence_count": 1,
+      "quote_verbatim": false,
+      "best_ratio": 0.296,
+      "failure_reason": "quote_unsupported_or_composed"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "0535c006-b324-45ff-a3b7-570d5843bc0a",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:b86b79cd5ddd80e7",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.057,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "11282cf9-8a8f-4f63-b222-54df4a9acc3f",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:36a0af23c2cc5f9a",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.089,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:2004cabf16d74d27",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.085,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:fa1261d2183a9d2e",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.043,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "15451cd2-2f53-44cc-8864-206ddb3a05e2",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:947e80d02c706d31",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.018,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:d65296be12fb135b",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.034,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "1f4713c9-3380-45e6-b233-7bb62e91f0fb",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:70ca94da5861116c",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.017,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "2ef18799-b33d-45e7-a823-935f0b158907",
+      "subject": "物理",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:物理:d58dea18d4ad6e80",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.065,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:物理:9c7cc051bfad6e77",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.06,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:物理:b3e4e07c72411dbe",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.04,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "3321f9a6-049b-45e3-9f28-c5a739eed391",
+      "subject": "化学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch:化学:47065f123c400e49",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.022,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch:化学:6c3821c1b4ded74f",
+          "role": "secondary",
+          "in_candidates": false,
+          "quote_verbatim": true,
+          "best_ratio": 1.0,
+          "failure_reason": "node_not_in_candidates"
+        },
+        {
+          "node_id": "kfch:化学:bf50265a93fdb36b",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": true,
+          "best_ratio": 1.0,
+          "failure_reason": "quote_verbatim"
+        }
+      ],
+      "failure_reason": "candidate_retrieval_miss"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "49153070-45cf-46f6-8bf7-ced51a1581a4",
+      "subject": "化学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 10,
+      "mappings_raw": [
+        {
+          "node_id": "kfch:化学:328f403ecfa3783e",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.11,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch:化学:ef8c17aa1a1b47ff",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.094,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch:化学:f863ccda55804488",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.131,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "51937d94-1d26-41ce-924b-1b9552d7cd74",
+      "subject": "生物",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:d09915bc28cc770c",
+          "role": "primary",
+          "in_candidates": false,
+          "quote_verbatim": true,
+          "best_ratio": 1.0,
+          "failure_reason": "node_not_in_candidates"
+        },
+        {
+          "node_id": "kfch2:9c467e70c383346a",
+          "role": "secondary",
+          "in_candidates": false,
+          "quote_verbatim": true,
+          "best_ratio": 1.0,
+          "failure_reason": "node_not_in_candidates"
+        },
+        {
+          "node_id": "kfch:60884cb9203177c3",
+          "role": "supporting",
+          "in_candidates": false,
+          "quote_verbatim": true,
+          "best_ratio": 1.0,
+          "failure_reason": "node_not_in_candidates"
+        }
+      ],
+      "failure_reason": "candidate_retrieval_miss"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "580e95ee-e2ad-4926-86a8-e2aaa9d17995",
+      "subject": "英语",
+      "v0_2_status": "no_match",
+      "candidate_count": 15,
+      "mappings_raw": [],
+      "failure_reason": "model_no_candidate_match"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "5e0e3227-7e3a-4745-81db-52468c784913",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:fa1261d2183a9d2e",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.023,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:2c8b70ad1e8b2483",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.013,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:2d7acf31dd777fa8",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.018,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "609f451a-c634-4eaa-8588-6a879c5df2cc",
+      "subject": "物理",
+      "v0_2_status": "needs_review",
+      "candidate_count": 10,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:物理:123c1ece0c7a7145",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.017,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:物理:059e0018cbc1a400",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.017,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:物理:3b97341c65e17087",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.019,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "66cfa9e0-70fb-4c20-8161-0122fb6f7244",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:2f5508cb614e8fc2",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.01,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:093eee100332a249",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.017,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:2d7ed7b68a32c31d",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.004,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "69dd6feb-dfc7-4325-ba9d-edd26b74d675",
+      "subject": "英语",
+      "v0_2_status": "needs_review",
+      "candidate_count": 8,
+      "mappings_raw": [
+        {
+          "node_id": "kfch:英语:8ecb1c241140f0c5",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.015,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch:英语:ae3b124fe80ca388",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.056,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch:英语:8e2cd63233d22604",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.056,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "80d9e1d5-14e7-41a0-ac08-2679ad27afc0",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:029ef333b4235805",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.69,
+          "failure_reason": "quote_partially_rewritten"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "9673bd10-b644-4258-bbd3-cd0012ba593d",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:4326d03b493eba97",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.162,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "9cc61691-8c6b-42ff-add7-ab64ce92b0d5",
+      "subject": "物理",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:物理:860403087458f783",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.289,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "abaf6da8-a9dd-4a72-97d1-eb21294d98ab",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:426ae5a8807e800f",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.01,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:19c7c7a34faacd87",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.015,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:4919d875fb92de24",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.02,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "adc93b36-b54c-4939-8221-708a6e23f784",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:46edf23e3f926a46",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.03,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:524ea944b81bdc60",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.014,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:13db084e415d3614",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.049,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "b8858d3f-6177-43fc-b96f-5588e4b93795",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:4f598685d63496ae",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.012,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "d30183bf-f388-406e-8840-2600dcaf2e98",
+      "subject": "物理",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:物理:66978ec7ade5299d",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.019,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:物理:edf028db93ab73f0",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.031,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:物理:f0ace695e40eaa1c",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.028,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "daffa72e-2c27-4aa8-af67-f3a20602ded7",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:ad41071261f5542a",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.028,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:efdc59d871ba4f46",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.012,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:108954ea67086c3b",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.016,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "df1ad7e0-55eb-4cce-98e6-f3d4c7015c04",
+      "subject": "生物",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch:生物:a8f8ac7e509cca75",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.027,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch:生物:9b55ea98de8b1435",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.044,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch:生物:d5706a4752e6c0f8",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.037,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "e9f1ee73-7422-4565-afbb-531d3aec85df",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:795f060c5b222be8",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.028,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:3d93bd08ce662459",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.008,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+      "subject": "数学",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:数学:3b6ede079813fbf0",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.007,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:c7c40b6cc559debd",
+          "role": "secondary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.004,
+          "failure_reason": "quote_unsupported_or_composed"
+        },
+        {
+          "node_id": "kfch2:数学:eca4c33900088a49",
+          "role": "supporting",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.008,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    },
+    {
+      "record_type": "qkm",
+      "record_id": "f4d42fb5-0812-4663-9f44-8e62ffcd14bb",
+      "subject": "物理",
+      "v0_2_status": "needs_review",
+      "candidate_count": 15,
+      "mappings_raw": [
+        {
+          "node_id": "kfch2:物理:c0b11a604c7ee3eb",
+          "role": "primary",
+          "in_candidates": true,
+          "quote_verbatim": false,
+          "best_ratio": 0.087,
+          "failure_reason": "quote_unsupported_or_composed"
+        }
+      ],
+      "failure_reason": "quote_not_verbatim"
+    }
+  ]
+}

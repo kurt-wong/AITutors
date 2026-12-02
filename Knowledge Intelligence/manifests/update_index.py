@@ -30,14 +30,14 @@ KR = ROOT / "Knowledge Relations"
 QKM = ROOT / "Question Mapping"
 
 
-def asset_entry(asset_dir: Path, manifest_name: str = "manifest.json") -> dict:
-    manifest_path = asset_dir / "v0.2" / manifest_name
+def asset_entry(asset_dir: Path, version: str = "v0.2", manifest_name: str = "manifest.json") -> dict:
+    manifest_path = asset_dir / version / manifest_name
     if not manifest_path.is_file():
         return {"status": "pending"}
     manifest = read_json(manifest_path)
     return {
         "asset_version": manifest.get("asset_version"),
-        "path": (asset_dir.relative_to(ROOT.parent) / "v0.2").as_posix(),
+        "path": (asset_dir.relative_to(ROOT.parent) / version).as_posix(),
         "manifest_sha256": sha256_file(manifest_path),
         "input_asset_versions": manifest.get("input_asset_versions"),
         "input_hashes": manifest.get("input_hashes"),
@@ -95,8 +95,12 @@ def main() -> int:
                 "acceptance_status": "accepted",
                 "note": "Migrated from Root Knowledge Canonical; history preserved via git mv.",
             },
-            "knowledge_relations": asset_entry(KR),
-            "question_mapping": asset_entry(QKM),
+            "knowledge_relations": asset_entry(KR, "v0.2"),
+            "question_mapping": asset_entry(QKM, "v0.2"),
+        },
+        "increments": {
+            "knowledge_relations": [asset_entry(KR, "v0.3")],
+            "question_mapping": [asset_entry(QKM, "v0.3")],
         },
         "consumer_contract": {
             "version": "KI-CONSUMER-0.1",
