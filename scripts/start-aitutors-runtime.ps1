@@ -37,13 +37,27 @@ $Ports = [ordered]@{
     lesson = 8821
 }
 
+# Port inspection uses `netstat` rather than Get-NetTCPConnection: under the
+# DSH Windows sandbox the CIM-backed cmdlet is denied, so it reports every port
+# as free and -Stop silently does nothing. `netstat -ano` only needs the TCP
+# table and works in both confined and normal shells.
+function Get-ListeningPids([int]$Port) {
+    $pids = @()
+    foreach ($line in (& netstat -ano | Select-String 'LISTENING')) {
+        $parts = ($line.Line.Trim() -split '\s+')
+        if ($parts.Count -ge 5 -and $parts[1] -match ":$Port$" -and $parts[4] -match '^\d+$') {
+            $pids += [int]$parts[4]
+        }
+    }
+    return @($pids | Select-Object -Unique)
+}
+
 function Test-Port([int]$Port) {
-    return [bool](Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction SilentlyContinue)
+    return (Get-ListeningPids $Port).Count -gt 0
 }
 
 function Stop-Port([int]$Port) {
-    $connections = Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction SilentlyContinue
-    foreach ($processId in ($connections.OwningProcess | Select-Object -Unique)) {
+    foreach ($processId in (Get-ListeningPids $Port)) {
         Stop-Process -Id $processId -Force -ErrorAction SilentlyContinue
     }
 }
