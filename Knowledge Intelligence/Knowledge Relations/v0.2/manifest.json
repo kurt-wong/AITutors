@@ -1,0 +1,52 @@
+{
+  "acceptance_status": "rule_accepted",
+  "accepted_prerequisites": 10,
+  "asset_type": "knowledge_relations",
+  "asset_version": "KR-0.2",
+  "cycle_edges": [],
+  "decisions": {
+    "needs_review": 18,
+    "rule_accepted_prerequisite": 10,
+    "rule_accepted_related": 62
+  },
+  "files": {
+    "raw": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\v0.2\\raw\\relations_raw.jsonl",
+      "sha256": "66315f6bc89cab228ae8ae10873b8bad23e918988f99fe074b61a7a45c92efc9"
+    },
+    "results": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\v0.2\\results.jsonl",
+      "sha256": "fb6ec8e907b38ac269c9e34ead73d898fed9fc859ac9ae33c8b190f3560dd6fc"
+    },
+    "rulebook_md": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\rulebooks\\KR-RULEBOOK-0.2.md",
+      "sha256": "e7e919304f4c7cfad9f6990e1da51c2d06cf389de950c7e5f089f42a556e386f"
+    },
+    "validation": {
+      "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Knowledge Relations\\v0.2\\validation.json",
+      "sha256": "e8366af1bf8afcfa3ddcc86c3430c74c2a7b7ed18b2c3e1a77d3015de5d40f62"
+    }
+  },
+  "generated_at": "2026-12-02T13:50:53.400449+00:00",
+  "input_asset_versions": {
+    "knowledge_canonical": "KFC-0.1"
+  },
+  "input_hashes": {
+    "knowledge_canonical_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+    "knowledge_foundation_manifest": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea",
+    "rulebook": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679"
+  },
+  "input_rows": 90,
+  "model_name": "qwythos-9b:latest",
+  "model_provider": "ollama",
+  "model_version": "771170c6cdcdbff59e8ff74f9bd50c79eef09af249034375e7cc9f2d7a12451e",
+  "output_hash": "fb6ec8e907b38ac269c9e34ead73d898fed9fc859ac9ae33c8b190f3560dd6fc",
+  "path_eligible": 10,
+  "prompt_hash": "e30d2e7518295cf158b5c24f9ee951f58c49227e0a9145aff8d961b29f81d6b8",
+  "prompt_version": "KRP-0.2",
+  "raw_rows": 90,
+  "result_rows": 90,
+  "rulebook_hash": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679",
+  "rulebook_version": "KR-0.2",
+  "validation_status": "passed"
+}

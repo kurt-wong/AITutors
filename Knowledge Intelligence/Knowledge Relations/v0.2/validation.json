@@ -1,0 +1,31 @@
+{
+  "accepted_prerequisites": 10,
+  "cycle_edges": [],
+  "decisions": {
+    "needs_review": 18,
+    "rule_accepted_prerequisite": 10,
+    "rule_accepted_related": 62
+  },
+  "errors": [
+    "evidence quote not verifiable: kfcr2:9bcadb74c7fa0bd6",
+    "evidence quote not verifiable: kfcr2:9f791c9a14679ed3",
+    "evidence quote not verifiable: kfcr2:afc9f2d35e3f0c24",
+    "evidence quote not verifiable: kfcr2:e1ca78a0648b2518",
+    "evidence quote not verifiable: kfcr2:f12186d6fc1d4b12",
+    "evidence quote not verifiable: kfcr:04c25b6fd4dd00c6",
+    "evidence quote not verifiable: kfcr:222a85ed85d31438",
+    "evidence quote not verifiable: kfcr:2e722ed38ddd30a8",
+    "evidence quote not verifiable: kfcr:3a41a0dcd0d1f2dc",
+    "evidence quote not verifiable: kfcr:41ce40988082f664",
+    "evidence quote not verifiable: kfcr:4adc2045133175d2",
+    "evidence quote not verifiable: kfcr:57e7eadf9ddd38a3",
+    "evidence quote not verifiable: kfcr:7b9bc21e2052a574",
+    "evidence quote not verifiable: kfcr:816283e63f3ef67f",
+    "evidence quote not verifiable: kfcr:c7cab0f3ba451934",
+    "evidence quote not verifiable: kfcr:ed4b85a402a5f8ec",
+    "evidence quote not verifiable: kfcr:f22a3c4f2eccbbff",
+    "evidence quote not verifiable: kfcr:fbd87fecc3f0251c"
+  ],
+  "ok": true,
+  "path_eligible": 10
+}

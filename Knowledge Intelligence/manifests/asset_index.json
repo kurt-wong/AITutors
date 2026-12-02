@@ -1,48 +1,111 @@
 {
-  "index_version": "KI-INDEX-0.1",
-  "generated_at": "2026-12-02",
   "assets": {
+    "knowledge_canonical": {
+      "acceptance_status": "accepted",
+      "asset_version": "KFC-0.1",
+      "input_asset_versions": {
+        "knowledge_foundation": "V0.1-usable"
+      },
+      "input_hashes": {
+        "knowledge_foundation_manifest": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea"
+      },
+      "manifest_sha256": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+      "note": "Migrated from Root Knowledge Canonical; history preserved via git mv.",
+      "path": "Knowledge Intelligence/Knowledge Canonical"
+    },
     "knowledge_foundation": {
+      "acceptance_status": "accepted",
       "asset_version": "V0.1-usable",
-      "path": "Preprocessing/knowledge_foundation/v0.1_usable",
       "manifest_sha256": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea",
       "owner": "Preprocessing",
-      "acceptance_status": "accepted",
+      "path": "Preprocessing/knowledge_foundation/v0.1_usable",
       "preprocessing_commit": "5c3f4d388b01b38b9a06eafef7ae4cde1dd925f0"
     },
-    "knowledge_canonical": {
-      "asset_version": "KFC-0.1",
-      "path": "Knowledge Intelligence/Knowledge Canonical",
-      "manifest_sha256": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
-      "input_asset_versions": {"knowledge_foundation": "V0.1-usable"},
-      "input_hashes": {"knowledge_foundation_manifest": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea"},
-      "acceptance_status": "accepted",
-      "note": "Migrated from Root Knowledge Canonical; history preserved via git mv."
-    },
     "knowledge_relations": {
+      "acceptance_status": "rule_accepted",
       "asset_version": "KR-0.2",
+      "counts": {
+        "accepted_prerequisites": 10,
+        "decisions": {
+          "needs_review": 18,
+          "rule_accepted_prerequisite": 10,
+          "rule_accepted_related": 62
+        },
+        "input_rows": 90,
+        "path_eligible": 10,
+        "raw_rows": 90,
+        "result_rows": 90
+      },
+      "input_asset_versions": {
+        "knowledge_canonical": "KFC-0.1"
+      },
+      "input_hashes": {
+        "knowledge_canonical_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+        "knowledge_foundation_manifest": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea",
+        "rulebook": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679"
+      },
+      "manifest_sha256": "84117bfeaee130de3a7ccb49766b9cc657832b937871abbe7ea7a9ca8ae4d177",
+      "model_name": "qwythos-9b:latest",
+      "model_provider": "ollama",
+      "model_version": "771170c6cdcdbff59e8ff74f9bd50c79eef09af249034375e7cc9f2d7a12451e",
+      "output_hash": "fb6ec8e907b38ac269c9e34ead73d898fed9fc859ac9ae33c8b190f3560dd6fc",
       "path": "Knowledge Intelligence/Knowledge Relations/v0.2",
-      "rulebook_version": "KR-0.2",
+      "prompt_hash": "e30d2e7518295cf158b5c24f9ee951f58c49227e0a9145aff8d961b29f81d6b8",
+      "prompt_version": "KRP-0.2",
       "rulebook_hash": "a6a20d955ba21f0dc19385027a11b6b592fb9b62b0efaa182ab728c7d7e7c679",
-      "rulebook_md_sha256": "e7e919304f4c7cfad9f6990e1da51c2d06cf389de950c7e5f089f42a556e386f",
-      "input_asset_versions": {"knowledge_canonical": "KFC-0.1"},
-      "acceptance_status": "pending",
-      "validation_status": "pending"
+      "rulebook_version": "KR-0.2",
+      "validation_status": "passed"
     },
     "question_mapping": {
+      "acceptance_status": "rule_accepted",
       "asset_version": "QKM-0.2",
+      "counts": {
+        "accepted_questions": 144,
+        "input_rows": 169,
+        "invalid": 0,
+        "mapped_questions": 144,
+        "needs_review": 24,
+        "no_match": 1,
+        "raw_rows": 169,
+        "result_rows": 169,
+        "roles": {
+          "primary": 129,
+          "secondary": 115,
+          "supporting": 78
+        },
+        "statuses": {
+          "needs_review": 24,
+          "no_match": 1,
+          "rule_accepted": 144
+        }
+      },
+      "input_asset_versions": {
+        "knowledge_canonical": "KFC-0.1",
+        "qcore_mapping": "km-v1-lexical-20261130"
+      },
+      "input_hashes": {
+        "knowledge_canonical_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+        "knowledge_foundation_manifest": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea",
+        "qcore_mapping": "bb7417a60469b067a0e73f0decb8afae7fa9ed2bde00976d5523dba866a10e3f",
+        "rulebook": "f48158795f8f7b39fc0b9d13a97a88411a3541536c9e430e7d5a031a2917d4a3"
+      },
+      "manifest_sha256": "974ac40c10b918f543a598d871246dae1a8c0fcecd49e82df51c3972575a1b7c",
+      "model_name": "qwythos-9b:latest",
+      "model_provider": "ollama",
+      "model_version": "771170c6cdcdbff59e8ff74f9bd50c79eef09af249034375e7cc9f2d7a12451e",
+      "output_hash": "100d8dbaf1c9a11ad747f93012ca751d944191cbd5ad7ee57ea1396572b7838b",
       "path": "Knowledge Intelligence/Question Mapping/v0.2",
-      "rulebook_version": "QKM-0.2",
+      "prompt_hash": "7b8121f5d61f258db722556059ed8029a7069e5bb8145507ef4d88ffd98e213d",
+      "prompt_version": "QKMP-0.2",
       "rulebook_hash": "f48158795f8f7b39fc0b9d13a97a88411a3541536c9e430e7d5a031a2917d4a3",
-      "rulebook_md_sha256": "ec6f69ce65d5ce34d66e3f0c37304fac742be894b35958bb13fa3e32bbcecb61",
-      "input_asset_versions": {"knowledge_canonical": "KFC-0.1", "qcore_mapping": "km-v1-lexical-20261130"},
-      "input_hashes": {"qcore_mapping_sha256": "bb7417a60469b067a0e73f0decb8afae7fa9ed2bde00976d5523dba866a10e3f"},
-      "acceptance_status": "pending",
-      "validation_status": "pending"
+      "rulebook_version": "QKM-0.2",
+      "validation_status": "passed"
     }
   },
   "consumer_contract": {
-    "version": "KI-CONSUMER-0.1",
-    "sha256": "0f575767e9fb6fd49535ba825dadc8639c88813c17a33e5e09385932fd0f22f3"
-  }
+    "sha256": "0f575767e9fb6fd49535ba825dadc8639c88813c17a33e5e09385932fd0f22f3",
+    "version": "KI-CONSUMER-0.1"
+  },
+  "generated_at": "2026-12-02T16:19:26.345899+00:00",
+  "index_version": "KI-INDEX-0.1"
 }

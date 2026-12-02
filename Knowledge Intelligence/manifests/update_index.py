@@ -37,7 +37,7 @@ def asset_entry(asset_dir: Path, manifest_name: str = "manifest.json") -> dict:
     manifest = read_json(manifest_path)
     return {
         "asset_version": manifest.get("asset_version"),
-        "path": str(asset_dir.relative_to(ROOT.parent) / "v0.2"),
+        "path": (asset_dir.relative_to(ROOT.parent) / "v0.2").as_posix(),
         "manifest_sha256": sha256_file(manifest_path),
         "input_asset_versions": manifest.get("input_asset_versions"),
         "input_hashes": manifest.get("input_hashes"),
