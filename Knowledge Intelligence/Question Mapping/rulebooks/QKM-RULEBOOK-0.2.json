@@ -1,0 +1,46 @@
+{
+  "rulebook_version": "QKM-0.2",
+  "asset_type": "question_mapping",
+  "node_source": "KFC-0.1",
+  "roles": ["primary", "secondary", "supporting"],
+  "allowed_status": ["rule_accepted", "no_match", "needs_review", "invalid"],
+  "confidence_levels": ["high", "medium", "low"],
+  "required_output_fields": [
+    "question_id",
+    "revision_id",
+    "input_sha256",
+    "status",
+    "mappings",
+    "reason",
+    "abstain"
+  ],
+  "rules": [
+    {"id": "QKM-1", "title": "input_identity", "text": "question_id and revision_id are mandatory; the revision must match the QCore Student API detail used as input."},
+    {"id": "QKM-2", "title": "content_basis", "text": "Judge from stem, materials, sub-questions, options, answer/explanation and node definitions/scopes; not keywords alone."},
+    {"id": "QKM-3.1", "title": "primary_meaning", "text": "Primary is the directly assessed knowledge; without it the core solving process cannot be completed."},
+    {"id": "QKM-3.2", "title": "secondary_meaning", "text": "Secondary is explicitly involved but not the main assessment target."},
+    {"id": "QKM-3.3", "title": "supporting_meaning", "text": "Supporting is a necessary tool/method/background, not the assessment target."},
+    {"id": "QKM-3.4", "title": "primary_limit", "text": "At most one primary by default; two only with separate justification for each core sub-question."},
+    {"id": "QKM-3.5", "title": "role_order", "text": "Output order must be primary, secondary, supporting."},
+    {"id": "QKM-4.1", "title": "reject_keyword_only", "text": "A term appearing in the text is not a mapping unless the node concept matches the assessed knowledge."},
+    {"id": "QKM-4.2", "title": "reject_background_stuffing", "text": "Do not map all background knowledge as supporting."},
+    {"id": "QKM-4.3", "title": "reject_forced_coverage", "text": "Do not force a mapping to every question; no_match is allowed."},
+    {"id": "QKM-5.1", "title": "no_match", "text": "Use no_match when no candidate node matches the core assessed knowledge."},
+    {"id": "QKM-5.2", "title": "needs_review", "text": "Use needs_review for ambiguous candidates, conflicting node boundaries, incomplete question content or weak answer/explanation evidence."},
+    {"id": "QKM-6", "title": "evidence_verbatim", "text": "Every mapping needs a verbatim evidence_quote from the question input, a reason and applicable rule ids."},
+    {"id": "QKM-7", "title": "output_schema", "text": "Every row must include all required output fields; node ids must come from the provided candidate set."},
+    {"id": "QKM-8", "title": "rule_accepted", "text": "rule_accepted requires valid revision, known node, compliant role, verbatim evidence, non-low confidence and passed program checks."},
+    {"id": "QKM-9", "title": "program_validation", "text": "Program checks node existence/subject, role/order, evidence substring, revision and input hash; failures are invalid/needs_review."},
+    {"id": "QKM-10", "title": "qcore_boundary", "text": "Never write QCore; never overwrite question_knowledge_v1.jsonl; produce a new versioned asset."},
+    {"id": "QKM-11", "title": "no_expert_claim", "text": "Rule-based acceptance is not expert certification and must not be described as such."}
+  ],
+  "accepted_requires": [
+    "revision_match",
+    "input_hash_match",
+    "node_exists",
+    "role_compliant",
+    "evidence_verbatim",
+    "confidence_not_low",
+    "program_checks_passed"
+  ]
+}

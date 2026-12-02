@@ -1,0 +1,55 @@
+{
+  "contract_version": "KI-CONSUMER-0.1",
+  "assets": {
+    "knowledge_foundation": "V0.1-usable",
+    "knowledge_canonical": "KFC-0.1",
+    "knowledge_relations": "KR-0.2",
+    "question_mapping": "QKM-0.2"
+  },
+  "version_selection": {
+    "mode": "explicit",
+    "rule": "Consumer must pass the exact asset_version; no implicit latest, no silent fallback.",
+    "fail_closed": [
+      "unknown asset_version",
+      "asset manifest hash mismatch",
+      "input asset version mismatch",
+      "node id not resolvable in the declared canonical version",
+      "question revision mismatch",
+      "row status not consumable for the requested use"
+    ]
+  },
+  "role_semantics": {
+    "primary": "directly assessed core knowledge; without it the core solving process is impossible",
+    "secondary": "explicitly involved, not the main assessment target",
+    "supporting": "necessary tool/method/background, not assessed",
+    "order": ["primary", "secondary", "supporting"]
+  },
+  "direction_semantics": {
+    "prerequisite": "source -> target means source is a prerequisite of target",
+    "contains": "source contains target (parent -> child)",
+    "related": "undirected association; must not be used as a prerequisite",
+    "is_a": "source is a subtype of target"
+  },
+  "status_semantics": {
+    "rule_accepted": "matches published rulebook and passed deterministic validation; not expert certification",
+    "rule_accepted_prerequisite": "only status eligible for prerequisite consumption",
+    "rule_accepted_related": "related recommendation only; never prerequisite",
+    "rule_rejected": "not a valid relation; do not consume",
+    "no_match": "no reliable mapping; do not infer",
+    "needs_review": "not consumable until reviewed; do not auto-promote",
+    "unresolved": "cannot be decided; do not consume",
+    "invalid": "failed program validation; do not consume"
+  },
+  "question_mapping": {
+    "revision_required": true,
+    "input_hash_required": true,
+    "max_primary_default": 1,
+    "max_primary_exception": 2,
+    "evidence_quote_must_be_verbatim": true
+  },
+  "knowledge_relations": {
+    "prerequisite_requires_source_evidence": true,
+    "semantic_derived_never_prerequisite": true,
+    "accepted_subgraph_must_be_dag": true
+  }
+}

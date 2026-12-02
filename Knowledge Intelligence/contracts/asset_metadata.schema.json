@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AITutors Knowledge Intelligence Asset Metadata v0.1",
+  "type": "object",
+  "required": [
+    "asset_type",
+    "asset_version",
+    "input_asset_versions",
+    "input_hashes",
+    "generated_at",
+    "output_hash",
+    "validation_status",
+    "acceptance_status"
+  ],
+  "properties": {
+    "asset_type": {
+      "enum": ["knowledge_foundation", "knowledge_canonical", "knowledge_relations", "question_mapping", "teaching_materials", "retrieval", "learning_analytics"]
+    },
+    "asset_version": { "type": "string", "minLength": 1 },
+    "input_asset_versions": { "type": "object", "additionalProperties": { "type": "string" } },
+    "input_hashes": { "type": "object", "additionalProperties": { "type": "string" } },
+    "rulebook_version": { "type": ["string", "null"] },
+    "rulebook_hash": { "type": ["string", "null"] },
+    "prompt_version": { "type": ["string", "null"] },
+    "prompt_hash": { "type": ["string", "null"] },
+    "model_provider": { "type": ["string", "null"] },
+    "model_name": { "type": ["string", "null"] },
+    "model_version": { "type": ["string", "null"] },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "output_hash": { "type": "string", "minLength": 1 },
+    "validation_status": { "enum": ["pending", "passed", "failed", "blocked"] },
+    "acceptance_status": { "enum": ["candidate", "rule_accepted", "accepted", "rejected", "needs_review"] }
+  },
+  "additionalProperties": true
+}
