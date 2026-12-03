@@ -124,7 +124,7 @@
       },
       "input_asset_versions": null,
       "input_hashes": null,
-      "manifest_sha256": "2998327a1d497dbc760fd343bca1d71f98f23781ee179a4993c1b3ee03c853d4",
+      "manifest_sha256": "b8206986521f38df5d4db9db02c2806c4514ab3c74903524dd2ad8f9bb7ec8c0",
       "model_name": null,
       "model_provider": null,
       "model_version": null,
@@ -141,7 +141,7 @@
     "sha256": "0f575767e9fb6fd49535ba825dadc8639c88813c17a33e5e09385932fd0f22f3",
     "version": "KI-CONSUMER-0.1"
   },
-  "generated_at": "2026-12-03T02:26:59.480376+00:00",
+  "generated_at": "2026-12-03T02:29:58.359927+00:00",
   "increments": {
     "knowledge_relations": [
       {

@@ -27,7 +27,7 @@
     },
     "bindings": {
       "path": "bindings.jsonl",
-      "sha256": "51700761b23ea7d32be0b18ea1bcd2631fe60ba5dea96135ddae31d6d95ddab5"
+      "sha256": "00d9fd87f878dfe429891c188528d73ab45bff1d23f72e310e1ce49a235ea4c7"
     },
     "pages": {
       "path": "pages.jsonl",
@@ -46,7 +46,7 @@
       "sha256": "01346af25d2f529c95a1f637f6260dfc21ad787408960be5a653ae9b67e80295"
     }
   },
-  "generated_at": "2026-12-03T02:26:34.104461+00:00",
+  "generated_at": "2026-12-03T02:29:54.779612+00:00",
   "inputs": {
     "kfc_manifest_sha256": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
     "ocr_payload_sha256": "a48d1966327fc12f00d26d0c31770c4f5672ed1a7ba68cb1d838e71b3f9cc9d8",

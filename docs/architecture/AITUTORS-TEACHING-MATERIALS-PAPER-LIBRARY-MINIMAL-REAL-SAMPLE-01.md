@@ -136,7 +136,7 @@ tmu-...-p22-u024 (example)
 | `accepted` | 3 |
 | `needs_review` | 5 |
 | `candidate` | 0 |
-| 绑定 KFC 节点 | image: 碱性氧化物/两性氧化物/酸性氧化物；example: 离子方程式；explanation: 同素异形体 |
+| 绑定 KFC 节点 | image: 碱性氧化物（证据仅覆盖该节点）；example: 离子方程式；explanation: 同素异形体 |
 | 跨学科节点 | 0 |
 | 无逐字证据 accepted | 0 |
 
@@ -186,7 +186,7 @@ unit OCR text
 | 起始 HEAD | `a04f79b166b734c6042d03c14b0e47de3002efbf` |
 | 起始 origin/main | `a04f79b166b734c6042d03c14b0e47de3002efbf` |
 | 起始 ahead/behind | 0 / 0 |
-| 本轮提交 | `a88aeb2d1 feat(knowledge): add Teaching Materials minimal real sample`（本地） |
+| 本轮提交 | `a88aeb2d1`（最小样本主体）+ 后续本地证据收紧提交（见最终回复） |
 | push | 未 push |
 | working tree | 既有 dirty work（AGENTS.md、submodule 内容、root untracked）原样保留；本任务只精确 stage 新增文件 |
 
@@ -219,15 +219,15 @@ source PDF hash mismatch → 拒绝
 
 | 文件 | SHA-256 |
 |---|---|
-| `v0.1/manifest.json` | `2998327a1d497dbc760fd343bca1d71f98f23781ee179a4993c1b3ee03c853d4` |
+| `v0.1/manifest.json` | `b8206986521f38df5d4db9db02c2806c4514ab3c74903524dd2ad8f9bb7ec8c0` |
 | `v0.1/source.json` | `dc6187b5023048eabbdd39f8fec76194af4b899779e4a5de0404b13e944e31fb` |
 | `v0.1/pages.jsonl` | `eb690ce837e76ad053227edbd8e890b27dfeff8d70244723cf112e684ec5add3` |
 | `v0.1/units.jsonl` | `d8fca2e4482aeab9e1b3eb9e199fe93c837c72d6085c429b9a195ca30be8e1b1` |
 | `v0.1/assets.jsonl` | `d681c2214b5ab20c72e17820d2a0b326a79c41cfce97a74be8ab8429930e8e4e` |
-| `v0.1/bindings.jsonl` | `51700761b23ea7d32be0b18ea1bcd2631fe60ba5dea96135ddae31d6d95ddab5` |
+| `v0.1/bindings.jsonl` | `00d9fd87f878dfe429891c188528d73ab45bff1d23f72e310e1ce49a235ea4c7` |
 | `v0.1/validation.json` | `01346af25d2f529c95a1f637f6260dfc21ad787408960be5a653ae9b67e80295` |
 | OCR payload | `a48d1966327fc12f00d26d0c31770c4f5672ed1a7ba68cb1d838e71b3f9cc9d8` |
-| raw bindings | `013cfee1e5707262390c278fd1438b0b7e907e1c980da9298be7ff90179a7773` |
+| raw bindings | `d3b7070b4508560ff7b5745a5e5ba1b4448c6acb4e0fe0d86aeaef9ef5d58025` |
 
 `v0.1/manifest.json`：`validation_status=passed`，`acceptance_status=minimal_sample_accepted`。
 

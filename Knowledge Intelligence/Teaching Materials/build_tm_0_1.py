@@ -27,6 +27,7 @@ from knowledge_intelligence.ollama import OllamaClient  # noqa: E402
 
 from teaching_materials.materials import (  # noqa: E402
     build_units,
+    clean_ocr_text,
     find_candidates,
     load_pages,
     unit_hash,
@@ -251,20 +252,42 @@ def main() -> int:
                             }
                         )
                     elif anchor is not None:
-                        binding.update(
-                            {
-                                "status": "accepted",
-                                "node_ids": node_ids,
-                                "confidence_level": confidence,
-                                "reason": reason,
-                                "evidence": {
-                                    "quote": anchor["text"],
-                                    "anchor_id": anchor["anchor_id"],
-                                    "start": anchor["start"],
-                                    "end": anchor["end"],
-                                },
-                            }
-                        )
+                        # Every accepted node must be named in the selected
+                        # verbatim evidence; do not let one quote cover several
+                        # unrelated nodes.
+                        candidate_names = {
+                            candidate["node_id"]: candidate["canonical_name"]
+                            for candidate in candidates
+                        }
+                        covered = []
+                        for node_id in node_ids:
+                            name = clean_ocr_text(candidate_names.get(node_id) or "")
+                            if name and name in clean_ocr_text(anchor["text"]):
+                                covered.append(node_id)
+                        if not covered:
+                            binding.update(
+                                {
+                                    "status": "needs_review",
+                                    "node_ids": node_ids,
+                                    "confidence_level": confidence,
+                                    "reason": "evidence does not name any mapped node",
+                                }
+                            )
+                        else:
+                            binding.update(
+                                {
+                                    "status": "accepted",
+                                    "node_ids": covered,
+                                    "confidence_level": confidence,
+                                    "reason": reason,
+                                    "evidence": {
+                                        "quote": anchor["text"],
+                                        "anchor_id": anchor["anchor_id"],
+                                        "start": anchor["start"],
+                                        "end": anchor["end"],
+                                    },
+                                }
+                            )
                     else:
                         binding["reason"] = "model selected unknown anchor; downgraded"
                 else:
