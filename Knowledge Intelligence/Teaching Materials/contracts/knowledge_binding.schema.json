@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Teaching Material Knowledge Binding v0.1",
+  "type": "object",
+  "required": [
+    "binding_id",
+    "unit_id",
+    "source_document_id",
+    "input_hash",
+    "rulebook_version",
+    "prompt_version",
+    "status",
+    "node_ids",
+    "evidence",
+    "confidence_level",
+    "reason"
+  ],
+  "properties": {
+    "binding_id": { "type": "string", "minLength": 1 },
+    "unit_id": { "type": "string", "minLength": 1 },
+    "source_document_id": { "type": "string", "minLength": 1 },
+    "input_hash": { "type": "string", "minLength": 16 },
+    "rulebook_version": { "const": "TM-BIND-0.1" },
+    "prompt_version": { "type": "string" },
+    "status": { "enum": ["accepted", "needs_review", "candidate"] },
+    "node_ids": { "type": "array", "items": { "type": "string" } },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "quote": { "type": "string" },
+        "anchor_id": { "type": "string" },
+        "start": { "type": "integer" },
+        "end": { "type": "integer" }
+      }
+    },
+    "confidence_level": { "enum": ["high", "medium", "low"] },
+    "reason": { "type": "string" }
+  },
+  "additionalProperties": true
+}

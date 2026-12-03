@@ -28,6 +28,7 @@ KF_MANIFEST = Path(
 KC = ROOT / "Knowledge Canonical"
 KR = ROOT / "Knowledge Relations"
 QKM = ROOT / "Question Mapping"
+TM = ROOT / "Teaching Materials"
 
 
 def asset_entry(asset_dir: Path, version: str = "v0.2", manifest_name: str = "manifest.json") -> dict:
@@ -51,7 +52,8 @@ def asset_entry(asset_dir: Path, version: str = "v0.2", manifest_name: str = "ma
         "output_hash": manifest.get("output_hash"),
         "validation_status": manifest.get("validation_status"),
         "acceptance_status": manifest.get("acceptance_status"),
-        "counts": {
+        "counts": (manifest.get("counts") or {})
+        or {
             key: manifest.get(key)
             for key in (
                 "input_rows",
@@ -67,6 +69,12 @@ def asset_entry(asset_dir: Path, version: str = "v0.2", manifest_name: str = "ma
                 "no_match",
                 "needs_review",
                 "invalid",
+                "pages",
+                "units",
+                "unit_types",
+                "assets",
+                "bindings",
+                "binding_statuses",
             )
             if key in manifest
         },
@@ -97,6 +105,7 @@ def main() -> int:
             },
             "knowledge_relations": asset_entry(KR, "v0.2"),
             "question_mapping": asset_entry(QKM, "v0.2"),
+            "teaching_materials": asset_entry(TM, "v0.1"),
         },
         "increments": {
             "knowledge_relations": [asset_entry(KR, "v0.3")],

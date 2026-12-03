@@ -100,13 +100,48 @@
       "rulebook_hash": "f48158795f8f7b39fc0b9d13a97a88411a3541536c9e430e7d5a031a2917d4a3",
       "rulebook_version": "QKM-0.2",
       "validation_status": "passed"
+    },
+    "teaching_materials": {
+      "acceptance_status": "minimal_sample_accepted",
+      "asset_version": "TM-0.1",
+      "counts": {
+        "assets": 4,
+        "binding_statuses": {
+          "accepted": 3,
+          "needs_review": 5
+        },
+        "bindings": 8,
+        "pages": 17,
+        "unit_types": {
+          "example": 1,
+          "explanation": 16,
+          "image": 1,
+          "solution": 2,
+          "summary": 6,
+          "table": 1
+        },
+        "units": 27
+      },
+      "input_asset_versions": null,
+      "input_hashes": null,
+      "manifest_sha256": "2998327a1d497dbc760fd343bca1d71f98f23781ee179a4993c1b3ee03c853d4",
+      "model_name": null,
+      "model_provider": null,
+      "model_version": null,
+      "output_hash": null,
+      "path": "Knowledge Intelligence/Teaching Materials/v0.1",
+      "prompt_hash": null,
+      "prompt_version": null,
+      "rulebook_hash": null,
+      "rulebook_version": null,
+      "validation_status": "passed"
     }
   },
   "consumer_contract": {
     "sha256": "0f575767e9fb6fd49535ba825dadc8639c88813c17a33e5e09385932fd0f22f3",
     "version": "KI-CONSUMER-0.1"
   },
-  "generated_at": "2026-12-02T22:25:00.539702+00:00",
+  "generated_at": "2026-12-03T02:26:59.480376+00:00",
   "increments": {
     "knowledge_relations": [
       {

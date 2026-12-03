@@ -1,0 +1,22 @@
+{
+  "chapter": "第一章 物质及其变化",
+  "edition": "26版",
+  "notes": "Scanned image-only PDF; OCR is derived, original PDF remains source truth.",
+  "ocr_dpi": 300,
+  "ocr_engine": "windows_media_ocr_zh-Hans-CN",
+  "original_filename": "26版 化学 必刷题 狂K重点 （必修一）(1).pdf",
+  "page_count": 66,
+  "pdf_page_end": 23,
+  "pdf_page_start": 7,
+  "pdf_sha256": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+  "printed_page_end": 17,
+  "printed_page_start": 1,
+  "selected_page_count": 17,
+  "size_bytes": 159197381,
+  "source_document_id": "tm-src-c0cc8bdd7ca5d9ee",
+  "source_path": "Knowledge Intelligence/tests/教辅书/26版 化学 必刷题 狂K重点 （必修一）(1).pdf",
+  "source_truth": "original_pdf",
+  "source_type": "teaching_material",
+  "subject": "化学",
+  "title": "26版 化学 必刷题 狂K重点（必修一）"
+}

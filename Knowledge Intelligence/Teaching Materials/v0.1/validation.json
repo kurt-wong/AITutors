@@ -1,0 +1,52 @@
+{
+  "asset_count": 4,
+  "binding_candidates": {
+    "tmb-tmu-7ca5d9ee-p07-img": 5,
+    "tmb-tmu-7ca5d9ee-p07-u002": 1,
+    "tmb-tmu-7ca5d9ee-p07-u003": 1,
+    "tmb-tmu-7ca5d9ee-p07-u004": 4,
+    "tmb-tmu-7ca5d9ee-p10-u009": 6,
+    "tmb-tmu-7ca5d9ee-p11-u010": 6,
+    "tmb-tmu-7ca5d9ee-p22-u024": 5,
+    "tmb-tmu-7ca5d9ee-p22-u025": 6
+  },
+  "binding_count": 8,
+  "binding_statuses": {
+    "accepted": 3,
+    "candidate": 0,
+    "needs_review": 5
+  },
+  "chapter": "第一章 物质及其变化",
+  "errors": [],
+  "example_solution_links": [
+    {
+      "example_unit_id": "tmu-7ca5d9ee-p22-u024",
+      "solution_unit_ids": [
+        "tmu-7ca5d9ee-p22-u025",
+        "tmu-7ca5d9ee-p23-u026"
+      ]
+    }
+  ],
+  "ok": true,
+  "page_count": 17,
+  "pdf_pages": [
+    7,
+    23
+  ],
+  "printed_pages": [
+    1,
+    17
+  ],
+  "source_document_id": "tm-src-c0cc8bdd7ca5d9ee",
+  "unit_count": 27,
+  "unit_types": {
+    "example": 1,
+    "explanation": 16,
+    "image": 1,
+    "method": 0,
+    "solution": 2,
+    "summary": 6,
+    "table": 1
+  },
+  "warnings": []
+}
