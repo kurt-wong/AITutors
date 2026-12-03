@@ -47,6 +47,7 @@ from strict_adapter.generic_executor import (  # noqa: E402
     build_context,
     load_paper_descriptors,
     run_papers,
+    summarize_totals,
     validate_target_db_name,
 )
 from strict_adapter import ADAPTER_VERSION  # noqa: E402
@@ -233,6 +234,24 @@ class TestBuildContext:
         )
         with pytest.raises(InputContractError, match="units"):
             build_context(p, "t")
+
+
+class TestTotals:
+    def test_persist_totals_count_committed_new_and_revision_added(self):
+        flat = [
+            {"status": "admitted", "admitted": True, "persist": "committed_new"},
+            {"status": "admitted", "admitted": True, "persist": "revision_added"},
+            {"status": "admitted", "admitted": True, "persist": "skipped_duplicate"},
+            {"status": "map_failed"},
+        ]
+        totals = summarize_totals(
+            [{"status": "ok"}, {"status": "paper_input_failed"}], flat
+        )
+        assert totals["persist_committed"] == 1
+        assert totals["persist_revision_added"] == 1
+        assert totals["persist_skipped_duplicate"] == 1
+        assert totals["paper_input_failed"] == 1
+        assert totals["mapped"] == 3
 
 
 class TestDryRunOrchestration:

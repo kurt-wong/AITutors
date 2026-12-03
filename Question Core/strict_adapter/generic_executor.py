@@ -517,6 +517,42 @@ def load_exclusions(path: str | Path | None) -> list[dict]:
     return data
 
 
+def summarize_totals(paper_results: list[dict], flat: list[dict]) -> dict:
+    """Deterministic run totals; persistence outcomes use the actual values."""
+    return {
+        "papers": len(paper_results),
+        "units_in": len(flat),
+        "excluded": sum(1 for u in flat if u.get("status") == "excluded"),
+        "mapped": sum(
+            1
+            for u in flat
+            if u.get("status") not in ("map_failed", "excluded")
+            and u.get("status") != "paper_input_failed"
+        ),
+        "map_failed": sum(1 for u in flat if u.get("status") == "map_failed"),
+        "admitted": sum(1 for u in flat if u.get("admitted") is True),
+        "not_admitted": sum(1 for u in flat if u.get("status") == "not_admitted"),
+        "persist_committed": sum(
+            1 for u in flat if u.get("persist") in {"committed", "committed_new"}
+        ),
+        "persist_revision_added": sum(
+            1 for u in flat if u.get("persist") == "revision_added"
+        ),
+        "persist_skipped_duplicate": sum(
+            1 for u in flat if u.get("persist") == "skipped_duplicate"
+        ),
+        "persist_rolled_back": sum(
+            1 for u in flat if u.get("persist") == "rolled_back"
+        ),
+        "paper_input_failed": sum(
+            1 for pr in paper_results if pr.get("status") == "paper_input_failed"
+        ),
+        "ocr_source_defect": sum(
+            1 for pr in paper_results if pr.get("status") == "ocr_source_defect"
+        ),
+    }
+
+
 def run_papers(
     papers: list[PaperInput],
     target_db: str,
@@ -731,20 +767,7 @@ def run_papers(
 
     # --- 汇总 ---
     flat = [u for pr in summary["papers"] for u in pr.get("units", [])]
-    summary["totals"] = {
-        "papers": len(papers),
-        "units_in": len(flat),
-        "excluded": sum(1 for u in flat if u.get("status") == "excluded"),
-        "mapped": sum(1 for u in flat if u.get("status") not in ("map_failed", "excluded") and u.get("status") != "paper_input_failed"),
-        "map_failed": sum(1 for u in flat if u.get("status") == "map_failed"),
-        "admitted": sum(1 for u in flat if u.get("admitted") is True),
-        "not_admitted": sum(1 for u in flat if u.get("status") == "not_admitted"),
-        "persist_committed": sum(1 for u in flat if u.get("persist") == "committed"),
-        "persist_skipped_duplicate": sum(1 for u in flat if u.get("persist") == "skipped_duplicate"),
-        "persist_rolled_back": sum(1 for u in flat if u.get("persist") == "rolled_back"),
-        "paper_input_failed": sum(1 for pr in summary["papers"] if pr.get("status") == "paper_input_failed"),
-        "ocr_source_defect": sum(1 for pr in summary["papers"] if pr.get("status") == "ocr_source_defect"),
-    }
+    summary["totals"] = summarize_totals(summary["papers"], flat)
     summary["finished_at"] = now()
     (out_dir / "run_summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
