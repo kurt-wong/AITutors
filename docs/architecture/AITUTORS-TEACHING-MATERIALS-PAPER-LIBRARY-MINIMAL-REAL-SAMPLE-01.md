@@ -186,7 +186,7 @@ unit OCR text
 | 起始 HEAD | `a04f79b166b734c6042d03c14b0e47de3002efbf` |
 | 起始 origin/main | `a04f79b166b734c6042d03c14b0e47de3002efbf` |
 | 起始 ahead/behind | 0 / 0 |
-| 本轮提交 | 本地 commit（见最终交付时 hash） |
+| 本轮提交 | `a88aeb2d1 feat(knowledge): add Teaching Materials minimal real sample`（本地） |
 | push | 未 push |
 | working tree | 既有 dirty work（AGENTS.md、submodule 内容、root untracked）原样保留；本任务只精确 stage 新增文件 |
 
