@@ -74,6 +74,25 @@ def test_composite_parent_child_metadata_survives_index():
     assert found
 
 
+def test_kfc_candidate_tier_gate():
+    c = connect()
+    try:
+        # V0.1 consumer_contract: fact may be cited; explanation is teaching-aid
+        # only.  The derived projection must not flip explanation to formal.
+        explanation = c.execute(
+            "select count(*) from documents where source_type='knowledge_node' "
+            "and trust_level='kfc_explanation'"
+        ).fetchone()[0]
+        bad = c.execute(
+            "select count(*) from documents where trust_level='kfc_explanation' "
+            "and eligible=1"
+        ).fetchone()[0]
+    finally:
+        c.close()
+    assert explanation > 0
+    assert bad == 0
+
+
 def test_intent_routes_are_deterministic():
     assert classify_intent("找几道数学题") == "question_search"
     assert classify_intent("什么是氧化还原反应") == "knowledge_explanation"
