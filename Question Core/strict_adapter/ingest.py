@@ -38,6 +38,33 @@ from question_core.persistence.identity_resolve import resolve_identity
 from . import ADAPTER_VERSION
 
 
+def _content_equivalent_ignoring_asset_provenance(latest, new_revision) -> bool:
+    """Compare revision facts while ignoring asset provenance-only fields.
+
+    ``QuestionContent.assets[].source_id`` / ``storage_path`` / ``note``
+    describe where an image was read from; they are not question content.
+    Re-copying the same OCR markdown under a new filename must not mint a new
+    Revision when the image bytes (``content_hash``), text, answers and
+    explanation are unchanged.  Identity and the canonical content hash stay
+    untouched; this is only the C1 duplicate decision.
+    """
+    def normalized(revision) -> str:
+        content = revision.content.model_dump(mode="json")
+        for asset in content.get("assets") or []:
+            for key in ("source_id", "storage_path", "note"):
+                asset.pop(key, None)
+        payload = {
+            "content": content,
+            "answers": [answer.model_dump(mode="json") for answer in revision.answers],
+            "explanation_blocks": [
+                block.model_dump(mode="json") for block in revision.explanation_blocks
+            ],
+        }
+        return json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+
+    return normalized(latest) == normalized(new_revision)
+
+
 def _candidate_exists(repo, key: str) -> bool:
     try:
         repo.get_candidate_by_key(key, ADAPTER_VERSION)
@@ -116,13 +143,18 @@ def persist_mapping(repo, mapping, admission, *, paper_id: str) -> dict[str, Any
     latest = max(existing.revisions, key=lambda r: r.revision_number)
     record["question_id"] = str(question_id)
 
-    if latest.content_hash == new_revision.content_hash:
+    if latest.content_hash == new_revision.content_hash or _content_equivalent_ignoring_asset_provenance(
+        latest, new_revision
+    ):
         if not _candidate_exists(repo, key):
             repo.save_candidate(candidate)
         record.update(
             persist="skipped_duplicate",
             revision_id=str(latest.revision_id),
             revision_number=latest.revision_number,
+            content_equivalent_ignoring_asset_provenance=(
+                latest.content_hash != new_revision.content_hash
+            ),
         )
         return record
 
