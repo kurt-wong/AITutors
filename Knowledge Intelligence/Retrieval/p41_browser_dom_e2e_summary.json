@@ -1,0 +1,59 @@
+{
+ "browser": "Microsoft Edge (Playwright headless)",
+ "frontend": "http://127.0.0.1:3000",
+ "backend": "http://127.0.0.1:8001",
+ "load": {
+  "status": "PASS",
+  "title": "DeepTutor chat",
+  "console_errors": 0,
+  "ws_frames": 447
+ },
+ "knowledge_query": {
+  "status": "PASS",
+  "query": "离子共存的知识点是什么？",
+  "source_footer": true,
+  "citations": [
+   "[S1]",
+   "[S2]"
+  ],
+  "console_errors": 0,
+  "screenshot": "runs/p41_browser_knowledge_final.png"
+ },
+ "question_solve": {
+  "status": "PASS",
+  "query": "这道数学题的答案和解析是什么？抛物线焦点",
+  "source_footer": true,
+  "citations": [
+   "[S1]",
+   "[S2]",
+   "[S3]"
+  ],
+  "qcore_only": true,
+  "console_errors": 0,
+  "screenshot": "runs/p41_browser_question_final.png"
+ },
+ "context_followup": {
+  "status": "PASS",
+  "query": "刚才那道题的焦点为什么是这个位置？",
+  "source_footer": true,
+  "citations": [
+   "[S1]",
+   "[S2]"
+  ],
+  "console_errors": 0,
+  "screenshot": "runs/p41_browser_followup_final.png"
+ },
+ "feature_flag_fallback": {
+  "status": "PASS",
+  "flag": "DEEPTUTOR_P41_ORCHESTRATOR=0",
+  "query": "你好，请简短回复。",
+  "answer": "你好！有什么我可以帮你的吗？",
+  "current_source_footer": false,
+  "console_errors": 0,
+  "screenshot": "runs/p41_browser_fallback2.png"
+ },
+ "e2e_evidence": {
+  "p41_browser_e2e.json": "runs/p41_browser_e2e.json",
+  "p41_browser_question_followup.json": "runs/p41_browser_question_followup.json"
+ }
+}
