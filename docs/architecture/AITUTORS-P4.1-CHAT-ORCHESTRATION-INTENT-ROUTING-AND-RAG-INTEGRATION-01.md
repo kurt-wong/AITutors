@@ -117,7 +117,7 @@ Intents:
 
 Rules are deterministic: explicit learning words first, then question/solve patterns, then subject/domain knowledge, then general. Subject inference uses subject names plus domain terms (函数/电场/氧化/细胞/…). A continuation with “刚才那道题/上一题” inherits question context from recent user history.
 
-Router tests: **30/30 cases** plus 10 contract/integration tests, 40 passed.
+Router tests: **30/30 cases** plus 11 contract/integration tests (including source dedupe), 41 passed.
 
 ## 5. Module Results and Evidence
 
@@ -250,6 +250,7 @@ DELTA = 0
 - Root P4.1 implementation/report: see final commit after this report.
 - DeepTutor P4.1 code: `ba8d4fca4`, test fix `e579f6085`, source dedupe `3c18e5df2`, g3 provenance `92ada5c2d`; pushed to `fork/aitutor/p4-unified-retrieval`.
 - Root gitlink updated to `92ada5c2d`; upstream HKUDS remains 403 and is not used.
+- Root final closure commit follows this report; DeepTutor fork branch is at `92ada5c2d`.
 - Preprocessing unchanged.
 
 ## 11. Remaining Issues
