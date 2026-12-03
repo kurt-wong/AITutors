@@ -1,0 +1,15 @@
+{
+ "transport": "websocket",
+ "query": "离子共存的知识点是什么？",
+ "event_count": 3123,
+ "session_id": "unified_1796313941876_a25f4e7e",
+ "turn_id": "turn_1796313941910_d029887a00",
+ "completed": true,
+ "source_footer_stream": true,
+ "citations": [
+  "[S1]",
+  "[S2]"
+ ],
+ "answer_chars": 1708,
+ "protocol_errors": []
+}

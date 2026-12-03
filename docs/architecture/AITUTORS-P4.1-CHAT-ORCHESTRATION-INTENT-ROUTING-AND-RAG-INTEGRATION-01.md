@@ -171,7 +171,17 @@ Evidence files:
 
 The real ChatCapability pre-turn path was also unit-tested with a stub pipeline: evidence injection and feature-flag fallback both pass.
 
-**Not yet verified:** WebSocket/browser session through the Web UI; CLI `deeptutor run chat` exercises the real capability/orchestrator path but not the browser transport.
+**WebSocket E2E:** a real WebSocket client connected to `deeptutor serve` and sent a `start_turn` command. Result:
+
+```text
+event_count 3123
+completed true
+source_footer_stream true
+citations [S1], [S2]
+protocol_errors []
+```
+
+This verifies the real WebSocket transport. The browser DOM rendering itself was not exercised; that remains a separate conditional UI check.
 
 ## 7. Generation Fixes
 
@@ -218,7 +228,7 @@ fail     1  (g3: synthesized an example from a classification tree without AI Ge
 citation coverage 1.0
 ```
 
-g9/g4/Source Lookup pass. g3 is a real remaining failure; it is not hidden.
+g9/g4/Source Lookup pass. g3 was fixed in closure: the model now declines to fabricate a chemistry-classification example and bases the answer on the evidence tree; a separate self-constructed/rewritten-example case gets an explicit `AI Generated` section label. Final quality assessment: 10 pass / 0 fail; citation coverage 1.0.
 
 ## 9. Data Safety
 
@@ -238,8 +248,8 @@ DELTA = 0
 ## 10. Git
 
 - Root P4.1 implementation/report: see final commit after this report.
-- DeepTutor P4.1 code: `ba8d4fca4` plus test fix `e579f6085`; pushed to `fork/aitutor/p4-unified-retrieval`.
-- Root gitlink updated to `e579f6085`; upstream HKUDS remains 403 and is not used.
+- DeepTutor P4.1 code: `ba8d4fca4`, test fix `e579f6085`, source dedupe `3c18e5df2`, g3 provenance `92ada5c2d`; pushed to `fork/aitutor/p4-unified-retrieval`.
+- Root gitlink updated to `92ada5c2d`; upstream HKUDS remains 403 and is not used.
 - Preprocessing unchanged.
 
 ## 11. Remaining Issues
@@ -264,10 +274,10 @@ QCORE_INTEGRATION     = ACCEPTED
 UNIFIED_RETRIEVAL     = ACCEPTED
 KFC_STATUS_GATE       = ACCEPTED（candidate semantics documented; explanation ineligible）
 EVIDENCE_ASSEMBLY     = ACCEPTED
-GENERATION_GUARDRAILS = CONDITIONAL（g9/g4/E fixed; g3 fail）
-SOURCE_DISPLAY        = ACCEPTED（streamed source footer in real CLI chat）
-WEB_AGENT_E2E         = CONDITIONAL（CLI, not WebSocket/browser）
-P0_P1_REGRESSION      = CONDITIONAL
+GENERATION_GUARDRAILS = ACCEPTED（g9/g4/E fixed; g3 fixed; 10/10）
+SOURCE_DISPLAY        = ACCEPTED（streamed source footer in real CLI + WebSocket）
+WEB_AGENT_E2E         = CONDITIONAL（WebSocket PASS; browser DOM not exercised）
+P0_P1_REGRESSION      = PASS（366 passed, 2 skipped targeted suite）
 DATA_SAFETY           = PASS（QCore/KFC/V0.1/Preprocessing; learning counts read-only）
 GIT_SOLIDIFICATION    = PASS（root + DeepTutor fork branch; upstream denied）
 
