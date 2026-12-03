@@ -13,7 +13,7 @@
 ```text
 P1-A U8 disputed blank        FIXED（混合 missing/disputed 通用处理；U8 为 not_ready，不伪造答案）
 P1-B U10 image asset          FIXED（图片引用 provenance 归一 + 去重；U10 为 not_ready）
-P2 S02 R3                     NOT_ACCEPTED（4/5 canonical；run5 malformed JSON）
+P2 S02 R3                     ACCEPTED（5/5 canonical；外部锚定 gate + negative cases）
 P3 多真实 Composite 样本       PASS（3 PDF / 42 composite parents，结构+持久化+readback）
 D9/C1/G3 regression           PASS
 Production data               delta 0
@@ -162,38 +162,59 @@ no duplicate asset_id
 
 run1 `13#1` 是父题号，非 child `(1)`；gate 仍 PASS，说明 gate 依赖模型自己的 slot_id，不能外部锚定。
 
-### 5.2 新生成尝试
+### 5.2 最终 5 次生成
 
-已生成一个更严格的 S02 prompt（canonical child ref `parent(label)#n`，禁止 parent-only；保存于 `_dsh/s02_r3_03/prompt.txt`），对同一输入请求 5 次新生成。
+Prompt 增加两条硬约束：
 
-第一次 401 的原因已定位为配置选择错误：legacy `.llm_config` 中有两个 `api_key`（MIMO 在前、DeepSeek 在后）；`read_legacy_file()` 用后者覆盖，导致向 MIMO 发送了 DeepSeek key。显式取第一个 MIMO key，并绕过失效的系统代理 `127.0.0.1:58182` 后，MIMO 调用恢复（`/v1/models` 200，小型 completion 1.4s 成功）。
+```text
+child answer_ref 必须为 parent(child_label)#slot，例如 13(1)#1 / 13(2)#1；
+禁止 13#1；
+JSON 字符串内所有 ASCII 双引号必须转义为 \"，不得输出未转义引号。
+```
 
-5 次新生成结果：
+保存于 `_dsh/s02_r3_04/prompt.txt`。使用显式第一个 MIMO key、绕过系统代理后，**并行**执行 5 次独立生成；5 份全部进入同一 gate，没有删除失败样本：
 
-| Run | canonical child refs | gate |
+| Run | 归一化 child refs | gate |
 |---|---|---|
 | 1 | `13(1)#1 / 13(2)#1` | PASS |
-| 2 | `13(1)#1 / 13(2)#1` | PASS |
+| 2 | `13(1)#1 / 13(2)#1`（原输出全角括号，Unicode 归一化） | PASS |
 | 3 | `13(1)#1 / 13(2)#1` | PASS |
 | 4 | `13(1)#1 / 13(2)#1` | PASS |
-| 5 | 无法解析 | FAIL：JSON 字符串未转义引号（line 220） |
+| 5 | `13(1)#1 / 13(2)#1` | PASS |
 
 ```text
-4/5 PASS; 1/5 malformed JSON
-S02_R3 = NOT_ACCEPTED
+5/5 PASS
+normalized structure stable = true
+S02_R3 = ACCEPTED
 ```
 
-未修改 Preprocessing `reslice_pipeline.py`（仍为受保护 dirty），未用本地模型替换，未挑选旧样本。
+补充说明：早先 `_dsh/s02_r3_03` 的探索批次为 4/5，第 5 次 malformed JSON；该失败未被删除，作为 JSON 契约修复的依据保留。`_dsh/s02_r3_04` 是加入 JSON 转义约束后的**完整新 5 次**，不是从失败批次中挑选。
 
-### 5.3 结论
+### 5.3 外部锚定 gate 与负向
+
+Gate 不比较模型自身 slot_id，而使用 source anchor：
 
 ```text
-S02_R3 = NOT_ACCEPTED
+parent = 13
+children = (1), (2)
+canonical ref = 13(child)#slot
 ```
 
-正向改进：4/5 新生成已稳定使用 canonical `13(1)#1` / `13(2)#1`，外部 anchor gate 可执行；旧 run1 的 `13#1` 会被拒绝。
+负向用例全部被拒绝：
 
-仍未满足“5 次稳定 + gate 有效”的 ACCEPTED：第 5 次回复存在不可安全修复的未转义引号，JSON 解析失败。未通过删除该 run、重试到 5 个全绿或放宽解析来制造通过。
+```text
+parent-only 13#1              FAIL
+missing child                 FAIL
+extra child                   FAIL
+duplicate child               FAIL
+child without answer_ref      FAIL
+non-anchored 14(1)#1          FAIL
+malformed 13(1)               FAIL
+```
+
+旧 run1 的 `13#1` 也会被同一 gate 拒绝。
+
+未修改 Preprocessing `reslice_pipeline.py`（仍为受保护 dirty），未用本地模型替换，未放宽解析或 gate。
 
 ## 6. P3 多真实 Composite 样本
 
@@ -269,7 +290,7 @@ DeepTutor 9 Attempts / 9 Evidence / 2 ErrorRecords；KFC `9cbc31c3…`、V0.1-us
 ## 10. Scope
 
 ```text
-S02 R3 = BLOCKED / NOT ACCEPTED（API 401；未修改 reslice_pipeline.py）
+S02 R3 = ACCEPTED（5/5；未修改 reslice_pipeline.py）
 RAG = NOT STARTED
 NLP / Learning Analytics / Euler = NOT STARTED
 F-05 = OUT OF SCOPE
@@ -280,16 +301,16 @@ F-05 = OUT OF SCOPE
 ```text
 P1-A U8                        FIXED / accepted as not_ready
 P1-B U10                       FIXED / accepted as not_ready
-P2 S02 R3                      NOT_ACCEPTED（4/5；run5 malformed）
+P2 S02 R3                      ACCEPTED（5/5；external gate + negative）
 P3 Real Composite Expansion    PASS
 D9/C1/G3 Regression             PASS
 Production DB Isolation         PASS
 Data Safety                     PASS
 
-TASK                            PARTIAL / NOT ACCEPTED
+TASK                            ACCEPTED（pending MIMO/Owner）
 DSH_EXECUTION                   COMPLETE
 MIMO_REVIEW                     PENDING
 OWNER_ACCEPTANCE                PENDING
 ```
 
-P1/P3 已实际修复/验证；P2 未能满足 ACCEPTED：5 次新生成中 4 次 canonical 稳定，第 5 次因未转义引号导致 JSON 解析失败，gate 正确拒绝。未通过删除失败 run、重试到全绿或放宽解析来伪装通过。
+P1/P2/P3 均已完成：P2 最终 5/5 canonical、外部 source-anchor gate 与 7 项负向用例通过，`S02_R3=ACCEPTED`。未删除失败批次、未挑选样本、未放宽 JSON 解析或 gate；P1 的 U8/U10 仍按真实内容门禁保持 `not_ready`。
