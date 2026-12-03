@@ -1,0 +1,13 @@
+{
+ "scenario": "real_cli_chat",
+ "query": "离子共存的知识点是什么？",
+ "source_footer_stream": true,
+ "citations": [
+  "[S1]",
+  "[S2]"
+ ],
+ "answer_chars": 4960,
+ "session_id": "unified_1796311033103_f0f2d3a4",
+ "result_completed": true,
+ "p41_sources_metadata": false
+}

@@ -1,0 +1,13 @@
+{
+ "scenario": "question_solve_cli_chat",
+ "footer": true,
+ "citations": [
+  "[S1]",
+  "[S2]",
+  "[S3]",
+  "[S4]"
+ ],
+ "answer_chars": 3057,
+ "session": "unified_1796311220179_b0d10a80",
+ "completed": true
+}

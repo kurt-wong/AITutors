@@ -6,8 +6,8 @@
   "cases": 33,
   "positive": 23,
   "recall_at_5": 0.9565,
-  "precision_at_5": 0.4043,
-  "mrr": 0.6558,
+  "precision_at_5": 0.4116,
+  "mrr": 0.6848,
   "source_accuracy": 1.0,
   "revision_accuracy": 0.9565,
   "evidence_coverage": 0.9565,
@@ -43,8 +43,8 @@
    "cases": 11,
    "positive": 10,
    "recall_at_5": 0.9,
-   "precision_at_5": 0.1983,
-   "mrr": 0.5,
+   "precision_at_5": 0.215,
+   "mrr": 0.5667,
    "source_accuracy": 1.0,
    "revision_accuracy": 0.9,
    "evidence_coverage": 0.9,
@@ -73,7 +73,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 2.2,
+   "latency_ms": 2.15,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 3,
@@ -106,7 +106,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 1.18,
+   "latency_ms": 1.24,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 4,
@@ -136,7 +136,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 1.01,
+   "latency_ms": 1.05,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 1,
@@ -170,7 +170,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 9.08,
+   "latency_ms": 8.81,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 5,
@@ -200,7 +200,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 1.4,
+   "latency_ms": 1.39,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 1,
@@ -230,7 +230,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.56,
+   "latency_ms": 0.55,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 1,
@@ -263,7 +263,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 8.18,
+   "latency_ms": 7.77,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 4,
@@ -295,7 +295,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 1.05,
+   "latency_ms": 1.04,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 3,
@@ -329,7 +329,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 9.0,
+   "latency_ms": 10.06,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 5,
@@ -362,7 +362,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 8.39,
+   "latency_ms": 8.48,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 4,
@@ -392,7 +392,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.87,
+   "latency_ms": 1.06,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 1,
@@ -422,7 +422,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.65,
+   "latency_ms": 0.69,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 1,
@@ -453,7 +453,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.68,
+   "latency_ms": 0.73,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 2,
@@ -482,7 +482,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 7.22,
+   "latency_ms": 7.35,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 2,
@@ -510,7 +510,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 5.42,
+   "latency_ms": 5.65,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 1,
@@ -539,7 +539,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 8.44,
+   "latency_ms": 8.28,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 2,
@@ -565,7 +565,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 7.01,
+   "latency_ms": 6.94,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 0,
@@ -591,7 +591,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 3.1,
+   "latency_ms": 3.06,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 0,
@@ -619,7 +619,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 8.71,
+   "latency_ms": 8.94,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 1,
@@ -648,7 +648,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 0.9,
+   "latency_ms": 1.02,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 2,
@@ -674,7 +674,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 8.2,
+   "latency_ms": 8.3,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 0,
@@ -700,7 +700,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 7.7,
+   "latency_ms": 7.63,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 0,
@@ -732,7 +732,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 11.17,
+   "latency_ms": 10.88,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 6,
@@ -769,7 +769,7 @@
    "latency_ms": 1.0,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
-    "candidate_rows": 16,
+    "candidate_rows": 13,
     "routed_sources": [
      "knowledge_node"
     ],
@@ -784,26 +784,26 @@
    "negative": false,
    "intent": "knowledge_explanation",
    "hit_ids": [
-    "kfcc2:9e14133473fecb4c",
     "kfcc2:eff3999404019e84",
     "kfcc2:39d9ca0cba232222",
-    "kfcc2:31c47e05ea4739ef",
-    "kfch2:化学:3a74542918c0b4d8"
+    "kfch2:化学:3a74542918c0b4d8",
+    "kfch2:化学:1e8048ea96c4b072",
+    "kfch2:化学:3932ed72a0d53ff3"
    ],
    "expected": [
     "kfcc2:39d9ca0cba232222"
    ],
    "recall_at_5": true,
    "precision_at_5": 0.2,
-   "mrr": 0.3333333333333333,
+   "mrr": 0.5,
    "source_accuracy": true,
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 1.03,
+   "latency_ms": 0.91,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
-    "candidate_rows": 20,
+    "candidate_rows": 17,
     "routed_sources": [
      "knowledge_node"
     ],
@@ -833,7 +833,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.81,
+   "latency_ms": 0.68,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 4,
@@ -852,23 +852,22 @@
    "intent": "knowledge_explanation",
    "hit_ids": [
     "kfch2:化学:cea722ec98439257",
-    "kfcc2:2bc37f22c62ad066",
     "kfcc2:0665f6e8cfe60102"
    ],
    "expected": [
     "kfch2:化学:cea722ec98439257"
    ],
    "recall_at_5": true,
-   "precision_at_5": 0.3333333333333333,
+   "precision_at_5": 0.5,
    "mrr": 1.0,
    "source_accuracy": true,
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.59,
+   "latency_ms": 0.87,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
-    "candidate_rows": 3,
+    "candidate_rows": 2,
     "routed_sources": [
      "knowledge_node"
     ],
@@ -899,7 +898,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.69,
+   "latency_ms": 0.76,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 10,
@@ -933,10 +932,10 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.92,
+   "latency_ms": 0.89,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
-    "candidate_rows": 10,
+    "candidate_rows": 9,
     "routed_sources": [
      "knowledge_node"
     ],
@@ -967,7 +966,7 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.78,
+   "latency_ms": 0.81,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 10,
@@ -988,8 +987,8 @@
     "kfcc2:5251b704464bb78e",
     "kfcc2:e66a02d3b60ca7a9",
     "kfch2:化学:be0e4226d156354f",
-    "kfcc2:551edadb4b208b7b",
-    "kfcc2:f327fe4ce62954f7"
+    "kfcc2:f327fe4ce62954f7",
+    "kfch2:化学:3e61cfa24ba32a6d"
    ],
    "expected": [
     "kfch2:化学:be0e4226d156354f"
@@ -1001,10 +1000,10 @@
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.66,
+   "latency_ms": 0.76,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
-    "candidate_rows": 6,
+    "candidate_rows": 5,
     "routed_sources": [
      "knowledge_node"
     ],
@@ -1035,7 +1034,7 @@
    "revision_accuracy": false,
    "evidence_coverage": false,
    "leakage": 0,
-   "latency_ms": 0.82,
+   "latency_ms": 0.9,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
     "candidate_rows": 10,
@@ -1053,26 +1052,26 @@
    "negative": false,
    "intent": "knowledge_explanation",
    "hit_ids": [
-    "kfcc2:551edadb4b208b7b",
     "kfcc2:f327fe4ce62954f7",
     "kfch2:化学:3e61cfa24ba32a6d",
     "kfcc2:5251b704464bb78e",
-    "kfcc2:e66a02d3b60ca7a9"
+    "kfcc2:e66a02d3b60ca7a9",
+    "kfch2:化学:be0e4226d156354f"
    ],
    "expected": [
     "kfcc2:f327fe4ce62954f7"
    ],
    "recall_at_5": true,
    "precision_at_5": 0.2,
-   "mrr": 0.5,
+   "mrr": 1.0,
    "source_accuracy": true,
    "revision_accuracy": true,
    "evidence_coverage": true,
    "leakage": 0,
-   "latency_ms": 0.59,
+   "latency_ms": 0.63,
    "diagnostics": {
     "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
-    "candidate_rows": 6,
+    "candidate_rows": 5,
     "routed_sources": [
      "knowledge_node"
     ],

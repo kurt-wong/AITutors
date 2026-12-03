@@ -237,12 +237,17 @@ def iter_knowledge() -> Iterable[dict[str, Any]]:
             "subject": c.get("subject"),
             "chapter": "第一章 物质及其变化",
             "source_status": c.get("status") or "candidate",
-            "trust_level": "kfc_content",
-            "eligible": c.get("status") == "candidate",
+            "trust_level": (
+                "kfc_fact" if c.get("consumer_tier") == "fact" else "kfc_explanation"
+            ),
+            # V0.1 consumer_contract: only consumer_tier=fact may be cited as
+            # textbook knowledge; explanation is teaching-aid / review-only.
+            "eligible": c.get("consumer_tier") == "fact",
             "text": text,
             "metadata": {
                 "title": c.get("title"),
                 "body": c.get("body"),
+                "consumer_tier": c.get("consumer_tier"),
                 "related_node_ids": c.get("related_node_ids") or [],
             },
             "evidence_refs": c.get("source_refs") or [],

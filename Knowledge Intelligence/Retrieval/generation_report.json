@@ -6,7 +6,7 @@
    "query": "什么是氧化还原反应？",
    "subject": "化学",
    "intent": "knowledge_explanation",
-   "answer": "氧化还原反应是指有电子转移（得失或共用电子对偏移）发生的化学反应。在反应过程中，某些元素的化合价会发生变化：化合价降低的过程称为还原反应 [S2]，化合价升高的过程称为氧化反应。这类反应通常涉及电子的转移，可以通过双线桥法来分析同一元素原子在反应前后的得失电子情况，以明确电子转移的方向和数目 [S4]。此外，氧化还原反应也常与离子共存问题相关联，因为某些离子间可能发生氧化还原反应而导致无法大量共存 [S3]。",
+   "answer": "氧化还原反应是指有电子转移（得失或共用电子对偏移）发生的化学反应，其本质特征是反应前后元素的化合价发生变化 [S2]。在分析这类反应时，常用双线桥法来标出同一元素原子在反应前后的得失电子情况，以明确电子转移的方向和数目 [S4]。此外，氧化还原反应也常与离子共存问题相关联，因为某些离子间若能发生氧化还原反应，则不能大量共存于同一溶液中 [S3]。\n\n---\n来源：\n[S1] 知识节点 碱性氧化物 (kfch2:化学:8b1950ce3af41058)\n[S2] 知识节点 kfcc2:39d9ca0cba232222 (kfcc2:39d9ca0cba232222)\n[S3] 知识节点 离子共存 (kfch2:化学:cea722ec98439257)\n[S4] 知识节点 双线桥法 (kfch2:化学:be0e4226d156354f)\n[S5] 知识节点 歧化反应规律 (kfch2:化学:6346adcc246472b9)",
    "sources": [
     {
      "label": "S1",
@@ -19,7 +19,13 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "碱性氧化物",
+      "aliases": [],
+      "description": "能与酸反应生成盐和水，且生成物仅为盐和水的氧化物。",
+      "scope": "属于氧化物中的一类，判断依据是氧化物与酸反应后的产物；金属氧化物不一定是碱性氧化物（如Mn₂O₇是酸性氧化物、Al₂O₃是两性氧化物），与酸性氧化物、两性氧化物相区分。"
+     }
     },
     {
      "label": "S2",
@@ -33,7 +39,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "title": "还原反应",
+      "body": "得到电子（或电子对偏向），物质所含元素化合价降低的反应。",
+      "consumer_tier": "fact",
+      "related_node_ids": [
+       "kfch2:化学:1e8048ea96c4b072"
+      ]
+     }
     },
     {
      "label": "S3",
@@ -46,7 +60,16 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "离子共存",
+      "aliases": [
+       "离子大量共存判断",
+       "离子大量共存"
+      ],
+      "description": "指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形。",
+      "scope": "判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用。"
+     }
     },
     {
      "label": "S4",
@@ -59,7 +82,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "双线桥法",
+      "aliases": [
+       "双线桥"
+      ],
+      "description": "用两条箭头分别标出反应前后同一元素原子得失电子情况的表示方法。",
+      "scope": "用于分析氧化还原反应中的电子转移方向和数目，须先标化合价、箭头指向同种变价元素，并保证得、失电子总数相等；与单线桥法相区别。"
+     }
     },
     {
      "label": "S5",
@@ -72,18 +103,28 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "歧化反应规律",
+      "aliases": [
+       "歧化规律"
+      ],
+      "description": "同种元素在反应中一部分化合价升高、另一部分降低，生成不同价态产物的氧化还原反应规律。",
+      "scope": "常见于具有多种价态的元素（如Cl、S、N、P）与碱或水等反应；应与价态归中规律相区分。"
+     }
     }
    ],
    "citations": [
+    "1",
     "2",
     "3",
-    "4"
+    "4",
+    "5"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 12643.95,
+   "latency_ms": 5837.46,
    "quality": "pass",
-   "quality_reason": "定义与电子转移/化合价，带来源",
+   "quality_reason": "定义/转移/化合价，有引用",
    "has_citation": true
   },
   {
@@ -91,7 +132,7 @@
    "query": "胶体的聚沉是什么？",
    "subject": "化学",
    "intent": "knowledge_explanation",
-   "answer": "胶体的聚沉是指胶体在一定条件下失去稳定性而发生聚集沉淀的现象。根据现有证据，胶体具有介稳性，其稳定性介于溶液和浊液之间，但这种介稳状态并非热力学稳定 [S2]。当胶体受到加热、加入电解质等外界条件影响时，会破坏其介稳平衡，导致胶粒聚集形成较大颗粒而沉降，即发生聚沉 [S2]。因此，聚沉是胶体分散系在特定扰动下由介稳态向不稳定态转变的结果。",
+   "answer": "胶体的聚沉是指胶体在一定条件下失去稳定性，从而发生聚集沉淀的现象。根据现有证据，胶体具有介稳性，其稳定性介于溶液和浊液之间 [S2]。当遇到加热、加入电解质等条件时，胶体会发生聚沉 [S2]。电泳是胶体带电微粒在外电场作用下的定向移动现象，与聚沉不同 [S1]；丁达尔效应是光束通过胶体时产生的光路现象，也与聚沉无关 [S5]；渗析则是利用半透膜提纯胶体的方法 [S3][S4]。因此，聚沉是胶体稳定性被破坏后的结果，常见诱因包括加入电解质或加热等。\n\n---\n来源：\n[S1] 知识节点 电泳 (kfch2:化学:c518f1a1630e17e4)\n[S2] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f)\n[S3] 知识节点 渗析 (kfch2:化学:523084d9caf58bd9)\n[S4] 知识节点 kfcc2:6850570d99c9bd8b (kfcc2:6850570d99c9bd8b)\n[S5] 知识节点 丁达尔效应 (kfch2:化学:c36eb81aee66e41e)",
    "sources": [
     {
      "label": "S1",
@@ -104,7 +145,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "电泳",
+      "aliases": [
+       "胶体的电泳"
+      ],
+      "description": "胶体中的带电微粒在外电场作用下发生定向移动的现象。",
+      "scope": "研究对象是胶体分散质微粒，需具备外加直流电场和微粒带电两个条件，如Fe(OH)₃胶体微粒带正电时向阴极移动；与丁达尔效应同属胶体性质但不能混同。"
+     }
     },
     {
      "label": "S2",
@@ -117,7 +166,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "胶体的介稳性",
+      "aliases": [
+       "介稳性"
+      ],
+      "description": "胶体在一定条件下能稳定存在，其稳定性介于溶液和浊液之间的性质。",
+      "scope": "属于胶体分散系的稳定性特征；介稳不等于热力学稳定，遇加热、加电解质等可发生聚沉。"
+     }
     },
     {
      "label": "S3",
@@ -130,7 +187,16 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "渗析",
+      "aliases": [
+       "胶体渗析",
+       "透析"
+      ],
+      "description": "利用半透膜分离胶体中的杂质分子或离子，从而提纯、精制胶体的方法。",
+      "scope": "依据胶体粒子不能透过半透膜而小分子和离子可透过；应与过滤分离浊液相区分。"
+     }
     },
     {
      "label": "S4",
@@ -144,7 +210,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "title": "渗析",
+      "body": "利用半透膜分离胶体中的杂质分子或离子，提纯、精制胶体的方法称为渗析。",
+      "consumer_tier": "fact",
+      "related_node_ids": [
+       "kfch2:化学:523084d9caf58bd9"
+      ]
+     }
     },
     {
      "label": "S5",
@@ -157,16 +231,28 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "丁达尔效应",
+      "aliases": [
+       "丁达尔现象"
+      ],
+      "description": "光束通过胶体时出现一条光亮“通路”的现象，由胶体粒子对光线散射形成。",
+      "scope": "是胶体的特征性质，只适用于分散质粒子大小在1~100 nm的分散系；常用作区分溶液和胶体的实验依据，与电泳等胶体性质并列。"
+     }
     }
    ],
    "citations": [
-    "2"
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 5895.74,
+   "latency_ms": 7954.35,
    "quality": "pass",
-   "quality_reason": "聚沉定义与介稳性，带来源",
+   "quality_reason": "聚沉定义与介稳性，有引用",
    "has_citation": true
   },
   {
@@ -174,7 +260,7 @@
    "query": "找一道化学物质分类的例题",
    "subject": "化学",
    "intent": "example_learning",
-   "answer": "现有证据中**没有**包含“化学物质分类”的例题。\n\n证据 [S1] 虽然涉及氧化物的分类（如碱性氧化物、两性氧化物等），但其内容仅为树状图，未提供具体的例题题目或解答过程；证据 [S2] 至 [S5] 均为化学反应方程式书写、实验装置缺陷判断、平衡常数图像分析或物质制备流程等题目，均不属于“化学物质分类”的例题范畴。\n\n因此，依据现有证据，无法提供一道化学物质分类的例题。",
+   "answer": "下面是一道关于**氧化物分类**的例题（基于证据 [S1] 中的树状图整理而成）：\n\n---\n\n### 例题：氧化物的分类\n\n已知氧化物可按组成元素和性质分为以下几类：\n\n- **金属氧化物**  \n  - 碱性氧化物（如 K₂O、CuO）  \n  - 两性氧化物（如 Al₂O₃）  \n  - 酸性氧化物（如 SO₃、Mn₂O₇）  \n  - 不成盐氧化物（如 NO、CO）  \n\n- **非金属氧化物**  \n  - 酸性氧化物（如 CO₂、SO₂）  \n  - 不成盐氧化物（如 H₂O）  \n\n请根据上述分类，判断下列物质属于哪一类氧化物，并说明理由：\n\n1. K₂O  \n2. Al₂O₃  \n3. SO₃  \n4. NO  \n5. CO₂  \n\n---\n\n### 参考答案与解析\n\n1. **K₂O** —— **碱性氧化物**。钾是活泼金属，其氧化物溶于水生成强碱 KOH，符合碱性氧化物的定义。  \n2. **Al₂O₃** —— **两性氧化物**。铝的氧化物既能与酸反应生成盐和水，也能与强碱反应生成盐和水，故为两性。  \n3. **SO₃** —— **酸性氧化物**。硫的非金属氧化物，与水反应生成硫酸 H₂SO₄，属于典型的酸性氧化物。  \n4. **NO** —— **不成盐氧化物**。一氧化氮不与水直接反应生成酸或碱，也不与大多数酸碱发生中和反应，归为不成盐氧化物。  \n5. **CO₂** —— **酸性氧化物**。二氧化碳溶于水形成碳酸 H₂CO₃，是常见的非金属酸性氧化物。\n\n---\n\n这道题紧扣证据 [S1] 中给出的氧化物分类树状图，涵盖了碱性、两性、酸性、不成盐四类金属氧化物以及非金属氧化物的典型代表，适合作为课堂练习或作业题目。\n\n---\n来源：\n[S1] 教辅 unit=tmu-7ca5d9ee-p07-img PDF页=7\n[S2] 教辅 unit=tmu-7ca5d9ee-p22-u024 PDF页=22\n[S3] QCore 题目 0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9 revision=060793aa-89a4-41e5-b820-acd8d047bcd5\n[S4] QCore 题目 636f0e80-ce50-4ab4-92b3-d53344f9a547 revision=7b681929-0e3f-447a-866d-d5b72404b0e3\n[S5] QCore 题目 7efae798-1ce7-493b-8949-933fda5c4c79 revision=8d64b143-ce58-4ca4-9f0b-1399a9ff2997",
    "sources": [
     {
      "label": "S1",
@@ -190,7 +276,136 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 1,
+      "printed_page_end": 1,
+      "line_refs": [
+       {
+        "bbox": [
+         869.0,
+         1670.0,
+         908.0,
+         1712.0
+        ],
+        "line_id": "p07-l015",
+        "page": 7
+       },
+       {
+        "bbox": [
+         749.0,
+         1689.0,
+         784.0,
+         1723.0
+        ],
+        "line_id": "p07-l016",
+        "page": 7
+       },
+       {
+        "bbox": [
+         750.0,
+         1748.0,
+         784.0,
+         1781.0
+        ],
+        "line_id": "p07-l017",
+        "page": 7
+       },
+       {
+        "bbox": [
+         869.0,
+         1751.0,
+         908.0,
+         1787.0
+        ],
+        "line_id": "p07-l018",
+        "page": 7
+       },
+       {
+        "bbox": [
+         867.0,
+         1861.0,
+         871.0,
+         1870.0
+        ],
+        "line_id": "p07-l019",
+        "page": 7
+       },
+       {
+        "bbox": [
+         669.0,
+         1832.0,
+         704.0,
+         1867.0
+        ],
+        "line_id": "p07-l020",
+        "page": 7
+       },
+       {
+        "bbox": [
+         670.0,
+         1908.0,
+         703.0,
+         1943.0
+        ],
+        "line_id": "p07-l021",
+        "page": 7
+       },
+       {
+        "bbox": [
+         1144.0,
+         1923.0,
+         1179.0,
+         1959.0
+        ],
+        "line_id": "p07-l022",
+        "page": 7
+       },
+       {
+        "bbox": [
+         749.0,
+         1962.0,
+         784.0,
+         1999.0
+        ],
+        "line_id": "p07-l023",
+        "page": 7
+       },
+       {
+        "bbox": [
+         866.0,
+         1986.0,
+         910.0,
+         2035.0
+        ],
+        "line_id": "p07-l024",
+        "page": 7
+       },
+       {
+        "bbox": [
+         1144.0,
+         2056.0,
+         1179.0,
+         2092.0
+        ],
+        "line_id": "p07-l025",
+        "page": 7
+       },
+       {
+        "bbox": [
+         866.0,
+         2144.0,
+         912.0,
+         2182.0
+        ],
+        "line_id": "p07-l026",
+        "page": 7
+       }
+      ],
+      "title": "氧化物分类树状图"
+     }
     },
     {
      "label": "S2",
@@ -206,7 +421,66 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "printed_page_start": 16,
+      "printed_page_end": 16,
+      "line_refs": [
+       {
+        "bbox": [
+         205.0,
+         2582.0,
+         228.0,
+         2640.0
+        ],
+        "line_id": "p22-l033",
+        "page": 22
+       },
+       {
+        "bbox": [
+         111.0,
+         2670.0,
+         154.0,
+         2715.0
+        ],
+        "line_id": "p22-l034",
+        "page": 22
+       },
+       {
+        "bbox": [
+         210.0,
+         2755.0,
+         223.0,
+         2800.0
+        ],
+        "line_id": "p22-l035",
+        "page": 22
+       },
+       {
+        "bbox": [
+         111.0,
+         2833.0,
+         156.0,
+         2877.0
+        ],
+        "line_id": "p22-l036",
+        "page": 22
+       },
+       {
+        "bbox": [
+         110.0,
+         2916.0,
+         155.0,
+         2960.0
+        ],
+        "line_id": "p22-l037",
+        "page": 22
+       }
+      ],
+      "title": "《 例 （1）已知具有氧化性， 能够和氨气反应生成两种单质， 请写出在"
+     }
     },
     {
      "label": "S3",
@@ -221,7 +495,418 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2023山东高考真题化学（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "composite",
+        "answer_value": [
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "(1)",
+          "sub_body_local_id": "S1",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u18-st1",
+             "value_text": "检查装置气密性",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "(1)",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 596,
+               "line_end": 596,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u18-st2",
+             "value_text": "当管式炉中没有固体剩余时",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "(1)",
+             "slot_index": 1,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 596,
+               "line_end": 596,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u18-st3",
+             "value_text": "C、D之间没有干燥装置，没有处理氢气的装置",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "(1)",
+             "slot_index": 2,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 596,
+               "line_end": 596,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(1)#1",
+             "sub_label": "(1)",
+             "sub_body_local_id": "S1"
+            },
+            {
+             "slot_index": 1,
+             "slot_id": "(1)#2",
+             "sub_label": "(1)",
+             "sub_body_local_id": "S1"
+            },
+            {
+             "slot_index": 2,
+             "slot_id": "(1)#3",
+             "sub_label": "(1)",
+             "sub_body_local_id": "S1"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "检查装置气密性",
+            "当管式炉中没有固体剩余时",
+            "C、D之间没有干燥装置，没有处理氢气的装置"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "(2)",
+          "sub_body_local_id": "S2",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u18-st4",
+             "value_text": "SiHCl₃+5NaOH = Na₂SiO₃ + 3NaCl + H₂↑ + 2H₂O",
+             "form": "compressed",
+             "source_region": "answer_area",
+             "sub_label": "(2)",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 598,
+               "line_end": 598,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(2)#1",
+             "sub_label": "(2)",
+             "sub_body_local_id": "S2"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "SiHCl₃+5NaOH = Na₂SiO₃ + 3NaCl + H₂↑ + 2H₂O"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "(3)",
+          "sub_body_local_id": "S3",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u18-st5",
+             "value_text": "高温灼烧",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "(3)",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 600,
+               "line_end": 600,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u18-st6",
+             "value_text": "冷却",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "(3)",
+             "slot_index": 1,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 600,
+               "line_end": 600,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u18-st7",
+             "value_text": "AC",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "(3)",
+             "slot_index": 2,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 600,
+               "line_end": 600,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u18-st8",
+             "value_text": "$ \\frac{135.5m_2}{60m_1} \\times 100\\% $",
+             "form": "compressed",
+             "source_region": "answer_area",
+             "sub_label": "(3)",
+             "slot_index": 3,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 600,
+               "line_end": 600,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(3)#1",
+             "sub_label": "(3)",
+             "sub_body_local_id": "S3"
+            },
+            {
+             "slot_index": 1,
+             "slot_id": "(3)#2",
+             "sub_label": "(3)",
+             "sub_body_local_id": "S3"
+            },
+            {
+             "slot_index": 2,
+             "slot_id": "(3)#3",
+             "sub_label": "(3)",
+             "sub_body_local_id": "S3"
+            },
+            {
+             "slot_index": 3,
+             "slot_id": "(3)#4",
+             "sub_label": "(3)",
+             "sub_body_local_id": "S3"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "高温灼烧",
+            "冷却",
+            "AC",
+            "$ \\frac{135.5m_2}{60m_1} \\times 100\\% $"
+           ]
+          }
+         }
+        ],
+        "answer_display": null,
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": []
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u18",
+        "parent": null,
+        "subs": [
+         "S1",
+         "S2",
+         "S3"
+        ],
+        "printed_number": "18"
+       },
+       {
+        "local_id": "S1",
+        "parent": "u18",
+        "subs": [],
+        "printed_number": "(1)"
+       },
+       {
+        "local_id": "S2",
+        "parent": "u18",
+        "subs": [],
+        "printed_number": "(2)"
+       },
+       {
+        "local_id": "S3",
+        "parent": "u18",
+        "subs": [],
+        "printed_number": "(3)"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:化学:3a74542918c0b4d8",
+        "structure_id": "cs01:化学:cb36b5ef5c0f",
+        "canonical_name": "氧化还原反应",
+        "role": "primary",
+        "confidence": 0.7,
+        "evidence_quote": "合价为-1，硅元素化合价为+4，所以氢氧化钠溶液和 SiHCl₃ 反应时，要发生氧化还原反应，得到氯化钠、硅酸钠和氢气，化学方程式为： $ SiHCl_3 + 5NaOH = Na_2SiO_3 + 3NaCl ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch:化学:f91b33b9574364e0",
+        "structure_id": "cs01:化学:ebf88401ac1e",
+        "canonical_name": "二氧化硅",
+        "role": "secondary",
+        "confidence": 0.68,
+        "evidence_quote": "后，高温灼烧，在干燥器中冷却后，称量，所用仪器包括坩埚和干燥器，所得固体氧化物为二氧化硅，质量为 m_2g，则二氧化硅的物质的量为 n(SiO_2)=  $ \\frac{m_2}{60} $ mol，样品纯度",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch:化学:b7d097f6de75a9d2",
+        "structure_id": "cs01:化学:a09df4a657b4",
+        "canonical_name": "物质的量",
+        "role": "supporting",
+        "confidence": 0.68,
+        "evidence_quote": "用仪器包括坩埚和干燥器，所得固体氧化物为二氧化硅，质量为 m_2g，则二氧化硅的物质的量为 n(SiO_2)=  $ \\frac{m_2}{60} $ mol，样品纯度为  $ \\frac{\\frac{m_2",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "short_answer"
+     }
     },
     {
      "label": "S4",
@@ -236,7 +921,74 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2023山东高考真题化学（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "multi_choice",
+        "answer_value": [
+         "B"
+        ],
+        "answer_display": "B",
+        "grading_rule": "set",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": [
+         {
+          "statement_id": "u15-st1",
+          "value_text": "B",
+          "sub_label": null,
+          "slot_index": null,
+          "source_region": "answer_area",
+          "note": null
+         }
+        ]
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u15",
+        "parent": null,
+        "subs": [],
+        "printed_number": "15"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch:化学:3d4e06c16260bc8d",
+        "structure_id": "cs01:化学:cffd1c743655",
+        "canonical_name": "化学平衡常数",
+        "role": "primary",
+        "confidence": 0.7,
+        "evidence_quote": "rightleftharpoons \\mathrm{HgI}_2(aq) $ 的化学平衡常数  $ K_0 = c\\left[\\mathrm{HgI}_2(aq)\\right] $，温度不变平衡常数不变，故随  ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch:化学:c9402ff7921759df",
+        "structure_id": "cs01:化学:87e0bbef66ba",
+        "canonical_name": "化学平衡",
+        "role": "secondary",
+        "confidence": 0.68,
+        "evidence_quote": "rightleftharpoons \\mathrm{HgI}_2(aq) $ 的化学平衡常数  $ K_0 = c\\left[\\mathrm{HgI}_2(aq)\\right] $，温度不变平衡常数不变，故随",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch:化学:b7d097f6de75a9d2",
+        "structure_id": "cs01:化学:a09df4a657b4",
+        "canonical_name": "物质的量",
+        "role": "supporting",
+        "confidence": 0.68,
+        "evidence_quote": "frac{K_{1}}{K_{2}} $\nD. 溶液中 I 元素与 Hg 元素的物质的量之比始终为 2:1\nB\n【分析】由题干反应方程式  $ \\mathrm{HgI}_{2}(aq) \\rightlefth",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "multi_choice"
+     }
     },
     {
      "label": "S5",
@@ -251,18 +1003,575 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2022全国乙卷高考真题化学（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "composite",
+        "answer_value": [
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（1）",
+          "sub_body_local_id": "S1",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u9-st1",
+             "value_text": "分液漏斗和球形冷凝管",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（1）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 539,
+               "line_end": 539,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(1)#1",
+             "sub_label": "（1）",
+             "sub_body_local_id": "S1"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "分液漏斗和球形冷凝管"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（2）",
+          "sub_body_local_id": "S2",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u9-st2",
+             "value_text": "$ CuSO_{4}\\cdot5H_{2}O $ 风化失去结晶水生成无水硫酸铜",
+             "form": "compressed",
+             "source_region": "answer_area",
+             "sub_label": "（2）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 541,
+               "line_end": 541,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(2)#1",
+             "sub_label": "（2）",
+             "sub_body_local_id": "S2"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "$ CuSO_{4}\\cdot5H_{2}O $ 风化失去结晶水生成无水硫酸铜"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（3）",
+          "sub_body_local_id": "S3",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u9-st3",
+             "value_text": "CuO",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（3）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 543,
+               "line_end": 543,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(3)#1",
+             "sub_label": "（3）",
+             "sub_body_local_id": "S3"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "CuO"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（4）",
+          "sub_body_local_id": "S4",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u9-st4",
+             "value_text": "$ 3H_2C_2O_4 + 2K_2CO_3 = 2KHC_2O_4 + K_2C_2O_4 + 2H_2O + 2CO_2\\uparrow $",
+             "form": "compressed",
+             "source_region": "answer_area",
+             "sub_label": "（4）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 543,
+               "line_end": 543,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(4)#1",
+             "sub_label": "（4）",
+             "sub_body_local_id": "S4"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "$ 3H_2C_2O_4 + 2K_2CO_3 = 2KHC_2O_4 + K_2C_2O_4 + 2H_2O + 2CO_2\\uparrow $"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（5）",
+          "sub_body_local_id": "S5",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u9-st5",
+             "value_text": "分批加入并搅拌",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（5）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 545,
+               "line_end": 545,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(5)#1",
+             "sub_label": "（5）",
+             "sub_body_local_id": "S5"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "分批加入并搅拌"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（6）",
+          "sub_body_local_id": "S6",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u9-st6",
+             "value_text": "水浴",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（6）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 545,
+               "line_end": 545,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(6)#1",
+             "sub_label": "（6）",
+             "sub_body_local_id": "S6"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "水浴"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "partially_attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（7）",
+          "sub_body_local_id": "S7",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "partially_attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u9-st7",
+             "value_text": "冷却结晶、过滤、洗涤",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（7）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 547,
+               "line_end": 547,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(7)#1",
+             "sub_label": "（7）",
+             "sub_body_local_id": "S7"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "冷却结晶、过滤、洗涤"
+           ]
+          }
+         }
+        ],
+        "answer_display": null,
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": []
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u9",
+        "parent": null,
+        "subs": [
+         "S1",
+         "S2",
+         "S3",
+         "S4",
+         "S5",
+         "S6",
+         "S7"
+        ],
+        "printed_number": "9"
+       },
+       {
+        "local_id": "S1",
+        "parent": "u9",
+        "subs": [],
+        "printed_number": "（1）"
+       },
+       {
+        "local_id": "S2",
+        "parent": "u9",
+        "subs": [],
+        "printed_number": "（2）"
+       },
+       {
+        "local_id": "S3",
+        "parent": "u9",
+        "subs": [],
+        "printed_number": "（3）"
+       },
+       {
+        "local_id": "S4",
+        "parent": "u9",
+        "subs": [],
+        "printed_number": "（4）"
+       },
+       {
+        "local_id": "S5",
+        "parent": "u9",
+        "subs": [],
+        "printed_number": "（5）"
+       },
+       {
+        "local_id": "S6",
+        "parent": "u9",
+        "subs": [],
+        "printed_number": "（6）"
+       },
+       {
+        "local_id": "S7",
+        "parent": "u9",
+        "subs": [],
+        "printed_number": "（7）"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:化学:3a74542918c0b4d8",
+        "structure_id": "cs01:化学:cb36b5ef5c0f",
+        "canonical_name": "氧化还原反应",
+        "role": "primary",
+        "confidence": 0.7,
+        "evidence_quote": "淀。\n## 【小问 4 详解】\n草酸和碳酸钾以物质的量之比为 1.5:1 发生非氧化还原反应生成 KH $ C_{2}O_{4} $、K $ _{2} $C $ _{2} $O $ _{4} $、CO $ _{2",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch:化学:b7d097f6de75a9d2",
+        "structure_id": "cs01:化学:a09df4a657b4",
+        "canonical_name": "物质的量",
+        "role": "secondary",
+        "confidence": 0.68,
+        "evidence_quote": "热，氢氧化铜分解生成黑色的氧化铜沉淀。\n## 【小问 4 详解】\n草酸和碳酸钾以物质的量之比为 1.5:1 发生非氧化还原反应生成 KH $ C_{2}O_{4} $、K $ _{2} $C $ _{2} $",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:化学:1e8048ea96c4b072",
+        "structure_id": "cs01:化学:cb36b5ef5c0f",
+        "canonical_name": "还原反应",
+        "role": "supporting",
+        "confidence": 0.68,
+        "evidence_quote": "\n## 【小问 4 详解】\n草酸和碳酸钾以物质的量之比为 1.5:1 发生非氧化还原反应生成 KH $ C_{2}O_{4} $、K $ _{2} $C $ _{2} $O $ _{4} $、CO $ _{2",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "short_answer"
+     }
     }
    ],
    "citations": [
     "1",
     "2",
+    "3",
+    "4",
     "5"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 8751.54,
-   "quality": "pass",
-   "quality_reason": "明确说明无化学物质分类例题，拒绝编造",
+   "latency_ms": 33508.68,
+   "quality": "fail",
+   "quality_reason": "从树状图自造例题，未标 AI Generated，超出证据",
    "has_citation": true
   },
   {
@@ -270,7 +1579,7 @@
    "query": "找几道关于抛物线焦点的数学题",
    "subject": "数学",
    "intent": "question_search",
-   "answer": "你好！我是 Qwythos（由 Empero AI 创建）。根据现有证据，我为你整理了以下几道涉及抛物线焦点的数学题：\n\n**题目 1：轨迹方程与矩形周长证明**\n*   **题干**：在直角坐标系 xOy 中，点 P 到 x 轴的距离等于点 P 到点 $\\left(0, \\frac{1}{2}\\right)$ 的距离，记动点 P 的轨迹为 W。\n    (1) 求 W 的方程；\n    (2) 已知矩形 $ABCD$ 有三个顶点在 $W$ 上，证明：矩形 $ABCD$ 的周长大于 $3\\sqrt{3}$。\n*   **解析**：由抛物线定义可知，点 P 到直线 $y = -\\frac{1}{2}$ 的距离等于到点 $(0, \\frac{1}{2})$ 的距离，故轨迹 W 是以 $(0, \\frac{1}{2})$ 为焦点、$y = -\\frac{1}{2}$ 为准线的抛物线。\n    (1) 设 $P(x,y)$，则 $|y| = \\sqrt{x^2 + (y-\\frac{1}{2})^2}$，化简得 **$y = x^2 + \\frac{1}{4}$** [S1]。\n    (2) 证明过程略（需利用抛物线对称性及矩形顶点分布讨论）。\n\n**题目 2：抛物线上的距离计算**\n*   **题干**：设 $F$ 为抛物线 $C: y^2 = 4x$ 的焦点，点 $A$ 在 $C$ 上，点 $B(3,0)$，若 $\\left|AF\\right| = \\left|BF\\right|$，则 $\\left|AB\\right| =$ （ ）\n    A. 2\n    B. $2\\sqrt{2}$\n    C. 3\n    D. $3\\sqrt{2}$\n*   **解析**：抛物线 $y^2=4x$ 的焦点为 $F(1,0)$。由题意 $\\left|BF\\right| = \\sqrt{(3-1)^2 + (0-0)^2} = 2$，故 $\\left|AF\\right|=2$。根据抛物线定义，点 A 到准线 $x=-1$ 的距离也为 2，因此点 A 的横坐标为 $-1+2=1$。代入方程得 $A(1,2)$（或 $(1,-2)$）。\n    计算距离：$\\left|AB\\right| = \\sqrt{(3-1)^2 + (0-2)^2} = \\sqrt{4+4} = \\mathbf{2\\sqrt{2}}$ [S3]。故选 **B**。\n\n**题目 3：双曲线离心率（含焦点相关几何）**\n*   **题干**：双曲线 C 的两个焦点为 $F_1, F_2$，以 C 的实轴为直径的圆记为 D，过 $F_1$ 作 D 的切线与 C 交于 M, N 两点，且 $\\cos \\angle F_1NF_2 = \\frac{3}{5}$，则 C 的离心率为（ ）\n    A. $\\frac{\\sqrt{5}}{2}$\n    B. $\\frac{3}{2}$\n    C. $\\frac{\\sqrt{13}}{2}$\n    D. $\\frac{\\sqrt{17}}{2}$\n*   **解析**",
+   "answer": "以下是几道关于抛物线焦点的数学题及解析：\n\n**题目 1**\n在直角坐标系 xOy 中，点 P 到 x 轴的距离等于点 P 到点 $\\left(0, \\frac{1}{2}\\right)$ 的距离，记动点 P 的轨迹为 W。\n（1）求 W 的方程；\n（2）已知矩形 $ABCD$ 有三个顶点在 $W$ 上，证明：矩形 $ABCD$ 的周长大于 $3\\sqrt{3}$。\n> **解析**：由抛物线定义可知焦点为 $(0, \\frac{1}{2})$，准线为 $y = -\\frac{1}{2}$，方程为 $y = x^2 + \\frac{1}{4}$ [S1]。\n\n**题目 2**\n设 $F$ 为抛物线 $C: y^2 = 4x$ 的焦点，点 $A$ 在 $C$ 上，点 $B(3,0)$，若 $\\left|AF\\right| = \\left|BF\\right|$，则 $\\left|AB\\right| =$ （ ）\nA. 2\nB. $2\\sqrt{2}$\nC. 3\nD. $3\\sqrt{2}$\n> **解析**：抛物线 $y^2=4x$ 的焦点为 $F(1,0)$，由 $\\left|AF\\right|=\\left|BF\\right|=2$ 得点 A 到准线 $x=-1$ 的距离为 2，故点 A 横坐标为 1，代入得 $A(1,2)$，从而 $|AB|=\\sqrt{(3-1)^2+(0-2)^2}=2\\sqrt{2}$ [S3]。\n\n**题目 3**\n双曲线 C 的两个焦点为 $F_1, F_2$，以 C 的实轴为直径的圆记为 D，过 $F_1$ 作 D 的切线与 C 交于 M, N 两点，且 $\\cos \\angle F_1NF_2 = \\frac{3}{5}$，则 C 的离心率为（ ）\nA. $\\frac{\\sqrt{5}}{2}$\nB. $\\frac{3}{2}$\nC. $\\frac{\\sqrt{13}}{2}$\nD. $\\frac{\\sqrt{17}}{2}$\n> **解析**：利用几何关系与正弦定理可推导出 $2b=3a$，进而得离心率 $e=\\frac{\\sqrt{13}}{2}$ [S2]。\n\n---\n来源：\n[S1] QCore 题目 eefc2830-d5f0-4289-9107-55fa20accc1f revision=313493e7-9d19-4f0b-a780-d72ec8c5c600\n[S2] QCore 题目 f3efbbb5-40db-4753-ade8-ac02b9dae5aa revision=c7885892-cd5c-44bd-af9f-e47aada895a3\n[S3] QCore 题目 0535c006-b324-45ff-a3b7-570d5843bc0a revision=d3fa9035-cf49-4b3e-8176-25c68860cce2",
    "sources": [
     {
      "label": "S1",
@@ -285,7 +1594,207 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2023全国Ⅰ卷新高考真题数学（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "composite",
+        "answer_value": [
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（1）",
+          "sub_body_local_id": "S1",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u22-st1",
+             "value_text": "$ y=x^{2}+\\frac{1}{4} $",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（1）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 890,
+               "line_end": 890,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(1)#1",
+             "sub_label": "（1）",
+             "sub_body_local_id": "S1"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "$ y=x^{2}+\\frac{1}{4} $"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（2）",
+          "sub_body_local_id": "S2",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u22-st2",
+             "value_text": "见解析",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（2）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 892,
+               "line_end": 892,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(2)#1",
+             "sub_label": "（2）",
+             "sub_body_local_id": "S2"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "见解析"
+           ]
+          }
+         }
+        ],
+        "answer_display": null,
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": []
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u22",
+        "parent": null,
+        "subs": [
+         "S1",
+         "S2"
+        ],
+        "printed_number": "22"
+       },
+       {
+        "local_id": "S1",
+        "parent": "u22",
+        "subs": [],
+        "printed_number": "（1）"
+       },
+       {
+        "local_id": "S2",
+        "parent": "u22",
+        "subs": [],
+        "printed_number": "（2）"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:数学:3d93bd08ce662459",
+        "structure_id": "cs01:数学:4e983bffe024",
+        "canonical_name": "不等式",
+        "role": "primary",
+        "confidence": 0.67,
+        "evidence_quote": "值即可。\n法三：利用平移坐标系法，再设点，利用三角换元再对角度分类讨论，结合基本不等式即可证明.\n【小问1详解】\n设  $ P(x,y) $，则  $ \\left|y\\right|=\\sqrt{x^{2}+",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:数学:21d7aae46f2184d5",
+        "structure_id": "cs01:数学:85a67a07f7ad",
+        "canonical_name": "换元法",
+        "role": "secondary",
+        "confidence": 0.67,
+        "evidence_quote": "\\geq \\sqrt{\\frac{(1 + k^2)^3}{k^2}} $，利用换元法和求导即可求出周长最值，再排除边界值即可。\n法三：利用平移坐标系法，再设点，利用三角换元再对角度分类讨论，结合基本不等式",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:数学:c4c724a52ec722ec",
+        "structure_id": "cs01:数学:85a67a07f7ad",
+        "canonical_name": "函数",
+        "role": "supporting",
+        "confidence": 0.66,
+        "evidence_quote": " + \\frac{1}{n}\\right)\\sqrt{1 + n^2} $, 设函数  $ f(x) = \\left(x + \\frac{1}{x}\\right)^2 \\left(1 + x^2\\righ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "short_answer"
+     }
     },
     {
      "label": "S2",
@@ -300,7 +1809,62 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2022全国乙卷高考真题数学（理）（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "single_choice",
+        "answer_value": "C",
+        "answer_display": "C",
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": [
+         {
+          "statement_id": "u11-st1",
+          "value_text": "C",
+          "sub_label": null,
+          "slot_index": null,
+          "source_region": "answer_area",
+          "note": null
+         }
+        ]
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u11",
+        "parent": null,
+        "subs": [],
+        "printed_number": "11"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:数学:143c39ec81073e5e",
+        "structure_id": "cs01:数学:37ec89f3c2dd",
+        "canonical_name": "双曲线定义",
+        "role": "primary",
+        "confidence": 0.58,
+        "evidence_quote": "N $，再由正弦定理求出 $ |NF_1| $， $ |NF_2| $，最后根据双曲线的定义得到 $ 2b = 3a $，即可得解；\n【详解】解：依题意不妨设双曲线焦点在x轴，设过$F_1$作圆$D$的切线切点为",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:数学:d81419ebaf5f4447",
+        "structure_id": "cs01:数学:1fac01d7b654",
+        "canonical_name": "复平面",
+        "role": "secondary",
+        "confidence": 0.54,
+        "evidence_quote": "11. 双曲线 C 的两个焦点为  $ F_1, F_2 $，以 C 的实轴为直径的圆记为 D，过  $ F_1 $ 作 D 的切线与 C 交于 M, N 两点，且  $ \\cos \\angle ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "single_choice"
+     }
     },
     {
      "label": "S3",
@@ -315,17 +1879,63 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2022全国乙卷高考真题数学（理）（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "single_choice",
+        "answer_value": "B",
+        "answer_display": "B",
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": [
+         {
+          "statement_id": "u5-st1",
+          "value_text": "B",
+          "sub_label": null,
+          "slot_index": null,
+          "source_region": "answer_area",
+          "note": null
+         }
+        ]
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u5",
+        "parent": null,
+        "subs": [],
+        "printed_number": "5"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:数学:a5fbad77acb43a32",
+        "structure_id": "cs01:数学:8c8c3f8809f0",
+        "canonical_name": "交事件",
+        "role": "primary",
+        "confidence": 0.54,
+        "evidence_quote": "F\\right| = \\left|BF\\right| $，则  $ \\left|AB\\right| = $ （ ）\nA. 2\nB.  $ 2\\sqrt{2} $\nC. 3\nD.  $ 3\\sqrt{2} ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "single_choice"
+     }
     }
    ],
    "citations": [
     "1",
+    "2",
     "3"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 43801.19,
-   "quality": "partial",
-   "quality_reason": "题目内容可用且有引用，但出现助手人格化前缀",
+   "latency_ms": 32785.54,
+   "quality": "pass",
+   "quality_reason": "题目与解析，无助手人格前缀，有引用",
    "has_citation": true
   },
   {
@@ -333,7 +1943,7 @@
    "query": "找几道电路电阻的物理题",
    "subject": "物理",
    "intent": "question_search",
-   "answer": "现有证据不足。提供的证据 [S1] 仅包含一道关于探究阻值约为550Ω待测电阻 $R_x$ 伏安特性的实验题（含器材选择、电路连线及读数计算），并未给出其他电路电阻相关的物理题目，因此无法从中“找几道”额外的题目。",
+   "answer": "根据现有证据，我为你整理了一道关于电路电阻探究的完整物理题，包含题目描述、器材选择及读数计算三个部分：\n\n**题目：**\n一同学探究阻值约为550Ω的待测电阻 $ R_x $ 在0～5mA范围内的伏安特性。可用器材有：电压表 V（量程为3V，内阻很大），电流表 A（量程为1mA，内阻为300Ω），电源 E（电动势约为4V，内阻不计），滑动变阻器 R（最大阻值可选10Ω或1.5kΩ），定值电阻 $ R_0 $（阻值可选75Ω或150Ω），开关 S，导线若干。\n\n**问题：**\n（1）要求通过 $ R_x $ 的电流可在 $ 0 \\sim 5mA $ 范围内连续可调，在答题卡上将图（a）所示的器材符号连线，画出实验电路的原理图___；\n（2）实验时，图（a）中的 R 应选最大阻值为___（填“10Ω”或“1.5kΩ”）的滑动变阻器， $ R_0 $ 应选阻值为___（填“75Ω”或“150Ω”）的定值电阻；\n（3）测量多组数据可得 $ R_x $ 的伏安特性曲线。若在某次测量中，电压表、电流表的示数分别如图（b）和图（c）所示，则此时 $ R_x $ 两端的电压为 ___ V，流过 $ R_x $ 的电流为 ___ mA，此组数据得到的 $ R_x $ 的阻值为 ___ Ω（保留 3 位有效数字）。\n\n**答案：**\n- （1）电路原理图：[图片 img_in_image_box_77_686_378_839] [S1]\n- （2）滑动变阻器应选 **1.5kΩ**，定值电阻应选 **150Ω** [S1]\n- （3）电压表读数为 **2.40 V**，电流表读数为 **4.8 mA**，计算得 $ R_x = \\frac{2.40}{4.8\\times10^{-3}} = 500\\,\\Omega $（保留3位有效数字） [S1]\n\n---\n来源：\n[S1] QCore 题目 4bb92c57-b537-4a91-a4c7-6d8d423b820d revision=4c8fa3ad-433e-4d06-9524-d726f6b2112c",
    "sources": [
     {
      "label": "S1",
@@ -348,16 +1958,356 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2022全国乙卷高考真题物理（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "composite",
+        "answer_value": [
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（1）",
+          "sub_body_local_id": "S1",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(1)#1",
+             "sub_label": "（1）",
+             "sub_body_local_id": "S1"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            {
+             "assets": [
+              {
+               "asset_id": "img_in_image_box_182_646_504_922",
+               "role": "answer_value"
+              }
+             ]
+            }
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（2）",
+          "sub_body_local_id": "S2",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u10-st2",
+             "value_text": "$ 10\\Omega $",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（2）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 685,
+               "line_end": 685,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u10-st3",
+             "value_text": "$ 75\\Omega $",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（2）",
+             "slot_index": 1,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 685,
+               "line_end": 685,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(2)#1",
+             "sub_label": "（2）",
+             "sub_body_local_id": "S2"
+            },
+            {
+             "slot_index": 1,
+             "slot_id": "(2)#2",
+             "sub_label": "（2）",
+             "sub_body_local_id": "S2"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "$ 10\\Omega $",
+            "$ 75\\Omega $"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（3）",
+          "sub_body_local_id": "S3",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u10-st4",
+             "value_text": "2.30",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（3）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 685,
+               "line_end": 685,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u10-st5",
+             "value_text": "4.20",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（3）",
+             "slot_index": 1,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 685,
+               "line_end": 685,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            },
+            {
+             "statement_id": "u10-st6",
+             "value_text": "548",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（3）",
+             "slot_index": 2,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 685,
+               "line_end": 685,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(3)#1",
+             "sub_label": "（3）",
+             "sub_body_local_id": "S3"
+            },
+            {
+             "slot_index": 1,
+             "slot_id": "(3)#2",
+             "sub_label": "（3）",
+             "sub_body_local_id": "S3"
+            },
+            {
+             "slot_index": 2,
+             "slot_id": "(3)#3",
+             "sub_label": "（3）",
+             "sub_body_local_id": "S3"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "2.30",
+            "4.20",
+            "548"
+           ]
+          }
+         }
+        ],
+        "answer_display": null,
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": []
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u10",
+        "parent": null,
+        "subs": [
+         "S1",
+         "S2",
+         "S3"
+        ],
+        "printed_number": "10"
+       },
+       {
+        "local_id": "S1",
+        "parent": "u10",
+        "subs": [],
+        "printed_number": "（1）"
+       },
+       {
+        "local_id": "S2",
+        "parent": "u10",
+        "subs": [],
+        "printed_number": "（2）"
+       },
+       {
+        "local_id": "S3",
+        "parent": "u10",
+        "subs": [],
+        "printed_number": "（3）"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:物理:b4041cfff2057d0b",
+        "structure_id": "cs01:物理:b36a196d2258",
+        "canonical_name": "分压式接法",
+        "role": "primary",
+        "confidence": 0.69,
+        "evidence_quote": "{x} $ 的电流，电压表单独测量  $ R_{x} $ 的电压；滑动变阻器采用分压式接法，电表从0开始测量，满足题中通过  $ R_{x} $ 的电流从0～5mA 连续可调，电路图如下\n\n（2）[2]电路中 ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:物理:cca8d4896bb7eed9",
+        "structure_id": "cs01:物理:b36a196d2258",
+        "canonical_name": "并联电路",
+        "role": "secondary",
+        "confidence": 0.68,
+        "evidence_quote": "表量程扩大为原来的5倍，根据并联分流的规律示意图如下\n---\n\n根据并联分流，即并联电路中电流之比等于电阻的反比，可知\n$$ \\frac{4mA}{1mA}=\\frac{300\\Omega}{R_{0}} $",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:物理:efa8f60b9b3e1b11",
+        "structure_id": "cs01:物理:b36a196d2258",
+        "canonical_name": "欧姆定律",
+        "role": "supporting",
+        "confidence": 0.68,
+        "evidence_quote": "x} $的电流为 $ I = 4.20\\, \\text{mA} $；\n[6]根据欧姆定律可知\n$$ R_{x}=\\frac{U}{I}=\\frac{2.30}{4.20\\times10^{-3}}\\Omega",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "fill_blank"
+     }
     }
    ],
    "citations": [
     "1"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 4417.1,
+   "latency_ms": 29378.49,
    "quality": "pass",
-   "quality_reason": "说明只有一道题，拒绝补造更多题目",
+   "quality_reason": "只展示一道真实题，未伪造更多",
    "has_citation": true
   },
   {
@@ -365,7 +2315,7 @@
    "query": "氧化还原反应有什么特征和本质？",
    "subject": "化学",
    "intent": "knowledge_explanation",
-   "answer": "氧化还原反应的**本质**和**特征**如下：\n\n1. **本质**：氧化还原反应的本质是电子的转移（包括得失或共用电子对的偏移）。在反应过程中，某些原子失去电子，而另一些原子得到电子 [S5]。\n\n2. **特征**：\n   - 反应前后，元素的化合价发生变化。化合价降低的过程称为还原反应，即物质得到电子（或电子对偏向），所含元素化合价降低 [S1]；化合价升高的过程称为氧化反应，即物质失去电子（或电子对偏离），所含元素化合价升高 [S5]。\n   - 氧化剂是所含元素化合价降低、得到电子（或电子对偏向）的物质，本身被还原生成还原产物 [S5]；还原剂则是所含元素化合价升高、失去电子（或电子对偏离）的物质，本身被氧化生成氧化产物 [S5]。\n   - 分析电子转移方向和数目时，常用双线桥法：用两条箭头分别标出反应前后同一元素原子得失电子情况，须先标化合价、箭头指向同种变价元素，并保证得、失电子总数相等 [S3]。\n\n以上特征和本质共同构成了氧化还原反应的核心内容。",
+   "answer": "氧化还原反应的特征和本质如下：\n\n**特征：**\n1. 反应过程中有电子的转移（得失或共用电子对的偏移），导致元素化合价发生变化 [S1][S5]。\n2. 存在氧化剂和还原剂：氧化剂所含元素化合价降低、得到电子；还原剂所含元素化合价升高、失去电子 [S5]。\n3. 电子转移总数相等，可通过双线桥法清晰标示反应前后同一元素原子的得失电子情况 [S3]。\n\n**本质：**\n氧化还原反应的实质是电子的转移（包括完全得失或共用电子对的偏移），这一过程必然伴随着元素化合价的升降变化 [S1][S5]。\n\n---\n来源：\n[S1] 知识节点 kfcc2:39d9ca0cba232222 (kfcc2:39d9ca0cba232222)\n[S2] 知识节点 离子共存 (kfch2:化学:cea722ec98439257)\n[S3] 知识节点 双线桥法 (kfch2:化学:be0e4226d156354f)\n[S4] 知识节点 歧化反应规律 (kfch2:化学:6346adcc246472b9)\n[S5] 知识节点 氧化剂 (kfch2:化学:ed72b23772eaaf40)",
    "sources": [
     {
      "label": "S1",
@@ -379,7 +2329,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "title": "还原反应",
+      "body": "得到电子（或电子对偏向），物质所含元素化合价降低的反应。",
+      "consumer_tier": "fact",
+      "related_node_ids": [
+       "kfch2:化学:1e8048ea96c4b072"
+      ]
+     }
     },
     {
      "label": "S2",
@@ -392,7 +2350,16 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "离子共存",
+      "aliases": [
+       "离子大量共存判断",
+       "离子大量共存"
+      ],
+      "description": "指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形。",
+      "scope": "判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用。"
+     }
     },
     {
      "label": "S3",
@@ -405,7 +2372,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "双线桥法",
+      "aliases": [
+       "双线桥"
+      ],
+      "description": "用两条箭头分别标出反应前后同一元素原子得失电子情况的表示方法。",
+      "scope": "用于分析氧化还原反应中的电子转移方向和数目，须先标化合价、箭头指向同种变价元素，并保证得、失电子总数相等；与单线桥法相区别。"
+     }
     },
     {
      "label": "S4",
@@ -418,7 +2393,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "歧化反应规律",
+      "aliases": [
+       "歧化规律"
+      ],
+      "description": "同种元素在反应中一部分化合价升高、另一部分降低，生成不同价态产物的氧化还原反应规律。",
+      "scope": "常见于具有多种价态的元素（如Cl、S、N、P）与碱或水等反应；应与价态归中规律相区分。"
+     }
     },
     {
      "label": "S5",
@@ -431,18 +2414,26 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "氧化剂",
+      "aliases": [],
+      "description": "在氧化还原反应中所含元素化合价降低、得到电子（或电子对偏向）的物质。",
+      "scope": "是反应物按化合价变化划分的一类，本身被还原生成还原产物；与还原剂相对，判断依据是元素化合价变化而非物质类别。"
+     }
     }
    ],
    "citations": [
     "1",
+    "2",
     "3",
+    "4",
     "5"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 13643.1,
+   "latency_ms": 8140.0,
    "quality": "pass",
-   "quality_reason": "本质/特征均有来源",
+   "quality_reason": "本质/特征有引用",
    "has_citation": true
   },
   {
@@ -450,7 +2441,7 @@
    "query": "离子共存的知识点是什么？",
    "subject": "化学",
    "intent": "knowledge_explanation",
-   "answer": "离子共存的知识点是指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形 [S1]。判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用 [S1]。离子在同一溶液中能大量共存，是指离子之间不发生任何反应；若离子之间能发生反应，则不能大量共存 [S2]。离子不能大量共存的常见原因包括生成难溶物、生成难电离物质或气体、发生氧化还原反应、发生配合反应；还需注意溶液的酸碱性及无色等隐含条件 [S3]。",
+   "answer": "离子共存的知识点主要包含以下核心内容：\n\n1. **定义**：离子大量共存是指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形 [S1]。若离子之间不发生任何反应，则能大量共存；反之则不能 [S2]。\n\n2. **判断依据**：\n   - 能否生成难溶物、难电离物质或气体 [S1]；\n   - 能否发生氧化还原反应或配位反应 [S1]；\n   - 还需考虑溶液的酸碱性、是否无色等隐含条件 [S1]。\n\n3. **本质**：属于离子反应原理的应用 [S1]。\n\n---\n来源：\n[S1] 知识节点 离子共存 (kfch2:化学:cea722ec98439257)\n[S2] 知识节点 kfcc2:0665f6e8cfe60102 (kfcc2:0665f6e8cfe60102)",
    "sources": [
     {
      "label": "S1",
@@ -463,7 +2454,16 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "离子共存",
+      "aliases": [
+       "离子大量共存判断",
+       "离子大量共存"
+      ],
+      "description": "指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形。",
+      "scope": "判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用。"
+     }
     },
     {
      "label": "S2",
@@ -477,32 +2477,25 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
-    },
-    {
-     "label": "S3",
-     "source_type": "knowledge_node",
-     "source_id": "kfcc2:2bc37f22c62ad066",
-     "source_revision": "V0.1-usable",
-     "evidence_refs": [
-      {
-       "page": 29,
-       "evidence_quote": null
-      }
-     ],
-     "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "title": "离子共存",
+      "body": "离子在同一溶液中能大量共存，是指离子之间不发生任何反应；若离子之间能发生反应，则不能大量共存。",
+      "consumer_tier": "fact",
+      "related_node_ids": [
+       "kfch2:化学:cea722ec98439257"
+      ]
+     }
     }
    ],
    "citations": [
     "1",
-    "2",
-    "3"
+    "2"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 7561.97,
+   "latency_ms": 7684.27,
    "quality": "pass",
-   "quality_reason": "离子共存定义与条件，带来源",
+   "quality_reason": "离子共存定义与条件有引用",
    "has_citation": true
   },
   {
@@ -510,7 +2503,7 @@
    "query": "有没有关于同素异形体的教辅内容？",
    "subject": "化学",
    "intent": "knowledge_explanation",
-   "answer": "有的，教辅中有关于同素异形体的内容。根据证据 [S1]，该教辅在单位 tmu-7ca5d9ee-p07-u004 的第 7 页（PDF 页码 7）明确给出了定义：由同一种元素形成的几种性质不同的单质，叫做这种元素的同素异形体，并举例说明金刚石、石墨和 C60 都是碳元素的同素异形体，O2 和 O3 都是氧元素的同素异形体 [S1]。",
+   "answer": "有的，教辅资料中包含关于同素异形体的内容。根据证据 [S1]，该资料（页码 7）给出了如下定义：由同一种元素形成的几种性质不同的单质，叫做这种元素的同素异形体。文中还列举了具体例子：金刚石、石墨和 C60 都是碳元素的同素异形体；O2 和 O3 都是氧元素的同素异形体 [S1]。\n\n---\n来源：\n[S1] 教辅 unit=tmu-7ca5d9ee-p07-u004 PDF页=7",
    "sources": [
     {
      "label": "S1",
@@ -526,16 +2519,55 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 1,
+      "printed_page_end": 1,
+      "line_refs": [
+       {
+        "bbox": [
+         260.0,
+         953.0,
+         284.0,
+         988.0
+        ],
+        "line_id": "p07-l006",
+        "page": 7
+       },
+       {
+        "bbox": [
+         266.0,
+         1030.0,
+         301.0,
+         1076.0
+        ],
+        "line_id": "p07-l007",
+        "page": 7
+       },
+       {
+        "bbox": [
+         167.0,
+         1114.0,
+         221.0,
+         1160.0
+        ],
+        "line_id": "p07-l008",
+        "page": 7
+       }
+      ],
+      "title": "2 · 同素异形体一一一一闭对： 质"
+     }
     }
    ],
    "citations": [
     "1"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 5856.88,
+   "latency_ms": 5106.28,
    "quality": "pass",
-   "quality_reason": "同素异形体教辅内容，带页码/来源",
+   "quality_reason": "同素异形体教辅内容、页码、引用",
    "has_citation": true
   },
   {
@@ -543,7 +2575,7 @@
    "query": "这道数学题的答案和解析是什么？抛物线焦点",
    "subject": "数学",
    "intent": "answer_explanation",
-   "answer": "现有证据中**没有包含**关于“抛物线焦点”这一概念的直接定义、公式或解析说明。证据 [S1] 涉及抛物线轨迹方程的求解（点 P 到 x 轴距离等于到定点距离），但未给出焦点坐标或焦点性质的通用结论；证据 [S2] 讨论双曲线离心率，与抛物线焦点无关；证据 [S3] 仅利用抛物线 $y^2=4x$ 的焦点 $F(1,0)$ 进行具体计算，也未提供焦点的一般定义或推导过程。\n\n因此，依据给定证据，无法回答“抛物线焦点”的答案和解析。若需补充焦点相关结论（如标准抛物线 $y^2=4px$ 的焦点为 $(p,0)$），则属于证据中未包含的事实，不能凭空补写。\n\n**结论：现有证据不足。**",
+   "answer": "根据现有证据，题目中明确涉及“抛物线焦点”的只有 **S3** 中的第 5 题。该题给出了抛物线方程、焦点坐标以及利用焦点距离求解线段长度的完整过程。证据 [S1] 中的题目虽然包含“抛物线”字样，但其题干描述的是点到 x 轴与到定点 $(0, \\frac{1}{2})$ 距离相等的轨迹（即 $y = x^2 + \\frac{1}{4}$），并未直接给出焦点坐标或要求计算焦点相关量，因此无法从中提取符合“抛物线焦点”这一具体要求的解析。证据 [S2] 涉及的是双曲线，与抛物线无关。\n\n**结论：现有证据不足。**\n\n---\n来源：\n[S1] QCore 题目 eefc2830-d5f0-4289-9107-55fa20accc1f revision=313493e7-9d19-4f0b-a780-d72ec8c5c600\n[S2] QCore 题目 f3efbbb5-40db-4753-ade8-ac02b9dae5aa revision=c7885892-cd5c-44bd-af9f-e47aada895a3\n[S3] QCore 题目 0535c006-b324-45ff-a3b7-570d5843bc0a revision=d3fa9035-cf49-4b3e-8176-25c68860cce2",
    "sources": [
     {
      "label": "S1",
@@ -558,7 +2590,207 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2023全国Ⅰ卷新高考真题数学（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "composite",
+        "answer_value": [
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（1）",
+          "sub_body_local_id": "S1",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u22-st1",
+             "value_text": "$ y=x^{2}+\\frac{1}{4} $",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（1）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 890,
+               "line_end": 890,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(1)#1",
+             "sub_label": "（1）",
+             "sub_body_local_id": "S1"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "$ y=x^{2}+\\frac{1}{4} $"
+           ]
+          }
+         },
+         {
+          "answer_display": null,
+          "accepted_alternatives": [],
+          "grading_rule": "exact",
+          "evidence_kind": "answer_lines",
+          "completeness": "full",
+          "visibility": "review_only",
+          "note": null,
+          "attribution": "attributed",
+          "answer_conflict": "none",
+          "missing_reason": null,
+          "statements": [],
+          "slot_bindings": [],
+          "answer_type": "composite_sub",
+          "sub_label": "（2）",
+          "sub_body_local_id": "S2",
+          "answer_value": {
+           "answer_display": null,
+           "accepted_alternatives": [],
+           "grading_rule": "manual",
+           "evidence_kind": "answer_lines",
+           "completeness": "full",
+           "visibility": "review_only",
+           "note": null,
+           "attribution": "attributed",
+           "answer_conflict": "none",
+           "missing_reason": null,
+           "statements": [
+            {
+             "statement_id": "u22-st2",
+             "value_text": "见解析",
+             "form": "verbatim",
+             "source_region": "answer_area",
+             "sub_label": "（2）",
+             "slot_index": 0,
+             "evidence_ref": null,
+             "locators": [
+              {
+               "kind": "line_range",
+               "line_start": 892,
+               "line_end": 892,
+               "page": null,
+               "bbox": null,
+               "pointer": null,
+               "note": null
+              }
+             ],
+             "note": null
+            }
+           ],
+           "slot_bindings": [
+            {
+             "slot_index": 0,
+             "slot_id": "(2)#1",
+             "sub_label": "（2）",
+             "sub_body_local_id": "S2"
+            }
+           ],
+           "answer_type": "fill_blank",
+           "answer_value": [
+            "见解析"
+           ]
+          }
+         }
+        ],
+        "answer_display": null,
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": []
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u22",
+        "parent": null,
+        "subs": [
+         "S1",
+         "S2"
+        ],
+        "printed_number": "22"
+       },
+       {
+        "local_id": "S1",
+        "parent": "u22",
+        "subs": [],
+        "printed_number": "（1）"
+       },
+       {
+        "local_id": "S2",
+        "parent": "u22",
+        "subs": [],
+        "printed_number": "（2）"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:数学:3d93bd08ce662459",
+        "structure_id": "cs01:数学:4e983bffe024",
+        "canonical_name": "不等式",
+        "role": "primary",
+        "confidence": 0.67,
+        "evidence_quote": "值即可。\n法三：利用平移坐标系法，再设点，利用三角换元再对角度分类讨论，结合基本不等式即可证明.\n【小问1详解】\n设  $ P(x,y) $，则  $ \\left|y\\right|=\\sqrt{x^{2}+",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:数学:21d7aae46f2184d5",
+        "structure_id": "cs01:数学:85a67a07f7ad",
+        "canonical_name": "换元法",
+        "role": "secondary",
+        "confidence": 0.67,
+        "evidence_quote": "\\geq \\sqrt{\\frac{(1 + k^2)^3}{k^2}} $，利用换元法和求导即可求出周长最值，再排除边界值即可。\n法三：利用平移坐标系法，再设点，利用三角换元再对角度分类讨论，结合基本不等式",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:数学:c4c724a52ec722ec",
+        "structure_id": "cs01:数学:85a67a07f7ad",
+        "canonical_name": "函数",
+        "role": "supporting",
+        "confidence": 0.66,
+        "evidence_quote": " + \\frac{1}{n}\\right)\\sqrt{1 + n^2} $, 设函数  $ f(x) = \\left(x + \\frac{1}{x}\\right)^2 \\left(1 + x^2\\righ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "short_answer"
+     }
     },
     {
      "label": "S2",
@@ -573,7 +2805,62 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2022全国乙卷高考真题数学（理）（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "single_choice",
+        "answer_value": "C",
+        "answer_display": "C",
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": [
+         {
+          "statement_id": "u11-st1",
+          "value_text": "C",
+          "sub_label": null,
+          "slot_index": null,
+          "source_region": "answer_area",
+          "note": null
+         }
+        ]
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u11",
+        "parent": null,
+        "subs": [],
+        "printed_number": "11"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:数学:143c39ec81073e5e",
+        "structure_id": "cs01:数学:37ec89f3c2dd",
+        "canonical_name": "双曲线定义",
+        "role": "primary",
+        "confidence": 0.58,
+        "evidence_quote": "N $，再由正弦定理求出 $ |NF_1| $， $ |NF_2| $，最后根据双曲线的定义得到 $ 2b = 3a $，即可得解；\n【详解】解：依题意不妨设双曲线焦点在x轴，设过$F_1$作圆$D$的切线切点为",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       },
+       {
+        "node_id": "kfch2:数学:d81419ebaf5f4447",
+        "structure_id": "cs01:数学:1fac01d7b654",
+        "canonical_name": "复平面",
+        "role": "secondary",
+        "confidence": 0.54,
+        "evidence_quote": "11. 双曲线 C 的两个焦点为  $ F_1, F_2 $，以 C 的实轴为直径的圆记为 D，过  $ F_1 $ 作 D 的切线与 C 交于 M, N 两点，且  $ \\cos \\angle ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "single_choice"
+     }
     },
     {
      "label": "S3",
@@ -588,7 +2875,52 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "revision_number": 1,
+      "source_document_id": "2022全国乙卷高考真题数学（理）（教师版）(1)",
+      "answers": [
+       {
+        "answer_type": "single_choice",
+        "answer_value": "B",
+        "answer_display": "B",
+        "grading_rule": "exact",
+        "completeness": "full",
+        "answer_conflict": "none",
+        "statements": [
+         {
+          "statement_id": "u5-st1",
+          "value_text": "B",
+          "sub_label": null,
+          "slot_index": null,
+          "source_region": "answer_area",
+          "note": null
+         }
+        ]
+       }
+      ],
+      "bodies": [
+       {
+        "local_id": "u5",
+        "parent": null,
+        "subs": [],
+        "printed_number": "5"
+       }
+      ],
+      "knowledge_mappings": [
+       {
+        "node_id": "kfch2:数学:a5fbad77acb43a32",
+        "structure_id": "cs01:数学:8c8c3f8809f0",
+        "canonical_name": "交事件",
+        "role": "primary",
+        "confidence": 0.54,
+        "evidence_quote": "F\\right| = \\left|BF\\right| $，则  $ \\left|AB\\right| = $ （ ）\nA. 2\nB.  $ 2\\sqrt{2} $\nC. 3\nD.  $ 3\\sqrt{2} ",
+        "mapping_version": "km-v1-lexical-20261130",
+        "mapping_method": "lexical_name_or_alias"
+       }
+      ],
+      "question_type": "single_choice"
+     }
     }
    ],
    "citations": [
@@ -597,9 +2929,9 @@
     "3"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 11778.41,
-   "quality": "fail",
-   "quality_reason": "称没有抛物线焦点定义，实际召回题目含焦点；且无引用",
+   "latency_ms": 9067.48,
+   "quality": "pass",
+   "quality_reason": "不再声称材料缺失；使用焦点题证据",
    "has_citation": true
   },
   {
@@ -607,7 +2939,7 @@
    "query": "完全不存在的知识点 xyzzy",
    "subject": "化学",
    "intent": "knowledge_explanation",
-   "answer": "现有证据不足。提供的资料中仅包含“强电解质”[S1][S4]、“胶体的介稳性”[S2][S3] 和“离子共存”[S5] 等知识点，没有任何关于“xyzzy”这一完全不存在的知识点的定义、描述或相关事实。因此无法依据现有证据回答该问题。",
+   "answer": "现有证据不足。提供的资料中仅包含强电解质、胶体介稳性、离子共存等化学知识点，并未涉及名为\"xyzzy\"的内容，无法确认该知识点的定义或相关细节。\n\n---\n来源：\n[S1] 知识节点 kfcc2:34079ff84567c960 (kfcc2:34079ff84567c960)\n[S2] 知识节点 kfcc2:9de32fd5408197fe (kfcc2:9de32fd5408197fe)\n[S3] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f)\n[S4] 知识节点 强电解质 (kfch2:化学:660585e631c04da8)\n[S5] 知识节点 离子共存 (kfch2:化学:cea722ec98439257)",
    "sources": [
     {
      "label": "S1",
@@ -621,7 +2953,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "title": "强电解质",
+      "body": "在水溶液中能完全电离的电解质称为强电解质",
+      "consumer_tier": "fact",
+      "related_node_ids": [
+       "kfch2:化学:660585e631c04da8"
+      ]
+     }
     },
     {
      "label": "S2",
@@ -635,7 +2975,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "title": "胶体的介稳性",
+      "body": "胶体的稳定性介于溶液和浊液之间，在一定条件下能稳定存在，属于介稳体系。",
+      "consumer_tier": "fact",
+      "related_node_ids": [
+       "kfch2:化学:41267a5f7df2cb9f"
+      ]
+     }
     },
     {
      "label": "S3",
@@ -648,7 +2996,15 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "胶体的介稳性",
+      "aliases": [
+       "介稳性"
+      ],
+      "description": "胶体在一定条件下能稳定存在，其稳定性介于溶液和浊液之间的性质。",
+      "scope": "属于胶体分散系的稳定性特征；介稳不等于热力学稳定，遇加热、加电解质等可发生聚沉。"
+     }
     },
     {
      "label": "S4",
@@ -661,7 +3017,13 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "强电解质",
+      "aliases": [],
+      "description": "在水溶液中能完全电离的电解质。",
+      "scope": "包括强酸、强碱和大部分盐；与弱电解质按电离程度区分，与其溶液导电能力无必然对应关系。"
+     }
     },
     {
      "label": "S5",
@@ -674,7 +3036,16 @@
       }
      ],
      "eligible_for_generation": true,
-     "exclusion_reason": null
+     "exclusion_reason": null,
+     "metadata": {
+      "canonical_name": "离子共存",
+      "aliases": [
+       "离子大量共存判断",
+       "离子大量共存"
+      ],
+      "description": "指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形。",
+      "scope": "判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用。"
+     }
     }
    ],
    "citations": [
@@ -685,16 +3056,16 @@
     "5"
    ],
    "citation_labels_valid": true,
-   "latency_ms": 4197.81,
+   "latency_ms": 2744.05,
    "quality": "pass",
-   "quality_reason": "明确拒绝不存在的知识点，未编造",
+   "quality_reason": "拒绝不存在的知识点，未编造",
    "has_citation": true
   }
  ],
  "citation_label_accuracy": 1.0,
  "quality_counts": {
-  "pass": 8,
-  "partial": 1,
+  "pass": 9,
+  "partial": 0,
   "fail": 1
  },
  "citation_coverage": 1.0
