@@ -13,7 +13,7 @@
 ```text
 P1-A U8 disputed blank        FIXED（混合 missing/disputed 通用处理；U8 为 not_ready，不伪造答案）
 P1-B U10 image asset          FIXED（图片引用 provenance 归一 + 去重；U10 为 not_ready）
-P2 S02 R3                     BLOCKED / NOT_ACCEPTED（外部 LLM 401；现有 run1 仍含父题号 ref）
+P2 S02 R3                     NOT_ACCEPTED（4/5 canonical；run5 malformed JSON）
 P3 多真实 Composite 样本       PASS（3 PDF / 42 composite parents，结构+持久化+readback）
 D9/C1/G3 regression           PASS
 Production data               delta 0
@@ -164,30 +164,36 @@ run1 `13#1` 是父题号，非 child `(1)`；gate 仍 PASS，说明 gate 依赖�
 
 ### 5.2 新生成尝试
 
-已生成一个更严格的 S02 prompt（canonical child ref `parent(label)#n`，禁止 parent-only；保存于 `_dsh/s02_r3_02/prompt.txt`），对同一输入请求 5 次新生成。
+已生成一个更严格的 S02 prompt（canonical child ref `parent(label)#n`，禁止 parent-only；保存于 `_dsh/s02_r3_03/prompt.txt`），对同一输入请求 5 次新生成。
 
-调用结果：
+第一次 401 的原因已定位为配置选择错误：legacy `.llm_config` 中有两个 `api_key`（MIMO 在前、DeepSeek 在后）；`read_legacy_file()` 用后者覆盖，导致向 MIMO 发送了 DeepSeek key。显式取第一个 MIMO key，并绕过失效的系统代理 `127.0.0.1:58182` 后，MIMO 调用恢复（`/v1/models` 200，小型 completion 1.4s 成功）。
+
+5 次新生成结果：
+
+| Run | canonical child refs | gate |
+|---|---|---|
+| 1 | `13(1)#1 / 13(2)#1` | PASS |
+| 2 | `13(1)#1 / 13(2)#1` | PASS |
+| 3 | `13(1)#1 / 13(2)#1` | PASS |
+| 4 | `13(1)#1 / 13(2)#1` | PASS |
+| 5 | 无法解析 | FAIL：JSON 字符串未转义引号（line 220） |
 
 ```text
-HTTP 401 Unauthorized
+4/5 PASS; 1/5 malformed JSON
+S02_R3 = NOT_ACCEPTED
 ```
 
-当前 `reslice_pipeline.load_cfg()` 的 S02 API 凭证无效，无法产生新的 5 次运行。未修改 Preprocessing `reslice_pipeline.py`（仍为受保护 dirty），未用本地模型替换（context/prompt 不等价），未挑选旧样本。
+未修改 Preprocessing `reslice_pipeline.py`（仍为受保护 dirty），未用本地模型替换，未挑选旧样本。
 
 ### 5.3 结论
 
 ```text
-S02_R3 = BLOCKED / NOT_ACCEPTED
+S02_R3 = NOT_ACCEPTED
 ```
 
-根因仍是：
+正向改进：4/5 新生成已稳定使用 canonical `13(1)#1` / `13(2)#1`，外部 anchor gate 可执行；旧 run1 的 `13#1` 会被拒绝。
 
-- prompt 允许自由 ref；
-- gate 用 ref vs 模型自身 slot_id 做自洽校验；
-- `illegal_ref_13` 未进入 failure；
-- 现有 run1 存在父题号 ref。
-
-未实现“5 次稳定 + gate 有效”的 ACCEPTED 结论；需要有效 API 凭证后重跑 5 次并用外部 source anchor gate 验收。
+仍未满足“5 次稳定 + gate 有效”的 ACCEPTED：第 5 次回复存在不可安全修复的未转义引号，JSON 解析失败。未通过删除该 run、重试到 5 个全绿或放宽解析来制造通过。
 
 ## 6. P3 多真实 Composite 样本
 
@@ -274,7 +280,7 @@ F-05 = OUT OF SCOPE
 ```text
 P1-A U8                        FIXED / accepted as not_ready
 P1-B U10                       FIXED / accepted as not_ready
-P2 S02 R3                      BLOCKED / NOT_ACCEPTED
+P2 S02 R3                      NOT_ACCEPTED（4/5；run5 malformed）
 P3 Real Composite Expansion    PASS
 D9/C1/G3 Regression             PASS
 Production DB Isolation         PASS
@@ -286,4 +292,4 @@ MIMO_REVIEW                     PENDING
 OWNER_ACCEPTANCE                PENDING
 ```
 
-P1/P3 已实际修复/验证；P2 未能满足 ACCEPTED，原因是外部 LLM 认证失败与既有 run1 的真实结构错误，未通过修改结果或放宽 gate 伪装通过。需要有效 S02 API 凭证后独立重跑 P2。
+P1/P3 已实际修复/验证；P2 未能满足 ACCEPTED：5 次新生成中 4 次 canonical 稳定，第 5 次因未转义引号导致 JSON 解析失败，gate 正确拒绝。未通过删除失败 run、重试到全绿或放宽解析来伪装通过。
