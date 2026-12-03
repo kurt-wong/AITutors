@@ -473,6 +473,14 @@ def _layout_note(placement: dict | None, layout) -> str:
     return "; " + "; ".join(parts)
 
 
+def _asset_id_candidates(asset_id: str) -> list[str]:
+    """Known OCR/MD asset-id provenance variants, exact matches only."""
+    candidates = [asset_id]
+    if asset_id.startswith("img_in_image_"):
+        candidates.append("img_in_" + asset_id[len("img_in_image_") :])
+    return candidates
+
+
 def _register_asset(
     asset_id: str,
     asset_sink: list,
@@ -489,21 +497,42 @@ def _register_asset(
             f"decorative asset {asset_id!r} must not be registered as figure "
             f"(target_hint={target_hint!r}); AF1 footer-furniture filter missed it"
         )
+    # OCR/MD asset ids sometimes carry a duplicated ``image_`` infix
+    # (``img_in_image_chart_box_*`` while ``image_assets`` stores
+    # ``img_in_chart_box_*``).  Resolve only by removing that redundant
+    # provenance prefix; never invent a different asset or accept a missing one.
+    asset_candidates = _asset_id_candidates(asset_id)
+
     meta = None
-    for _, m in ctx.image_by_line.items():
-        src_name = m["src"].rsplit("/", 1)[-1]
-        if src_name.rsplit(".", 1)[0] == asset_id:
-            meta = m
+    resolved_id = asset_id
+    for candidate in asset_candidates:
+        for _, m in ctx.image_by_line.items():
+            src_name = m["src"].rsplit("/", 1)[-1]
+            if src_name.rsplit(".", 1)[0] == candidate:
+                meta = m
+                resolved_id = candidate
+                break
+        if meta is not None:
             break
     if meta is None:
         # 行号索引对同行多图只留一席（dict 后写覆盖）；回退全表检索（G4-F2）
-        for m in (ctx.manifest.get("image_assets") or []):
-            src_name = m["src"].rsplit("/", 1)[-1]
-            if src_name.rsplit(".", 1)[0] == asset_id:
-                meta = m
+        for candidate in asset_candidates:
+            for m in (ctx.manifest.get("image_assets") or []):
+                src_name = m["src"].rsplit("/", 1)[-1]
+                if src_name.rsplit(".", 1)[0] == candidate:
+                    meta = m
+                    resolved_id = candidate
+                    break
+            if meta is not None:
                 break
     if meta is None:
         raise ValueError(f"image asset {asset_id!r} not found in manifest.image_assets")
+    asset_id = resolved_id
+    # A provenance-normalized id may collide with an already registered real
+    # id (e.g. the same figure reached once as img_in_image_chart_box_* and
+    # once as img_in_chart_box_*).  Dedupe on the resolved identity.
+    if any(a["asset_id"] == asset_id for a in asset_sink):
+        return
     layout = layout_ev.get_layout(ctx)
     placement = layout_ev.placement_for_stem(layout, asset_id) if layout else None
     note = f"src={meta['src']}; line_no={meta['line_no']}; bytes={meta['bytes']}"
@@ -1447,6 +1476,17 @@ def _build_sub_inner(
         for s in statements
         if s.slot_index is not None or len(sub_items) > 1
     ) or tuple(statements)
+    # A FillBlankAnswer has one answer-level conflict flag.  A mixed answer
+    # (one missing slot + one disputed slot) cannot claim source_conflict unless
+    # every None slot actually holds the required two conflict-version
+    # statements; otherwise the missing slot would become an invalid disputed
+    # blank.  Such a mixed answer stays missing (completeness/missing_reason
+    # below) and fail-closed at admission rather than guessing.
+    none_indices = [idx for idx, value in enumerate(values) if value is None]
+    conflict_ready = bool(none_indices) and all(
+        len([s for s in statements if s.slot_index == idx]) >= 2
+        for idx in none_indices
+    )
     ans = FillBlankAnswer(
         answer_value=tuple(values),
         answer_display=None,
@@ -1454,14 +1494,7 @@ def _build_sub_inner(
         completeness=comp_enum,
         grading_rule="manual",
         attribution=attribution,
-        answer_conflict=(
-            "source_conflict"
-            # QCORE-MISSING-ANSWER-SLOT-01：仅非 missing 的无值槽触发争议语义；
-            # missing 槽位保持 answer_conflict=none（缺失≠争议）。
-            if any(v is None and sub_items[idx].get("status") != "missing"
-                   for idx, v in enumerate(values))
-            else "none"
-        ),
+        answer_conflict="source_conflict" if conflict_ready else "none",
         missing_reason=missing_reason,
         statements=fb_statements,
         slot_bindings=tuple(slot_bindings),
@@ -2374,8 +2407,29 @@ def _annotate_conflicts(
         if owner_kind == "slot" and slot_index is not None and found is not None:
             si, sub = found
             inner = sub.answer_value
-            # 槽位级冲突语句已在 _build_answers 构造期挂到对应槽位
-            # （None 槽位合法性要求构造时在案）；此处只补标记。
+            # A single FillBlankAnswer-level source_conflict cannot cover a
+            # mixed answer where another None slot is merely missing (it has no
+            # conflict versions).  Only mark the answer disputed when every
+            # None slot holds two conflict-version statements; otherwise keep
+            # the missing slot explicit and fail-closed at admission.
+            none_indices = [
+                i for i, value in enumerate(getattr(inner, "answer_value", ()))
+                if value is None
+            ]
+            conflict_ready = bool(none_indices) and all(
+                len([s for s in getattr(inner, "statements", ()) if s.slot_index == i]) >= 2
+                for i in none_indices
+            )
+            if not conflict_ready:
+                log.setdefault("conflict_marker_suppressed", []).append(
+                    {
+                        "unit_id": unit_id,
+                        "sub_label": sub_label,
+                        "slot_id": slot_id,
+                        "reason": "mixed missing/disputed slots cannot share one source_conflict flag",
+                    }
+                )
+                continue
             new_inner = _rebuild(
                 inner,
                 answer_conflict="source_conflict",
