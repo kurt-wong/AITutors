@@ -1,0 +1,701 @@
+{
+ "cases": 10,
+ "results": [
+  {
+   "id": "g1",
+   "query": "什么是氧化还原反应？",
+   "subject": "化学",
+   "intent": "knowledge_explanation",
+   "answer": "氧化还原反应是指有电子转移（得失或共用电子对偏移）发生的化学反应。在反应过程中，某些元素的化合价会发生变化：化合价降低的过程称为还原反应 [S2]，化合价升高的过程称为氧化反应。这类反应通常涉及电子的转移，可以通过双线桥法来分析同一元素原子在反应前后的得失电子情况，以明确电子转移的方向和数目 [S4]。此外，氧化还原反应也常与离子共存问题相关联，因为某些离子间可能发生氧化还原反应而导致无法大量共存 [S3]。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:8b1950ce3af41058",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 20
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "knowledge_node",
+     "source_id": "kfcc2:39d9ca0cba232222",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 33,
+       "evidence_quote": "得到电子（或电子对偏向），物质所含元素化合价降低的反应。"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:cea722ec98439257",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 29
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S4",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:be0e4226d156354f",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 35
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S5",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:6346adcc246472b9",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 37
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "2",
+    "3",
+    "4"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 12643.95,
+   "quality": "pass",
+   "quality_reason": "定义与电子转移/化合价，带来源",
+   "has_citation": true
+  },
+  {
+   "id": "g2",
+   "query": "胶体的聚沉是什么？",
+   "subject": "化学",
+   "intent": "knowledge_explanation",
+   "answer": "胶体的聚沉是指胶体在一定条件下失去稳定性而发生聚集沉淀的现象。根据现有证据，胶体具有介稳性，其稳定性介于溶液和浊液之间，但这种介稳状态并非热力学稳定 [S2]。当胶体受到加热、加入电解质等外界条件影响时，会破坏其介稳平衡，导致胶粒聚集形成较大颗粒而沉降，即发生聚沉 [S2]。因此，聚沉是胶体分散系在特定扰动下由介稳态向不稳定态转变的结果。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:c518f1a1630e17e4",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 24
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:41267a5f7df2cb9f",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 24
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:523084d9caf58bd9",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 24
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S4",
+     "source_type": "knowledge_node",
+     "source_id": "kfcc2:6850570d99c9bd8b",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 24,
+       "evidence_quote": "利用半透膜分离胶体中的杂质分子或离子，提纯、精制胶体的方法称为渗析。"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S5",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:c36eb81aee66e41e",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 21
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "2"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 5895.74,
+   "quality": "pass",
+   "quality_reason": "聚沉定义与介稳性，带来源",
+   "has_citation": true
+  },
+  {
+   "id": "g3",
+   "query": "找一道化学物质分类的例题",
+   "subject": "化学",
+   "intent": "example_learning",
+   "answer": "现有证据中**没有**包含“化学物质分类”的例题。\n\n证据 [S1] 虽然涉及氧化物的分类（如碱性氧化物、两性氧化物等），但其内容仅为树状图，未提供具体的例题题目或解答过程；证据 [S2] 至 [S5] 均为化学反应方程式书写、实验装置缺陷判断、平衡常数图像分析或物质制备流程等题目，均不属于“化学物质分类”的例题范畴。\n\n因此，依据现有证据，无法提供一道化学物质分类的例题。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "teaching_material",
+     "source_id": "tmu-7ca5d9ee-p07-img",
+     "source_revision": "tm-src-c0cc8bdd7ca5d9ee",
+     "evidence_refs": [
+      {
+       "kind": "teaching_material",
+       "unit_id": "tmu-7ca5d9ee-p07-img",
+       "pdf_page": 7,
+       "source_document_id": "tm-src-c0cc8bdd7ca5d9ee"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "teaching_material",
+     "source_id": "tmu-7ca5d9ee-p22-u024",
+     "source_revision": "tm-src-c0cc8bdd7ca5d9ee",
+     "evidence_refs": [
+      {
+       "kind": "teaching_material",
+       "unit_id": "tmu-7ca5d9ee-p22-u024",
+       "pdf_page": 22,
+       "source_document_id": "tm-src-c0cc8bdd7ca5d9ee"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "qcore_question",
+     "source_id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+     "source_revision": "060793aa-89a4-41e5-b820-acd8d047bcd5",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+       "revision_id": "060793aa-89a4-41e5-b820-acd8d047bcd5"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S4",
+     "source_type": "qcore_question",
+     "source_id": "636f0e80-ce50-4ab4-92b3-d53344f9a547",
+     "source_revision": "7b681929-0e3f-447a-866d-d5b72404b0e3",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "636f0e80-ce50-4ab4-92b3-d53344f9a547",
+       "revision_id": "7b681929-0e3f-447a-866d-d5b72404b0e3"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S5",
+     "source_type": "qcore_question",
+     "source_id": "7efae798-1ce7-493b-8949-933fda5c4c79",
+     "source_revision": "8d64b143-ce58-4ca4-9f0b-1399a9ff2997",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "7efae798-1ce7-493b-8949-933fda5c4c79",
+       "revision_id": "8d64b143-ce58-4ca4-9f0b-1399a9ff2997"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1",
+    "2",
+    "5"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 8751.54,
+   "quality": "pass",
+   "quality_reason": "明确说明无化学物质分类例题，拒绝编造",
+   "has_citation": true
+  },
+  {
+   "id": "g4",
+   "query": "找几道关于抛物线焦点的数学题",
+   "subject": "数学",
+   "intent": "question_search",
+   "answer": "你好！我是 Qwythos（由 Empero AI 创建）。根据现有证据，我为你整理了以下几道涉及抛物线焦点的数学题：\n\n**题目 1：轨迹方程与矩形周长证明**\n*   **题干**：在直角坐标系 xOy 中，点 P 到 x 轴的距离等于点 P 到点 $\\left(0, \\frac{1}{2}\\right)$ 的距离，记动点 P 的轨迹为 W。\n    (1) 求 W 的方程；\n    (2) 已知矩形 $ABCD$ 有三个顶点在 $W$ 上，证明：矩形 $ABCD$ 的周长大于 $3\\sqrt{3}$。\n*   **解析**：由抛物线定义可知，点 P 到直线 $y = -\\frac{1}{2}$ 的距离等于到点 $(0, \\frac{1}{2})$ 的距离，故轨迹 W 是以 $(0, \\frac{1}{2})$ 为焦点、$y = -\\frac{1}{2}$ 为准线的抛物线。\n    (1) 设 $P(x,y)$，则 $|y| = \\sqrt{x^2 + (y-\\frac{1}{2})^2}$，化简得 **$y = x^2 + \\frac{1}{4}$** [S1]。\n    (2) 证明过程略（需利用抛物线对称性及矩形顶点分布讨论）。\n\n**题目 2：抛物线上的距离计算**\n*   **题干**：设 $F$ 为抛物线 $C: y^2 = 4x$ 的焦点，点 $A$ 在 $C$ 上，点 $B(3,0)$，若 $\\left|AF\\right| = \\left|BF\\right|$，则 $\\left|AB\\right| =$ （ ）\n    A. 2\n    B. $2\\sqrt{2}$\n    C. 3\n    D. $3\\sqrt{2}$\n*   **解析**：抛物线 $y^2=4x$ 的焦点为 $F(1,0)$。由题意 $\\left|BF\\right| = \\sqrt{(3-1)^2 + (0-0)^2} = 2$，故 $\\left|AF\\right|=2$。根据抛物线定义，点 A 到准线 $x=-1$ 的距离也为 2，因此点 A 的横坐标为 $-1+2=1$。代入方程得 $A(1,2)$（或 $(1,-2)$）。\n    计算距离：$\\left|AB\\right| = \\sqrt{(3-1)^2 + (0-2)^2} = \\sqrt{4+4} = \\mathbf{2\\sqrt{2}}$ [S3]。故选 **B**。\n\n**题目 3：双曲线离心率（含焦点相关几何）**\n*   **题干**：双曲线 C 的两个焦点为 $F_1, F_2$，以 C 的实轴为直径的圆记为 D，过 $F_1$ 作 D 的切线与 C 交于 M, N 两点，且 $\\cos \\angle F_1NF_2 = \\frac{3}{5}$，则 C 的离心率为（ ）\n    A. $\\frac{\\sqrt{5}}{2}$\n    B. $\\frac{3}{2}$\n    C. $\\frac{\\sqrt{13}}{2}$\n    D. $\\frac{\\sqrt{17}}{2}$\n*   **解析**",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "qcore_question",
+     "source_id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+     "source_revision": "313493e7-9d19-4f0b-a780-d72ec8c5c600",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+       "revision_id": "313493e7-9d19-4f0b-a780-d72ec8c5c600"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "qcore_question",
+     "source_id": "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+     "source_revision": "c7885892-cd5c-44bd-af9f-e47aada895a3",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+       "revision_id": "c7885892-cd5c-44bd-af9f-e47aada895a3"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "qcore_question",
+     "source_id": "0535c006-b324-45ff-a3b7-570d5843bc0a",
+     "source_revision": "d3fa9035-cf49-4b3e-8176-25c68860cce2",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "0535c006-b324-45ff-a3b7-570d5843bc0a",
+       "revision_id": "d3fa9035-cf49-4b3e-8176-25c68860cce2"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1",
+    "3"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 43801.19,
+   "quality": "partial",
+   "quality_reason": "题目内容可用且有引用，但出现助手人格化前缀",
+   "has_citation": true
+  },
+  {
+   "id": "g5",
+   "query": "找几道电路电阻的物理题",
+   "subject": "物理",
+   "intent": "question_search",
+   "answer": "现有证据不足。提供的证据 [S1] 仅包含一道关于探究阻值约为550Ω待测电阻 $R_x$ 伏安特性的实验题（含器材选择、电路连线及读数计算），并未给出其他电路电阻相关的物理题目，因此无法从中“找几道”额外的题目。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "qcore_question",
+     "source_id": "4bb92c57-b537-4a91-a4c7-6d8d423b820d",
+     "source_revision": "4c8fa3ad-433e-4d06-9524-d726f6b2112c",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "4bb92c57-b537-4a91-a4c7-6d8d423b820d",
+       "revision_id": "4c8fa3ad-433e-4d06-9524-d726f6b2112c"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 4417.1,
+   "quality": "pass",
+   "quality_reason": "说明只有一道题，拒绝补造更多题目",
+   "has_citation": true
+  },
+  {
+   "id": "g6",
+   "query": "氧化还原反应有什么特征和本质？",
+   "subject": "化学",
+   "intent": "knowledge_explanation",
+   "answer": "氧化还原反应的**本质**和**特征**如下：\n\n1. **本质**：氧化还原反应的本质是电子的转移（包括得失或共用电子对的偏移）。在反应过程中，某些原子失去电子，而另一些原子得到电子 [S5]。\n\n2. **特征**：\n   - 反应前后，元素的化合价发生变化。化合价降低的过程称为还原反应，即物质得到电子（或电子对偏向），所含元素化合价降低 [S1]；化合价升高的过程称为氧化反应，即物质失去电子（或电子对偏离），所含元素化合价升高 [S5]。\n   - 氧化剂是所含元素化合价降低、得到电子（或电子对偏向）的物质，本身被还原生成还原产物 [S5]；还原剂则是所含元素化合价升高、失去电子（或电子对偏离）的物质，本身被氧化生成氧化产物 [S5]。\n   - 分析电子转移方向和数目时，常用双线桥法：用两条箭头分别标出反应前后同一元素原子得失电子情况，须先标化合价、箭头指向同种变价元素，并保证得、失电子总数相等 [S3]。\n\n以上特征和本质共同构成了氧化还原反应的核心内容。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "knowledge_node",
+     "source_id": "kfcc2:39d9ca0cba232222",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 33,
+       "evidence_quote": "得到电子（或电子对偏向），物质所含元素化合价降低的反应。"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:cea722ec98439257",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 29
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:be0e4226d156354f",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 35
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S4",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:6346adcc246472b9",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 37
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S5",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:ed72b23772eaaf40",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 33
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1",
+    "3",
+    "5"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 13643.1,
+   "quality": "pass",
+   "quality_reason": "本质/特征均有来源",
+   "has_citation": true
+  },
+  {
+   "id": "g7",
+   "query": "离子共存的知识点是什么？",
+   "subject": "化学",
+   "intent": "knowledge_explanation",
+   "answer": "离子共存的知识点是指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形 [S1]。判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用 [S1]。离子在同一溶液中能大量共存，是指离子之间不发生任何反应；若离子之间能发生反应，则不能大量共存 [S2]。离子不能大量共存的常见原因包括生成难溶物、生成难电离物质或气体、发生氧化还原反应、发生配合反应；还需注意溶液的酸碱性及无色等隐含条件 [S3]。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:cea722ec98439257",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 29
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "knowledge_node",
+     "source_id": "kfcc2:0665f6e8cfe60102",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 29,
+       "evidence_quote": "离子在同一溶液中能大量共存，是指离子之间不发生任何反应；若离子之间能发生反应，则不能大量共存。"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "knowledge_node",
+     "source_id": "kfcc2:2bc37f22c62ad066",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 29,
+       "evidence_quote": null
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1",
+    "2",
+    "3"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 7561.97,
+   "quality": "pass",
+   "quality_reason": "离子共存定义与条件，带来源",
+   "has_citation": true
+  },
+  {
+   "id": "g8",
+   "query": "有没有关于同素异形体的教辅内容？",
+   "subject": "化学",
+   "intent": "knowledge_explanation",
+   "answer": "有的，教辅中有关于同素异形体的内容。根据证据 [S1]，该教辅在单位 tmu-7ca5d9ee-p07-u004 的第 7 页（PDF 页码 7）明确给出了定义：由同一种元素形成的几种性质不同的单质，叫做这种元素的同素异形体，并举例说明金刚石、石墨和 C60 都是碳元素的同素异形体，O2 和 O3 都是氧元素的同素异形体 [S1]。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "teaching_material",
+     "source_id": "tmu-7ca5d9ee-p07-u004",
+     "source_revision": "tm-src-c0cc8bdd7ca5d9ee",
+     "evidence_refs": [
+      {
+       "kind": "teaching_material",
+       "unit_id": "tmu-7ca5d9ee-p07-u004",
+       "pdf_page": 7,
+       "source_document_id": "tm-src-c0cc8bdd7ca5d9ee"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 5856.88,
+   "quality": "pass",
+   "quality_reason": "同素异形体教辅内容，带页码/来源",
+   "has_citation": true
+  },
+  {
+   "id": "g9",
+   "query": "这道数学题的答案和解析是什么？抛物线焦点",
+   "subject": "数学",
+   "intent": "answer_explanation",
+   "answer": "现有证据中**没有包含**关于“抛物线焦点”这一概念的直接定义、公式或解析说明。证据 [S1] 涉及抛物线轨迹方程的求解（点 P 到 x 轴距离等于到定点距离），但未给出焦点坐标或焦点性质的通用结论；证据 [S2] 讨论双曲线离心率，与抛物线焦点无关；证据 [S3] 仅利用抛物线 $y^2=4x$ 的焦点 $F(1,0)$ 进行具体计算，也未提供焦点的一般定义或推导过程。\n\n因此，依据给定证据，无法回答“抛物线焦点”的答案和解析。若需补充焦点相关结论（如标准抛物线 $y^2=4px$ 的焦点为 $(p,0)$），则属于证据中未包含的事实，不能凭空补写。\n\n**结论：现有证据不足。**",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "qcore_question",
+     "source_id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+     "source_revision": "313493e7-9d19-4f0b-a780-d72ec8c5c600",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+       "revision_id": "313493e7-9d19-4f0b-a780-d72ec8c5c600"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "qcore_question",
+     "source_id": "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+     "source_revision": "c7885892-cd5c-44bd-af9f-e47aada895a3",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+       "revision_id": "c7885892-cd5c-44bd-af9f-e47aada895a3"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "qcore_question",
+     "source_id": "0535c006-b324-45ff-a3b7-570d5843bc0a",
+     "source_revision": "d3fa9035-cf49-4b3e-8176-25c68860cce2",
+     "evidence_refs": [
+      {
+       "kind": "qcore_question",
+       "question_id": "0535c006-b324-45ff-a3b7-570d5843bc0a",
+       "revision_id": "d3fa9035-cf49-4b3e-8176-25c68860cce2"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1",
+    "2",
+    "3"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 11778.41,
+   "quality": "fail",
+   "quality_reason": "称没有抛物线焦点定义，实际召回题目含焦点；且无引用",
+   "has_citation": true
+  },
+  {
+   "id": "g10",
+   "query": "完全不存在的知识点 xyzzy",
+   "subject": "化学",
+   "intent": "knowledge_explanation",
+   "answer": "现有证据不足。提供的资料中仅包含“强电解质”[S1][S4]、“胶体的介稳性”[S2][S3] 和“离子共存”[S5] 等知识点，没有任何关于“xyzzy”这一完全不存在的知识点的定义、描述或相关事实。因此无法依据现有证据回答该问题。",
+   "sources": [
+    {
+     "label": "S1",
+     "source_type": "knowledge_node",
+     "source_id": "kfcc2:34079ff84567c960",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 26,
+       "evidence_quote": "在水溶液中能完全电离的电解质称为强电解质"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S2",
+     "source_type": "knowledge_node",
+     "source_id": "kfcc2:9de32fd5408197fe",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 24,
+       "evidence_quote": "胶体的稳定性介于溶液和浊液之间，在一定条件下能稳定存在，属于介稳体系。"
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S3",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:41267a5f7df2cb9f",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 24
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S4",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:660585e631c04da8",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 26
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    },
+    {
+     "label": "S5",
+     "source_type": "knowledge_node",
+     "source_id": "kfch2:化学:cea722ec98439257",
+     "source_revision": "V0.1-usable",
+     "evidence_refs": [
+      {
+       "page": 29
+      }
+     ],
+     "eligible_for_generation": true,
+     "exclusion_reason": null
+    }
+   ],
+   "citations": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "citation_labels_valid": true,
+   "latency_ms": 4197.81,
+   "quality": "pass",
+   "quality_reason": "明确拒绝不存在的知识点，未编造",
+   "has_citation": true
+  }
+ ],
+ "citation_label_accuracy": 1.0,
+ "quality_counts": {
+  "pass": 8,
+  "partial": 1,
+  "fail": 1
+ },
+ "citation_coverage": 1.0
+}

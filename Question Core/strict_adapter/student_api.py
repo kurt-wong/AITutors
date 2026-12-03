@@ -237,10 +237,13 @@ def build_student_detail(aggregate, submitted: bool, include_teaching_content: b
     rev = aggregate.published_revision()
     if rev is None:
         return None
+    inst = _primary_instance(aggregate)
     detail = {
         "question_id": str(aggregate.identity.question_id),
         "revision_id": str(rev.revision_id),
         "revision_number": rev.revision_number,
+        "source_document_id": inst.source_document_id if inst else None,
+        "subject": _subject_from_document(inst.source_document_id if inst else None),
         "question_type": rev.question_type.value
         if hasattr(rev.question_type, "value")
         else rev.question_type,
@@ -265,6 +268,17 @@ def build_student_detail(aggregate, submitted: bool, include_teaching_content: b
         detail["explanation_blocks"] = []
         detail["explanation_note"] = "explanation hidden by visibility policy"
     return detail
+
+
+_SUBJECTS = ("化学", "历史", "地理", "政治", "数学", "物理", "生物", "英语", "语文")
+
+
+def _subject_from_document(source_document_id: str | None) -> str | None:
+    text = str(source_document_id or "")
+    for subject in _SUBJECTS:
+        if subject in text:
+            return subject
+    return None
 
 
 def _primary_instance(agg):
@@ -294,6 +308,8 @@ def build_student_list(aggregates) -> list[dict]:
             {
                 "question_id": str(agg.identity.question_id),
                 "revision_id": str(rev.revision_id),
+                "source_document_id": inst.source_document_id if inst else None,
+                "subject": _subject_from_document(inst.source_document_id if inst else None),
                 "printed_number": inst.printed_number if inst else None,
                 "section": inst.section if inst else None,
                 "question_type": rev.question_type.value

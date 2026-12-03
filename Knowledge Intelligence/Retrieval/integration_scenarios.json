@@ -1,0 +1,360 @@
+[
+ {
+  "scenario": "A_knowledge",
+  "query": "什么是氧化还原反应？",
+  "intent": "knowledge_explanation",
+  "answer": "氧化还原反应是指有电子转移（或共用电子对偏移）发生的化学反应。在反应过程中，某些元素的化合价会发生变化：化合价降低的过程称为还原反应 [S2]，化合价升高的过程称为氧化反应。这类反应通常涉及氧化剂（所含元素化合价降低、得到电子的物质）和还原剂（所含元素化合价升高、失去电子的物质）之间的相互作用 [S6]。\n\n判断一个反应是否为氧化还原反应，核心依据是反应前后是否有元素的化合价发生改变。如果存在同一元素在反应中一部分化合价升高、另一部分降低的情况，则属于歧化反应 [S5]；若不同元素之间发生化合价变化，则属于一般的氧化还原反应。分析此类反应时，常使用双线桥法来标出电子转移的方向和数目，确保得失电子总数相等 [S4]。\n\n需要注意的是，并非所有涉及电子转移的反应都简单归类为“氧化还原反应”这一术语下的子类，而是根据具体情境（如歧化、归中等）进一步细分规律 [S5]。此外，离子共存问题中也可能涉及氧化还原反应的发生，需结合溶液酸碱性、是否生成气体或沉淀等条件综合判断 [S3]。\n\n因此，氧化还原反应的本质特征是电子转移导致化合价变化，其分类和规律需结合具体反应类型（如歧化、归中）及分析工具（如双线桥法）进行系统理解。",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:8b1950ce3af41058",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 20
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S2",
+    "source_type": "knowledge_node",
+    "source_id": "kfcc2:39d9ca0cba232222",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 33,
+      "evidence_quote": "得到电子（或电子对偏向），物质所含元素化合价降低的反应。"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S3",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:cea722ec98439257",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 29
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S4",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:be0e4226d156354f",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 35
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S5",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:6346adcc246472b9",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 37
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S6",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:ed72b23772eaaf40",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 33
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   }
+  ],
+  "latency_ms": 15571.0
+ },
+ {
+  "scenario": "B_example",
+  "query": "教辅里关于同素异形体的内容是什么？",
+  "intent": "example_learning",
+  "answer": "教辅中关于同素异形体的内容是：由同一种元素形成的几种性质不同的单质，叫做这种元素的同素异形体。例如，金刚石、石墨和（原文此处为乱码，结合上下文应为富勒烯等）都是碳元素的同素异形体；O₂和O₃都是氧元素的同素异形体 [S1]。",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "teaching_material",
+    "source_id": "tmu-7ca5d9ee-p07-u004",
+    "source_revision": "tm-src-c0cc8bdd7ca5d9ee",
+    "evidence_refs": [
+     {
+      "kind": "teaching_material",
+      "unit_id": "tmu-7ca5d9ee-p07-u004",
+      "pdf_page": 7,
+      "source_document_id": "tm-src-c0cc8bdd7ca5d9ee"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   }
+  ],
+  "latency_ms": 3905.1
+ },
+ {
+  "scenario": "C_question",
+  "query": "找几道关于抛物线焦点的数学题",
+  "intent": "question_search",
+  "answer": "你好！我是 Qwythos（由 Empero AI 创建）。根据你提供的证据，我找到了以下三道涉及抛物线焦点的数学题：\n\n**题目 1**\n在直角坐标系 xOy 中，点 P 到 x 轴的距离等于点 P 到点 $\\left(0, \\frac{1}{2}\\right)$ 的距离，记动点 P 的轨迹为 W。\n（1）求 W 的方程；\n（2）已知矩形 $ABCD$ 有三个顶点在 $W$ 上，证明：矩形 $ABCD$ 的周长大于 $3\\sqrt{3}$。\n[S1]\n\n**题目 2**\n设 $F$ 为抛物线 $C: y^2 = 4x$ 的焦点，点 $A$ 在 $C$ 上，点 $B(3,0)$，若 $\\left|AF\\right| = \\left|BF\\right|$，则 $\\left|AB\\right| =$ （ ）\nA. 2\nB. $2\\sqrt{2}$\nC. 3\nD. $3\\sqrt{2}$\n[S3]\n\n**题目 3**\n双曲线 C 的两个焦点为 $F_1, F_2$，以 C 的实轴为直径的圆记为 D，过 $F_1$ 作 D 的切线与 C 交于 M, N 两点，且 $\\cos \\angle F_1NF_2 = \\frac{3}{5}$，则 C 的离心率为（ ）\nA. $\\frac{\\sqrt{5}}{2}$\nB. $\\frac{3}{2}$\nC. $\\frac{\\sqrt{13}}{2}$\nD. $\\frac{\\sqrt{17}}{2}$\n[S2]\n\n希望这些题目对你有帮助！",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "qcore_question",
+    "source_id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+    "source_revision": "313493e7-9d19-4f0b-a780-d72ec8c5c600",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+      "revision_id": "313493e7-9d19-4f0b-a780-d72ec8c5c600"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S2",
+    "source_type": "qcore_question",
+    "source_id": "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+    "source_revision": "c7885892-cd5c-44bd-af9f-e47aada895a3",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+      "revision_id": "c7885892-cd5c-44bd-af9f-e47aada895a3"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S3",
+    "source_type": "qcore_question",
+    "source_id": "0535c006-b324-45ff-a3b7-570d5843bc0a",
+    "source_revision": "d3fa9035-cf49-4b3e-8176-25c68860cce2",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "0535c006-b324-45ff-a3b7-570d5843bc0a",
+      "revision_id": "d3fa9035-cf49-4b3e-8176-25c68860cce2"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   }
+  ],
+  "latency_ms": 21638.9
+ },
+ {
+  "scenario": "D_comprehensive",
+  "query": "氧化还原反应在高考题中如何应用？请结合知识点、教辅和题目回答。",
+  "intent": "comprehensive",
+  "answer": "氧化还原反应在高考题中的应用主要体现在以下几个方面，结合题目、知识点和教辅证据进行说明：\n\n---\n\n### 1. **利用氧化还原性质进行物质鉴别**\n在选择题中，常考查通过氧化还原反应的现象来区分不同溶液。例如：\n\n> 题目6（[S6]）要求鉴别 NaClO、Ba(OH)₂、Al₂(SO₄)₃ 三种溶液。  \n> 选项 C 提出“滴加 KI 溶液”不可行，解析指出：NaClO 具有强氧化性，能将 I⁻ 氧化为 I₂，使溶液变黄；而 Ba(OH)₂ 和 Al₂(SO₄)₃ 无此反应。  \n> 因此，**利用氧化还原反应的现象（如颜色变化）是鉴别含氧化剂或还原剂溶液的重要手段**。\n\n---\n\n### 2. **在工业流程中利用氧化还原实现物质转化**\n高考题常以实际生产为背景，考查氧化还原反应在提纯、回收金属中的作用。\n\n#### （1）废旧铅蓄电池铅膏的回收（[S1]）\n- 铅膏含 PbSO₄、PbO₂、Pb 等，需通过“酸浸”和“沉铅”步骤回收铅。\n- **加入 H₂O₂**：  \n  - 能被 H₂O₂ 氧化的离子是 **Fe²⁺**（来自杂质 Fe），将其氧化为 Fe³⁺，便于后续沉淀除去。  \n  - H₂O₂ 还能促进 Pb 转化为 Pb(Ac)₂，并可将 PbO₂ 还原为 Pb(Ac)₂，体现其**既作氧化剂又作还原剂**的双重角色。\n- **沉淀溶解平衡的应用**：  \n  - 用 Na₂CO₃ 将 PbSO₄ 转化为更难溶的 PbCO₃（Ksp 更小），实现“脱硫”。  \n  - 但 BaSO₄ 的 Ksp 比 BaCO₃ 小，故加入 Na₂CO₃ 不能使 BaSO₄ 完全转化。\n\n#### （2）二草酸合铜(II)酸钾的制备（[S2]）\n- 步骤 I 中 Cu²⁺ 与 OH⁻ 生成浅蓝色沉淀（Cu(OH)₂），加热后转变为黑色 CuO，涉及**氧化还原或脱水过程**。  \n- 步骤 II 用草酸与 K₂CO₃ 反应生成混合溶液，后续加入 CuO 溶解形成配合物，其中草酸根作为配体，也体现**配位化学中的电子转移**。\n\n#### （3）三氯甲硅烷的制备（[S3]）\n- 反应 Si + 3HCl → SiHCl₃ + H₂ 是典型的**氧化还原反应**（Si 被氧化，H⁺ 被还原）。  \n- 装置缺陷包括缺少干燥装置和处理 H₂ 的尾气处理，说明高考题常结合实验细节考查氧化还原产物的性质。\n\n---\n\n### 3. **利用氧化还原原理设计实验操作**\n- 在 SiHCl₃ 制备中，需先检查气密性、控制温度防止水解，这些操作均基于对氧化还原产物（如 H₂）稳定性和反应条件的理解。  \n- 在 CuSO₄·5H₂O 配制实验中，长期存放出现白色固体是因为结晶水失去，涉及**脱水与再水合的平衡**，虽非直接氧化还原，但常与氧化还原题目并列考查。\n\n---\n\n### 4. **结合电负性与杂化轨道分析键的性质**\n- 题目11（[",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "qcore_question",
+    "source_id": "3321f9a6-049b-45e3-9f28-c5a739eed391",
+    "source_revision": "66be07db-d782-41a3-a522-8aef89203a4a",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "3321f9a6-049b-45e3-9f28-c5a739eed391",
+      "revision_id": "66be07db-d782-41a3-a522-8aef89203a4a"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S2",
+    "source_type": "qcore_question",
+    "source_id": "7efae798-1ce7-493b-8949-933fda5c4c79",
+    "source_revision": "8d64b143-ce58-4ca4-9f0b-1399a9ff2997",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "7efae798-1ce7-493b-8949-933fda5c4c79",
+      "revision_id": "8d64b143-ce58-4ca4-9f0b-1399a9ff2997"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S3",
+    "source_type": "qcore_question",
+    "source_id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+    "source_revision": "060793aa-89a4-41e5-b820-acd8d047bcd5",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+      "revision_id": "060793aa-89a4-41e5-b820-acd8d047bcd5"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S4",
+    "source_type": "qcore_question",
+    "source_id": "cbba1c7d-1dc9-4e97-a214-9b21cc77b5e1",
+    "source_revision": "1306e0e8-19c9-446a-a740-a334525be979",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "cbba1c7d-1dc9-4e97-a214-9b21cc77b5e1",
+      "revision_id": "1306e0e8-19c9-446a-a740-a334525be979"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S5",
+    "source_type": "knowledge_node",
+    "source_id": "kfcc2:39d9ca0cba232222",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 33,
+      "evidence_quote": "得到电子（或电子对偏向），物质所含元素化合价降低的反应。"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S6",
+    "source_type": "qcore_question",
+    "source_id": "8754eca9-2edd-48d1-84eb-36e2c9e60390",
+    "source_revision": "488d865f-72fa-47ed-9be1-566c1f019ac4",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "8754eca9-2edd-48d1-84eb-36e2c9e60390",
+      "revision_id": "488d865f-72fa-47ed-9be1-566c1f019ac4"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   }
+  ],
+  "latency_ms": 51722.0
+ },
+ {
+  "scenario": "E_source",
+  "query": "氧化物分类树状图这段内容来自哪本教辅、哪一页？",
+  "intent": "source_lookup",
+  "answer": "现有证据不足。提供的证据中仅包含关于制备 SiHCl₃ 的化工流程题（QCore 题目 0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9）以及废旧铅蓄电池回收流程题（QCore 题目 3321f9a6-049b-45e3-9f28-c5a739eed391），并未包含任何关于“氧化物分类树状图”的题目、答案或页码信息。",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "qcore_question",
+    "source_id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+    "source_revision": "060793aa-89a4-41e5-b820-acd8d047bcd5",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+      "revision_id": "060793aa-89a4-41e5-b820-acd8d047bcd5"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S2",
+    "source_type": "qcore_question",
+    "source_id": "3321f9a6-049b-45e3-9f28-c5a739eed391",
+    "source_revision": "66be07db-d782-41a3-a522-8aef89203a4a",
+    "evidence_refs": [
+     {
+      "kind": "qcore_question",
+      "question_id": "3321f9a6-049b-45e3-9f28-c5a739eed391",
+      "revision_id": "66be07db-d782-41a3-a522-8aef89203a4a"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S3",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:1198294428274e2a",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 22
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S4",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:6740ba855a6a19c9",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 22
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S5",
+    "source_type": "knowledge_node",
+    "source_id": "kfcc2:08105f7f02d83ddc",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 22,
+      "evidence_quote": null
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   },
+   {
+    "label": "S6",
+    "source_type": "knowledge_node",
+    "source_id": "kfcc2:b60bfcf3e010f204",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 22,
+      "evidence_quote": null
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null
+   }
+  ],
+  "latency_ms": 7513.9
+ }
+]

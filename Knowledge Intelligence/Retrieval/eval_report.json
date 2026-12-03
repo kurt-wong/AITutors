@@ -1,0 +1,1085 @@
+{
+ "cases": 33,
+ "positive_cases": 23,
+ "negative_cases": 10,
+ "overall": {
+  "cases": 33,
+  "positive": 23,
+  "recall_at_5": 0.9565,
+  "precision_at_5": 0.4043,
+  "mrr": 0.6558,
+  "source_accuracy": 1.0,
+  "revision_accuracy": 0.9565,
+  "evidence_coverage": 0.9565,
+  "leakage_rate": 0.0,
+  "negative_passed": 10
+ },
+ "by_source": {
+  "qcore_question": {
+   "cases": 12,
+   "positive": 10,
+   "recall_at_5": 1.0,
+   "precision_at_5": 0.4817,
+   "mrr": 0.7583,
+   "source_accuracy": 1.0,
+   "revision_accuracy": 1.0,
+   "evidence_coverage": 1.0,
+   "leakage_rate": 0.0,
+   "negative_passed": 2
+  },
+  "teaching_material": {
+   "cases": 10,
+   "positive": 3,
+   "recall_at_5": 1.0,
+   "precision_at_5": 0.8333,
+   "mrr": 0.8333,
+   "source_accuracy": 1.0,
+   "revision_accuracy": 1.0,
+   "evidence_coverage": 1.0,
+   "leakage_rate": 0.0,
+   "negative_passed": 7
+  },
+  "knowledge_node": {
+   "cases": 11,
+   "positive": 10,
+   "recall_at_5": 0.9,
+   "precision_at_5": 0.1983,
+   "mrr": 0.5,
+   "source_accuracy": 1.0,
+   "revision_accuracy": 0.9,
+   "evidence_coverage": 0.9,
+   "leakage_rate": 0.0,
+   "negative_passed": 1
+  }
+ },
+ "per_case": [
+  {
+   "id": "q1",
+   "query": "找几道关于抛物线焦点的数学题",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "eefc2830-d5f0-4289-9107-55fa20accc1f",
+    "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+    "0535c006-b324-45ff-a3b7-570d5843bc0a"
+   ],
+   "expected": [
+    "0535c006-b324-45ff-a3b7-570d5843bc0a"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.3333333333333333,
+   "mrr": 0.3333333333333333,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 2.2,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 3,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q2",
+   "query": "等量异号点电荷 正方形 电场",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "e7ec10d0-200c-4375-b3ef-a51495c051cb",
+    "96cbee63-0a3c-4d82-a3eb-eecd27771e63",
+    "732dd207-e57b-429f-b890-c7ea40388ce3",
+    "07e455a9-aa09-44cb-9775-17166ee20084"
+   ],
+   "expected": [
+    "07e455a9-aa09-44cb-9775-17166ee20084"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.25,
+   "mrr": 0.25,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 1.18,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 4,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q3",
+   "query": "脱硫 PbSO4 沉淀溶解平衡 化学",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "3321f9a6-049b-45e3-9f28-c5a739eed391"
+   ],
+   "expected": [
+    "3321f9a6-049b-45e3-9f28-c5a739eed391"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 1.0,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 1.01,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 1,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q4",
+   "query": "数列通项 数学选择题",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "3f1ec9bc-69f3-47ed-b172-f7a81b8cc5c6",
+    "7033d377-3afe-428c-b5fe-b61f3c82037f",
+    "087f2d06-0739-4c1f-9a46-d53308695101",
+    "1803bafc-ca5f-4a24-8c81-e59f7a6ad8b5",
+    "9673bd10-b644-4258-bbd3-cd0012ba593d"
+   ],
+   "expected": [
+    "3f1ec9bc-69f3-47ed-b172-f7a81b8cc5c6"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 9.08,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 5,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q5",
+   "query": "英语完形填空",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "3a9d28d1-d31f-404e-9f92-5aca5a4b672e"
+   ],
+   "expected": [
+    "3a9d28d1-d31f-404e-9f92-5aca5a4b672e"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 1.0,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 1.4,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 1,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q6",
+   "query": "Li-O2 电池 光催化 化学",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "38925fa6-941e-455b-bbdb-5cf6cfd410c3"
+   ],
+   "expected": [
+    "38925fa6-941e-455b-bbdb-5cf6cfd410c3"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 1.0,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.56,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 1,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q7",
+   "query": "电路 电阻 物理填空题",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "4bb92c57-b537-4a91-a4c7-6d8d423b820d",
+    "7241f356-2e09-4bd2-ac64-045367c72f41",
+    "1d89e155-8e58-4ac6-874b-ecc2c7606abb",
+    "e7ec10d0-200c-4375-b3ef-a51495c051cb"
+   ],
+   "expected": [
+    "4bb92c57-b537-4a91-a4c7-6d8d423b820d"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.25,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 8.18,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 4,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q8",
+   "query": "抛物线焦点 数学解答题",
+   "negative": false,
+   "intent": "answer_explanation",
+   "hit_ids": [
+    "eefc2830-d5f0-4289-9107-55fa20accc1f",
+    "f3efbbb5-40db-4753-ade8-ac02b9dae5aa",
+    "0535c006-b324-45ff-a3b7-570d5843bc0a"
+   ],
+   "expected": [
+    "eefc2830-d5f0-4289-9107-55fa20accc1f"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.3333333333333333,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 1.05,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 3,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q9",
+   "query": "数列通项 数学解答题",
+   "negative": false,
+   "intent": "answer_explanation",
+   "hit_ids": [
+    "3f1ec9bc-69f3-47ed-b172-f7a81b8cc5c6",
+    "7033d377-3afe-428c-b5fe-b61f3c82037f",
+    "087f2d06-0739-4c1f-9a46-d53308695101",
+    "1803bafc-ca5f-4a24-8c81-e59f7a6ad8b5",
+    "9673bd10-b644-4258-bbd3-cd0012ba593d"
+   ],
+   "expected": [
+    "7033d377-3afe-428c-b5fe-b61f3c82037f"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 0.5,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 9.0,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 5,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "q10",
+   "query": "电路电阻 物理解答题",
+   "negative": false,
+   "intent": "question_search",
+   "hit_ids": [
+    "4bb92c57-b537-4a91-a4c7-6d8d423b820d",
+    "7241f356-2e09-4bd2-ac64-045367c72f41",
+    "1d89e155-8e58-4ac6-874b-ecc2c7606abb",
+    "e7ec10d0-200c-4375-b3ef-a51495c051cb"
+   ],
+   "expected": [
+    "7241f356-2e09-4bd2-ac64-045367c72f41"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.25,
+   "mrr": 0.5,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 8.39,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 4,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "t1",
+   "query": "氧化物分类树状图",
+   "negative": false,
+   "intent": "summary",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p07-img"
+   ],
+   "expected": [
+    "tmu-7ca5d9ee-p07-img"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 1.0,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.87,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 1,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "t2",
+   "query": "同素异形体",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p07-u004"
+   ],
+   "expected": [
+    "tmu-7ca5d9ee-p07-u004"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 1.0,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.65,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 1,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "t3",
+   "query": "氧化性 氨气 CuO 例题",
+   "negative": false,
+   "intent": "example_learning",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p07-img",
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "expected": [
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.5,
+   "mrr": 0.5,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.68,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 2,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "n1",
+   "query": "氧化还原反应 特征 本质",
+   "negative": true,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p22-u024",
+    "tmu-7ca5d9ee-p07-img"
+   ],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": true,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 7.22,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 2,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n2",
+   "query": "物质的转化",
+   "negative": true,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": true,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 5.42,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 1,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n3",
+   "query": "第三节氧化还原反应",
+   "negative": true,
+   "intent": "summary",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p22-u024",
+    "tmu-7ca5d9ee-p07-img"
+   ],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": true,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 8.44,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 2,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n4",
+   "query": "电解质和非电解质",
+   "negative": true,
+   "intent": "knowledge_explanation",
+   "hit_ids": [],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": false,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 7.01,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 0,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n5",
+   "query": "胶体",
+   "negative": true,
+   "intent": "knowledge_explanation",
+   "hit_ids": [],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": false,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 3.1,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 0,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n6",
+   "query": "几种分散系的比较",
+   "negative": true,
+   "intent": "summary",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p07-u004"
+   ],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": true,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 8.71,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 1,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n7",
+   "query": "3CuO+2NH3 答案",
+   "negative": true,
+   "intent": "example_learning",
+   "hit_ids": [
+    "tmu-7ca5d9ee-p07-img",
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": true,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 0.9,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 2,
+    "routed_sources": [
+     "teaching_material"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n8",
+   "query": "量子纠缠 高中物理",
+   "negative": true,
+   "intent": "question_search",
+   "hit_ids": [],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": false,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 8.2,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 0,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n9",
+   "query": "秦朝统一六国 历史",
+   "negative": true,
+   "intent": "question_search",
+   "hit_ids": [],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": false,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 7.7,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 0,
+    "routed_sources": [
+     "qcore_question"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "n10",
+   "query": "完全不存在的知识点 xyzzy",
+   "negative": true,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:34079ff84567c960",
+    "kfcc2:9de32fd5408197fe",
+    "kfch2:化学:41267a5f7df2cb9f",
+    "kfch2:化学:660585e631c04da8",
+    "kfch2:化学:cea722ec98439257"
+   ],
+   "expected": [],
+   "recall_at_5": null,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": true,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 11.17,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 6,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": true
+  },
+  {
+   "id": "k1",
+   "query": "碱性氧化物",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:a1bfe95176fb2e87",
+    "kfcc2:8515e206f78d35ff",
+    "kfch2:化学:8b1950ce3af41058",
+    "kfcc2:36696c546fe189e4",
+    "kfch2:化学:6740ba855a6a19c9"
+   ],
+   "expected": [
+    "kfch2:化学:8b1950ce3af41058"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 0.3333333333333333,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 1.0,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 16,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k2",
+   "query": "还原反应",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:9e14133473fecb4c",
+    "kfcc2:eff3999404019e84",
+    "kfcc2:39d9ca0cba232222",
+    "kfcc2:31c47e05ea4739ef",
+    "kfch2:化学:3a74542918c0b4d8"
+   ],
+   "expected": [
+    "kfcc2:39d9ca0cba232222"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 0.3333333333333333,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 1.03,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 20,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k3",
+   "query": "丁达尔效应",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:809b479ee0efd25f",
+    "kfch2:化学:c36eb81aee66e41e",
+    "kfcc2:ae4e0bce5d17066e",
+    "kfch2:化学:c518f1a1630e17e4"
+   ],
+   "expected": [
+    "kfch2:化学:c36eb81aee66e41e"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.25,
+   "mrr": 0.5,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.81,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 4,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k4",
+   "query": "离子共存",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfch2:化学:cea722ec98439257",
+    "kfcc2:2bc37f22c62ad066",
+    "kfcc2:0665f6e8cfe60102"
+   ],
+   "expected": [
+    "kfch2:化学:cea722ec98439257"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.3333333333333333,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.59,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 3,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k5",
+   "query": "氧化剂",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfch2:化学:ed72b23772eaaf40",
+    "kfcc2:284f79339913827d",
+    "kfch2:化学:1b762a93368fc81a",
+    "kfch2:化学:c76ed0c98a6c7ba3",
+    "kfch2:化学:a545fb8bbb8ccc54"
+   ],
+   "expected": [
+    "kfch2:化学:ed72b23772eaaf40"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 1.0,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.69,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 10,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k6",
+   "query": "物质的分类",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:72dbde72f26aa80c",
+    "kfch2:化学:bf45a35f2487355c",
+    "kfch2:化学:4f5adf9b31f0562f",
+    "kfch2:化学:1198294428274e2a",
+    "kfcc2:97bfbb1de934f985"
+   ],
+   "expected": [
+    "kfch2:化学:bf45a35f2487355c"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 0.5,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.92,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 10,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k7",
+   "query": "胶体的聚沉",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:c2553dfb0e0426c0",
+    "kfch2:化学:04a2d65efcf65bf3",
+    "kfch2:化学:c518f1a1630e17e4",
+    "kfch2:化学:41267a5f7df2cb9f",
+    "kfch2:化学:523084d9caf58bd9"
+   ],
+   "expected": [
+    "kfch2:化学:04a2d65efcf65bf3"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 0.5,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.78,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 10,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k8",
+   "query": "双线桥法",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:5251b704464bb78e",
+    "kfcc2:e66a02d3b60ca7a9",
+    "kfch2:化学:be0e4226d156354f",
+    "kfcc2:551edadb4b208b7b",
+    "kfcc2:f327fe4ce62954f7"
+   ],
+   "expected": [
+    "kfch2:化学:be0e4226d156354f"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 0.3333333333333333,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.66,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 6,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k9",
+   "query": "胶体的电泳",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:74a1dee46f572135",
+    "kfch2:化学:41267a5f7df2cb9f",
+    "kfch2:化学:523084d9caf58bd9",
+    "kfcc2:6850570d99c9bd8b",
+    "kfcc2:c2553dfb0e0426c0"
+   ],
+   "expected": [
+    "kfch2:化学:c518f1a1630e17e4"
+   ],
+   "recall_at_5": false,
+   "precision_at_5": 0.0,
+   "mrr": 0.0,
+   "source_accuracy": true,
+   "revision_accuracy": false,
+   "evidence_coverage": false,
+   "leakage": 0,
+   "latency_ms": 0.82,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 10,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  },
+  {
+   "id": "k10",
+   "query": "单线桥法",
+   "negative": false,
+   "intent": "knowledge_explanation",
+   "hit_ids": [
+    "kfcc2:551edadb4b208b7b",
+    "kfcc2:f327fe4ce62954f7",
+    "kfch2:化学:3e61cfa24ba32a6d",
+    "kfcc2:5251b704464bb78e",
+    "kfcc2:e66a02d3b60ca7a9"
+   ],
+   "expected": [
+    "kfcc2:f327fe4ce62954f7"
+   ],
+   "recall_at_5": true,
+   "precision_at_5": 0.2,
+   "mrr": 0.5,
+   "source_accuracy": true,
+   "revision_accuracy": true,
+   "evidence_coverage": true,
+   "leakage": 0,
+   "latency_ms": 0.59,
+   "diagnostics": {
+    "index": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\.index\\rag.sqlite3",
+    "candidate_rows": 6,
+    "routed_sources": [
+     "knowledge_node"
+    ],
+    "auxiliary_allowed": false,
+    "status_gate": "qcore published only; teaching accepted only; KFC candidate only"
+   },
+   "negative_passed": null
+  }
+ ]
+}
