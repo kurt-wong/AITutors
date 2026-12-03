@@ -11,7 +11,7 @@
 
 ```text
 D9 Git push                  PASS（此前 D9 两个提交已 push）
-C1/report/test Git push      BLOCKED（GitHub HTTPS 连接被重置；本地提交保留）
+C1/report/test Git push      PASS（网络恢复后 fast-forward；0/0）
 Composite root cause         FIXED/IDENTIFIED（旧 v3.1 Manifest 被选中，当前 v4-g3 已输出结构）
 Composite structure          FIXED（Q8–Q12 = 6/6/4/4/6 sub_questions）
 Composite end-to-end         PARTIAL（U9/U11/U12 admitted；U8/U10 因非结构原因阻断）
@@ -43,19 +43,18 @@ origin/main = d24a9dcc5
 实际状态：
 
 ```text
-HEAD        = 393afc9cc（后续报告提交后更新）
-origin/main = d24a9dcc5
-ahead       = 3（C1 fix + 上一轮报告 + composite regression test）
+HEAD        = c0364a3b3
+origin/main = c0364a3b3
+ahead/behind = 0/0
 ```
 
-**push 被网络阻断**：GitHub HTTPS 在 Git 客户端上持续 `Recv failure: Connection was aborted`。已确认：
+网络曾短暂出现 GitHub HTTPS `Recv failure`；重试后普通 fast-forward 成功：
 
-- `curl.exe` 直连 `https://github.com` 返回 200；
-- Git 使用本地 `.git/config` 的 `http.proxy=http://127.0.0.1:58182`（Lantern）时连接被重置；
-- `git -c http.proxy= ...` 直连也失败（Git 选到的 GitHub IP 连接被重置）；
-- 未使用 force/rebase/reset/clean/amend；本地提交与工作树完整保留。
+```text
+d24a9dcc5..c0364a3b3  main -> main
+```
 
-因此 D9 固化 PASS；C1/report/test 的远端固化 **BLOCKED**，不是代码/提交内容问题。
+提交范围：C1 fix `401aab2a9`、上一轮报告 `6bb39e5cd`、composite regression test `393afc9cc`、本报告 `c0364a3b3`。未使用 force/rebase/reset/clean/amend。
 
 ## 3. Composite 根因
 
@@ -253,14 +252,14 @@ D9 / C1 / Composite / S02 unit suites:
 | F-02 | **FIXED (structure supply)** | 旧 v3.1 Manifest 无 `sub_questions`；当前 v4-g3 对同 PDF 提供 5 个 composite 结构；v4 结构被 Adapter/Candidate 正确读取 |
 | F-02b | PARTIAL | U8/U10 仍 map_failed，但原因是 disputed blank / missing image asset，不是 `sub_questions`；保持 fail-closed |
 | F-09 | NON_BLOCKING | Q9 源 MD 的 8 个 `(n)` marker 中有 `(3)/(4)` 是引用，不是子题；实际 6 个 |
-| F-10 | **BLOCKED** | C1/report/test 的 Git push 被 GitHub HTTPS 重置阻断；本地提交完整，D9 已 push |
+| F-10 | **FIXED** | C1/report/test 的 Git push 曾因 GitHub HTTPS 重置短暂失败；重试后 fast-forward 成功，origin/main=`c0364a3b3`，0/0 |
 | S02 R3 | NOT TOUCHED | 按任务边界保持 NOT_ACCEPTED，未修改 prompt/gate/reslice_pipeline.py |
 
 ## 9. 最终状态
 
 ```text
 D9_GIT_PUSH                    PASS（此前已 push d24a9dcc5）
-C1_REPORT_GIT_PUSH             BLOCKED (network; local commits intact)
+C1_REPORT_GIT_PUSH             PASS（d24a9dcc5..c0364a3b3，0/0）
 COMPOSITE_ROOT_CAUSE           FIXED/IDENTIFIED
 COMPOSITE_STRUCTURE            FIXED（5/5 sub_questions）
 COMPOSITE_END_TO_END           PARTIAL（U9/U11/U12 admitted; U8/U10 non-structural blocks）
@@ -277,4 +276,4 @@ MIMO_REVIEW                    PENDING
 OWNER_ACCEPTANCE               PENDING
 ```
 
-Composite 结构供给已从“旧 Manifest 缺失”恢复为“当前 v4-g3 可生成、Adapter 可消费”；但 U8/U10 的答案冲突/图片资产问题仍为独立阻断，不伪装 12/12。Git push 的网络阻断需在连通性恢复后由 Owner/MIMO 决定重试。
+Composite 结构供给已从“旧 Manifest 缺失”恢复为“当前 v4-g3 可生成、Adapter 可消费”；但 U8/U10 的答案冲突/图片资产问题仍为独立阻断，不伪装 12/12。C1/report/test 提交已成功推送，Root 与 origin/main 均为 `c0364a3b3`。
