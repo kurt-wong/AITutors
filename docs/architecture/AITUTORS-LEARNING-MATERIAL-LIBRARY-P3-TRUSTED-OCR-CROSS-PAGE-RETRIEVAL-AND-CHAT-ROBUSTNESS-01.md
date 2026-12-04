@@ -6,22 +6,22 @@
 - Baseline: P1 ACCEPTED, P2 ACCEPTED, P4.1 ACCEPTED
 - MIMO review: PENDING
 - Owner acceptance: PENDING
-- Overall: **CONDITIONAL_ACCEPT**（P3 engineering evidence complete; independent OCR review of p30/p33 pending MIMO）
+- Overall: **CONDITIONAL_ACCEPT**（closure remediation complete; MIMO confirmation pending）
 
 ```text
 IMPLEMENTATION             = PASS
-OCR_QUALITY_GRADING        = PASS（2 trusted / 64 scanned units）
-OCR_HUMAN_SAMPLING         = PENDING_INDEPENDENT（package prepared for MIMO）
+OCR_QUALITY_GRADING        = PASS（0 trusted / 64 scanned units; 2 revoked by MIMO）
+OCR_HUMAN_SAMPLING         = PASS（MIMO reviewed p30/p33; both REVOKE_TRUST）
 CROSS_PAGE_RELATIONS       = PASS（10 relations / 17 tests）
 RETRIEVAL_EVALUATION       = PASS（41 cases）
 CHAT_ROBUSTNESS            = PASS（13 browser scenarios; explicit slow/timeout notice）
-BROWSER_E2E                = PASS（13/13 scenarios）
+BROWSER_E2E                = PASS（13 scenarios + H strict）
 P1_REGRESSION              = PASS
 P2_REGRESSION              = PASS
 P4.1_REGRESSION            = PASS（42 targeted + 991 broad passed; 4 env-only symlink failures）
 DATA_INTEGRITY             = PASS
 GIT                        = PARTIAL（local commits only; no push）
-DSH_FINAL                  = CONDITIONAL_ACCEPT
+DSH_FINAL                  = CONDITIONAL_ACCEPT（pending MIMO confirmation）
 MIMO_REVIEW                = PENDING
 OWNER_ACCEPTANCE           = PENDING
 ```
@@ -327,9 +327,9 @@ Preprocessing               5c3f4d3 + 8 dirty（未动）
 |---|---|---|
 | P3-01 | Baseline audit | PASS |
 | P3-02 | OCR quality grading | PASS |
-| P3-03 | Reliable OCR enters trusted retrieval | PASS (2 units) |
+| P3-03 | Reliable OCR enters trusted retrieval | PARTIAL (mechanism verified; 0 surviving trusted units) |
 | P3-04 | Untrusted OCR no leakage | PASS (0) |
-| P3-05 | Human sampling process | PENDING_INDEPENDENT (MIMO review package provided) |
+| P3-05 | Human sampling process | PASS (MIMO reviewed; both revoked) |
 | P3-06 | Cross-page relation mechanism | PASS |
 | P3-07 | No chapter/version mis-link | PASS |
 | P3-08 | Joint question/answer retrieval | PASS (4/4 joint recall) |
@@ -338,7 +338,7 @@ Preprocessing               5c3f4d3 + 8 dirty（未动）
 | P3-11 | 25 P2 cases retained | PASS |
 | P3-12 | Ranking optimization disclosed | PASS (metrics disclosed; Page not improved) |
 | P3-13 | Chat slow/timeout handling | PASS |
-| P3-14 | ≥6 Chat scenarios | PASS (13 browser) |
+| P3-14 | ≥6 Chat scenarios | PASS (13 + H strict) |
 | P3-15 | Browser E2E | PASS |
 | P3-16 | P1/P2/P4.1 regression | PASS |
 | P3-17 | QCore/KFC/V0.1/Learning protection | PASS |
@@ -360,71 +360,111 @@ question/answer evidence without merging pages. Before another expansion:
    honest, not a failure to hide.
 
 
-## 14. Closure Remediation (P3 Closure Task)
+## 14. Closure Remediation (final trust revocation)
 
-This section records the Owner/MIMO-directed evidence remediation. It supersedes
-the earlier C/H browser results without deleting them.
+### 14.1 Original C/H evidence preserved
 
-### 14.1 Original C/H evidence (preserved)
-
-MIMO correctly found that the original C/H records were marked PASS even though
-the model call timed out and no real assistant answer was produced:
+The original C/H records timed out and had no real assistant answer, but were
+initially recorded PASS. They are preserved, not deleted:
 
 ```text
-C_original_timedout.json  timedOut=true  183s  answer body 273 chars
-H_original_timedout.json  timedOut=true  183s  answer body 3650 chars (no assistant answer)
+C_original_timedout.json  timedOut=true  183s  273 chars
+H_original_timedout.json  timedOut=true  183s  3650 chars (no assistant answer)
 SHA256 C 8898046B0E9B16F028A27EE0863871D581E7B0E4BF109738B81E39BA92159C35
 SHA256 H 388B78552650ABC609E7C66536A60B128CBAC63BB44B86A9E56FD0CA0042BE64
 ```
 
-They remain in DeepTutor/runs/p3_chat_e2e/ as *_original_timedout.{json,png}.
+### 14.2 C recheck — real answer, no untrusted citation
 
-### 14.2 C recheck (real answer, trusted sources only)
+- query: colloidal stability; deepseek-flash completed in 21 s.
+- answer 1,223 chars; source footer present.
+- retrieval only eligible KFC nodes, 0 teaching-material units; no 知识清单,
+  no PDF page 24.
+- classification PASS; evidence C_recheck.json / C_recheck.png.
 
-- Query: guanjiao (colloid) stability.
-- deepseek-flash completed in 21s; timed_out=false.
-- Real assistant answer: 1,223 chars; source footer present.
-- Retrieval returned only eligible KFC knowledge nodes, 0 teaching-material
-  units; no 知识清单 citation and no PDF page 24.
-- Classification: PASS.
-- Evidence: DeepTutor/runs/p3_chat_e2e/C_recheck.json + C_recheck.png.
+### 14.3 H recheck — real refusal answer
 
-### 14.3 H recheck (real answer, evidence-insufficiency refusal)
+- query: quantum entanglement in high-school chemistry; completed in 108 s.
+- answer 2,017 chars; no source footer; 0 eligible sources; explicit statement
+  that it is outside the high-school chemistry syllabus.
+- classification PASS; evidence H_recheck.json / H_recheck.png.
 
-- Query: quantum entanglement in high-school chemistry.
-- deepseek-flash completed in 108s; timed_out=false.
-- Real assistant answer: 2,017 chars; no source footer.
-- Retrieval returned 0 eligible sources.
-- The answer explicitly states quantum entanglement is outside the high-school
-  chemistry syllabus and must not be cited as textbook content.
-- Classification: PASS.
-- Evidence: DeepTutor/runs/p3_chat_e2e/H_recheck.json + H_recheck.png.
+### 14.4 H strict abstention v2
 
-Strict rule now enforced: if the model does not complete, the result is
-ENVIRONMENT_FAILURE, never PASS.
+After adding a no-evidence instruction to the P4.1 chat path and routing
+"如何应用" to knowledge retrieval, the original H query was re-run:
 
-### 14.4 OCR independent review package (MIMO)
+- completed in 68 s; 0 retrieval hits; no footer; no [S#]; no PDF page.
+- explicitly says no reliable material evidence and labels the general
+  background as AI-generated, not textbook content.
+- 1,946 chars: still longer than ideal, but no faux-textbook claim or citation.
+- classification PASS with the length caveat; evidence H_strict_recheck.json.
 
-Prepared for MIMO read-only review of the two trusted OCR units:
+### 14.5 OCR trust revocation (MIMO verdicts)
 
-- tmu-2d693273-p030-u01: page 30, ocr_human_verified;
-- tmu-2d693273-p033-u01: page 33, ocr_auto_accepted.
+MIMO reviewed p30/p33 and returned REVOKE_TRUST for both:
 
-Package: Knowledge Intelligence/Retrieval/p3_ocr_independent_review_package.json.
+| Unit | Previous | Now | Reason |
+|---|---|---|---|
+| tmu-2d693273-p030-u01 | ocr_human_verified | ocr_unverified / eligible=false | cross-column heading insertion corrupts semantics |
+| tmu-2d693273-p033-u01 | ocr_auto_accepted | ocr_unverified / eligible=false | ozone formula/digits seriously misread |
 
-It contains the full unit text, text SHA-256, rendered page image path, OCR JSON
-path, and the exact checklist/verdicts. MIMO verdict is still pending, so P3-05
-remains PENDING_INDEPENDENT; DSH has not self-certified it.
+Audit evidence is in `Retrieval/p3_ocr_revocation.json`; OCR text, OCR JSON,
+rendered page images and hashes are preserved. No re-OCR, no PDF change.
 
-### 14.5 Status after remediation
+After revocation (measured):
 
-| Item | Before | After |
-|---|---|---|
-| P3-04 untrusted OCR isolation | ACCEPTED offline | ACCEPTED; browser C recheck confirms no untrusted citation |
-| P3-05 independent OCR | PARTIAL | PENDING_INDEPENDENT (package delivered) |
-| P3-15 browser C/H | PASS on timed-out evidence | PASS on real answers |
-| P3-16 regression | DSH targeted + broad | unchanged; broad 991 not re-run by MIMO |
-| P3-19 Git | local-only | local-only; no push |
+```text
+扫描资料 64 units: trusted 0 / unverified 29 / rejected 35
+全库 units 201; eligible 100
+p30/p33 eligible=false in DB and excluded from the rebuilt FTS index
+```
 
-Overall P3 status: CONDITIONAL_ACCEPT until MIMO returns the p30/p33 verdict.
-No QCore/KFC/V0.1/PDF change; no production retrieval switch; no push.
+The original 41-case evaluation is kept unchanged; a post-revocation run keeps
+all 41 cases and adds NC30/NC33 negatives. X06/X07 now fail by construction
+(the revoked pages are gone); 43 cases total, revoked leakage 0, negative pass
+1.0. Evidence: `Retrieval/p3_retrieval_eval_after_revocation.json`.
+
+### 14.6 OCR package mapping correction
+
+The package image paths were not actually swapped; the unit `printed_page`
+metadata was wrong (p30 stored 4, p33 stored 203), which made the mapping look
+inconsistent. Corrected to printed pages 13/16, with image SHA-256, OCR JSON page,
+PDF page, unit text and text SHA-256 all recorded.
+
+- corrected package: `Retrieval/p3_ocr_independent_review_package.json`
+- previous package preserved: `Retrieval/p3_ocr_independent_review_package_v1.json`
+- revocation still stands regardless of the mapping correction.
+
+### 14.7 P3-20 layer diagnosis (important correction)
+
+P3's scanned OCR artifacts were produced by **Windows.Media.Ocr**, not
+PaddleOCR-VL-1.6. No PaddleOCR-VL artifacts exist for these pages in this
+checkout, so a PaddleOCR-VL root-cause verdict is **NOT_REPRODUCIBLE**.
+
+Line-by-line rerun of the same 300-DPI images with the same Windows OCR engine:
+
+```text
+p30: 96 lines, 96/96 exact match on rerun
+p33: 86 lines, 86/86 exact match on rerun
+```
+
+Layer findings:
+
+- L0 input: correct pages (SHA recorded); no crop.
+- L1/L2: Windows OCR has no separate layout/crop stage.
+- L3 p33: Windows OCR reads the ozone equation `3O2 -> 2O3` as `30`/`203`
+  (OCR_MODEL_RECOGNITION_ERROR for that engine).
+- L4 p30: column reordering heuristic plus heading placement produced
+  cross-column insertion (READING_ORDER_ERROR / RESULT_MERGE_ERROR downstream,
+  not a PaddleOCR-VL model failure).
+- L5: unit segmentation then inherited the cross-column text (DOWNSTREAM effect).
+- L6: image paths correct; printed page metadata was wrong
+  (AUDIT_PACKAGE_MAPPING_ERROR).
+
+Conclusion: do not blame PaddleOCR-VL-1.6 for these two pages. PaddleOCR-VL was
+not run on them. If PaddleOCR-VL is to be evaluated, it needs a separate run with
+its own layout/VLM artifacts; that is OPEN and not part of this closure.
+
+Evidence: `Retrieval/p3_p20_diagnosis.json` (rerun is line-identical: p30 96/96,
+p33 86/86), `Retrieval/p3_ocr_revocation.json`, corrected package and v1 package.

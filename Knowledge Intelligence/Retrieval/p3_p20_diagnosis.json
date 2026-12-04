@@ -1,0 +1,120 @@
+{
+ "engine_note": "Actual P3 OCR artifacts use Windows.Media.Ocr, not PaddleOCR-VL-1.6.",
+ "paddleocr_artifacts": "NOT FOUND for 知识清单 p30/p33 in this checkout",
+ "pages": [
+  {
+   "page": 30,
+   "unit_id": "tmu-2d693273-p030-u01",
+   "unit_status": "ocr_unverified",
+   "unit_reason": "mimo_revoke_trust_p30_cross_column_heading",
+   "printed_page": 4,
+   "unit_text_head": "1. 电解质在水溶液中反应实质的探究\n1 ） 原理\n电解质溶液中存在自由移动的阴 、 阳离\n子 ， 因而溶液会表现出一定的性质 ， 如颜色 、\n酸碱性和导电性等 。 我们可以直接观察到\n相应的现象或借助仪器检测到 pH 、 电导率\n2 ， 溶液导电性探究\n等相关数据 。 例如 ， 含有某些离子的电解质\n溶液会呈现出一定的颜色且溶液的颜色随\n着所含离子浓度的加大而加深 ， 据此可以利",
+   "image": "Knowledge Intelligence\\runs\\p3_p20\\p030.png",
+   "image_sha256": "b2af7c35bb39ed2b9c99399d46c80f56dc0b303c745421c1ca9f7c3cabb5c097",
+   "image_size": [
+    2480,
+    3505
+   ],
+   "ocr_engine_width": 2480,
+   "ocr_line_count": 96,
+   "rerun_line_count": 96,
+   "line_exact_match": 96,
+   "raw_first_lines": [
+    "离 子 不 能 与 H ' ' 大 量 共 存 ， 如 CH3COO- 、 F- 、 、 SO 《 、 s2-",
+    "c ] 0 一 等 均 不 能 与 1-1 + 大 量 共 存 。",
+    "3 ） 发 生 氧 化 还 原 反 应 （ 第 三 节 中 讲 解 ） ： 若 离 子 间 能 发 生 氧 化 还 原",
+    "反 应 ， 则 不 能 大 量 共 存 。 如 Fe3+ 与 I- 、 s2- 、 小 一 、 SO 《 、 HS03 等 ；",
+    "MnO;(I-I+) 与 1- Br- 、 一 、 一 、 Fe2 + 等 ； C10 一 与 、 一 、 s 等 。",
+    "4 ） 发 生 配 合 反 应 ： 如 F 产 与 SCN 一 因 生 成 配 合 物 而 不 能 大 量 共 存 。",
+    "关 键 能 力",
+    "知 识 拓 展",
+    "弱 酸 的 酸 式 酸 根 离 子 不 能 与 强",
+    "碱 、 强 酸 大 量 共 存 。 如 十",
+    "OH 一 冖 CO 《 十 H20 ； HCOÄ +I-I+",
+    "C02 + H20 。"
+   ],
+   "ordered_first_lines": [
+    "离 子 不 能 与 H ' ' 大 量 共 存 ， 如 CH3COO- 、 F- 、 、 SO 《 、 s2-",
+    "c ] 0 一 等 均 不 能 与 1-1 + 大 量 共 存 。",
+    "3 ） 发 生 氧 化 还 原 反 应 （ 第 三 节 中 讲 解 ） ： 若 离 子 间 能 发 生 氧 化 还 原",
+    "反 应 ， 则 不 能 大 量 共 存 。 如 Fe3+ 与 I- 、 s2- 、 小 一 、 SO 《 、 HS03 等 ；",
+    "MnO;(I-I+) 与 1- Br- 、 一 、 一 、 Fe2 + 等 ； C10 一 与 、 一 、 s 等 。",
+    "4 ） 发 生 配 合 反 应 ： 如 F 产 与 SCN 一 因 生 成 配 合 物 而 不 能 大 量 共 存 。",
+    "关 键 能 力",
+    "电 解 质 与 细 胞 活 动 （ 版 本 融 合 》 會",
+    "人 体 需 要 维 持 体 内 的 电 解 质 平 衡 ， 才 能 保",
+    "证 正 常 的 生 理 活 动 。 这 其 中 ， 存 在 于 体 液 中 的",
+    "Na + 、 ℃ 、 c 厂 等 离 子 发 挥 着 重 要 的 作 用 。 人 体",
+    "2 ） 实 验 探 究"
+   ],
+   "raw_order_heading_index": null,
+   "formula_lines_raw": [
+    "30"
+   ],
+   "formula_lines_rerun": [
+    "30"
+   ],
+   "normalized_exact_same": true,
+   "orig_normalized_len": 1831,
+   "rerun_normalized_len": 1831
+  },
+  {
+   "page": 33,
+   "unit_id": "tmu-2d693273-p033-u01",
+   "unit_status": "ocr_unverified",
+   "unit_reason": "mimo_revoke_trust_p33_formula_numeric_errors",
+   "printed_page": 203,
+   "unit_text_head": "1. 某种元素的一个原子或离子\n失去电子 ， 则该元素的化合价\n升高 ， 而且失去电子的数目与\n化合价升高的数值相等 。\n2 ， 某种元素的一个原子或离子\n得到电子 ， 则该元素的化合价\n降低 ， 而且得到电子的数目与\n化合价降低的数值相等 。\n3 · 氧化还原反应中电子转移的\n总数与化合价升高或降低的\n总数是相等的 。\n《 易错易混 0\n有单质参加或生成的反应不一\n定是氧化还原反应 。 如同素异\n形体之间的相互转化没有化合\n价的变化 ",
+   "image": "Knowledge Intelligence\\runs\\p3_p20\\p033.png",
+   "image_sha256": "df909de0725e48529d46653e00d2ddfa797745d5695a3b64afcb1598b469fc6c",
+   "image_size": [
+    2480,
+    3505
+   ],
+   "ocr_engine_width": 2480,
+   "ocr_line_count": 86,
+   "rerun_line_count": 86,
+   "line_exact_match": 86,
+   "raw_first_lines": [
+    "知 识 图 谱",
+    "Na",
+    "氧 化 孬 反 应 还 原 4 反 应",
+    "CI-",
+    "氧 化 反 应",
+    "第 三 节",
+    "本 质 与 特 征",
+    "有 关",
+    "氧 化 还 原 反 应",
+    "本 质 ． 电 子 的 转 移 （ 得 失 或 偏 移 ）",
+    "特 征 ． 元 素 化 合 价 的 升 降",
+    "氧 化 剂 具 有 氧 化 性 ， 得 到 电 子 ， 发"
+   ],
+   "ordered_first_lines": [
+    "第 三 节",
+    "氧 化 还 原 反 应",
+    "知 识 图 谱",
+    "本 质 与 特 征",
+    "Na",
+    "氧 化 孬 反 应 还 原 4 反 应",
+    "CI-",
+    "有 关",
+    "氧 化 反 应",
+    "间 的",
+    "还 原 剂 氧 化 剂",
+    "关 系"
+   ],
+   "raw_order_heading_index": 5,
+   "formula_lines_raw": [
+    "应 ， 如 30 ，",
+    "203"
+   ],
+   "formula_lines_rerun": [
+    "应 ， 如 30 ，",
+    "203"
+   ],
+   "normalized_exact_same": true,
+   "orig_normalized_len": 1025,
+   "rerun_normalized_len": 1025
+  }
+ ]
+}

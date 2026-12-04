@@ -1,0 +1,54 @@
+{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-P3-CLOSURE-AND-EVIDENCE-REMEDIATION-01",
+ "purpose": "Independent read-only verification of the two trusted OCR units.",
+ "reviewer": "MIMO (independent)",
+ "do_not_modify": "Original PDF, OCR JSON, unit text and statuses must not be changed by the reviewer.",
+ "units": [
+  {
+   "unit_id": "tmu-2d693273-p030-u01",
+   "page": 30,
+   "quality_status": "ocr_human_verified",
+   "quality_reason": "human_verified_prose",
+   "verification_method": "DSH_visual_spot_check",
+   "verification_scope": "page 30, section 1 原理 prose only",
+   "text": "1. 电解质在水溶液中反应实质的探究\n1 ） 原理\n电解质溶液中存在自由移动的阴 、 阳离\n子 ， 因而溶液会表现出一定的性质 ， 如颜色 、\n酸碱性和导电性等 。 我们可以直接观察到\n相应的现象或借助仪器检测到 pH 、 电导率\n2 ， 溶液导电性探究\n等相关数据 。 例如 ， 含有某些离子的电解质\n溶液会呈现出一定的颜色且溶液的颜色随\n着所含离子浓度的加大而加深 ， 据此可以利",
+   "text_sha256": "56a0b93ef36c4fd5cbe894098c30c0b007af96caf59076fcd13e80469549a113",
+   "ocr_json": "Knowledge Intelligence/runs/p2_ingest/ocr/kbq_chem_18_40/ocr.json",
+   "page_image": "Knowledge Intelligence\\runs\\p2_ingest\\ocr\\kbq_chem_18_40\\p030.png",
+   "checklist": [
+    "does the OCR unit text match the rendered page content?",
+    "any character substitution, wrong digit, or formula error?",
+    "any omitted line or cross-column misordering?",
+    "is this content sufficient to be cited as student-facing evidence?"
+   ],
+   "allowed_verdicts": [
+    "INDEPENDENTLY_VERIFIED",
+    "REVOKE_TRUST",
+    "UNRESOLVED"
+   ]
+  },
+  {
+   "unit_id": "tmu-2d693273-p033-u01",
+   "page": 33,
+   "quality_status": "ocr_auto_accepted",
+   "quality_reason": "quality_checks_passed",
+   "verification_method": null,
+   "verification_scope": null,
+   "text": "1. 某种元素的一个原子或离子\n失去电子 ， 则该元素的化合价\n升高 ， 而且失去电子的数目与\n化合价升高的数值相等 。\n2 ， 某种元素的一个原子或离子\n得到电子 ， 则该元素的化合价\n降低 ， 而且得到电子的数目与\n化合价降低的数值相等 。\n3 · 氧化还原反应中电子转移的\n总数与化合价升高或降低的\n总数是相等的 。\n《 易错易混 0\n有单质参加或生成的反应不一\n定是氧化还原反应 。 如同素异\n形体之间的相互转化没有化合\n价的变化 ， 不属于氧化还原反\n一定条件\n应 ， 如 30 ，\n203",
+   "text_sha256": "7a9864629d3f697532a8d16b0a30dab2d5340397a1dabd93efc7a322511cb6ae",
+   "ocr_json": "Knowledge Intelligence/runs/p2_ingest/ocr/kbq_chem_18_40/ocr.json",
+   "page_image": "Knowledge Intelligence\\runs\\p2_ingest\\ocr\\kbq_chem_18_40\\p033.png",
+   "checklist": [
+    "does the OCR unit text match the rendered page content?",
+    "any character substitution, wrong digit, or formula error?",
+    "any omitted line or cross-column misordering?",
+    "is this content sufficient to be cited as student-facing evidence?"
+   ],
+   "allowed_verdicts": [
+    "INDEPENDENTLY_VERIFIED",
+    "REVOKE_TRUST",
+    "UNRESOLVED"
+   ]
+  }
+ ]
+}

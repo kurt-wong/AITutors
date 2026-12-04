@@ -1,0 +1,2921 @@
+{
+ "generated_at": "2026-12-04",
+ "metrics": {
+  "total_cases": 43,
+  "positive": 35,
+  "negative": 8,
+  "recall_at_5": 0.9429,
+  "mrr": 0.8071,
+  "precision_at_5": 0.7392,
+  "source_accuracy": 0.8571,
+  "page_accuracy": 0.7429,
+  "negative_pass": 1.0,
+  "revoked_leakage": 0,
+  "failed_cases": [
+   "X06",
+   "X07"
+  ],
+  "notes": "original 41 cases kept unchanged; X06/X07 now fail by construction after revocation; NC30/NC33 added"
+ },
+ "cases": [
+  {
+   "id": "T01",
+   "query": "伴性遗传的概念是什么",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u00"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p002-u02",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    }
+   ]
+  },
+  {
+   "id": "T02",
+   "query": "人类遗传病有哪些类型",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u02"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u02",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p002-u03",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    }
+   ]
+  },
+  {
+   "id": "T03",
+   "query": "遗传病的产前诊断方法",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p003-u00"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 3,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p003-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p009-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p002-u03",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p002-u02",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    }
+   ]
+  },
+  {
+   "id": "T04",
+   "query": "XY染色体同源区段的遗传",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u01"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p009-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p003-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    }
+   ]
+  },
+  {
+   "id": "T05",
+   "query": "等高线地形图中海拔和相对高度",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p003-u02"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 3,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p003-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p009-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p014-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p004-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-655b8811-p012-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    }
+   ]
+  },
+  {
+   "id": "T06",
+   "query": "地形剖面图的绘制步骤",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p005-u01"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 5,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p010-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p014-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p014-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-655b8811-p013-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 13,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-655b8811-p012-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    }
+   ]
+  },
+  {
+   "id": "T07",
+   "query": "比例尺与图幅的计算",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p003-u01"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 3,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p003-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p002-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p003-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    }
+   ]
+  },
+  {
+   "id": "T08",
+   "query": "等值线的判读方法",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p006-u00"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 6,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p006-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p016-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 16,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    }
+   ]
+  },
+  {
+   "id": "T09",
+   "query": "安培力的方向怎么判断",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p001-u04"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 1,
+   "note": "concept",
+   "related": null,
+   "rank": 3,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision": 0.5714285714285714,
+   "source": false,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p002-u03",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p002-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "T10",
+   "query": "洛伦兹力的方向判定",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p002-u02"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.7142857142857143,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u04",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p002-u03",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "T11",
+   "query": "带电粒子在匀强磁场中的运动",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p002-u04"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.5714285714285714,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p003-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p013-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 13,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p008-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "T12",
+   "query": "回旋加速器的工作原理",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p010-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 10,
+   "note": "concept",
+   "related": null,
+   "rank": 3,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision": 0.4,
+   "source": false,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p011-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "T13",
+   "query": "磁感线的特点",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p001-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 1,
+   "note": "edition_variant",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.2857142857142857,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p001-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p001-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "T14",
+   "query": "安培力的大小与什么有关",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p002-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 2,
+   "note": "edition_variant",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.5714285714285714,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p001-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "T15",
+   "query": "化学能源电池的电极反应式",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p001-u02"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 1,
+   "note": "concept",
+   "related": null,
+   "rank": 4,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.25,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p001-u03",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p001-u02",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p008-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "T16",
+   "query": "金属腐蚀快慢的规律",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p004-u00"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 4,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p004-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "T17",
+   "query": "离子交换膜在电化学装置中的作用",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p005-u01"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 5,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p016-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 16,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p017-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 17,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "T18",
+   "query": "用惰性电极电解电解质溶液的类型",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p002-u01"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p002-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p003-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p016-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 16,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "T19",
+   "query": "同素异形体是什么",
+   "subject": "化学",
+   "units": [
+    "tmu-7ca5d9ee-p07-u004"
+   ],
+   "mats": [
+    "lm-c0cc8bdd7ca5d9ee"
+   ],
+   "page": 7,
+   "note": "p1_regression",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7ca5d9ee-p07-u004",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 7,
+     "eligible": true,
+     "title": "26版 化学 必刷题 狂K重点（必修一）"
+    }
+   ]
+  },
+  {
+   "id": "T20",
+   "query": "CuO 和 NH3 反应的例题及解答",
+   "subject": "化学",
+   "units": [
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "mats": [
+    "lm-c0cc8bdd7ca5d9ee"
+   ],
+   "page": 22,
+   "note": "p1_example",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.14285714285714285,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7ca5d9ee-p22-u024",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 22,
+     "eligible": true,
+     "title": "26版 化学 必刷题 狂K重点（必修一）"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p013-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 13,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p008-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "T21",
+   "query": "安培力方向判断的左手定则",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p001-u04",
+    "tmu-ba0842f2-p002-u01"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00",
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 1,
+   "note": "cross_material",
+   "related": null,
+   "rank": 3,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u03",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "T22",
+   "query": "氧化还原反应的本质",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p004-u01"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 4,
+   "note": "cross_material",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.8571428571428571,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p004-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7ca5d9ee-p22-u024",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 22,
+     "eligible": true,
+     "title": "26版 化学 必刷题 狂K重点（必修一）"
+    }
+   ]
+  },
+  {
+   "id": "N01",
+   "query": "量子纠缠在高中化学中如何应用",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "negative",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": []
+  },
+  {
+   "id": "N02",
+   "query": "莎士比亚悲剧哈姆雷特的主题",
+   "subject": "语文",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "negative",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": []
+  },
+  {
+   "id": "N03",
+   "query": "胶体的渗析操作",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "needs_review_leakage",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": []
+  },
+  {
+   "id": "X01",
+   "query": "例3 挡板 带电粒子 求磁感应强度范围",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p007-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 7,
+   "note": "cross_page",
+   "related": "tmu-7b522d00-p008-u00",
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.7142857142857143,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p007-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p005-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p006-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p013-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 13,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X02",
+   "query": "例4 叠加场 小球 匀速直线运动",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p008-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 8,
+   "note": "cross_page",
+   "related": "tmu-7b522d00-p009-u00",
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.42857142857142855,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p006-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X03",
+   "query": "课标版 例1 有界磁场 多解问题",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p003-u00"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 3,
+   "note": "cross_page_version",
+   "related": "tmu-ba0842f2-p004-u00",
+   "rank": 2,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision": 0.5714285714285714,
+   "source": false,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p005-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p003-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p004-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p009-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p010-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X04",
+   "query": "新高考版 例2 回旋加速器",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p010-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 10,
+   "note": "cross_page_version",
+   "related": "tmu-7b522d00-p011-u00",
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.4,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p011-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X05",
+   "query": "回旋加速器 例题的答案解析",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p011-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 11,
+   "note": "cross_page_answer",
+   "related": null,
+   "rank": 2,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision": 0.5,
+   "source": true,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p011-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X06",
+   "query": "电解质在水溶液中反应的实质",
+   "subject": "化学",
+   "units": [
+    "tmu-2d693273-p030-u01"
+   ],
+   "mats": [
+    "lm-425bfc002d693273"
+   ],
+   "page": 30,
+   "note": "ocr_human_verified",
+   "related": null,
+   "rank": null,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": false,
+   "mrr": 0.0,
+   "precision": 0.0,
+   "source": false,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p007-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p002-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "X07",
+   "query": "氧化还原反应中电子转移的数目",
+   "subject": "化学",
+   "units": [
+    "tmu-2d693273-p033-u01"
+   ],
+   "mats": [
+    "lm-425bfc002d693273"
+   ],
+   "page": 33,
+   "note": "ocr_auto_accepted",
+   "related": null,
+   "rank": null,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": false,
+   "mrr": 0.0,
+   "precision": 0.0,
+   "source": false,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p004-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "X08",
+   "query": "胶体的介稳性",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "ocr_untrusted_negative",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": []
+  },
+  {
+   "id": "X09",
+   "query": "胶体的渗析操作",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "ocr_untrusted_negative",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": []
+  },
+  {
+   "id": "X10",
+   "query": "课标版 安培力的大小",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p002-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 2,
+   "note": "version_explicit",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.42857142857142855,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p001-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X11",
+   "query": "新高考版 洛伦兹力的方向",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p002-u02"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "version_explicit",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 0.7142857142857143,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u04",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X12",
+   "query": "磁感线的特点",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p001-u02",
+    "tmu-7b522d00-p001-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2",
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 1,
+   "note": "version_unspecified",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p001-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p001-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X13",
+   "query": "磁场对电流的作用 安培力方向",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p002-u01",
+    "tmu-7b522d00-p002-u01"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2",
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "version_unspecified",
+   "related": null,
+   "rank": 1,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u03",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p001-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册"
+    }
+   ]
+  },
+  {
+   "id": "X14",
+   "query": "生物 伴性遗传 红绿色盲",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u00"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "cross_subject",
+   "related": null,
+   "rank": 2,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": true,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p001-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病"
+    }
+   ]
+  },
+  {
+   "id": "X15",
+   "query": "地理 等高线 相对高度计算",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p003-u02"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 3,
+   "note": "cross_subject",
+   "related": null,
+   "rank": 2,
+   "negative": false,
+   "revoked_unit_present": false,
+   "negative_pass": null,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision": 1.0,
+   "source": true,
+   "page_acc": false,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p003-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p003-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p006-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-655b8811-p009-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 地理 专题一 地球与地图"
+    }
+   ]
+  },
+  {
+   "id": "X16",
+   "query": "量子纠缠在高中化学中如何应用",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "negative",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": []
+  },
+  {
+   "id": "NC30",
+   "query": "电解质在水溶液中反应的实质",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "revoked_ocr_negative",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p007-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 7,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p002-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  },
+  {
+   "id": "NC33",
+   "query": "氧化还原反应中电子转移的数目",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "revoked_ocr_negative",
+   "related": null,
+   "rank": null,
+   "negative": true,
+   "revoked_unit_present": false,
+   "negative_pass": true,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision": null,
+   "source": null,
+   "page_acc": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p004-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "title": "2024版 5·3B 化学 专题十 化学反应与电能"
+    }
+   ]
+  }
+ ]
+}

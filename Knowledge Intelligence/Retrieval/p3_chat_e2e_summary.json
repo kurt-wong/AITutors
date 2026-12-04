@@ -302,5 +302,23 @@
    "DeepTutor/runs/p3_chat_e2e/C_original_timedout.json",
    "DeepTutor/runs/p3_chat_e2e/H_original_timedout.json"
   ]
+ },
+ "h_strict": {
+  "pass": true,
+  "classification": "PASS",
+  "seconds": 68,
+  "checks": {
+   "model_completed": true,
+   "no_source_footer": true,
+   "no_citation_marker": true,
+   "no_page_citation": true,
+   "explicit_insufficiency": true,
+   "no_fake_textbook_claim": true,
+   "answer_chars": 1946,
+   "pass": true
+  },
+  "retrieval_hits": [],
+  "screenshot": "DeepTutor/runs/p3_chat_e2e/H_strict_recheck.png",
+  "evidence": "DeepTutor/runs/p3_chat_e2e/H_strict_recheck.json"
  }
 }

@@ -1,0 +1,65 @@
+{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-P3-FINAL-TRUST-REVOCATION-AND-ABSTENTION-CLOSURE-01",
+ "mimo_verdicts": [
+  {
+   "unit_id": "tmu-2d693273-p030-u01",
+   "verdict": "REVOKE_TRUST",
+   "reason": "cross-column heading insertion corrupts sentence semantics"
+  },
+  {
+   "unit_id": "tmu-2d693273-p033-u01",
+   "verdict": "REVOKE_TRUST",
+   "reason": "ozone formula and digits seriously misrecognized"
+  }
+ ],
+ "revocations": [
+  {
+   "unit_id": "tmu-2d693273-p030-u01",
+   "previous_status": "ocr_human_verified",
+   "previous_eligible": true,
+   "status": "ocr_unverified",
+   "eligible": false,
+   "reason": "mimo_revoke_trust_p30_cross_column_heading",
+   "reviewer": "MIMO",
+   "review_verdict": "REVOKE_TRUST",
+   "revoked_at": "2026-12-04T22:53:41.183481+08:00",
+   "evidence": "Knowledge Intelligence/Retrieval/p3_ocr_independent_review_package.json"
+  },
+  {
+   "unit_id": "tmu-2d693273-p033-u01",
+   "previous_status": "ocr_auto_accepted",
+   "previous_eligible": true,
+   "status": "ocr_unverified",
+   "eligible": false,
+   "reason": "mimo_revoke_trust_p33_formula_numeric_errors",
+   "reviewer": "MIMO",
+   "review_verdict": "REVOKE_TRUST",
+   "revoked_at": "2026-12-04T22:53:41.184347+08:00",
+   "evidence": "Knowledge Intelligence/Retrieval/p3_ocr_independent_review_package.json"
+  }
+ ],
+ "scanned_quality": [
+  [
+   "ocr_rejected",
+   35
+  ],
+  [
+   "ocr_unverified",
+   29
+  ]
+ ],
+ "library_total_units": 201,
+ "library_eligible_units": 100,
+ "revoked_rows": [
+  [
+   "tmu-2d693273-p030-u01",
+   "ocr_unverified",
+   false
+  ],
+  [
+   "tmu-2d693273-p033-u01",
+   "ocr_unverified",
+   false
+  ]
+ ]
+}
