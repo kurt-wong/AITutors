@@ -1,0 +1,17 @@
+{
+ "material_id": "lm-c0cc8bdd7ca5d9ee",
+ "title": "26版 化学 必刷题 狂K重点（必修一）",
+ "file_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+ "bucket": "aitutors-learning-materials",
+ "object_key": "materials/lm-c0cc8bdd7ca5d9ee/original.pdf",
+ "page_count": 66,
+ "status": "processed",
+ "units": 27,
+ "accepted": 3,
+ "page_min": 7,
+ "page_max": 23,
+ "chunks": 27,
+ "minio_bytes": 159197381,
+ "minio_sha256": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+ "consistent": true
+}

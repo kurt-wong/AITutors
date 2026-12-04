@@ -1,0 +1,494 @@
+[
+ {
+  "case": "B_example",
+  "query": "教辅中 CuO 和 NH3 反应的例题及其解答",
+  "intent": "example_learning",
+  "provenance": "grounded",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "teaching_material",
+    "source_id": "tmu-7ca5d9ee-p07-img",
+    "source_revision": "lm-c0cc8bdd7ca5d9ee",
+    "evidence_refs": [
+     {
+      "kind": "learning_material",
+      "material_id": "lm-c0cc8bdd7ca5d9ee",
+      "unit_id": "tmu-7ca5d9ee-p07-img",
+      "pdf_page": 7,
+      "source_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "material_title": "26版 化学 必刷题 狂K重点（必修一）",
+     "material_type": "solution_book",
+     "pdf_page_start": 7,
+     "pdf_page_end": 7,
+     "printed_page_start": 1,
+     "printed_page_end": 1,
+     "chapter": "第一章 物质及其变化",
+     "line_refs": [
+      {
+       "bbox": [
+        869.0,
+        1670.0,
+        908.0,
+        1712.0
+       ],
+       "page": 7,
+       "line_id": "p07-l015"
+      },
+      {
+       "bbox": [
+        749.0,
+        1689.0,
+        784.0,
+        1723.0
+       ],
+       "page": 7,
+       "line_id": "p07-l016"
+      },
+      {
+       "bbox": [
+        750.0,
+        1748.0,
+        784.0,
+        1781.0
+       ],
+       "page": 7,
+       "line_id": "p07-l017"
+      },
+      {
+       "bbox": [
+        869.0,
+        1751.0,
+        908.0,
+        1787.0
+       ],
+       "page": 7,
+       "line_id": "p07-l018"
+      },
+      {
+       "bbox": [
+        867.0,
+        1861.0,
+        871.0,
+        1870.0
+       ],
+       "page": 7,
+       "line_id": "p07-l019"
+      },
+      {
+       "bbox": [
+        669.0,
+        1832.0,
+        704.0,
+        1867.0
+       ],
+       "page": 7,
+       "line_id": "p07-l020"
+      },
+      {
+       "bbox": [
+        670.0,
+        1908.0,
+        703.0,
+        1943.0
+       ],
+       "page": 7,
+       "line_id": "p07-l021"
+      },
+      {
+       "bbox": [
+        1144.0,
+        1923.0,
+        1179.0,
+        1959.0
+       ],
+       "page": 7,
+       "line_id": "p07-l022"
+      },
+      {
+       "bbox": [
+        749.0,
+        1962.0,
+        784.0,
+        1999.0
+       ],
+       "page": 7,
+       "line_id": "p07-l023"
+      },
+      {
+       "bbox": [
+        866.0,
+        1986.0,
+        910.0,
+        2035.0
+       ],
+       "page": 7,
+       "line_id": "p07-l024"
+      },
+      {
+       "bbox": [
+        1144.0,
+        2056.0,
+        1179.0,
+        2092.0
+       ],
+       "page": 7,
+       "line_id": "p07-l025"
+      },
+      {
+       "bbox": [
+        866.0,
+        2144.0,
+        912.0,
+        2182.0
+       ],
+       "page": 7,
+       "line_id": "p07-l026"
+      }
+     ],
+     "source_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+     "title": "氧化物分类树状图"
+    }
+   },
+   {
+    "label": "S2",
+    "source_type": "teaching_material",
+    "source_id": "tmu-7ca5d9ee-p22-u024",
+    "source_revision": "lm-c0cc8bdd7ca5d9ee",
+    "evidence_refs": [
+     {
+      "kind": "learning_material",
+      "material_id": "lm-c0cc8bdd7ca5d9ee",
+      "unit_id": "tmu-7ca5d9ee-p22-u024",
+      "pdf_page": 22,
+      "source_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "material_title": "26版 化学 必刷题 狂K重点（必修一）",
+     "material_type": "solution_book",
+     "pdf_page_start": 22,
+     "pdf_page_end": 22,
+     "printed_page_start": 16,
+     "printed_page_end": 16,
+     "chapter": "第一章 物质及其变化",
+     "line_refs": [
+      {
+       "bbox": [
+        205.0,
+        2582.0,
+        228.0,
+        2640.0
+       ],
+       "page": 22,
+       "line_id": "p22-l033"
+      },
+      {
+       "bbox": [
+        111.0,
+        2670.0,
+        154.0,
+        2715.0
+       ],
+       "page": 22,
+       "line_id": "p22-l034"
+      },
+      {
+       "bbox": [
+        210.0,
+        2755.0,
+        223.0,
+        2800.0
+       ],
+       "page": 22,
+       "line_id": "p22-l035"
+      },
+      {
+       "bbox": [
+        111.0,
+        2833.0,
+        156.0,
+        2877.0
+       ],
+       "page": 22,
+       "line_id": "p22-l036"
+      },
+      {
+       "bbox": [
+        110.0,
+        2916.0,
+        155.0,
+        2960.0
+       ],
+       "page": 22,
+       "line_id": "p22-l037"
+      }
+     ],
+     "source_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+     "title": "《 例 （1）已知具有氧化性， 能够和氨气反应生成两种单质， 请写出在"
+    }
+   }
+  ],
+  "answer": "根据教辅《26版 化学 必刷题 狂K重点（必修一）》第一章“物质及其变化”中的例题内容，CuO 与 NH₃ 在加热条件下反应的化学方程式为：\n\n**3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O** [S2]\n\n该反应中 CuO 作为氧化剂，NH₃ 作为还原剂，生成单质铜（Cu）、氮气（N₂）和水（H₂O），符合题目所述“生成两种单质”的条件。\n\n---\n来源：\n[S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit=tmu-7ca5d9ee-p07-img PDF页=7\n[S2] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit=tmu-7ca5d9ee-p22-u024 PDF页=22",
+  "latency_ms": 6596.6
+ },
+ {
+  "case": "C_explanation",
+  "query": "为什么同素异形体的性质差异很大？",
+  "intent": "knowledge_explanation",
+  "provenance": "grounded",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:fb16762a24b57d5f",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 34
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "canonical_name": "氧化性",
+     "aliases": [],
+     "description": "物质得电子的性质或能力，物质越易得电子，其氧化性越强。",
+     "scope": "描述的是物质（常指氧化剂）的得电子能力，与还原性相对；强弱比较依据是得电子难易程度，而非得电子数目多少。"
+    }
+   },
+   {
+    "label": "S2",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:41267a5f7df2cb9f",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 24
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "canonical_name": "胶体的介稳性",
+     "aliases": [
+      "介稳性"
+     ],
+     "description": "胶体在一定条件下能稳定存在，其稳定性介于溶液和浊液之间的性质。",
+     "scope": "属于胶体分散系的稳定性特征；介稳不等于热力学稳定，遇加热、加电解质等可发生聚沉。"
+    }
+   },
+   {
+    "label": "S3",
+    "source_type": "knowledge_node",
+    "source_id": "kfcc2:c0526b3e96d224db",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 34,
+      "evidence_quote": "物质得电子的性质(或能力)。物质越易得电子, 氧化性越强。"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "title": "氧化性",
+     "body": "物质得电子的性质(或能力)。物质越易得电子, 氧化性越强。",
+     "consumer_tier": "fact",
+     "related_node_ids": [
+      "kfch2:化学:fb16762a24b57d5f"
+     ]
+    }
+   },
+   {
+    "label": "S4",
+    "source_type": "teaching_material",
+    "source_id": "tmu-7ca5d9ee-p07-u004",
+    "source_revision": "lm-c0cc8bdd7ca5d9ee",
+    "evidence_refs": [
+     {
+      "kind": "learning_material",
+      "material_id": "lm-c0cc8bdd7ca5d9ee",
+      "unit_id": "tmu-7ca5d9ee-p07-u004",
+      "pdf_page": 7,
+      "source_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da"
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "material_title": "26版 化学 必刷题 狂K重点（必修一）",
+     "material_type": "solution_book",
+     "pdf_page_start": 7,
+     "pdf_page_end": 7,
+     "printed_page_start": 1,
+     "printed_page_end": 1,
+     "chapter": "第一章 物质及其变化",
+     "line_refs": [
+      {
+       "bbox": [
+        260.0,
+        953.0,
+        284.0,
+        988.0
+       ],
+       "page": 7,
+       "line_id": "p07-l006"
+      },
+      {
+       "bbox": [
+        266.0,
+        1030.0,
+        301.0,
+        1076.0
+       ],
+       "page": 7,
+       "line_id": "p07-l007"
+      },
+      {
+       "bbox": [
+        167.0,
+        1114.0,
+        221.0,
+        1160.0
+       ],
+       "page": 7,
+       "line_id": "p07-l008"
+      }
+     ],
+     "source_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+     "title": "2 · 同素异形体一一一一闭对： 质"
+    }
+   }
+  ],
+  "answer": "同素异形体是指由**同一种元素**形成的几种**性质不同**的单质 [S4]。它们的性质差异很大，根本原因在于构成它们的**原子排列方式（即晶体结构或分子结构）不同**。\n\n虽然组成元素相同，但原子的结合方式和空间结构决定了物质的物理和化学性质：\n*   **金刚石**中碳原子以正四面体结构紧密堆积，形成网状晶体，因此硬度极大、不导电；\n*   **石墨**中碳原子呈层状排列，层间作用力弱，所以质地软、能导电；\n*   **氧气（O₂）**和**臭氧（O₃）**则是分子结构不同，导致氧化性、稳定性等化学性质显著差异 [S4]。\n\n这种“同元素、异结构、异性质”的现象，正是同素异形体的核心特征 [S4]。\n\n---\n来源：\n[S1] 知识节点 氧化性 (kfch2:化学:fb16762a24b57d5f)\n[S2] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f)\n[S3] 知识节点 kfcc2:c0526b3e96d224db (kfcc2:c0526b3e96d224db)\n[S4] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit=tmu-7ca5d9ee-p07-u004 PDF页=7",
+  "latency_ms": 9476.0
+ },
+ {
+  "case": "D_no_material",
+  "query": "量子纠缠在高中化学中如何应用？",
+  "intent": "knowledge_explanation",
+  "provenance": "grounded",
+  "sources": [
+   {
+    "label": "S1",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:1198294428274e2a",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 22
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "canonical_name": "酸的主要化学性质",
+     "aliases": [
+      "酸的化学性质",
+      "酸的通性"
+     ],
+     "description": "酸类物质共同的化学性质，包括使酸碱指示剂变色、与活泼金属反应、与碱性氧化物反应、与碱发生中和反应以及与某些盐反应。",
+     "scope": "概括酸的通性，常以稀硫酸等为例；具体反应能否发生还受酸和对应物质的种类及条件限制。"
+    }
+   },
+   {
+    "label": "S2",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:25b5d9faf900ff23",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 26
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "canonical_name": "电离方程式",
+     "aliases": [],
+     "description": "用化学式和离子符号表示电解质电离过程的式子。",
+     "scope": "用于表示电解质在水溶液或熔融状态下的电离，书写时需遵循质量守恒和电荷守恒；强、弱电解质的书写方式不同。"
+    }
+   },
+   {
+    "label": "S3",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:2eaf97b9e241ba50",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 22
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "canonical_name": "盐的主要化学性质",
+     "aliases": [
+      "盐的化学性质",
+      "盐的通性"
+     ],
+     "description": "盐类物质共同的化学性质，包括与某些金属、碱、酸和其他盐反应。",
+     "scope": "概括盐的通性，常以典型可溶盐或难溶盐实例说明；具体反应能否发生需满足置换反应或复分解反应的条件。"
+    }
+   },
+   {
+    "label": "S4",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:6740ba855a6a19c9",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 22
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "canonical_name": "碱的主要化学性质",
+     "aliases": [
+      "碱的化学性质",
+      "碱的通性"
+     ],
+     "description": "碱类物质共同的化学性质，包括使酸碱指示剂变色、与酸性氧化物反应、与酸发生中和反应以及与某些盐反应。",
+     "scope": "概括碱的通性，常以氢氧化钠等可溶碱为例；具体反应能否发生受溶解性和复分解反应条件限制。"
+    }
+   },
+   {
+    "label": "S5",
+    "source_type": "knowledge_node",
+    "source_id": "kfch2:化学:cea722ec98439257",
+    "source_revision": "V0.1-usable",
+    "evidence_refs": [
+     {
+      "page": 29
+     }
+    ],
+    "eligible_for_generation": true,
+    "exclusion_reason": null,
+    "metadata": {
+     "canonical_name": "离子共存",
+     "aliases": [
+      "离子大量共存判断",
+      "离子大量共存"
+     ],
+     "description": "指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形。",
+     "scope": "判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用。"
+    }
+   }
+  ],
+  "answer": "现有证据不足。提供的资料仅涵盖了高中化学中酸、碱、盐的通性及其主要化学性质（如与指示剂变色、与金属或氧化物反应等）[S1][S4][S3]，以及电离方程式的书写原则 [S2] 和离子共存判断依据 [S5]。这些内容属于基础化学反应原理，并未包含量子纠缠的概念、定义或其具体应用实例。因此，无法依据当前证据回答“量子纠缠在高中化学中如何应用”这一问题。\n\n---\n来源：\n[S1] 知识节点 酸的主要化学性质 (kfch2:化学:1198294428274e2a)\n[S2] 知识节点 电离方程式 (kfch2:化学:25b5d9faf900ff23)\n[S3] 知识节点 盐的主要化学性质 (kfch2:化学:2eaf97b9e241ba50)\n[S4] 知识节点 碱的主要化学性质 (kfch2:化学:6740ba855a6a19c9)\n[S5] 知识节点 离子共存 (kfch2:化学:cea722ec98439257)",
+  "latency_ms": 10264.2
+ }
+]

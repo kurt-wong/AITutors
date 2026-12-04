@@ -138,7 +138,69 @@ def _teaching_bindings() -> dict[str, str]:
     return out
 
 
+def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
+    """Prefer the P1 PostgreSQL/MinIO material library when configured.
+
+    File-based TM-0.1 remains a deterministic fallback so an unconfigured
+    development shell can still build the old index.
+    """
+    try:
+        from . import material_library
+        if not material_library.available():
+            return None
+        rows = list(material_library.iter_units())
+        if not rows:
+            return None
+    except Exception:
+        return None
+
+    def gen():
+        for u in rows:
+            status = u.get("binding_status") or "needs_review"
+            text = "\n".join(x for x in (u.get("title"), u.get("text")) if x)
+            yield {
+                "source_type": "teaching_material",
+                "source_id": u["unit_id"],
+                "source_revision": u["material_id"],
+                "content_type": u.get("unit_type") or "material",
+                "subject": u.get("subject"),
+                "chapter": u.get("chapter"),
+                "source_status": status,
+                "trust_level": (
+                    "teaching_material_accepted"
+                    if status == "accepted"
+                    else "teaching_material_needs_review"
+                ),
+                "eligible": bool(u.get("eligible")),
+                "text": text,
+                "metadata": {
+                    "material_id": u["material_id"],
+                    "material_title": u.get("material_title"),
+                    "material_type": u.get("material_type"),
+                    "pdf_page_start": u.get("pdf_page_start"),
+                    "pdf_page_end": u.get("pdf_page_end"),
+                    "printed_page_start": u.get("printed_page_start"),
+                    "printed_page_end": u.get("printed_page_end"),
+                    "chapter": u.get("chapter"),
+                    "line_refs": u.get("line_refs"),
+                    "source_hash": u.get("source_hash"),
+                    "title": u.get("title"),
+                },
+                "evidence_refs": [
+                    {"kind": "learning_material", "material_id": u["material_id"],
+                     "unit_id": u["unit_id"], "pdf_page": u.get("pdf_page_start"),
+                     "source_hash": u.get("source_hash")}
+                ],
+            }
+
+    return gen()
+
+
 def iter_teaching() -> Iterable[dict[str, Any]]:
+    db = _iter_learning_material_db()
+    if db is not None:
+        yield from db
+        return
     status_by_unit = _teaching_bindings()
     p = TEACHING / "units.jsonl"
     for line in p.read_text(encoding="utf-8").splitlines():

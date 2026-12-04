@@ -1,0 +1,111 @@
+{
+ "material": {
+  "material_id": "lm-c0cc8bdd7ca5d9ee",
+  "title": "26版 化学 必刷题 狂K重点（必修一）",
+  "file_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+  "bucket": "aitutors-learning-materials",
+  "object_key": "materials/lm-c0cc8bdd7ca5d9ee/original.pdf",
+  "page_count": 66,
+  "status": "processed",
+  "units": 27,
+  "accepted": 3,
+  "page_min": 7,
+  "page_max": 23,
+  "chunks": 27,
+  "minio_bytes": 159197381,
+  "minio_sha256": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+  "consistent": true
+ },
+ "queries": [
+  {
+   "case": "B_example",
+   "query": "教辅中 CuO 和 NH3 反应的例题及其解答",
+   "intent": "example_learning",
+   "source_ids": [
+    "tmu-7ca5d9ee-p07-img",
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "material_titles": [
+    "26版 化学 必刷题 狂K重点（必修一）",
+    "26版 化学 必刷题 狂K重点（必修一）"
+   ],
+   "pages": [
+    7,
+    22
+   ],
+   "source_footer": true,
+   "answer_head": "根据教辅《26版 化学 必刷题 狂K重点（必修一）》第一章“物质及其变化”中的例题内容，CuO 与 NH₃ 在加热条件下反应的化学方程式为：\n\n**3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O** [S2]\n\n该反应中 CuO 作为氧化剂，NH₃ 作为还原剂，生成单质铜（Cu）、氮气（N₂）和水（H₂O），符合题目所述“生成两种单质”的条件。\n\n---\n来源：\n[S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit=tmu-7ca5d9ee-p07-img PDF页=7\n[S2] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit=tmu-7ca5d9ee-p22-u024 PDF页=22"
+  },
+  {
+   "case": "C_explanation",
+   "query": "为什么同素异形体的性质差异很大？",
+   "intent": "knowledge_explanation",
+   "source_ids": [
+    "kfch2:化学:fb16762a24b57d5f",
+    "kfch2:化学:41267a5f7df2cb9f",
+    "kfcc2:c0526b3e96d224db",
+    "tmu-7ca5d9ee-p07-u004"
+   ],
+   "material_titles": [
+    "26版 化学 必刷题 狂K重点（必修一）"
+   ],
+   "pages": [
+    7
+   ],
+   "source_footer": true,
+   "answer_head": "同素异形体是指由**同一种元素**形成的几种**性质不同**的单质 [S4]。它们的性质差异很大，根本原因在于构成它们的**原子排列方式（即晶体结构或分子结构）不同**。\n\n虽然组成元素相同，但原子的结合方式和空间结构决定了物质的物理和化学性质：\n*   **金刚石**中碳原子以正四面体结构紧密堆积，形成网状晶体，因此硬度极大、不导电；\n*   **石墨**中碳原子呈层状排列，层间作用力弱，所以质地软、能导电；\n*   **氧气（O₂）**和**臭氧（O₃）**则是分子结构不同，导致氧化性、稳定性等化学性质显著差异 [S4]。\n\n这种“同元素、异结构、异性质”的现象，正是同素异形体的核心特征 [S4]。\n\n---\n来源：\n[S1] 知识节点 氧化性 (kfch2:化学:fb16762a24b57d5f)\n[S2] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f"
+  },
+  {
+   "case": "D_no_material",
+   "query": "量子纠缠在高中化学中如何应用？",
+   "intent": "knowledge_explanation",
+   "source_ids": [
+    "kfch2:化学:1198294428274e2a",
+    "kfch2:化学:25b5d9faf900ff23",
+    "kfch2:化学:2eaf97b9e241ba50",
+    "kfch2:化学:6740ba855a6a19c9",
+    "kfch2:化学:cea722ec98439257"
+   ],
+   "material_titles": [],
+   "pages": [],
+   "source_footer": true,
+   "answer_head": "现有证据不足。提供的资料仅涵盖了高中化学中酸、碱、盐的通性及其主要化学性质（如与指示剂变色、与金属或氧化物反应等）[S1][S4][S3]，以及电离方程式的书写原则 [S2] 和离子共存判断依据 [S5]。这些内容属于基础化学反应原理，并未包含量子纠缠的概念、定义或其具体应用实例。因此，无法依据当前证据回答“量子纠缠在高中化学中如何应用”这一问题。\n\n---\n来源：\n[S1] 知识节点 酸的主要化学性质 (kfch2:化学:1198294428274e2a)\n[S2] 知识节点 电离方程式 (kfch2:化学:25b5d9faf900ff23)\n[S3] 知识节点 盐的主要化学性质 (kfch2:化学:2eaf97b9e241ba50)\n[S4] 知识节点 碱的主要化学性质 (kfch2:化学:6740ba855a6a19c9)\n[S5] 知识节点 离子共存 (kfch2:化学:cea72"
+  }
+ ],
+ "negative": {
+  "query": "量子纠缠在高中化学中如何应用？",
+  "sources": 0,
+  "source_footer": false,
+  "answer_head": "现有证据不足。提供的证据列表中没有任何关于“量子纠缠”或其在“高中化学”中应用的题目、答案或事实描述，因此无法依据给定材料进行回答。",
+  "pass": true
+ },
+ "browser": {
+  "knowledge_material": {
+   "status": "PASS",
+   "query": "同素异形体是什么？",
+   "title": true,
+   "page": true,
+   "source_footer": true,
+   "console_errors": 0,
+   "screenshot": "DeepTutor/runs/p41_learning_material_browser3.png"
+  },
+  "followup": {
+   "status": "PASS",
+   "query": "同素异形体和同位素怎么区分？",
+   "title": true,
+   "page": true,
+   "source_footer": true,
+   "console_errors": 0,
+   "screenshot": "DeepTutor/runs/p41_learning_material_followup_browser.png"
+  }
+ },
+ "page_evidence": {
+  "pdf_sha256": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+  "pages": {
+   "7": "DeepTutor/runs/learning_material_pdf_page_7.png",
+   "22": "DeepTutor/runs/learning_material_pdf_page_22.png"
+  },
+  "note": "TM-0.1 line_refs/OCR identify pages 7 and 22; scanned PDF has no embedded text layer."
+ },
+ "minio_postgres_consistent": true
+}

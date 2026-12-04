@@ -1,0 +1,19 @@
+{
+ "pdf": "Knowledge Intelligence\\tests\\教辅书\\26版 化学 必刷题 狂K重点 （必修一）(1).pdf",
+ "pdf_sha256": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+ "note": "Scanned image-only PDF; embedded text extraction is empty. Page identity is verified by TM-0.1 line_refs/OCR unit page plus rendered page evidence.",
+ "pages": {
+  "7": {
+   "pdf_page": 7,
+   "render": "DeepTutor\\runs\\learning_material_pdf_page_7.png",
+   "render_sha256": "60709329290c9434c1ddb3f5ca1072ff49904f25a4dd269dec31302cddb72bcf",
+   "width": null
+  },
+  "22": {
+   "pdf_page": 22,
+   "render": "DeepTutor\\runs\\learning_material_pdf_page_22.png",
+   "render_sha256": "63cdad2c6b0da920bfdad7441fe7c84ce2aea33e4591023497c4ec8c088744be",
+   "width": null
+  }
+ }
+}
