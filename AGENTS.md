@@ -1,7 +1,7 @@
 # AGENTS.md — AITutors 项目规则
 
 > 项目级长期规则，跨会话、跨 Agent 生效。修改需 Owner 明示。
-> 最后更新：2026-11-19（Owner 裁决：OCR_SOURCE_ERROR 作为独立 Admission 阻断原因 + 不在下游修补 OCR 源错误）
+> 最后更新：2026-12-05（Owner 裁决：根目录只保留核心模块，临时/测试产物统一归档）
 
 ## 0. 适用范围
 
@@ -189,10 +189,32 @@ Manifest 必须能区分：
 4. OCR API 更新后，从原始 PDF **重新 OCR、重新走完整处理与 Admission**，比较是否改善；不在旧结果上手工修订。
 5. 当前适用案例（2026-11-19）：化学 Q5（题干漏句）、Q13（chemfig 回声）、Q14（⇌ 误读）；仅在隔离验收库，正式库 207/9 不受影响。
 
-## 7. 变更记录
+## 7. 项目记忆
+
+- 开工先读 `.agents/memory/MEMORY.md`，按需读 `checkpoints/`，不要整篇复述。
+- 过程中只往 `.agents/memory/notes.md` 追加候选观察（带证据路径）。
+- 任务收尾按 `.agents/memory/README.md` 整理：notes → checkpoint →（稳定才）MEMORY.md，并清空 notes。
+- MEMORY.md 是索引与经验，不是事实源；与本文冲突时以本文为准。
+
+## 8. 变更记录
 
 | 日期 | 变更 | 依据 |
 | --- | --- | --- |
 | 2026-11-10 | 确立“原始 PDF 唯一内容事实源”为 P0；U4 改判 `SOURCE_DOCUMENT_INTERNAL_CONFLICT`；新增词表项与判定表 | Owner 会话裁决 |
 | 2026-11-13 | 新增 §6：Question 交付四项验收条件、八项原则、源元素身份最小机制、分层职责、L1–L3 验证、禁止清单、已知事实基线、三阶段实施顺序 | Owner 会话裁决（CALIBRATION-01 指导思想同步） |
 | 2026-11-19 | 新增 §6.9：`OCR_SOURCE_ERROR` 作为独立 Admission 阻断原因（pending）；禁止下游补句/替换/隐藏/重绘；OCR API 更新后重跑，不在旧 Revision 修订 | Owner 会话裁决（Q5/Q13/Q14 OCR 归因） |
+| 2026-11-30 | 新增 §7：项目记忆协议（`.agents/memory/`：notes → checkpoint → MEMORY.md，稳定条目才提升；记忆是索引非事实源）；原 §7 变更记录顺延为 §8 | Owner 会话裁决 |
+| 2026-12-05 | 新增 §9：根目录清洁规则；根目录只保留核心模块与项目级配置，临时/测试/日志/截图统一移入 `ARCHIVE/root-cleanup-YYYY-MM-DD/` | Owner 会话裁决 |
+
+## 9. 根目录清洁规则（2026-12-05 Owner 裁决）
+
+1. 根目录 `D:\Project\AITutors` 只允许保留：
+   - 核心模块目录：`Question Core`、`Preprocessing`、`DeepTutor`、`Knowledge Intelligence`、`Infrastructure`、`Interactive Lesson`、`Teaching Script Compiler`；
+   - 项目级目录：`docs`、`scripts`、`ARCHIVE`、`.agents`、`.git`；
+   - 项目级文件：`AGENTS.md`、`README.md`、`.gitignore`、`.gitmodules`。
+2. 禁止在根目录创建临时文件、测试输出、日志、截图、pip/pytest 缓存、一次性脚本或报告。
+3. 临时/测试/诊断产物统一放入：
+   `ARCHIVE/root-cleanup-YYYY-MM-DD/<category>/`
+   建议分类：`pip-temp`、`pytest-temp`、`dsh-temp`、`e2e-artifacts`、`legacy-runs`、`data-temp`、`recovery`。
+4. 新报告应直接写入 `docs/` 对应子目录，不放在根目录。
+5. 如根目录出现未分类文件，当前任务负责清理并归档，不能留给后续任务。
