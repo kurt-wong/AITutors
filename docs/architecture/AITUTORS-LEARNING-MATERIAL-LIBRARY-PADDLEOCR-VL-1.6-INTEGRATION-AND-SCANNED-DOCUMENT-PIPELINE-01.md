@@ -185,7 +185,8 @@ engine        PaddleOCR-VL
 version       v1.6
 transport     aistudio_api
 pages         18-40
-artifact_sha  2877fd7510dbdeff90589b7d023e1127c01da51748a891cd5fe932c1c66ca921
+artifact_sha  bb4d7c3c497cd875c9e2c473b059408877144a91664c8e6e645a63cebfee71f6
+payload_sha   2877fd7510dbdeff90589b7d023e1127c01da51748a891cd5fe932c1c66ca921
 units         130
 chunks        176
 trusted       18
@@ -246,6 +247,16 @@ status       completed
 ```
 
 `material_ocr_run` 新增 `transport`、`endpoint`、`unit_count` 列；`page_count` 改为 `len(distinct unit.page)`，`unit_count` 为 Unit 数。API 运行不再记录任何本地模型路径。manifest 同步保存 `page_count=23`、`unit_count=130`、`pdf_page_start/end=18/40`，不写 token 或认证信息。
+
+**哈希口径（R-01）：** `artifact_sha256` 现在标识当前工件文件的实际字节：
+
+```text
+artifact_sha256 = bb4d7c3c497cd875c9e2c473b059408877144a91664c8e6e645a63cebfee71f6
+artifact_path   = Knowledge Intelligence/runs/p3_paddle/api_ocr.json
+payload_sha256  = 2877fd7510dbdeff90589b7d023e1127c01da51748a891cd5fe932c1c66ca921
+```
+
+`payload_sha256` 是文件内部对 `pages` 内容载荷的哈希（历史字段 `sha256`），因此与文件字节哈希不同；DB、manifest、integration JSON 三处均记录两者，外部可直接对盘上文件计算 `artifact_sha256` 复核。
 
 P0 快照已标注 `superseded_by: p3_paddle_p1_environment.json`，并记录本地 Paddle 安装为 `rolled_back` 的历史状态。
 
@@ -313,6 +324,7 @@ Preprocessing      5c3f4d3 + 8 dirty（未动）
 ```text
 Root at MIMO review  = cd925c68d（ahead 13，local only）
 Post-review commits   = 3f9845e 根目录清洁；9b53638 gitignore；元数据最终整改紧随其后
+Root final           = 1d1f2b8b2（ahead 16，local only）
 DeepTutor            = b474be4be
 ```
 

@@ -113,3 +113,23 @@ def test_run_record_describes_api_not_local_gpu():
     assert layout_dir is None
     assert pages == 23
     assert units == 130
+
+
+
+def test_artifact_sha_matches_current_file():
+    import hashlib
+    from Retrieval import material_library as ml
+    artifact = ROOT / "Knowledge Intelligence" / "runs" / "p3_paddle" / "api_ocr.json"
+    actual = hashlib.sha256(artifact.read_bytes()).hexdigest()
+    with ml.connect() as c:
+        with c.cursor() as cur:
+            cur.execute("""
+                select artifact_sha256, manifest->>'payload_sha256'
+                from learning_materials.material_ocr_run
+                where run_id='pvl16-api-425bfc'
+            """)
+            stored, payload = cur.fetchone()
+    import json
+    internal = json.loads(artifact.read_text(encoding="utf-8")).get("sha256")
+    assert stored == actual
+    assert payload == internal
