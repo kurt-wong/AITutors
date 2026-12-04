@@ -4,8 +4,8 @@
 - Executor: DSH
 - Date: 2026-12-04
 - Baseline: `AITUTORS-LEARNING-MATERIAL-LIBRARY-P1-END-TO-END-INTEGRATION-01 = ACCEPTED`
-- MIMO review: PENDING
-- Owner acceptance: PENDING
+- MIMO review: PASS（独立只读复核，2026-12-04）
+- Owner acceptance: ACCEPTED（2026-12-04，P2 代表性样本范围正式封闭）
 - Overall: **PASS for the P2 representative sample; Git push pending network**
 
 ```text
@@ -24,8 +24,8 @@ P4.1_REGRESSION            = PASS（42 targeted + 1033 broad passed; 4 env-only 
 DATA_INTEGRITY             = PASS
 GIT                        = PARTIAL（local commits done; remote push blocked）
 DSH_FINAL                  = PASS
-MIMO_REVIEW                = PENDING
-OWNER_ACCEPTANCE           = PENDING
+MIMO_REVIEW                = PASS
+OWNER_ACCEPTANCE           = ACCEPTED
 ```
 
 ## 1. Executive Summary
@@ -391,3 +391,30 @@ Before a larger corpus import, the highest-value next work is:
 
 Material→KFC mapping should grow only with verified bindings; it is not a
 prerequisite for teaching-material citations.
+
+## 14. Acceptance Record
+
+2026-12-04 Owner final verdict:
+
+```text
+DSH_EXECUTION          = PASS
+MIMO_REVIEW            = PASS
+OWNER_ACCEPTANCE       = ACCEPTED
+OVERALL                = ACCEPTED
+SCOPE                  = P2 REPRESENTATIVE CORPUS
+TASK STATUS            = CLOSED
+```
+
+- Accepted scope: 6 new real materials, 3 material types, 4 subjects,
+  164 units / 263 chunks, 100 accepted / 64 needs_review.
+- The PARTIAL items stay OPEN by Owner decision: unverified scanned OCR(27 units),
+  Page Accuracy 81.8%, occasional Chat latency >180 s, uncovered
+  textbook/mind_map/lecture_notes, and Material→KFC limited to the existing 8
+  bindings.
+- Git remains **local-only**: Root is ahead of `origin/main` and DeepTutor's
+  branch is local; no remote push is authorized or performed. Local completion
+  must not be described as remote sync.
+- P1 / P2 / P4.1 are closed; no new development task, bulk import, Embedding or
+  Reranker was started by this record.
+- This section is a documentation-only record of the Owner verdict; it changes
+  no code, database row, object or evidence file.
