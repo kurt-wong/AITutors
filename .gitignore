@@ -119,3 +119,21 @@ Interactive Lesson/coverage/
 !Question Core/tests/fixtures/**
 !Question Core/tests/**/synthetic/**
 !Question Core/docs/**
+
+# --- Root directory hygiene (Owner 2026-12-05) ---
+# Root must stay limited to core module folders and project-level files.
+/pip-*/
+/pytest_tmp/
+/pytest-of-*/
+/.pytest_cache/
+/.tmp_pytest_review/
+/_dsh*/
+/_recovery/
+/_acl_reports/
+/data-gym-cache/
+/data/
+/runs/
+/_e2e_*
+.venv_paddle/
+.tmp_paddle_install.ps1
+console.log*
