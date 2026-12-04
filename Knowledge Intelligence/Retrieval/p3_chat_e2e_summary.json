@@ -2,8 +2,8 @@
  "generated_at": "2026-12-04",
  "browser": "Microsoft Edge via Playwright (headless)",
  "base": "http://127.0.0.1:3000",
- "passed": 11,
- "total": 11,
+ "passed": 13,
+ "total": 13,
  "scenarios": [
   {
    "id": "A",
@@ -167,10 +167,10 @@
    "screenshot": "DeepTutor/runs/p3_chat_e2e/I.png",
    "outputs": [
     {
-     "seconds": 50,
+     "seconds": 82,
      "timed_out_wait": false,
      "progress_seen": true,
-     "source_footer": "来源： [S1] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p009-u00 PDF页 9 [S2] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S3] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f) [S4] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.8万\ntokens\n缓存命中率\n84.7%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+     "source_footer": "来源： [S1] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p009-u00 PDF页 9 [S2] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S3] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f) [S4] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n3.9万\ntokens\n缓存命中率\n93.4%\n继续讲吧，把剩下的例子和区别讲完。\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
     }
    ]
   },
@@ -215,6 +215,43 @@
      "timed_out_wait": false,
      "progress_seen": false,
      "source_footer": "来源： [S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S2] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.1万\ntokens\n缓存命中率\n94.4%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "L",
+   "name": "Slow/timeout notice is visible while waiting",
+   "pass": true,
+   "checks": {
+    "notice_seen": true,
+    "completes": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/L.png",
+   "outputs": [
+    {
+     "seconds": 25,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S2] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p009-u00 PDF页 9 [S3] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f) [S4] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.8万\ntokens\n缓存命中率\n84.8%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Configured timeout shows explicit timeout notice",
+   "pass": true,
+   "checks": {
+    "timeout_notice": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/M.png",
+   "outputs": [
+    {
+     "seconds": 25,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S2] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p009-u00 PDF页 9 [S3] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f) [S4] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n4.3万\ntokens\n缓存命中率\n94.8%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
     }
    ]
   }

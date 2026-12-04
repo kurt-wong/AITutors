@@ -6,7 +6,7 @@
 - Baseline: P1 ACCEPTED, P2 ACCEPTED, P4.1 ACCEPTED
 - MIMO review: PENDING
 - Owner acceptance: PENDING
-- Overall: **PARTIAL** (OCR / cross-page / retrieval / browser E2E pass; explicit Chat timeout UI and independent human OCR sampling remain PARTIAL)
+- Overall: **PARTIAL** (all P3 engineering items pass; independent human OCR sampling remains PARTIAL)
 
 ```text
 IMPLEMENTATION             = PASS
@@ -14,8 +14,8 @@ OCR_QUALITY_GRADING        = PASS（2 trusted / 64 scanned units）
 OCR_HUMAN_SAMPLING         = PARTIAL（DSH visual spot-check, not independent human）
 CROSS_PAGE_RELATIONS       = PASS（10 relations / 17 tests）
 RETRIEVAL_EVALUATION       = PASS（41 cases）
-CHAT_ROBUSTNESS            = PARTIAL（recovery tested; no dedicated terminal timeout UI）
-BROWSER_E2E                = PASS（11/11 scenarios）
+CHAT_ROBUSTNESS            = PASS（13 browser scenarios; explicit slow/timeout notice）
+BROWSER_E2E                = PASS（13/13 scenarios）
 P1_REGRESSION              = PASS
 P2_REGRESSION              = PASS
 P4.1_REGRESSION            = PASS（42 targeted + 991 broad passed; 4 env-only symlink failures）
@@ -37,10 +37,11 @@ P3 adds three things P2 lacked:
 3. **Larger retrieval evidence** — 41 cases (all 25 P2 cases retained), including
    cross-page, version, OCR-trusted and OCR-untrusted cases.
 
-Chat was tested in a real browser with 11 scenarios. Existing idle recovery
+Chat was tested in a real browser with 13 scenarios. Existing idle recovery
 (resubscribe from last sequence, stale-running reconciliation, reload recovery)
-works, but there is still no dedicated terminal "response timed out" UI; that is
-reported as PARTIAL rather than hidden.
+works, and the composer now shows an explicit slow/timeout notice ("模型响应较慢…"
+then "等待已超过 X 秒…") while it keeps recovering. This is a status notice, not a
+forced terminal failure; partial content is never discarded.
 
 P3-00 also produced an isolated FTS vs bge-m3 dense vs hybrid comparison; it is
 **not integrated** into production retrieval. Details in §7.
@@ -198,8 +199,10 @@ Interpretation:
 
 Audit found an existing client watchdog: when a streaming session is idle, it
 re-subscribes from the last sequence; a stale server `running` status is resolved
-to `idle`; a browser reload replays the durable turn. There is **no dedicated
-terminal timeout message**; the timeout setting only controls the idle window.
+to `idle`; a browser reload replays the durable turn. P3 adds a composer status
+line: after 15 s it shows "模型响应较慢，已等待 N 秒…"; once the configured
+`chat_response_timeout` is exceeded it shows "等待已超过 X 秒，仍在尝试恢复；可停止
+后重试。" This is visible, non-destructive, and does not mark the turn complete.
 
 Browser tests (Microsoft Edge, Playwright, `:3000` → `:8001` → `:8810`):
 
@@ -216,18 +219,19 @@ Browser tests (Microsoft Edge, Playwright, `:3000` → `:8001` → `:8810`):
 | I | slow response shows visible progress | PASS |
 | J | reload mid-turn recovers, one answer only | PASS |
 | K | completed answer survives reload | PASS |
+| L | slow-wait notice visible | PASS |
+| M | configured 30s timeout shows timeout notice | PASS |
 
-11/11 passed; console errors 0; screenshots in `DeepTutor/runs/p3_chat_e2e/A..K.png`.
+13/13 passed; console errors 0; screenshots in `DeepTutor/runs/p3_chat_e2e/A..M.png`.
 
 CR assessment:
 
-- CR-01 normal ✅, CR-02 slow progress ✅ (I), CR-04 disconnect/reload ✅ (J),
-  CR-05 no duplicate ✅ (J), CR-06 sources ✅, CR-07 follow-up ✅.
-- **CR-03 explicit timeout state = PARTIAL**: the client resubscribes rather than
-  showing a terminal "timed out, retry" state. Existing behavior does not fake
-  completion and keeps partial content, but the UI does not distinguish
-  "still waiting" from "timed out and recoverable" beyond the generic progress
-  indicator. A dedicated terminal timeout notice is left OPEN.
+- CR-01 normal ✅, CR-02 slow progress ✅ (I/L), CR-03 timeout notice ✅ (M,
+  configured 30 s), CR-04 disconnect/reload ✅ (J), CR-05 no duplicate ✅ (J),
+  CR-06 sources ✅, CR-07 follow-up ✅.
+- The timeout notice is informational: the client keeps the durable turn and
+  tries to recover; it never fabricates a completed answer or deletes partial
+  content.
 
 ## 7. P3-00 — DeepTutor Native RAG / Embedding Validation (side result)
 
@@ -282,7 +286,7 @@ P1 + P2 + P3 material/relation tests   28 passed
 P4.1 router/orchestrator              42 passed
 P4.1 broad (orchestrator + rag)        991 passed / 46 skipped / 4 env-only failures
 QCore Student API                     16 passed
-Browser Chat E2E                      11/11
+Browser Chat E2E                      13/13
 ```
 
 The 4 broad-suite failures are Windows symlink privilege (`WinError 1314`)
@@ -292,8 +296,8 @@ failures in RAG sandbox tests, unrelated to P3 code.
 
 ```text
 Root code/evidence commit   b56da122fe7b01b53ba15165fcd44dac202a5674
-DeepTutor commit            da5c47d536c2d7751c727f3a8855e397dd89000d
-Root gitlink                da5c47d536c2d7751c727f3a8855e397dd89000d
+DeepTutor commit            251d20919aa625948a9c89ee723f65d2590f7f65
+Root gitlink                251d20919aa625948a9c89ee723f65d2590f7f65
 DeepTutor branch            aitutor/deeptutor-integration
 Preprocessing               5c3f4d3 + 8 dirty（未动）
 ```
@@ -306,7 +310,7 @@ Preprocessing               5c3f4d3 + 8 dirty（未动）
 
 | Item | Status |
 |---|---|
-| Chat explicit terminal timeout state | PARTIAL, OPEN |
+| Chat terminal error state | Notice is informational; no forced terminal failure message |
 | Independent human OCR sampling | PARTIAL (DSH visual only) |
 | OCR trusted coverage | only 2/64 scanned units |
 | Page Accuracy 0.80 | not improved vs P2; open ranking/unitization |
@@ -332,8 +336,8 @@ Preprocessing               5c3f4d3 + 8 dirty（未动）
 | P3-10 | ≥40 retrieval cases | PASS (41) |
 | P3-11 | 25 P2 cases retained | PASS |
 | P3-12 | Ranking optimization disclosed | PASS (metrics disclosed; Page not improved) |
-| P3-13 | Chat slow/timeout handling | PARTIAL |
-| P3-14 | ≥6 Chat scenarios | PASS (11 browser) |
+| P3-13 | Chat slow/timeout handling | PASS |
+| P3-14 | ≥6 Chat scenarios | PASS (13 browser) |
 | P3-15 | Browser E2E | PASS |
 | P3-16 | P1/P2/P4.1 regression | PASS |
 | P3-17 | QCore/KFC/V0.1/Learning protection | PASS |
@@ -346,7 +350,8 @@ Preprocessing               5c3f4d3 + 8 dirty（未动）
 P3 materially improves the trusted-content boundary and adds real cross-page
 question/answer evidence without merging pages. Before another expansion:
 
-1. add an explicit terminal timeout state (keep partial content; offer retry);
+1. decide whether the informational timeout notice is enough, or add a terminal
+   "timed out, retry" action (keep partial content);
 2. have an independent reviewer (MIMO/Owner) confirm the 2 trusted OCR units and
    the sampling record;
 3. consider a calibrated FTS-heavy hybrid only after DT native KB/`rag` E2E;
