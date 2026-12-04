@@ -14,6 +14,13 @@ from typing import Any
 from .contracts import Intent, RetrievalHit, RetrievalRequest, RetrievalResponse
 from .indexer import DB_PATH, connect
 
+STOP_TERMS = frozenset({
+    "什么", "怎么", "如何", "为什么", "哪些", "一下", "请", "知识", "内容",
+    "高中", "初中", "化学", "物理", "数学", "生物", "语文", "英语", "历史",
+    "地理", "政治", "中化", "学中", "中如", "何应",
+})
+
+
 INTENT_RULES: list[tuple[Intent, tuple[str, ...]]] = [
     ("source_lookup", ("来源", "哪本书", "哪一页", "出处", "引用")),
     ("answer_explanation", ("答案", "解析", "怎么做", "解题", "为什么")),
@@ -52,7 +59,7 @@ def _fts_query(query: str) -> str | None:
     # dedupe, preserve order; quote each phrase for FTS5
     out: list[str] = []
     for g in grams:
-        if g not in out:
+        if g not in STOP_TERMS and g not in out:
             out.append(g)
     return " OR ".join(f'"{g}"' for g in out) if out else None
 
@@ -71,7 +78,7 @@ def _like_terms(query: str) -> list[str]:
         terms.extend(run[i : i + 2] for i in range(0, len(run) - 1))
     out: list[str] = []
     for t in terms:
-        if t not in out:
+        if t not in STOP_TERMS and t not in out:
             out.append(t)
     return out[:16]
 
