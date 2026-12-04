@@ -1,0 +1,31 @@
+{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-PADDLEOCR-VL-1.6-INTEGRATION-AND-SCANNED-DOCUMENT-PIPELINE-01",
+ "p0_audit": {
+  "production_ocr_entry": "Knowledge Intelligence/Retrieval/material_ingest.py",
+  "windows_fallback_script": "Knowledge Intelligence/Retrieval/win_ocr_pages.ps1",
+  "other_legacy_mentions": [
+   "Knowledge Intelligence/Retrieval/material_library.py",
+   "Knowledge Intelligence/Teaching Materials/build_tm_0_1.py",
+   "Knowledge Intelligence/Teaching Materials/teaching_materials/materials.py"
+  ],
+  "guard_present": false,
+  "risk": "Without an explicit engine/pipeline guard, future scanning imports can silently reuse Windows OCR artifacts."
+ },
+ "paddle_environment": {
+  "installed": true,
+  "engine": "PaddleOCR-VL-1.6",
+  "pipeline_version": "v1.6",
+  "paddle": "3.2.1",
+  "paddleocr": "3.8.0",
+  "paddlex": "3.8.0",
+  "python": "3.12.9",
+  "gpu": "NVIDIA GeForce RTX 4060 8GB",
+  "model_cache": "runs/paddlex_cache/official_models"
+ },
+ "evidence": {
+  "batch_manifest": "Knowledge Intelligence/runs/p3_paddle/batch_manifest.json",
+  "page_outputs": "Knowledge Intelligence/runs/p3_paddle/pages",
+  "comparison": "Knowledge Intelligence/Retrieval/p3_paddle_compare.json",
+  "environment": "Knowledge Intelligence/Retrieval/p3_paddle_p1_environment.json"
+ }
+}

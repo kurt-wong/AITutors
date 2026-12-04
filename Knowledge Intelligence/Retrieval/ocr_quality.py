@@ -31,6 +31,11 @@ _FORMULA_MISREAD = re.compile(
 _FORMULA_SYMBOLS = set("=+↑↓→⇌·×÷±<>%℃∑∫√")
 _CIRCLED = re.compile(r"^[①②③④⑤⑥⑦⑧⑨⑩]")
 _NUMBERED = re.compile(r"^\d{1,2}\s*[.．、]\s*")
+# PaddleOCR-VL and Windows OCR both read the ozone equation 3O2 -> 2O3 as
+# "30 ... 20".  A bare numeric check would be too broad, so require the
+# reaction context (ozone / allotrope / "一定条件") as well.
+_OZONE_MISREAD = re.compile(r"(?:30.{0,15}20|20.{0,15}30)")
+_OZONE_CONTEXT = re.compile(r"同素异形体|臭氧|一定条件")
 
 
 @dataclass
@@ -82,6 +87,8 @@ def assess(text: str, *, unit_type: str = "explanation") -> OcrAssessment:
         return OcrAssessment("ocr_rejected", "garbled_glyphs", f)
     if f["formula_misread_hits"] >= 2:
         return OcrAssessment("ocr_rejected", "formula_corruption", f)
+    if _OZONE_MISREAD.search(text or "") and _OZONE_CONTEXT.search(text or ""):
+        return OcrAssessment("ocr_rejected", "formula_fact_risk", f)
     if unit_type in ("image", "table"):
         return OcrAssessment("ocr_unverified", "layout_risk", f)
     if f["chars"] < 120:

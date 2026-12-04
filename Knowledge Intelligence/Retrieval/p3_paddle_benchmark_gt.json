@@ -1,0 +1,298 @@
+{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-PADDLEOCR-VL-1.6-INTEGRATION-AND-SCANNED-DOCUMENT-PIPELINE-01",
+ "scope": "field-level benchmark over the complete 23-page scanned range (PDF 18-40); not a full-character CER transcript",
+ "ground_truth_method": "printed page offset verified at PDF 25/27/30/33; headings cross-checked against rendered pages and the two OCR outputs; formulas and reading order manually adjudicated on the selected pages",
+ "printed_page_offset": -17,
+ "pages": [
+  {
+   "page": 18,
+   "printed_page": 1,
+   "headings": [
+    "必修第一册 第一章 物质及其变化"
+   ],
+   "key_terms": [
+    "物质及其变化"
+   ]
+  },
+  {
+   "page": 19,
+   "printed_page": 2,
+   "headings": [
+    "第一节 物质的分类及转化",
+    "知识图谱"
+   ],
+   "key_terms": [
+    "物质的分类及转化"
+   ]
+  },
+  {
+   "page": 20,
+   "printed_page": 3,
+   "headings": [
+    "分散系及其分类"
+   ],
+   "key_terms": [
+    "分散系"
+   ]
+  },
+  {
+   "page": 21,
+   "printed_page": 4,
+   "headings": [
+    "胶体的分类、制备与性质"
+   ],
+   "key_terms": [
+    "胶体"
+   ]
+  },
+  {
+   "page": 22,
+   "printed_page": 5,
+   "headings": [
+    "溶液、胶体、浊液的比较"
+   ],
+   "key_terms": [
+    "浊液"
+   ]
+  },
+  {
+   "page": 23,
+   "printed_page": 6,
+   "headings": [
+    "易错易混"
+   ],
+   "key_terms": [
+    "易错"
+   ]
+  },
+  {
+   "page": 24,
+   "printed_page": 7,
+   "headings": [
+    "关键能力 拓展",
+    "胶体的性质及应用"
+   ],
+   "key_terms": [
+    "介稳性"
+   ]
+  },
+  {
+   "page": 25,
+   "printed_page": 8,
+   "headings": [
+    "第二节 离子反应",
+    "电解质和非电解质"
+   ],
+   "key_terms": [
+    "电解质"
+   ]
+  },
+  {
+   "page": 26,
+   "printed_page": 9,
+   "headings": [
+    "电解质的电离"
+   ],
+   "key_terms": [
+    "电离"
+   ]
+  },
+  {
+   "page": 27,
+   "printed_page": 10,
+   "headings": [
+    "离子反应"
+   ],
+   "key_terms": [
+    "离子方程式"
+   ],
+   "formulas": [
+    {
+     "id": "agcl",
+     "all": [
+      "Ag",
+      "Cl",
+      "AgCl"
+     ]
+    },
+    {
+     "id": "water",
+     "all": [
+      "H",
+      "OH",
+      "H2O"
+     ]
+    }
+   ]
+  },
+  {
+   "page": 28,
+   "printed_page": 11,
+   "headings": [
+    "离子方程式的意义"
+   ],
+   "key_terms": [
+    "离子方程式"
+   ]
+  },
+  {
+   "page": 29,
+   "printed_page": 12,
+   "headings": [
+    "离子大量共存问题"
+   ],
+   "key_terms": [
+    "大量共存"
+   ]
+  },
+  {
+   "page": 30,
+   "printed_page": 13,
+   "headings": [
+    "关键能力 拓展",
+    "知识拓展"
+   ],
+   "key_terms": [
+    "电解质与细胞活动"
+   ],
+   "formulas": [
+    {
+     "id": "hco3_oh",
+     "all": [
+      "HCO3",
+      "OH",
+      "CO3",
+      "H2O"
+     ]
+    }
+   ],
+   "reading_order": [
+    "关键能力",
+    "知识拓展"
+   ]
+  },
+  {
+   "page": 31,
+   "printed_page": 14,
+   "headings": [
+    "书写与量有关的离子方程式"
+   ],
+   "key_terms": [
+    "量有关"
+   ]
+  },
+  {
+   "page": 32,
+   "printed_page": 15,
+   "headings": [
+    "离子反应的应用"
+   ],
+   "key_terms": [
+    "应用"
+   ]
+  },
+  {
+   "page": 33,
+   "printed_page": 16,
+   "headings": [
+    "第三节 氧化还原反应",
+    "必备知识 清单",
+    "氧化还原反应"
+   ],
+   "key_terms": [
+    "氧化还原反应"
+   ],
+   "formulas": [
+    {
+     "id": "ozone",
+     "all": [
+      "3O2",
+      "2O3"
+     ],
+     "forbid": [
+      "30",
+      "20"
+     ]
+    }
+   ],
+   "reading_order": [
+    "知识图谱",
+    "必备知识 清单",
+    "方法指引"
+   ]
+  },
+  {
+   "page": 34,
+   "printed_page": 17,
+   "headings": [
+    "氧化性和还原性",
+    "常见的氧化剂和还原剂"
+   ],
+   "key_terms": [
+    "氧化剂"
+   ]
+  },
+  {
+   "page": 35,
+   "printed_page": 18,
+   "headings": [
+    "氧化还原反应的表示方法"
+   ],
+   "key_terms": [
+    "电子转移"
+   ]
+  },
+  {
+   "page": 36,
+   "printed_page": 19,
+   "headings": [
+    "氧化还原反应的基本规律"
+   ],
+   "key_terms": [
+    "规律"
+   ]
+  },
+  {
+   "page": 37,
+   "printed_page": 20,
+   "headings": [
+    "得失电子守恒规律",
+    "氧化还原反应方程式的配平"
+   ],
+   "key_terms": [
+    "配平"
+   ]
+  },
+  {
+   "page": 38,
+   "printed_page": 21,
+   "headings": [
+    "氧化还原反应的应用"
+   ],
+   "key_terms": [
+    "应用"
+   ]
+  },
+  {
+   "page": 39,
+   "printed_page": 22,
+   "headings": [
+    "拓展 制备金属钛",
+    "汽车、生活中的氧化还原反应"
+   ],
+   "key_terms": [
+    "金属钛"
+   ]
+  },
+  {
+   "page": 40,
+   "printed_page": 23,
+   "headings": [
+    "氧化还原反应离子方程式的书写"
+   ],
+   "key_terms": [
+    "离子方程式"
+   ]
+  }
+ ]
+}

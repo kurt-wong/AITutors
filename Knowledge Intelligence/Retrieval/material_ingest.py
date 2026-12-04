@@ -289,12 +289,31 @@ def _render_pages(path: Path, pages: tuple[int, int], outdir: Path, dpi: int = 3
 def _load_ocr(path: Path) -> dict[int, dict[str, Any]]:
     payload = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(payload, dict):
-        payload = [payload]
+        payload = payload.get("pages") or [payload]
     pages: dict[int, dict[str, Any]] = {}
     for item in payload:
         lines = list(item.get("lines") or [])
         pages[int(item["page"])] = {"width": item.get("width"), "lines": lines}
     return pages
+
+
+def ocr_engine_metadata(path: Path | None) -> dict[str, Any]:
+    """Read the engine metadata from an OCR JSON artifact.
+
+    P3 Windows artifacts were a bare list and therefore have no metadata. New
+    scanned imports must carry the PaddleOCR-VL engine/version fields; the
+    ingest guard rejects artifacts without them.
+    """
+    if path is None or not path.is_file():
+        return {}
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(payload, list):
+        return {}
+    return {
+        "engine": payload.get("engine"),
+        "pipeline_version": payload.get("pipeline_version"),
+        "sha256": payload.get("sha256"),
+    }
 
 
 def _order_ocr_lines(lines: list[dict[str, Any]], width: float | None) -> list[dict[str, Any]]:
@@ -336,20 +355,28 @@ def run_windows_ocr(png_dir: Path, output: Path) -> dict[int, dict[str, Any]]:
 
 
 def extract_ocr_pdf(path: Path, pages: tuple[int, int], digest: str,
-                    ocr_json: Path | None = None) -> tuple[list[UnitDraft], dict[str, Any]]:
+                    ocr_json: Path | None = None,
+                    allow_windows_ocr: bool = False) -> tuple[list[UnitDraft], dict[str, Any]]:
     import pymupdf
 
+    origin = "ocr:windows_media_ocr"
     if ocr_json is not None and ocr_json.is_file():
+        meta = ocr_engine_metadata(ocr_json)
+        if meta.get("engine") == "PaddleOCR-VL":
+            origin = "ocr:paddleocr-vl"
         pages_map = _load_ocr(ocr_json)
-    else:
-        # Windows' OCR broker rejects files created by a Python subprocess in
-        # some ACL configurations.  The supported path is to render + OCR via
-        # the helper from an interactive PowerShell, then pass --ocr-json.
+    elif allow_windows_ocr:
+        # Diagnostic-only path. Never eligible for trusted admission.
         workdir = (ROOT / "Knowledge Intelligence" / "runs" / "p2_ingest" / "ocr"
                    / f"{digest[:8]}-p{pages[0]:03d}-p{pages[1]:03d}")
         workdir.mkdir(parents=True, exist_ok=True)
         _render_pages(path, pages, workdir)
         pages_map = run_windows_ocr(workdir, workdir / "ocr.json")
+    else:
+        raise RuntimeError(
+            "PaddleOCR-VL OCR JSON is required for scanned ingestion; "
+            "Windows OCR is a diagnostic tool and cannot be used as a fallback."
+        )
     ocr = pages_map
     units: list[UnitDraft] = []
     chapter: str | None = None
@@ -382,7 +409,7 @@ def extract_ocr_pdf(path: Path, pages: tuple[int, int], digest: str,
                 title=_title(head, pno), text=body,
                 chapter=chapter, section=section, printed_page=printed,
                 quality_status=assessment.status, quality_reason=assessment.reason,
-                text_origin="ocr:windows_media_ocr",
+                text_origin=origin,
                 metadata={"ocr_lines": len(raw_lines), "pua": pua,
                           "ocr_quality": assessment.features},
             ))
@@ -463,9 +490,20 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
            version_group: str | None = None,
            version_label: str | None = None,
            related_material_id: str | None = None,
-           relation_type: str | None = None) -> dict[str, Any]:
+           relation_type: str | None = None,
+           allow_windows_ocr: bool = False,
+           dry_run: bool = False) -> dict[str, Any]:
     if not pdf.is_file():
         raise FileNotFoundError(pdf)
+    if use_ocr and not allow_windows_ocr:
+        if ocr_json is None or not ocr_json.is_file():
+            raise RuntimeError("PaddleOCR-VL OCR JSON is required; Windows OCR fallback is disabled")
+        meta = ocr_engine_metadata(ocr_json)
+        if meta.get("engine") != "PaddleOCR-VL" or not str(meta.get("pipeline_version", "")).startswith("v1.6"):
+            raise RuntimeError(
+                "OCR artifact is not a PaddleOCR-VL v1.6 run; "
+                f"engine={meta.get('engine')!r} version={meta.get('pipeline_version')!r}"
+            )
     ensure_p2_schema()
     digest = _sha256(pdf)
     material_id = f"lm-{digest[:16]}"
@@ -483,11 +521,27 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
                     f"file_hash already belongs to {row[0]} but id would be {material_id}"
                 )
     units, stats = (
-        extract_ocr_pdf(pdf, pages, digest, ocr_json) if use_ocr
+        extract_ocr_pdf(pdf, pages, digest, ocr_json, allow_windows_ocr=allow_windows_ocr)
+        if use_ocr
         else extract_text_pdf(pdf, pages, digest)
     )
     if not units:
         raise RuntimeError("no units extracted")
+    if dry_run:
+        return {
+            "dry_run": True,
+            "material_id": material_id,
+            "ocr_engine": ocr_engine_metadata(ocr_json) if use_ocr else {"engine": "pdf_text"},
+            "units": len(units),
+            "chunks": sum(len(_chunks(u.text)) for u in units),
+            "trusted": sum(1 for u in units if u.quality_status in ocr_quality.TRUSTED_STATUSES),
+            "status_counts": {
+                s: sum(1 for u in units if u.quality_status == s)
+                for s in sorted({u.quality_status for u in units})
+            },
+            "stats": stats,
+            "sample_titles": [u.title for u in units[:5]],
+        }
     object_key = f"materials/{material_id}/original.pdf"
     s3 = material_library._minio()
     size = pdf.stat().st_size
@@ -658,6 +712,9 @@ def main() -> int:
     ap.add_argument("--pages", default=None, help="1-based start-end")
     ap.add_argument("--ocr", action="store_true")
     ap.add_argument("--ocr-json", type=Path, default=None)
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--allow-windows-ocr-diagnostic", action="store_true",
+                    help="diagnostic only; never trusted")
     ap.add_argument("--version-group", default=None)
     ap.add_argument("--version-label", default=None)
     ap.add_argument("--related-material", default=None)
@@ -674,6 +731,8 @@ def main() -> int:
         ocr_json=args.ocr_json,
         version_group=args.version_group, version_label=args.version_label,
         related_material_id=args.related_material, relation_type=args.relation,
+        allow_windows_ocr=args.allow_windows_ocr_diagnostic,
+        dry_run=args.dry_run,
     )
     print(json.dumps(result, ensure_ascii=False, indent=1))
     return 0

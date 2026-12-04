@@ -1,0 +1,48 @@
+{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-PADDLEOCR-VL-1.6-INTEGRATION-AND-SCANNED-DOCUMENT-PIPELINE-01",
+ "phase": "P0/P1 progress",
+ "windows_ocr_fallback_points": [
+  {"path": "Knowledge Intelligence/Retrieval/material_ingest.py", "role": "OCR_SCRIPT/use_ocr/extract_ocr_pdf; current production OCR entry"},
+  {"path": "Knowledge Intelligence/Retrieval/win_ocr_pages.ps1", "role": "Windows.Media.Ocr implementation"},
+  {"path": "Knowledge Intelligence/Retrieval/material_library.py", "role": "legacy OCR text_origin/default metadata"},
+  {"path": "Knowledge Intelligence/Teaching Materials/build_tm_0_1.py", "role": "early windows_media_ocr source"},
+  {"path": "Knowledge Intelligence/Teaching Materials/teaching_materials/materials.py", "role": "legacy OCR metadata"}
+ ],
+ "current_guard": "none; Windows OCR can still be selected by use_ocr/--ocr-json workflows",
+ "paddle_artifacts": {
+  "engine": "PaddleOCR-VL-1.6",
+  "pipeline_version": "v1.6",
+  "paddle_version": "3.2.1 (GPU wheel cu126)",
+  "paddleocr_version": "3.8.0",
+  "paddlex_version": "3.8.0",
+  "python": "3.12.9",
+  "device": "gpu (RTX 4060, 8 GB)",
+  "model_dir": "runs/paddlex_cache/official_models/PaddleOCR-VL-1.6",
+  "layout_model_dir": "runs/paddlex_cache/official_models/PP-DocLayoutV3",
+  "cache_size_mb": 1966.9,
+  "runtime_dlls": [
+   "runs/cudnn/cudnn-windows-x86_64-9.10.2.21_cuda12-archive/bin",
+   "runs/cuda12/libcublas/libcublas-windows-x86_64-12.6.4.1-archive/bin",
+   "runs/cuda12/cuda_cudart/cuda_cudart-windows-x86_64-12.6.77-archive/bin"
+  ]
+ },
+ "batch": {
+  "pages": 23,
+  "page_range": "PDF 18-40",
+  "total_seconds": 1497.9,
+  "mean_seconds": 64.9,
+  "outputs": "Knowledge Intelligence/runs/p3_paddle/pages/pNNN.json + .md",
+  "manifest": "Knowledge Intelligence/runs/p3_paddle/batch_manifest.json"
+ },
+ "quality_findings": {
+  "p30": "Paddle text is more complete, but bottom two-column reading order still places 知识拓展 (right) before 关键能力 (left); not a clean fix.",
+  "p33": "Paddle still reads 3O2 -> 2O3 as 30_{2} ... 20_{3}; formula error remains.",
+  "implication": "Engine swap alone is not sufficient; layout ordering and formula validation must be part of the pipeline gate."
+ },
+ "next": [
+  "build 20-30 page ground truth benchmark",
+  "compare Windows vs Paddle on text/formula/reading order",
+  "implement fail-closed pipeline adapter and ingest guard",
+  "regressions, data safety, local commit"
+ ]
+}
