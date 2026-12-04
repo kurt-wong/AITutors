@@ -3,8 +3,8 @@
 - Task: `AITUTORS-LEARNING-MATERIAL-LIBRARY-P1-END-TO-END-INTEGRATION-01`
 - Executor: DSH
 - Date: 2026-12-04
-- MIMO review: PENDING
-- Owner acceptance: PENDING
+- MIMO review: PASS（独立只读复核，2026-12-04）
+- Owner acceptance: ACCEPTED（2026-12-04，P1 样本范围正式封闭）
 - Overall: **PASS / COMPLETE for the P1 sample**
 
 ```text
@@ -265,15 +265,19 @@ published 169 / unpublished 6
 ## 8. Git
 
 ```text
-Root code/evidence commit = 9ff57a0d9
+Root HEAD at acceptance   = fbf18c86e
+P1 commits                = 9ff57a0d9  material library (MinIO/PG/indexer/tests/evidence)
+                            8c6d79545  P1 report
+                            fbf18c86e  negative-query stop-term fix
 DeepTutor commit          = 68d9c5e74
 Root gitlink              = 68d9c5e74
 DeepTutor fork branch     = fork/aitutor/p4-unified-retrieval
-Preprocessing            = 5c3f4d3 + 8 dirty
+Preprocessing             = 5c3f4d3 + 8 dirty
+Root local vs origin      = 0/0 at acceptance
 ```
 
-The final report commit follows `9ff57a0d9`; Root/DeepTutor pushes completed
-during this task. Upstream HKUDS remains untouched (403 expected).
+Root/DeepTutor pushes completed during this task. Upstream HKUDS remains
+untouched (403 expected).
 
 ## 9. OPEN / Non-blocking
 
@@ -298,11 +302,34 @@ P4.1_REGRESSION       = PASS
 DATA_INTEGRITY        = PASS
 DSH_FINAL             = PASS
 
-MIMO_REVIEW           = PENDING
-OWNER_ACCEPTANCE      = PENDING
+MIMO_REVIEW           = PASS
+OWNER_ACCEPTANCE      = ACCEPTED
 ```
 
 P1's core claim is met: a real teaching PDF is stored in MinIO, structured into
 PostgreSQL units/chunks with page traceability, retrievable through the existing
 Unified Retrieval, and visible with real source identity in the student browser
 Chat. No P2 bulk import or P4.2 retrieval upgrade was started.
+
+## 11. Acceptance Record
+
+2026-12-04 Owner final verdict:
+
+```text
+DSH_EXECUTION         = PASS
+MIMO_REVIEW           = PASS
+OWNER_ACCEPTANCE      = ACCEPTED
+OVERALL               = ACCEPTED
+SCOPE                 = P1 REAL SAMPLE
+```
+
+- The task is formally closed; no P1 wrap-up work remains and no already-passed
+  page, browser or data-safety verification is to be repeated.
+- The 24 `needs_review` units keep their original state; they are not promoted.
+- Material→KFC link table remains OPEN and non-blocking.
+- P2 bulk import, P4.2 Embedding/Reranker and Incremental Index were not started.
+- This section is a documentation-only record of the Owner verdict; it changes
+  no code, database row, object or evidence file.
+- The record was committed after acceptance. Its push was attempted on
+  2026-12-04 but the configured proxy was unreachable; `fbf18c86e` remains the
+  last pushed Root commit until the network returns.
