@@ -13,8 +13,12 @@
   },
   "latest_publication": [
    [
-    null,
-    175
+    "published",
+    169
+   ],
+   [
+    "unpublished",
+    6
    ]
   ]
  },
@@ -23,8 +27,8 @@
    "qc_quiz_attempts": 10,
    "qc_learning_evidence": 10,
    "qc_error_records": 0,
-   "sessions": 60,
-   "messages": 123
+   "sessions": 71,
+   "messages": 147
   }
  },
  "hashes": {

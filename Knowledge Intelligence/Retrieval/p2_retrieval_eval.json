@@ -6,9 +6,9 @@
   "negative_cases": 3,
   "recall_at_5": 1.0,
   "precision_at_5": 0.8242,
-  "mrr": 0.8371,
-  "source_accuracy": 0.8636,
-  "page_accuracy": 0.7273,
+  "mrr": 0.8826,
+  "source_accuracy": 0.9091,
+  "page_accuracy": 0.8182,
   "evidence_coverage": 1.0,
   "negative_pass_rate": 1.0,
   "needs_review_leakage": 0,
@@ -33,7 +33,7 @@
      "unit_id": "tmu-4fcc5096-p002-u00",
      "material_id": "lm-448c2ffe4fcc5096",
      "page": 2,
-     "score": 0.478582,
+     "score": 0.508582,
      "eligible": true,
      "title": "专题10　伴性遗传与人类遗传病"
     },
@@ -100,12 +100,30 @@
      "unit_id": "tmu-4fcc5096-p002-u02",
      "material_id": "lm-448c2ffe4fcc5096",
      "page": 2,
-     "score": 0.515605,
+     "score": 0.545605,
      "eligible": true,
      "title": "一、人类遗传病的概念与类型"
     },
     {
      "rank": 2,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "score": 0.529347,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p002-u03",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "score": 0.527289,
+     "eligible": true,
+     "title": "二、人类遗传病的调查、检测与预防"
+    },
+    {
+     "rank": 4,
      "unit_id": "tmu-4fcc5096-p008-u00",
      "material_id": "lm-448c2ffe4fcc5096",
      "page": 8,
@@ -114,29 +132,11 @@
      "title": "专题10　伴性遗传与人类遗传病"
     },
     {
-     "rank": 3,
+     "rank": 5,
      "unit_id": "tmu-4fcc5096-p006-u00",
      "material_id": "lm-448c2ffe4fcc5096",
      "page": 6,
      "score": 0.499609,
-     "eligible": true,
-     "title": "专题10　伴性遗传与人类遗传病"
-    },
-    {
-     "rank": 4,
-     "unit_id": "tmu-4fcc5096-p002-u00",
-     "material_id": "lm-448c2ffe4fcc5096",
-     "page": 2,
-     "score": 0.499347,
-     "eligible": true,
-     "title": "专题10　伴性遗传与人类遗传病"
-    },
-    {
-     "rank": 5,
-     "unit_id": "tmu-4fcc5096-p010-u00",
-     "material_id": "lm-448c2ffe4fcc5096",
-     "page": 10,
-     "score": 0.499216,
      "eligible": true,
      "title": "专题10　伴性遗传与人类遗传病"
     }
@@ -258,21 +258,21 @@
     },
     {
      "rank": 4,
+     "unit_id": "tmu-4fcc5096-p003-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 3,
+     "score": 0.415664,
+     "eligible": true,
+     "title": "考点2　遗传方式的判断与基因定位"
+    },
+    {
+     "rank": 5,
      "unit_id": "tmu-4fcc5096-p006-u00",
      "material_id": "lm-448c2ffe4fcc5096",
      "page": 6,
      "score": 0.399209,
      "eligible": true,
      "title": "专题10　伴性遗传与人类遗传病"
-    },
-    {
-     "rank": 5,
-     "unit_id": "tmu-4fcc5096-p003-u01",
-     "material_id": "lm-448c2ffe4fcc5096",
-     "page": 3,
-     "score": 0.385664,
-     "eligible": true,
-     "title": "考点2　遗传方式的判断与基因定位"
     }
    ],
    "recall_at_5": true,
@@ -301,7 +301,7 @@
      "unit_id": "tmu-655b8811-p003-u02",
      "material_id": "lm-21193115655b8811",
      "page": 3,
-     "score": 0.564671,
+     "score": 0.594671,
      "eligible": true,
      "title": "一、等高线地形图"
     },
@@ -310,7 +310,7 @@
      "unit_id": "tmu-655b8811-p005-u01",
      "material_id": "lm-21193115655b8811",
      "page": 5,
-     "score": 0.471845,
+     "score": 0.501845,
      "eligible": true,
      "title": "二、地形剖面图"
     },
@@ -337,7 +337,7 @@
      "unit_id": "tmu-655b8811-p004-u00",
      "material_id": "lm-21193115655b8811",
      "page": 4,
-     "score": 0.323987,
+     "score": 0.353987,
      "eligible": true,
      "title": "方法技巧　地形特征类题目答题思路"
     }
@@ -368,12 +368,21 @@
      "unit_id": "tmu-655b8811-p005-u01",
      "material_id": "lm-21193115655b8811",
      "page": 5,
-     "score": 0.580145,
+     "score": 0.610145,
      "eligible": true,
      "title": "二、地形剖面图"
     },
     {
      "rank": 2,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "score": 0.476439,
+     "eligible": true,
+     "title": "专题一　地球与地图"
+    },
+    {
+     "rank": 3,
      "unit_id": "tmu-655b8811-p010-u00",
      "material_id": "lm-21193115655b8811",
      "page": 10,
@@ -382,22 +391,13 @@
      "title": "7．在同学们绘制的地形剖面图中，依据上图甲、乙两处连线绘"
     },
     {
-     "rank": 3,
+     "rank": 4,
      "unit_id": "tmu-655b8811-p014-u01",
      "material_id": "lm-21193115655b8811",
      "page": 14,
      "score": 0.447948,
      "eligible": true,
      "title": "一、选择题（每题3分，共15分）"
-    },
-    {
-     "rank": 4,
-     "unit_id": "tmu-655b8811-p001-u00",
-     "material_id": "lm-21193115655b8811",
-     "page": 1,
-     "score": 0.446439,
-     "eligible": true,
-     "title": "专题一　地球与地图"
     },
     {
      "rank": 5,
@@ -435,7 +435,7 @@
      "unit_id": "tmu-655b8811-p003-u01",
      "material_id": "lm-21193115655b8811",
      "page": 3,
-     "score": 0.655321,
+     "score": 0.685321,
      "eligible": true,
      "title": "知识拓展"
     },
@@ -444,7 +444,7 @@
      "unit_id": "tmu-655b8811-p005-u01",
      "material_id": "lm-21193115655b8811",
      "page": 5,
-     "score": 0.431272,
+     "score": 0.461272,
      "eligible": true,
      "title": "二、地形剖面图"
     },
@@ -453,7 +453,7 @@
      "unit_id": "tmu-655b8811-p002-u00",
      "material_id": "lm-21193115655b8811",
      "page": 2,
-     "score": 0.365539,
+     "score": 0.395539,
      "eligible": true,
      "title": "续表"
     },
@@ -462,7 +462,7 @@
      "unit_id": "tmu-655b8811-p001-u00",
      "material_id": "lm-21193115655b8811",
      "page": 1,
-     "score": 0.290685,
+     "score": 0.320685,
      "eligible": true,
      "title": "专题一　地球与地图"
     },
@@ -471,7 +471,7 @@
      "unit_id": "tmu-655b8811-p003-u00",
      "material_id": "lm-21193115655b8811",
      "page": 3,
-     "score": 0.290663,
+     "score": 0.320663,
      "eligible": true,
      "title": "专题一　地球与地图"
     }
@@ -499,6 +499,15 @@
    "hits": [
     {
      "rank": 1,
+     "unit_id": "tmu-655b8811-p006-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 6,
+     "score": 0.504397,
+     "eligible": true,
+     "title": "图表研读"
+    },
+    {
+     "rank": 2,
      "unit_id": "tmu-655b8811-p016-u00",
      "material_id": "lm-21193115655b8811",
      "page": 16,
@@ -507,20 +516,11 @@
      "title": "7．"
     },
     {
-     "rank": 2,
-     "unit_id": "tmu-655b8811-p006-u00",
-     "material_id": "lm-21193115655b8811",
-     "page": 6,
-     "score": 0.474397,
-     "eligible": true,
-     "title": "图表研读"
-    },
-    {
      "rank": 3,
      "unit_id": "tmu-655b8811-p001-u00",
      "material_id": "lm-21193115655b8811",
      "page": 1,
-     "score": 0.391932,
+     "score": 0.421932,
      "eligible": true,
      "title": "专题一　地球与地图"
     },
@@ -529,16 +529,16 @@
      "unit_id": "tmu-655b8811-p005-u01",
      "material_id": "lm-21193115655b8811",
      "page": 5,
-     "score": 0.322115,
+     "score": 0.352115,
      "eligible": true,
      "title": "二、地形剖面图"
     }
    ],
    "recall_at_5": true,
-   "mrr": 0.5,
+   "mrr": 1.0,
    "precision_at_5": 1.0,
    "source_accuracy": true,
-   "page_accuracy": false,
+   "page_accuracy": true,
    "negative_pass": null,
    "leakage": 0
   },
@@ -560,7 +560,7 @@
      "unit_id": "tmu-ba0842f2-p002-u01",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.510733,
+     "score": 0.540733,
      "eligible": true,
      "title": "一、安培力的方向"
     },
@@ -569,7 +569,7 @@
      "unit_id": "tmu-ba0842f2-p002-u02",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.478969,
+     "score": 0.508969,
      "eligible": true,
      "title": "二、安培力的大小"
     },
@@ -578,7 +578,7 @@
      "unit_id": "tmu-7b522d00-p001-u04",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 1,
-     "score": 0.455059,
+     "score": 0.485059,
      "eligible": true,
      "title": "一、安培力"
     },
@@ -587,7 +587,7 @@
      "unit_id": "tmu-7b522d00-p002-u02",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 2,
-     "score": 0.437664,
+     "score": 0.467664,
      "eligible": true,
      "title": "一、对洛伦兹力的理解"
     },
@@ -596,7 +596,7 @@
      "unit_id": "tmu-7b522d00-p002-u00",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 2,
-     "score": 0.423931,
+     "score": 0.453931,
      "eligible": true,
      "title": "年高考"
     }
@@ -627,7 +627,7 @@
      "unit_id": "tmu-7b522d00-p002-u02",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 2,
-     "score": 0.653683,
+     "score": 0.683683,
      "eligible": true,
      "title": "一、对洛伦兹力的理解"
     },
@@ -636,7 +636,7 @@
      "unit_id": "tmu-ba0842f2-p002-u04",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.552854,
+     "score": 0.582854,
      "eligible": true,
      "title": "一、洛伦兹力"
     },
@@ -660,12 +660,12 @@
     },
     {
      "rank": 5,
-     "unit_id": "tmu-7b522d00-p006-u00",
+     "unit_id": "tmu-7b522d00-p002-u03",
      "material_id": "lm-25ba1dd77b522d00",
-     "page": 6,
-     "score": 0.433712,
+     "page": 2,
+     "score": 0.437802,
      "eligible": true,
-     "title": "年高考"
+     "title": "二、洛伦兹力作用下带电粒子的运动"
     }
    ],
    "recall_at_5": true,
@@ -694,7 +694,7 @@
      "unit_id": "tmu-7b522d00-p002-u04",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 2,
-     "score": 0.905199,
+     "score": 0.935199,
      "eligible": true,
      "title": "三、带电粒子在匀强磁场中的运动"
     },
@@ -703,7 +703,7 @@
      "unit_id": "tmu-ba0842f2-p002-u05",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.905148,
+     "score": 0.935148,
      "eligible": true,
      "title": "二、带电粒子在匀强磁场中的运动"
     },
@@ -712,7 +712,7 @@
      "unit_id": "tmu-7b522d00-p003-u01",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 3,
-     "score": 0.740938,
+     "score": 0.770938,
      "eligible": true,
      "title": "四、带电粒子在有界匀强磁场中的运动"
     },
@@ -761,7 +761,7 @@
      "unit_id": "tmu-ba0842f2-p011-u00",
      "material_id": "lm-b08713dfba0842f2",
      "page": 11,
-     "score": 0.656206,
+     "score": 0.686206,
      "eligible": true,
      "title": "年高考"
     },
@@ -770,7 +770,7 @@
      "unit_id": "tmu-7b522d00-p010-u00",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 10,
-     "score": 0.515544,
+     "score": 0.545544,
      "eligible": true,
      "title": "年高考"
     },
@@ -810,7 +810,7 @@
      "unit_id": "tmu-ba0842f2-p001-u02",
      "material_id": "lm-b08713dfba0842f2",
      "page": 1,
-     "score": 0.750671,
+     "score": 0.780671,
      "eligible": true,
      "title": "二、磁感线及其特点"
     },
@@ -819,7 +819,7 @@
      "unit_id": "tmu-7b522d00-p001-u02",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 1,
-     "score": 0.630778,
+     "score": 0.660778,
      "eligible": true,
      "title": "二、磁感线特点"
     },
@@ -828,27 +828,27 @@
      "unit_id": "tmu-7b522d00-p001-u01",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 1,
-     "score": 0.468198,
+     "score": 0.498198,
      "eligible": true,
      "title": "一、磁场、磁感应强度"
     },
     {
      "rank": 4,
-     "unit_id": "tmu-7b522d00-p008-u00",
-     "material_id": "lm-25ba1dd77b522d00",
-     "page": 8,
-     "score": 0.440141,
-     "eligible": true,
-     "title": "年高考"
-    },
-    {
-     "rank": 5,
      "unit_id": "tmu-ba0842f2-p002-u05",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.413245,
+     "score": 0.443245,
      "eligible": true,
      "title": "二、带电粒子在匀强磁场中的运动"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.443228,
+     "eligible": true,
+     "title": "三、带电粒子在匀强磁场中的运动"
     }
    ],
    "recall_at_5": true,
@@ -877,7 +877,7 @@
      "unit_id": "tmu-ba0842f2-p002-u02",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.456239,
+     "score": 0.486239,
      "eligible": true,
      "title": "二、安培力的大小"
     },
@@ -886,7 +886,7 @@
      "unit_id": "tmu-7b522d00-p002-u02",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 2,
-     "score": 0.390745,
+     "score": 0.420745,
      "eligible": true,
      "title": "一、对洛伦兹力的理解"
     },
@@ -895,27 +895,27 @@
      "unit_id": "tmu-7b522d00-p002-u00",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 2,
-     "score": 0.374397,
+     "score": 0.404397,
      "eligible": true,
      "title": "年高考"
     },
     {
      "rank": 4,
-     "unit_id": "tmu-ba0842f2-p004-u00",
+     "unit_id": "tmu-ba0842f2-p002-u01",
      "material_id": "lm-b08713dfba0842f2",
-     "page": 4,
-     "score": 0.307912,
+     "page": 2,
+     "score": 0.31684,
      "eligible": true,
-     "title": "专题十磁场"
+     "title": "一、安培力的方向"
     },
     {
      "rank": 5,
-     "unit_id": "tmu-7b522d00-p008-u00",
+     "unit_id": "tmu-7b522d00-p001-u01",
      "material_id": "lm-25ba1dd77b522d00",
-     "page": 8,
-     "score": 0.291044,
+     "page": 1,
+     "score": 0.310029,
      "eligible": true,
-     "title": "年高考"
+     "title": "一、磁场、磁感应强度"
     }
    ],
    "recall_at_5": true,
@@ -953,7 +953,7 @@
      "unit_id": "tmu-fa9a835c-p001-u03",
      "material_id": "lm-5a4192c4fa9a835c",
      "page": 1,
-     "score": 0.541302,
+     "score": 0.571302,
      "eligible": true,
      "title": "三、原电池电极反应式的书写"
     },
@@ -971,7 +971,7 @@
      "unit_id": "tmu-fa9a835c-p001-u02",
      "material_id": "lm-5a4192c4fa9a835c",
      "page": 1,
-     "score": 0.495352,
+     "score": 0.525352,
      "eligible": true,
      "title": "二、化学能源"
     },
@@ -1109,7 +1109,7 @@
      "unit_id": "tmu-fa9a835c-p002-u01",
      "material_id": "lm-5a4192c4fa9a835c",
      "page": 2,
-     "score": 0.903522,
+     "score": 0.933522,
      "eligible": true,
      "title": "三、用惰性电极电解电解质溶液的类型"
     },
@@ -1176,7 +1176,7 @@
      "unit_id": "tmu-7ca5d9ee-p07-u004",
      "material_id": "lm-c0cc8bdd7ca5d9ee",
      "page": 7,
-     "score": 0.545959,
+     "score": 0.575959,
      "eligible": true,
      "title": "2 · 同素异形体一一一一闭对： 质"
     }
@@ -1204,21 +1204,21 @@
    "hits": [
     {
      "rank": 1,
+     "unit_id": "tmu-7ca5d9ee-p22-u024",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 22,
+     "score": 0.470658,
+     "eligible": true,
+     "title": "《 例 （1）已知具有氧化性， 能够和氨气反应生成两种单质， 请写出在"
+    },
+    {
+     "rank": 2,
      "unit_id": "tmu-fa9a835c-p014-u00",
      "material_id": "lm-5a4192c4fa9a835c",
      "page": 14,
      "score": 0.401048,
      "eligible": true,
      "title": "的小"
-    },
-    {
-     "rank": 2,
-     "unit_id": "tmu-7ca5d9ee-p22-u024",
-     "material_id": "lm-c0cc8bdd7ca5d9ee",
-     "page": 22,
-     "score": 0.390658,
-     "eligible": true,
-     "title": "《 例 （1）已知具有氧化性， 能够和氨气反应生成两种单质， 请写出在"
     },
     {
      "rank": 3,
@@ -1249,10 +1249,10 @@
     }
    ],
    "recall_at_5": true,
-   "mrr": 0.5,
+   "mrr": 1.0,
    "precision_at_5": 0.2,
-   "source_accuracy": false,
-   "page_accuracy": false,
+   "source_accuracy": true,
+   "page_accuracy": true,
    "negative_pass": null,
    "leakage": 0
   },
@@ -1276,7 +1276,7 @@
      "unit_id": "tmu-7b522d00-p002-u01",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 2,
-     "score": 0.522939,
+     "score": 0.552939,
      "eligible": true,
      "title": "二、安培力作用下导体运动情况的判断方法"
     },
@@ -1285,7 +1285,7 @@
      "unit_id": "tmu-ba0842f2-p002-u03",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.52252,
+     "score": 0.55252,
      "eligible": true,
      "title": "三、安培力作用下导体运动情况的判断方法"
     },
@@ -1294,7 +1294,7 @@
      "unit_id": "tmu-7b522d00-p001-u04",
      "material_id": "lm-25ba1dd77b522d00",
      "page": 1,
-     "score": 0.450546,
+     "score": 0.480546,
      "eligible": true,
      "title": "一、安培力"
     },
@@ -1303,18 +1303,18 @@
      "unit_id": "tmu-ba0842f2-p002-u01",
      "material_id": "lm-b08713dfba0842f2",
      "page": 2,
-     "score": 0.412167,
+     "score": 0.442167,
      "eligible": true,
      "title": "一、安培力的方向"
     },
     {
      "rank": 5,
-     "unit_id": "tmu-7b522d00-p008-u00",
+     "unit_id": "tmu-7b522d00-p002-u02",
      "material_id": "lm-25ba1dd77b522d00",
-     "page": 8,
-     "score": 0.373979,
+     "page": 2,
+     "score": 0.401698,
      "eligible": true,
-     "title": "年高考"
+     "title": "一、对洛伦兹力的理解"
     }
    ],
    "recall_at_5": true,
@@ -1343,7 +1343,7 @@
      "unit_id": "tmu-fa9a835c-p004-u01",
      "material_id": "lm-5a4192c4fa9a835c",
      "page": 4,
-     "score": 0.603733,
+     "score": 0.633733,
      "eligible": true,
      "title": "一、运用氧化还原反应基本概念分析新型电化学装置"
     },
