@@ -92,3 +92,24 @@ def test_local_paddle_artifact_requires_diagnostic_flag():
     with pytest.raises(RuntimeError, match="AIStudio API"):
         mi.ingest(PDF, title="x", material_type="knowledge_notes", subject="化学",
                   pages=(18, 40), use_ocr=True, ocr_json=PADDLE_JSON, dry_run=True)
+
+
+
+def test_run_record_describes_api_not_local_gpu():
+    from Retrieval import material_library as ml
+    with ml.connect() as c:
+        with c.cursor() as cur:
+            cur.execute("""
+                select transport, endpoint, device, model_dir, layout_model_dir,
+                       page_count, unit_count
+                from learning_materials.material_ocr_run
+                where run_id='pvl16-api-425bfc'
+            """)
+            transport, endpoint, device, model_dir, layout_dir, pages, units = cur.fetchone()
+    assert transport == "aistudio_api"
+    assert endpoint == "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
+    assert device is None
+    assert model_dir is None
+    assert layout_dir is None
+    assert pages == 23
+    assert units == 130

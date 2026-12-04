@@ -6,7 +6,7 @@
 - Baseline: P1 ACCEPTED, P2 ACCEPTED, P4.1 ACCEPTED
 - MIMO review: PENDING
 - Owner acceptance: PENDING
-- Overall: **CONDITIONAL_ACCEPT**（closure remediation complete; MIMO confirmation pending）
+- Overall: **ACCEPTED**（MIMO 已接受并关闭 P3）
 
 ```text
 IMPLEMENTATION             = PASS
@@ -21,8 +21,8 @@ P2_REGRESSION              = PASS
 P4.1_REGRESSION            = PASS（42 targeted + 991 broad passed; 4 env-only symlink failures）
 DATA_INTEGRITY             = PASS
 GIT                        = PARTIAL（local commits only; no push）
-DSH_FINAL                  = CONDITIONAL_ACCEPT（pending MIMO confirmation）
-MIMO_REVIEW                = PENDING
+DSH_FINAL                  = ACCEPTED
+MIMO_REVIEW                = ACCEPTED
 OWNER_ACCEPTANCE           = PENDING
 ```
 

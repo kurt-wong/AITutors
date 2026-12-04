@@ -13,7 +13,11 @@
   "artifact_sha256": "2877fd7510dbdeff90589b7d023e1127c01da51748a891cd5fe932c1c66ca921",
   "ocr_run_id": "pvl16-api-425bfc",
   "material_id": "lm-425bfc002d693273",
-  "pages": 23
+  "pages": 23,
+  "page_count": 23,
+  "unit_count": 130,
+  "pdf_page_start": 18,
+  "pdf_page_end": 40
  },
  "insert": {
   "units": 130,
@@ -24,7 +28,10 @@
  },
  "history_untouched": {
   "old_knowledge_list_units": 64,
-  "old_statuses": {"ocr_rejected": 35, "ocr_unverified": 29},
+  "old_statuses": {
+   "ocr_rejected": 35,
+   "ocr_unverified": 29
+  },
   "old_trusted": 0,
   "old_other_units": 137,
   "total_old_units": 201
@@ -44,20 +51,62 @@
  "browser": {
   "scenario": "P: 胶体的介稳性是什么？",
   "result": "PASS",
-  "checks": {"has_sources": true, "cites_qingdan": true, "page_24": true},
+  "checks": {
+   "has_sources": true,
+   "cites_qingdan": true,
+   "page_24": true
+  },
   "evidence": "DeepTutor/runs/p3_chat_e2e/P.json"
  },
  "benchmark": {
-  "api": {"heading_accuracy": 0.9688, "key_term_accuracy": 1.0, "formula_pass": "3/4", "reading_order_pass": "1/2", "total_chars": 57880},
-  "windows": {"heading_accuracy": 0.625, "key_term_accuracy": 0.9565, "formula_pass": "1/4", "reading_order_pass": "1/2", "total_chars": 47565}
+  "api": {
+   "heading_accuracy": 0.9688,
+   "key_term_accuracy": 1.0,
+   "formula_pass": "3/4",
+   "reading_order_pass": "1/2",
+   "total_chars": 57880
+  },
+  "windows": {
+   "heading_accuracy": 0.625,
+   "key_term_accuracy": 0.9565,
+   "formula_pass": "1/4",
+   "reading_order_pass": "1/2",
+   "total_chars": 47565
+  }
  },
  "protected": {
-  "qcore_production_counts": [175, 193, 175, 375, 424, 193, 796, 133, 585],
-  "qcore_published": [169, 6],
+  "qcore_production_counts": [
+   175,
+   193,
+   175,
+   375,
+   424,
+   193,
+   796,
+   133,
+   585
+  ],
+  "qcore_published": [
+   169,
+   6
+  ],
   "learning_records": "10/10/0",
   "kfc_manifest": "9cbc31c3d7a8f8ba",
   "v01_usable_manifest": "56076aee5556b3dc",
   "minio_consistency": "7/7",
   "preprocessing_dirty": 8
+ },
+ "run_record": {
+  "run_id": "pvl16-api-425bfc",
+  "engine": "PaddleOCR-VL",
+  "pipeline_version": "v1.6",
+  "transport": "aistudio_api",
+  "endpoint": "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs",
+  "device": null,
+  "model_dir": null,
+  "layout_model_dir": null,
+  "page_count": 23,
+  "unit_count": 130,
+  "artifact_sha256": "2877fd7510dbdeff90589b7d023e1127c01da51748a891cd5fe932c1c66ca921"
  }
 }

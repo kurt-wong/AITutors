@@ -5,7 +5,7 @@
 - Task: `AITUTORS-LEARNING-MATERIAL-LIBRARY-PADDLEOCR-VL-1.6-INTEGRATION-AND-SCANNED-DOCUMENT-PIPELINE-01`
 - Executor: DSH
 - Date: 2026-12-05
-- Baseline: P1 ACCEPTED / P2 ACCEPTED / P4.1 ACCEPTED / P3 CONDITIONAL_ACCEPT
+- Baseline: P1 ACCEPTED / P2 ACCEPTED / P4.1 ACCEPTED / P3 ACCEPTED
 - Independent review: MIMO（PENDING）
 - Final acceptance: Owner（PENDING）
 - Overall: **CONDITIONAL_ACCEPT**
@@ -214,7 +214,42 @@ index            331 teaching_material
 ocr_runs         1（pvl16-api-425bfc）
 ```
 
-### 5.5 Chat 引用验证
+### 5.6 运行记录元数据修正（MIMO D-01 / D-02）
+
+MIMO 复核发现运行记录把 Unit 数量当成了页面数量，并把 API 运行记录成了本地 GPU：
+
+| 字段 | 修正前 | 修正后 |
+|---|---|---|
+| `page_count` | 130 | **23** |
+| `unit_count` | 不存在 | **130** |
+| `pdf_page_start/end` | manifest 缺失 | **18 / 40** |
+| `transport` | 缺失 | **aistudio_api** |
+| `endpoint` | 缺失 | **https://paddleocr.aistudio-app.com/api/v2/ocr/jobs** |
+| `device` | `gpu` | **NULL** |
+| `model_dir` | 本地 Paddle 路径 | **NULL** |
+| `layout_model_dir` | 本地 Paddle 路径 | **NULL** |
+
+数据库实测行：
+
+```text
+run_id       pvl16-api-425bfc
+engine       PaddleOCR-VL
+version      v1.6
+transport    aistudio_api
+endpoint     https://paddleocr.aistudio-app.com/api/v2/ocr/jobs
+device       NULL
+model_dir    NULL
+layout_dir   NULL
+page_count   23
+unit_count   130
+status       completed
+```
+
+`material_ocr_run` 新增 `transport`、`endpoint`、`unit_count` 列；`page_count` 改为 `len(distinct unit.page)`，`unit_count` 为 Unit 数。API 运行不再记录任何本地模型路径。manifest 同步保存 `page_count=23`、`unit_count=130`、`pdf_page_start/end=18/40`，不写 token 或认证信息。
+
+P0 快照已标注 `superseded_by: p3_paddle_p1_environment.json`，并记录本地 Paddle 安装为 `rolled_back` 的历史状态。
+
+### 5.7 Chat 引用验证
 
 ```text
 场景 P：胶体的介稳性是什么？
@@ -245,7 +280,7 @@ page_24=true
 ### 7.1 回归
 
 ```text
-Paddle/API + 撤销 + material 测试   43 passed
+Paddle/API + 撤销 + material 测试   44 passed
 P4.1 Chat/Orchestrator              42 passed
 ```
 
@@ -276,9 +311,9 @@ Preprocessing      5c3f4d3 + 8 dirty（未动）
 ## 8. P6 — Git 与证据
 
 ```text
-Root HEAD        = 8d4f43ab1
-Root ahead       = 12（local only，无 push）
-DeepTutor HEAD   = b474be4be
+Root at MIMO review  = cd925c68d（ahead 13，local only）
+Post-review commits   = 3f9845e 根目录清洁；9b53638 gitignore；元数据最终整改紧随其后
+DeepTutor            = b474be4be
 ```
 
 主要证据：
@@ -330,4 +365,4 @@ DeepTutor HEAD   = b474be4be
 
 扫描链路已改为项目既有的 **PaddleOCR-VL-1.6 AIStudio API**，本地部署已撤销；版本化增量接入保留了 P3 历史，同时让新的可信扫描内容进入 Chat 引用链。
 
-由于 p33 公式和 p30 版面仍暴露模型边界，且基准为字段级 GT，本任务结论为 **CONDITIONAL_ACCEPT**，等待 MIMO 独立复核与 Owner 裁决。
+由于 p33 公式和 p30 版面仍暴露模型边界，且基准为字段级 GT，本任务结论保持 **CONDITIONAL_ACCEPT**；D-01/D-02 已完成修正，等待 MIMO 对元数据最终整改做独立复核，再由 Owner 裁决。

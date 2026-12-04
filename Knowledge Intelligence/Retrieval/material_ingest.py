@@ -35,6 +35,8 @@ from . import ocr_quality
 ROOT = Path(__file__).resolve().parents[2]
 SCHEMA = material_library.SCHEMA
 BUCKET = material_library.BUCKET
+AISTUDIO_OCR_ENDPOINT = "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
+
 OCR_SCRIPT = Path(__file__).resolve().parent / "win_ocr_pages.ps1"
 
 _SYM_MAP = str.maketrans({
@@ -441,16 +443,25 @@ def ensure_p2_schema() -> None:
                     material_id TEXT NOT NULL REFERENCES {SCHEMA}.material(material_id),
                     engine TEXT NOT NULL,
                     pipeline_version TEXT NOT NULL,
+                    transport TEXT,
+                    endpoint TEXT,
                     model_dir TEXT,
                     layout_model_dir TEXT,
                     device TEXT,
                     artifact_sha256 TEXT,
                     page_count INTEGER,
+                    unit_count INTEGER,
                     status TEXT NOT NULL DEFAULT 'completed',
                     manifest JSONB,
                     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
                 )
             """)
+            for col, ddl in (
+                ("transport", "TEXT"), ("endpoint", "TEXT"), ("unit_count", "INTEGER"),
+            ):
+                cur.execute(
+                    f"ALTER TABLE {SCHEMA}.material_ocr_run ADD COLUMN IF NOT EXISTS {col} {ddl}"
+                )
             cur.execute(f"""
                 CREATE TABLE IF NOT EXISTS {SCHEMA}.material_relation (
                   relation_id TEXT PRIMARY KEY,
@@ -524,18 +535,37 @@ def _insert_paddle_variant(material_id: str, digest: str, units: list[UnitDraft]
                 WHERE unit_id IN (SELECT unit_id FROM {SCHEMA}.material_unit WHERE ocr_run_id=%s)
             """, (ocr_run_id,))
             cur.execute(f"DELETE FROM {SCHEMA}.material_unit WHERE ocr_run_id=%s", (ocr_run_id,))
+            page_count = len({u.page for u in rewritten})
+            unit_count = len(rewritten)
+            is_api = meta.get("transport") == "aistudio_api"
+            page_start = pages[0] if pages else min(u.page for u in rewritten)
+            page_end = pages[1] if pages else max(u.page for u in rewritten)
+            manifest = dict(meta)
+            manifest.update({
+                "page_count": page_count,
+                "unit_count": unit_count,
+                "pdf_page_start": page_start,
+                "pdf_page_end": page_end,
+            })
             cur.execute(f"""
                 INSERT INTO {SCHEMA}.material_ocr_run
-                  (run_id,material_id,engine,pipeline_version,model_dir,layout_model_dir,
-                   device,artifact_sha256,page_count,status,manifest)
-                VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,'completed',%s)
+                  (run_id,material_id,engine,pipeline_version,transport,endpoint,
+                   model_dir,layout_model_dir,device,artifact_sha256,page_count,
+                   unit_count,status,manifest)
+                VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,'completed',%s)
                 ON CONFLICT (run_id) DO UPDATE SET
-                  artifact_sha256=EXCLUDED.artifact_sha256,
-                  page_count=EXCLUDED.page_count, manifest=EXCLUDED.manifest,
-                  status='completed'
+                  transport=EXCLUDED.transport, endpoint=EXCLUDED.endpoint,
+                  model_dir=EXCLUDED.model_dir, layout_model_dir=EXCLUDED.layout_model_dir,
+                  device=EXCLUDED.device, artifact_sha256=EXCLUDED.artifact_sha256,
+                  page_count=EXCLUDED.page_count, unit_count=EXCLUDED.unit_count,
+                  manifest=EXCLUDED.manifest, status='completed'
             """, (ocr_run_id, material_id, meta.get("engine"), meta.get("pipeline_version"),
-                  meta.get("model_dir"), meta.get("layout_model_dir"), meta.get("device"),
-                  meta.get("sha256"), len(rewritten), json.dumps(meta, ensure_ascii=False)))
+                  meta.get("transport"), meta.get("endpoint"),
+                  None if is_api else meta.get("model_dir"),
+                  None if is_api else meta.get("layout_model_dir"),
+                  None if is_api else meta.get("device"),
+                  meta.get("sha256"), page_count, unit_count,
+                  json.dumps(manifest, ensure_ascii=False)))
             for u in rewritten:
                 cur.execute(f"""
                     INSERT INTO {SCHEMA}.material_unit
@@ -649,9 +679,16 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
         meta.update(ocr_run_meta or {})
         meta.setdefault("engine", "PaddleOCR-VL")
         meta.setdefault("pipeline_version", "v1.6")
-        meta.setdefault("model_dir", "runs/paddlex_cache/official_models/PaddleOCR-VL-1.6")
-        meta.setdefault("layout_model_dir", "runs/paddlex_cache/official_models/PP-DocLayoutV3")
-        meta.setdefault("device", "gpu")
+        meta.setdefault("transport", "aistudio_api")
+        if meta.get("transport") == "aistudio_api":
+            meta.setdefault("endpoint", AISTUDIO_OCR_ENDPOINT)
+            meta["device"] = None
+            meta["model_dir"] = None
+            meta["layout_model_dir"] = None
+        else:
+            meta.setdefault("model_dir", "runs/paddlex_cache/official_models/PaddleOCR-VL-1.6")
+            meta.setdefault("layout_model_dir", "runs/paddlex_cache/official_models/PP-DocLayoutV3")
+            meta.setdefault("device", "gpu")
         return _insert_paddle_variant(
             material_id, digest, units, ocr_run_id=ocr_run_id, meta=meta, pages=pages)
     object_key = f"materials/{material_id}/original.pdf"

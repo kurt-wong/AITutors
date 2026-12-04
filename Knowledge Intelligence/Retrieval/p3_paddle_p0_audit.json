@@ -1,5 +1,13 @@
 {
  "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-PADDLEOCR-VL-1.6-INTEGRATION-AND-SCANNED-DOCUMENT-PIPELINE-01",
+ "superseded_by": "p3_paddle_p1_environment.json",
+ "snapshot_note": "This P0 snapshot records the pre-decision audit state, including the local Paddle diagnostic environment. The local deployment was later rolled back; see p1 and the API integration evidence.",
+ "local_paddle_snapshot": {
+  "status": "rolled_back",
+  "production_use": false,
+  "removed_paths": [".venv_paddle", "runs/paddlex_cache", "runs/cudnn", "runs/cuda12"],
+  "reason": "Preprocessing already provides the AIStudio PaddleOCR-VL-1.6 API"
+ },
  "p0_audit": {
   "production_ocr_entry": "Knowledge Intelligence/Retrieval/material_ingest.py",
   "windows_fallback_script": "Knowledge Intelligence/Retrieval/win_ocr_pages.ps1",
