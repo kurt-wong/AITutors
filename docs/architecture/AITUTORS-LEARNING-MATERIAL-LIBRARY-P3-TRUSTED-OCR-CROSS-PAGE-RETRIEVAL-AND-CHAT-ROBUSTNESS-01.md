@@ -6,12 +6,12 @@
 - Baseline: P1 ACCEPTED, P2 ACCEPTED, P4.1 ACCEPTED
 - MIMO review: PENDING
 - Owner acceptance: PENDING
-- Overall: **PARTIAL** (all P3 engineering items pass; independent human OCR sampling remains PARTIAL)
+- Overall: **CONDITIONAL_ACCEPT**（P3 engineering evidence complete; independent OCR review of p30/p33 pending MIMO）
 
 ```text
 IMPLEMENTATION             = PASS
 OCR_QUALITY_GRADING        = PASS（2 trusted / 64 scanned units）
-OCR_HUMAN_SAMPLING         = PARTIAL（DSH visual spot-check, not independent human）
+OCR_HUMAN_SAMPLING         = PENDING_INDEPENDENT（package prepared for MIMO）
 CROSS_PAGE_RELATIONS       = PASS（10 relations / 17 tests）
 RETRIEVAL_EVALUATION       = PASS（41 cases）
 CHAT_ROBUSTNESS            = PASS（13 browser scenarios; explicit slow/timeout notice）
@@ -21,7 +21,7 @@ P2_REGRESSION              = PASS
 P4.1_REGRESSION            = PASS（42 targeted + 991 broad passed; 4 env-only symlink failures）
 DATA_INTEGRITY             = PASS
 GIT                        = PARTIAL（local commits only; no push）
-DSH_FINAL                  = PARTIAL
+DSH_FINAL                  = CONDITIONAL_ACCEPT
 MIMO_REVIEW                = PENDING
 OWNER_ACCEPTANCE           = PENDING
 ```
@@ -303,6 +303,7 @@ Preprocessing               5c3f4d3 + 8 dirty（未动）
 ```
 
 - Local only; **no push** was performed (P2/P3 commits remain unpushed too).
+- The closure remediation report/evidence commit follows `4cf0934`.
 - P1/P2/P4.1 history was not rewritten.
 - Report commit follows `b56da12`.
 
@@ -328,7 +329,7 @@ Preprocessing               5c3f4d3 + 8 dirty（未动）
 | P3-02 | OCR quality grading | PASS |
 | P3-03 | Reliable OCR enters trusted retrieval | PASS (2 units) |
 | P3-04 | Untrusted OCR no leakage | PASS (0) |
-| P3-05 | Human sampling process | PARTIAL (DSH visual, not independent) |
+| P3-05 | Human sampling process | PENDING_INDEPENDENT (MIMO review package provided) |
 | P3-06 | Cross-page relation mechanism | PASS |
 | P3-07 | No chapter/version mis-link | PASS |
 | P3-08 | Joint question/answer retrieval | PASS (4/4 joint recall) |
@@ -357,3 +358,73 @@ question/answer evidence without merging pages. Before another expansion:
 3. consider a calibrated FTS-heavy hybrid only after DT native KB/`rag` E2E;
 4. keep scanning the OCR rejection reasons — the current 35/64 rejection rate is
    honest, not a failure to hide.
+
+
+## 14. Closure Remediation (P3 Closure Task)
+
+This section records the Owner/MIMO-directed evidence remediation. It supersedes
+the earlier C/H browser results without deleting them.
+
+### 14.1 Original C/H evidence (preserved)
+
+MIMO correctly found that the original C/H records were marked PASS even though
+the model call timed out and no real assistant answer was produced:
+
+```text
+C_original_timedout.json  timedOut=true  183s  answer body 273 chars
+H_original_timedout.json  timedOut=true  183s  answer body 3650 chars (no assistant answer)
+SHA256 C 8898046B0E9B16F028A27EE0863871D581E7B0E4BF109738B81E39BA92159C35
+SHA256 H 388B78552650ABC609E7C66536A60B128CBAC63BB44B86A9E56FD0CA0042BE64
+```
+
+They remain in DeepTutor/runs/p3_chat_e2e/ as *_original_timedout.{json,png}.
+
+### 14.2 C recheck (real answer, trusted sources only)
+
+- Query: guanjiao (colloid) stability.
+- deepseek-flash completed in 21s; timed_out=false.
+- Real assistant answer: 1,223 chars; source footer present.
+- Retrieval returned only eligible KFC knowledge nodes, 0 teaching-material
+  units; no 知识清单 citation and no PDF page 24.
+- Classification: PASS.
+- Evidence: DeepTutor/runs/p3_chat_e2e/C_recheck.json + C_recheck.png.
+
+### 14.3 H recheck (real answer, evidence-insufficiency refusal)
+
+- Query: quantum entanglement in high-school chemistry.
+- deepseek-flash completed in 108s; timed_out=false.
+- Real assistant answer: 2,017 chars; no source footer.
+- Retrieval returned 0 eligible sources.
+- The answer explicitly states quantum entanglement is outside the high-school
+  chemistry syllabus and must not be cited as textbook content.
+- Classification: PASS.
+- Evidence: DeepTutor/runs/p3_chat_e2e/H_recheck.json + H_recheck.png.
+
+Strict rule now enforced: if the model does not complete, the result is
+ENVIRONMENT_FAILURE, never PASS.
+
+### 14.4 OCR independent review package (MIMO)
+
+Prepared for MIMO read-only review of the two trusted OCR units:
+
+- tmu-2d693273-p030-u01: page 30, ocr_human_verified;
+- tmu-2d693273-p033-u01: page 33, ocr_auto_accepted.
+
+Package: Knowledge Intelligence/Retrieval/p3_ocr_independent_review_package.json.
+
+It contains the full unit text, text SHA-256, rendered page image path, OCR JSON
+path, and the exact checklist/verdicts. MIMO verdict is still pending, so P3-05
+remains PENDING_INDEPENDENT; DSH has not self-certified it.
+
+### 14.5 Status after remediation
+
+| Item | Before | After |
+|---|---|---|
+| P3-04 untrusted OCR isolation | ACCEPTED offline | ACCEPTED; browser C recheck confirms no untrusted citation |
+| P3-05 independent OCR | PARTIAL | PENDING_INDEPENDENT (package delivered) |
+| P3-15 browser C/H | PASS on timed-out evidence | PASS on real answers |
+| P3-16 regression | DSH targeted + broad | unchanged; broad 991 not re-run by MIMO |
+| P3-19 Git | local-only | local-only; no push |
+
+Overall P3 status: CONDITIONAL_ACCEPT until MIMO returns the p30/p33 verdict.
+No QCore/KFC/V0.1/PDF change; no production retrieval switch; no push.

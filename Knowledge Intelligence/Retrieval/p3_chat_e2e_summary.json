@@ -50,12 +50,38 @@
    "name": "Untrusted OCR stays out of evidence",
    "pass": true,
    "checks": {
+    "real_answer": true,
     "no_qingdan": true,
     "no_page_24": true
    },
    "console_errors": [],
-   "screenshot": "DeepTutor/runs/p3_chat_e2e/C.png",
-   "outputs": []
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/C_recheck.png",
+   "outputs": [],
+   "seconds": 21,
+   "timed_out": false,
+   "classification": "PASS",
+   "answer_chars": 1223,
+   "retrieval_hits": [
+    {
+     "unit_id": "kfch2:化学:41267a5f7df2cb9f",
+     "eligible": true
+    },
+    {
+     "unit_id": "kfcc2:9de32fd5408197fe",
+     "eligible": true
+    },
+    {
+     "unit_id": "kfch2:化学:04a2d65efcf65bf3",
+     "eligible": true
+    }
+   ],
+   "original_timedout": {
+    "file": "DeepTutor/runs/p3_chat_e2e/C_original_timedout.json",
+    "timed_out": true,
+    "seconds": 183,
+    "answer_chars": 273,
+    "recorded_pass": true
+   }
   },
   {
    "id": "D",
@@ -148,12 +174,25 @@
    "name": "Negative question abstains",
    "pass": true,
    "checks": {
+    "real_answer": true,
     "no_sources": true,
     "insufficient": true
    },
    "console_errors": [],
-   "screenshot": "DeepTutor/runs/p3_chat_e2e/H.png",
-   "outputs": []
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/H_recheck.png",
+   "outputs": [],
+   "seconds": 108,
+   "timed_out": false,
+   "classification": "PASS",
+   "answer_chars": 2017,
+   "retrieval_hits": [],
+   "original_timedout": {
+    "file": "DeepTutor/runs/p3_chat_e2e/H_original_timedout.json",
+    "timed_out": true,
+    "seconds": 183,
+    "answer_chars": 3651,
+    "recorded_pass": true
+   }
   },
   {
    "id": "I",
@@ -255,5 +294,13 @@
     }
    ]
   }
- ]
+ ],
+ "closure_remediation": {
+  "C": "real answer 1223 chars; KFC sources only; no 知识清单, no PDF 24",
+  "H": "real answer 2017 chars; no teaching sources; explicit insufficiency",
+  "original_evidence_preserved": [
+   "DeepTutor/runs/p3_chat_e2e/C_original_timedout.json",
+   "DeepTutor/runs/p3_chat_e2e/H_original_timedout.json"
+  ]
+ }
 }
