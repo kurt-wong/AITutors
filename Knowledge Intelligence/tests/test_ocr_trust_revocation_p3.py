@@ -42,9 +42,9 @@ def test_scan_history_stays_untrusted_and_paddle_variant_is_separate():
     variant = [u for u in units if u["material_id"] == "lm-425bfc002d693273" and u["ocr_run_id"]]
     assert len(old) == 64
     assert not any(u["eligible"] for u in old)
-    assert len(variant) == 172
-    assert sum(1 for u in variant if u["eligible"]) == 10
-    assert sum(1 for u in units if u["eligible"]) == 110
+    assert len(variant) == 130
+    assert sum(1 for u in variant if u["eligible"]) == 18
+    assert sum(1 for u in units if u["eligible"]) == 118
 
 
 def test_printed_page_metadata_matches_images():

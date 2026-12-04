@@ -14,6 +14,7 @@ from Retrieval import ocr_quality  # noqa: E402
 
 PDF = ROOT / "Knowledge Intelligence" / "tests" / "教辅书" / "26版 化学 必刷题 狂K重点 （必修一）(1).pdf"
 PADDLE_JSON = ROOT / "Knowledge Intelligence" / "runs" / "p3_paddle" / "paddle_ocr.json"
+API_JSON = ROOT / "Knowledge Intelligence" / "runs" / "p3_paddle" / "api_ocr.json"
 WINDOWS_JSON = ROOT / "Knowledge Intelligence" / "runs" / "p2_ingest" / "ocr" / "kbq_chem_18_40" / "ocr.json"
 
 pytestmark = pytest.mark.skipif(
@@ -47,9 +48,9 @@ def test_scanned_ingest_rejects_windows_artifact():
 def test_paddle_dry_run_stages_units_without_writes():
     result = mi.ingest(PDF, title="知识清单·化学", material_type="knowledge_notes",
                        subject="化学", pages=(18, 40), use_ocr=True,
-                       ocr_json=PADDLE_JSON, dry_run=True)
+                       ocr_json=API_JSON, dry_run=True)
     assert result["dry_run"] is True
-    assert result["units"] > 100
+    assert result["units"] >= 120
     assert result["ocr_engine"]["engine"] == "PaddleOCR-VL"
 
 
@@ -79,3 +80,15 @@ def test_pipeline_manifest_accepts_real_run():
     result = pop.validate_run(ROOT / 'Knowledge Intelligence' / 'runs' / 'p3_paddle')
     assert result['engine'] == 'PaddleOCR-VL'
     assert result['pages'] == 23
+
+
+
+def test_api_artifact_declares_aistudio_transport():
+    meta = mi.ocr_engine_metadata(API_JSON)
+    assert meta["transport"] == "aistudio_api"
+
+
+def test_local_paddle_artifact_requires_diagnostic_flag():
+    with pytest.raises(RuntimeError, match="AIStudio API"):
+        mi.ingest(PDF, title="x", material_type="knowledge_notes", subject="化学",
+                  pages=(18, 40), use_ocr=True, ocr_json=PADDLE_JSON, dry_run=True)

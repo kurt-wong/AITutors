@@ -1,0 +1,454 @@
+{
+ "scope": "AISTUDIO PaddleOCR-VL-1.6 API vs Windows OCR; same 23-page field GT",
+ "summary": {
+  "api": {
+   "heading_accuracy": 0.9688,
+   "key_term_accuracy": 1.0,
+   "formula_pass": "3/4",
+   "reading_order_pass": "1/2",
+   "total_chars": 57880
+  },
+  "windows": {
+   "heading_accuracy": 0.625,
+   "key_term_accuracy": 0.9565,
+   "formula_pass": "1/4",
+   "reading_order_pass": "1/2",
+   "total_chars": 47565
+  }
+ },
+ "rows": [
+  {
+   "page": 18,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 181,
+   "windows_head": [
+    false
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1088
+  },
+  {
+   "page": 19,
+   "api_head": [
+    true,
+    false
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 1046,
+   "windows_head": [
+    true,
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1422
+  },
+  {
+   "page": 20,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 1452,
+   "windows_head": [
+    false
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1745
+  },
+  {
+   "page": 21,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2580,
+   "windows_head": [
+    false
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1734
+  },
+  {
+   "page": 22,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 6318,
+   "windows_head": [
+    false
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1760
+  },
+  {
+   "page": 23,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2174,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2047
+  },
+  {
+   "page": 24,
+   "api_head": [
+    true,
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 1572,
+   "windows_head": [
+    false,
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2759
+  },
+  {
+   "page": 25,
+   "api_head": [
+    true,
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2340,
+   "windows_head": [
+    true,
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1859
+  },
+  {
+   "page": 26,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2131,
+   "windows_head": [
+    false
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2591
+  },
+  {
+   "page": 27,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_formula": [
+    true,
+    true
+   ],
+   "api_chars": 4296,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_formula": [
+    true,
+    false
+   ],
+   "windows_chars": 2206
+  },
+  {
+   "page": 28,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 4267,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1903
+  },
+  {
+   "page": 29,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2277,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2283
+  },
+  {
+   "page": 30,
+   "api_head": [
+    true,
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_formula": [
+    true
+   ],
+   "api_order": false,
+   "api_chars": 2931,
+   "windows_head": [
+    false,
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_formula": [
+    false
+   ],
+   "windows_order": true,
+   "windows_chars": 2590
+  },
+  {
+   "page": 31,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 3176,
+   "windows_head": [
+    false
+   ],
+   "windows_term": [
+    false
+   ],
+   "windows_chars": 2228
+  },
+  {
+   "page": 32,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2280,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2437
+  },
+  {
+   "page": 33,
+   "api_head": [
+    true,
+    true,
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_formula": [
+    false
+   ],
+   "api_order": true,
+   "api_chars": 979,
+   "windows_head": [
+    false,
+    false,
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_formula": [
+    false
+   ],
+   "windows_order": false,
+   "windows_chars": 1632
+  },
+  {
+   "page": 34,
+   "api_head": [
+    true,
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 1843,
+   "windows_head": [
+    true,
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2163
+  },
+  {
+   "page": 35,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 1434,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 1887
+  },
+  {
+   "page": 36,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2350,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2195
+  },
+  {
+   "page": 37,
+   "api_head": [
+    true,
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2534,
+   "windows_head": [
+    true,
+    false
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2203
+  },
+  {
+   "page": 38,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 4400,
+   "windows_head": [
+    false
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2293
+  },
+  {
+   "page": 39,
+   "api_head": [
+    true,
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 3166,
+   "windows_head": [
+    true,
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2342
+  },
+  {
+   "page": 40,
+   "api_head": [
+    true
+   ],
+   "api_term": [
+    true
+   ],
+   "api_chars": 2153,
+   "windows_head": [
+    true
+   ],
+   "windows_term": [
+    true
+   ],
+   "windows_chars": 2198
+  }
+ ]
+}

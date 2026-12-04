@@ -1,24 +1,26 @@
-﻿{
+{
  "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-PADDLEOCR-VL-1.6-INTEGRATION-AND-SCANNED-DOCUMENT-PIPELINE-01",
- "status": "integrated_additive_versioned",
+ "status": "integrated_additive_versioned_via_aistudio_api",
+ "correction": "Local PaddlePaddle deployment was an unnecessary diagnostic detour. The Preprocessing AIStudio OCR API already exists and is the supported transport. The local Paddle run was rolled back from the database and is no longer used for production ingestion.",
  "pipeline": {
   "engine": "PaddleOCR-VL",
   "pipeline_version": "v1.6",
-  "device": "gpu",
-  "model_dir": "runs/paddlex_cache/official_models/PaddleOCR-VL-1.6",
-  "layout_model_dir": "runs/paddlex_cache/official_models/PP-DocLayoutV3",
-  "artifact": "Knowledge Intelligence/runs/p3_paddle/paddle_ocr.json",
-  "artifact_sha256": "f0f952421ba15766129535ca018403fab12f3b70d2a0a35062789b9b3e65cb63",
-  "ocr_run_id": "pvl16-425bfc",
+  "transport": "aistudio_api",
+  "endpoint": "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs",
+  "model": "PaddleOCR-VL-1.6",
+  "source_artifact": "Preprocessing/knowledge_foundation/_ocr_work/paddle_results/化学/part_0001/part.md",
+  "artifact": "Knowledge Intelligence/runs/p3_paddle/api_ocr.json",
+  "artifact_sha256": "2877fd7510dbdeff90589b7d023e1127c01da51748a891cd5fe932c1c66ca921",
+  "ocr_run_id": "pvl16-api-425bfc",
   "material_id": "lm-425bfc002d693273",
   "pages": 23
  },
  "insert": {
-  "units": 172,
-  "chunks": 194,
-  "trusted": 10,
-  "rejected": 64,
-  "unverified": 98
+  "units": 130,
+  "chunks": 176,
+  "trusted": 18,
+  "rejected": 53,
+  "unverified": 59
  },
  "history_untouched": {
   "old_knowledge_list_units": 64,
@@ -28,22 +30,26 @@
   "total_old_units": 201
  },
  "library_after": {
-  "units": 373,
-  "eligible_measured": 110,
-  "chunks": 480,
-  "index_teaching_units": 373,
+  "units": 331,
+  "eligible_measured": 118,
+  "chunks": 462,
+  "index_teaching_units": 331,
   "ocr_runs": 1
  },
  "quality_gates": {
-  "ozone_formula": "pvl16-...-p033-u08 rejected, reason formula_fact_risk",
-  "p30_layout_order": "4 p30 units downgraded to ocr_unverified, reason layout_order_risk_p30",
-  "old_windows_ocr": "diagnostic only; cannot be selected as trusted ingestion"
+  "ozone_formula": "pvl16-...-p033-u07 rejected, reason formula_fact_risk",
+  "p30_layout_order": "API p30 layout reviewed; no trusted p30 unit is exposed",
+  "local_paddle": "rolled back; requires --allow-local-paddle-diagnostic and is not production"
  },
  "browser": {
-  "scenario": "P: 鑳朵綋鐨勪粙绋虫€ф槸浠€涔堬紵",
+  "scenario": "P: 胶体的介稳性是什么？",
   "result": "PASS",
   "checks": {"has_sources": true, "cites_qingdan": true, "page_24": true},
   "evidence": "DeepTutor/runs/p3_chat_e2e/P.json"
+ },
+ "benchmark": {
+  "api": {"heading_accuracy": 0.9688, "key_term_accuracy": 1.0, "formula_pass": "3/4", "reading_order_pass": "1/2", "total_chars": 57880},
+  "windows": {"heading_accuracy": 0.625, "key_term_accuracy": 0.9565, "formula_pass": "1/4", "reading_order_pass": "1/2", "total_chars": 47565}
  },
  "protected": {
   "qcore_production_counts": [175, 193, 175, 375, 424, 193, 796, 133, 585],
@@ -55,4 +61,3 @@
   "preprocessing_dirty": 8
  }
 }
-

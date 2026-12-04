@@ -1,11 +1,8 @@
-"""Generic PaddleOCR-VL 1.6 batch runner.
+"""Diagnostic-only local PaddleOCR-VL 1.6 batch runner.
 
-Run with the isolated Paddle environment, not the application venv:
-
-  <paddle-python> paddle_batch_runner.py --input-dir <png dir> --out-dir <run dir> --device gpu
-
-The runner is intentionally fail-closed: any model/download/inference error exits
-non-zero and leaves no successful manifest.
+Production scanned ingestion uses the Preprocessing AIStudio OCR API. Do not
+select this runner for production work; it exists only to reproduce local
+diagnostics on a workstation with the isolated Paddle environment.
 """
 from __future__ import annotations
 

@@ -312,6 +312,7 @@ def ocr_engine_metadata(path: Path | None) -> dict[str, Any]:
     return {
         "engine": payload.get("engine"),
         "pipeline_version": payload.get("pipeline_version"),
+        "transport": payload.get("transport"),
         "sha256": payload.get("sha256"),
     }
 
@@ -587,7 +588,8 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
            allow_windows_ocr: bool = False,
            dry_run: bool = False,
            ocr_run_id: str | None = None,
-           ocr_run_meta: dict[str, Any] | None = None) -> dict[str, Any]:
+           ocr_run_meta: dict[str, Any] | None = None,
+           allow_local_paddle: bool = False) -> dict[str, Any]:
     if not pdf.is_file():
         raise FileNotFoundError(pdf)
     if use_ocr and not allow_windows_ocr:
@@ -598,6 +600,11 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
             raise RuntimeError(
                 "OCR artifact is not a PaddleOCR-VL v1.6 run; "
                 f"engine={meta.get('engine')!r} version={meta.get('pipeline_version')!r}"
+            )
+        if meta.get("transport") != "aistudio_api" and not allow_local_paddle:
+            raise RuntimeError(
+                "PaddleOCR-VL must come from the Preprocessing AIStudio API "
+                "(transport='aistudio_api'); local Paddle deployment is diagnostic only."
             )
     ensure_p2_schema()
     digest = _sha256(pdf)
@@ -822,6 +829,8 @@ def main() -> int:
                     help="attach Paddle units as a versioned OCR run (does not delete older units)")
     ap.add_argument("--allow-windows-ocr-diagnostic", action="store_true",
                     help="diagnostic only; never trusted")
+    ap.add_argument("--allow-local-paddle-diagnostic", action="store_true",
+                    help="diagnostic only; production requires the AIStudio API transport")
     ap.add_argument("--version-group", default=None)
     ap.add_argument("--version-label", default=None)
     ap.add_argument("--related-material", default=None)
@@ -841,6 +850,7 @@ def main() -> int:
         allow_windows_ocr=args.allow_windows_ocr_diagnostic,
         dry_run=args.dry_run,
         ocr_run_id=args.ocr_run_id,
+        allow_local_paddle=args.allow_local_paddle_diagnostic,
     )
     print(json.dumps(result, ensure_ascii=False, indent=1))
     return 0

@@ -1,8 +1,9 @@
-"""Fail-closed PaddleOCR-VL 1.6 pipeline contract.
+"""Diagnostic-only local PaddleOCR-VL pipeline contract.
 
-This module is the only supported scanned-document entry. It has no Windows OCR
-fallback: if the isolated Paddle environment or the run manifest is invalid, it
-raises PipelineError and the caller must mark the import failed.
+Production scanned ingestion uses the existing Preprocessing AIStudio OCR API
+(``paddle_ocr_api.py``). This module is retained for local diagnostics and must
+never be selected by the production ingestion path: ``material_ingest`` requires
+``transport='aistudio_api'`` unless the explicit diagnostic flag is used.
 """
 from __future__ import annotations
 
