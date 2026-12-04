@@ -1,0 +1,224 @@
+[
+ {
+  "material_id": "lm-25ba1dd77b522d00",
+  "question_unit_id": "tmu-7b522d00-p007-u00",
+  "answer_unit_id": "tmu-7b522d00-p008-u00",
+  "question_number": "3",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、磁偏转临界问题的两种有效处理方法",
+  "question_page": 7,
+  "answer_page": 8,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "3",
+   "sub_questions": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-25ba1dd77b522d00",
+  "question_unit_id": "tmu-7b522d00-p008-u00",
+  "answer_unit_id": "tmu-7b522d00-p009-u00",
+  "question_number": "4",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、磁偏转临界问题的两种有效处理方法",
+  "question_page": 8,
+  "answer_page": 9,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "4",
+   "sub_questions": [
+    "1",
+    "2"
+   ],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-25ba1dd77b522d00",
+  "question_unit_id": "tmu-7b522d00-p010-u00",
+  "answer_unit_id": "tmu-7b522d00-p011-u00",
+  "question_number": "1",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、磁偏转临界问题的两种有效处理方法",
+  "question_page": 10,
+  "answer_page": 11,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "1",
+   "sub_questions": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-25ba1dd77b522d00",
+  "question_unit_id": "tmu-7b522d00-p011-u00",
+  "answer_unit_id": "tmu-7b522d00-p013-u00",
+  "question_number": "2",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、磁偏转临界问题的两种有效处理方法",
+  "question_page": 11,
+  "answer_page": 13,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "2",
+   "sub_questions": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-b08713dfba0842f2",
+  "question_unit_id": "tmu-ba0842f2-p003-u00",
+  "answer_unit_id": "tmu-ba0842f2-p004-u00",
+  "question_number": "1",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、带电粒子在匀强磁场中的运动",
+  "question_page": 3,
+  "answer_page": 4,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "1",
+   "sub_questions": [],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-b08713dfba0842f2",
+  "question_unit_id": "tmu-ba0842f2-p005-u00",
+  "answer_unit_id": "tmu-ba0842f2-p006-u00",
+  "question_number": "3",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、带电粒子在匀强磁场中的运动",
+  "question_page": 5,
+  "answer_page": 6,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "3",
+   "sub_questions": [],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-b08713dfba0842f2",
+  "question_unit_id": "tmu-ba0842f2-p006-u00",
+  "answer_unit_id": "tmu-ba0842f2-p007-u00",
+  "question_number": "4",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、带电粒子在匀强磁场中的运动",
+  "question_page": 6,
+  "answer_page": 7,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "4",
+   "sub_questions": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-b08713dfba0842f2",
+  "question_unit_id": "tmu-ba0842f2-p008-u00",
+  "answer_unit_id": "tmu-ba0842f2-p009-u00",
+  "question_number": "6",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、带电粒子在匀强磁场中的运动",
+  "question_page": 8,
+  "answer_page": 9,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "6",
+   "sub_questions": [],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-b08713dfba0842f2",
+  "question_unit_id": "tmu-ba0842f2-p009-u00",
+  "answer_unit_id": "tmu-ba0842f2-p010-u00",
+  "question_number": "7",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、带电粒子在匀强磁场中的运动",
+  "question_page": 9,
+  "answer_page": 10,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "7",
+   "sub_questions": [
+    "1"
+   ],
+   "answer_marker": "答案"
+  }
+ },
+ {
+  "material_id": "lm-b08713dfba0842f2",
+  "question_unit_id": "tmu-ba0842f2-p011-u00",
+  "answer_unit_id": "tmu-ba0842f2-p012-u00",
+  "question_number": "1",
+  "question_type": "example",
+  "chapter": "专题十磁场",
+  "section": "二、带电粒子在匀强磁场中的运动",
+  "question_page": 11,
+  "answer_page": 12,
+  "relation_type": "question_answer",
+  "relation_status": "accepted",
+  "confidence": 0.7,
+  "relation_source": "example_number_page_scan",
+  "metadata": {
+   "question_number": "1",
+   "sub_questions": [],
+   "answer_marker": "答案"
+  }
+ }
+]

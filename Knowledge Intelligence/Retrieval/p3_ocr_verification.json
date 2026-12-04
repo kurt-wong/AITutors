@@ -1,0 +1,699 @@
+{
+ "material_id": "lm-425bfc002d693273",
+ "sampling": [
+  {
+   "page": 21,
+   "result": "numeric risk (PM2.5 text corrupted)",
+   "action": "auto admission revoked"
+  },
+  {
+   "page": 24,
+   "result": "two-column OCR interleaves right-column text into left section",
+   "action": "not trusted"
+  },
+  {
+   "page": 26,
+   "result": "typographic risk (J. / 熔液)",
+   "action": "auto admission revoked"
+  },
+  {
+   "page": 30,
+   "result": "section 1 原理 prose faithful",
+   "action": "unit human-verified"
+  },
+  {
+   "page": 33,
+   "result": "method-list prose clean; formula/diagram parts rejected",
+   "action": "kept auto-accepted"
+  },
+  {
+   "page": 35,
+   "result": "formula/diagram page; OCR unit interleaves diagram labels",
+   "action": "not promoted"
+  }
+ ],
+ "units": [
+  {
+   "unit_id": "tmu-2d693273-p018-u00",
+   "page": 18,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 703
+  },
+  {
+   "unit_id": "tmu-2d693273-p019-u00",
+   "page": 19,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_risk",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 897
+  },
+  {
+   "unit_id": "tmu-2d693273-p020-u00",
+   "page": 20,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 743
+  },
+  {
+   "unit_id": "tmu-2d693273-p020-u01",
+   "page": 20,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 44
+  },
+  {
+   "unit_id": "tmu-2d693273-p020-u02",
+   "page": 20,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 88
+  },
+  {
+   "unit_id": "tmu-2d693273-p020-u03",
+   "page": 20,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_risk",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 208
+  },
+  {
+   "unit_id": "tmu-2d693273-p021-u00",
+   "page": 21,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_risk",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 852
+  },
+  {
+   "unit_id": "tmu-2d693273-p021-u01",
+   "page": 21,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_risk",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 222
+  },
+  {
+   "unit_id": "tmu-2d693273-p021-u02",
+   "page": 21,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "spot_check_numeric_risk",
+   "eligible": false,
+   "verification_method": "DSH_visual_spot_check",
+   "verification_scope": "unit-level only",
+   "chars": 128
+  },
+  {
+   "unit_id": "tmu-2d693273-p022-u00",
+   "page": 22,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "too_short",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 35
+  },
+  {
+   "unit_id": "tmu-2d693273-p022-u01",
+   "page": 22,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1111
+  },
+  {
+   "unit_id": "tmu-2d693273-p022-u02",
+   "page": 22,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 82
+  },
+  {
+   "unit_id": "tmu-2d693273-p023-u00",
+   "page": 23,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 760
+  },
+  {
+   "unit_id": "tmu-2d693273-p023-u01",
+   "page": 23,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_dense",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 180
+  },
+  {
+   "unit_id": "tmu-2d693273-p023-u02",
+   "page": 23,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 528
+  },
+  {
+   "unit_id": "tmu-2d693273-p024-u00",
+   "page": 24,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 56
+  },
+  {
+   "unit_id": "tmu-2d693273-p024-u01",
+   "page": 24,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "layout_interleaving_two_columns",
+   "eligible": false,
+   "verification_method": "DSH_visual_spot_check",
+   "verification_scope": "unit-level only",
+   "chars": 762
+  },
+  {
+   "unit_id": "tmu-2d693273-p024-u02",
+   "page": 24,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 849
+  },
+  {
+   "unit_id": "tmu-2d693273-p025-u00",
+   "page": 25,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 976
+  },
+  {
+   "unit_id": "tmu-2d693273-p025-u01",
+   "page": 25,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 171
+  },
+  {
+   "unit_id": "tmu-2d693273-p025-u02",
+   "page": 25,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 87
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u00",
+   "page": 26,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_risk",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 151
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u01",
+   "page": 26,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 309
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u02",
+   "page": 26,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 541
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u03",
+   "page": 26,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "spot_check_typography_risk",
+   "eligible": false,
+   "verification_method": "DSH_visual_spot_check",
+   "verification_scope": "unit-level only",
+   "chars": 180
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u04",
+   "page": 26,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 46
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u05",
+   "page": 26,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 80
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u06",
+   "page": 26,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 361
+  },
+  {
+   "unit_id": "tmu-2d693273-p026-u07",
+   "page": 26,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 84
+  },
+  {
+   "unit_id": "tmu-2d693273-p027-u00",
+   "page": 27,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1206
+  },
+  {
+   "unit_id": "tmu-2d693273-p027-u01",
+   "page": 27,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 413
+  },
+  {
+   "unit_id": "tmu-2d693273-p028-u00",
+   "page": 28,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1379
+  },
+  {
+   "unit_id": "tmu-2d693273-p029-u00",
+   "page": 29,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1197
+  },
+  {
+   "unit_id": "tmu-2d693273-p029-u01",
+   "page": 29,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_dense",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 171
+  },
+  {
+   "unit_id": "tmu-2d693273-p029-u02",
+   "page": 29,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 76
+  },
+  {
+   "unit_id": "tmu-2d693273-p029-u03",
+   "page": 29,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 115
+  },
+  {
+   "unit_id": "tmu-2d693273-p030-u00",
+   "page": 30,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 758
+  },
+  {
+   "unit_id": "tmu-2d693273-p030-u01",
+   "page": 30,
+   "quality_status": "ocr_human_verified",
+   "quality_reason": "human_verified_prose",
+   "eligible": true,
+   "verification_method": "DSH_visual_spot_check",
+   "verification_scope": "page 30, section 1 原理 prose only",
+   "chars": 192
+  },
+  {
+   "unit_id": "tmu-2d693273-p030-u02",
+   "page": 30,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 833
+  },
+  {
+   "unit_id": "tmu-2d693273-p031-u00",
+   "page": 31,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1205
+  },
+  {
+   "unit_id": "tmu-2d693273-p031-u01",
+   "page": 31,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 491
+  },
+  {
+   "unit_id": "tmu-2d693273-p032-u00",
+   "page": 32,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 613
+  },
+  {
+   "unit_id": "tmu-2d693273-p032-u01",
+   "page": 32,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1078
+  },
+  {
+   "unit_id": "tmu-2d693273-p033-u00",
+   "page": 33,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 758
+  },
+  {
+   "unit_id": "tmu-2d693273-p033-u01",
+   "page": 33,
+   "quality_status": "ocr_auto_accepted",
+   "quality_reason": "quality_checks_passed",
+   "eligible": true,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 250
+  },
+  {
+   "unit_id": "tmu-2d693273-p034-u00",
+   "page": 34,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_dense",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 371
+  },
+  {
+   "unit_id": "tmu-2d693273-p034-u01",
+   "page": 34,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 519
+  },
+  {
+   "unit_id": "tmu-2d693273-p034-u02",
+   "page": 34,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 484
+  },
+  {
+   "unit_id": "tmu-2d693273-p034-u03",
+   "page": 34,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 82
+  },
+  {
+   "unit_id": "tmu-2d693273-p035-u00",
+   "page": 35,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 624
+  },
+  {
+   "unit_id": "tmu-2d693273-p035-u01",
+   "page": 35,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 167
+  },
+  {
+   "unit_id": "tmu-2d693273-p035-u02",
+   "page": 35,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 82
+  },
+  {
+   "unit_id": "tmu-2d693273-p035-u03",
+   "page": 35,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 86
+  },
+  {
+   "unit_id": "tmu-2d693273-p035-u04",
+   "page": 35,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_risk",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 316
+  },
+  {
+   "unit_id": "tmu-2d693273-p036-u00",
+   "page": 36,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "insufficient_text",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 84
+  },
+  {
+   "unit_id": "tmu-2d693273-p036-u01",
+   "page": 36,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "formula_dense",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 443
+  },
+  {
+   "unit_id": "tmu-2d693273-p036-u02",
+   "page": 36,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1013
+  },
+  {
+   "unit_id": "tmu-2d693273-p037-u00",
+   "page": 37,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1279
+  },
+  {
+   "unit_id": "tmu-2d693273-p037-u01",
+   "page": 37,
+   "quality_status": "ocr_unverified",
+   "quality_reason": "fragmented_layout",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 275
+  },
+  {
+   "unit_id": "tmu-2d693273-p038-u00",
+   "page": 38,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "low_cjk_ratio",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 515
+  },
+  {
+   "unit_id": "tmu-2d693273-p038-u01",
+   "page": 38,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1112
+  },
+  {
+   "unit_id": "tmu-2d693273-p039-u00",
+   "page": 39,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 277
+  },
+  {
+   "unit_id": "tmu-2d693273-p039-u01",
+   "page": 39,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "formula_corruption",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1328
+  },
+  {
+   "unit_id": "tmu-2d693273-p040-u00",
+   "page": 40,
+   "quality_status": "ocr_rejected",
+   "quality_reason": "garbled_glyphs",
+   "eligible": false,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 1536
+  }
+ ],
+ "trusted_units": [
+  {
+   "unit_id": "tmu-2d693273-p030-u01",
+   "page": 30,
+   "quality_status": "ocr_human_verified",
+   "quality_reason": "human_verified_prose",
+   "eligible": true,
+   "verification_method": "DSH_visual_spot_check",
+   "verification_scope": "page 30, section 1 原理 prose only",
+   "chars": 192
+  },
+  {
+   "unit_id": "tmu-2d693273-p033-u01",
+   "page": 33,
+   "quality_status": "ocr_auto_accepted",
+   "quality_reason": "quality_checks_passed",
+   "eligible": true,
+   "verification_method": null,
+   "verification_scope": null,
+   "chars": 250
+  }
+ ]
+}

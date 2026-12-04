@@ -154,6 +154,40 @@ def _filter_sql(req: RetrievalRequest, alias: str = "d") -> tuple[str, list[Any]
     return (" AND ".join(clauses), args)
 
 
+def _expand_related(conn: sqlite3.Connection, hits: list[RetrievalHit],
+                    limit_per_hit: int = 2) -> list[RetrievalHit]:
+    """Append accepted cross-page answer/explanation units to their question.
+
+    Raw pages stay separate; the answer hit carries its own page and a
+    ``related_via`` marker so the Evidence Assembler can show both pages.
+    """
+    out: list[RetrievalHit] = []
+    seen: set[str] = set()
+    for h in hits:
+        out.append(h)
+        seen.add(h.source_id)
+        for rel in (h.metadata.get("related_units") or [])[:limit_per_hit]:
+            uid = rel.get("unit_id")
+            if not uid or uid in seen:
+                continue
+            row = conn.execute(
+                "select * from documents where doc_id=?", (f"teaching_material:{uid}",)
+            ).fetchone()
+            if row is None:
+                continue
+            rh = _hit(row, max(0.0, h.relevance_score * 0.97))
+            rh.metadata["related_via"] = {
+                "unit_id": h.source_id,
+                "relation_type": rel.get("relation_type"),
+                "question_number": rel.get("question_number"),
+                "question_page": rel.get("question_page"),
+                "answer_page": rel.get("answer_page"),
+            }
+            out.append(rh)
+            seen.add(uid)
+    return out
+
+
 def retrieve(req: RetrievalRequest) -> RetrievalResponse:
     if not req.query.strip():
         return RetrievalResponse(req.query, req.intent or "knowledge_explanation", [], {"error": "empty query"})
@@ -240,6 +274,7 @@ def retrieve(req: RetrievalRequest) -> RetrievalResponse:
         # route preference gets a small boost, never bypasses status filters
         pref = {s: i for i, s in enumerate(source_types)}
         hits.sort(key=lambda h: (-round(h.relevance_score + (0.02 / (1 + pref.get(h.source_type, 9))), 6), h.source_id))
+        expanded = _expand_related(conn, hits)
         diagnostics = {
             "index": str(DB_PATH),
             "candidate_rows": len(rows),
@@ -247,7 +282,7 @@ def retrieve(req: RetrievalRequest) -> RetrievalResponse:
             "auxiliary_allowed": req.allow_auxiliary,
             "status_gate": "qcore published only; teaching quality_status=accepted only; KFC candidate only",
         }
-        return RetrievalResponse(req.query, intent, hits[: req.top_k], diagnostics)
+        return RetrievalResponse(req.query, intent, expanded[: req.top_k + 2], diagnostics)
     finally:
         conn.close()
 

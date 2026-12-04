@@ -30,6 +30,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from . import material_library
+from . import ocr_quality
 
 ROOT = Path(__file__).resolve().parents[2]
 SCHEMA = material_library.SCHEMA
@@ -131,11 +132,14 @@ def _quality(text: str, raw_pua: int, unit_type: str, has_answer: bool,
     return "accepted", "extraction_ok"
 
 
-def _split_page(lines: list[str]) -> list[tuple[str, list[str]]]:
+def _split_page(lines: list[str], fine: bool = False) -> list[tuple[str, list[str]]]:
     """Split one page into (heading, lines) segments at structural headings.
 
     Answer/解析 markers deliberately do not split: a question and its answer on
     the same page must stay in one unit so their association is preserved.
+    ``fine=True`` (OCR) additionally splits numbered sub-headings, so a clean
+    prose section can be graded independently from a formula/table section on
+    the same page.
     """
     cuts: list[int] = []
     for i, line in enumerate(lines):
@@ -145,6 +149,8 @@ def _split_page(lines: list[str]) -> list[tuple[str, list[str]]]:
             _CHAPTER.match(line) or _SECTION.match(line) or _SECTION2.match(line)
             or _CN_NUM.match(line) or _NOTE.match(line)
         ):
+            cuts.append(i)
+        elif fine and (ocr_quality._NUMBERED.match(line) or ocr_quality._CIRCLED.match(line)):
             cuts.append(i)
     segments: list[tuple[str, list[str]]] = []
     start = 0
@@ -280,18 +286,42 @@ def _render_pages(path: Path, pages: tuple[int, int], outdir: Path, dpi: int = 3
     return rendered
 
 
-def _load_ocr(path: Path) -> dict[int, list[dict[str, Any]]]:
+def _load_ocr(path: Path) -> dict[int, dict[str, Any]]:
     payload = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(payload, dict):
         payload = [payload]
-    pages: dict[int, list[dict[str, Any]]] = {}
+    pages: dict[int, dict[str, Any]] = {}
     for item in payload:
-        lines = sorted(item.get("lines") or [], key=lambda ln: (ln["bbox"][1], ln["bbox"][0]))
-        pages[int(item["page"])] = lines
+        lines = list(item.get("lines") or [])
+        pages[int(item["page"])] = {"width": item.get("width"), "lines": lines}
     return pages
 
 
-def run_windows_ocr(png_dir: Path, output: Path) -> dict[int, list[dict[str, Any]]]:
+def _order_ocr_lines(lines: list[dict[str, Any]], width: float | None) -> list[dict[str, Any]]:
+    """Read a two-column page column-by-column instead of interleaving rows.
+
+    Windows OCR emits lines in a global top-to-bottom order, so a left-column
+    sentence and a right-column sentence at the same height are interleaved.
+    When both halves carry enough lines, order the left column first and the
+    right column second; otherwise keep the engine order.
+    """
+    def yx(line):
+        b = line["bbox"]
+        return (b[1], b[0])
+
+    if not width:
+        return sorted(lines, key=yx)
+    left, right = [], []
+    for line in lines:
+        b = line["bbox"]
+        center = (b[0] + b[2]) / 2
+        (left if center < width * 0.52 else right).append(line)
+    if len(left) >= 5 and len(right) >= 5:
+        return sorted(left, key=yx) + sorted(right, key=yx)
+    return sorted(lines, key=yx)
+
+
+def run_windows_ocr(png_dir: Path, output: Path) -> dict[int, dict[str, Any]]:
     if not OCR_SCRIPT.exists():
         raise RuntimeError(f"OCR helper missing: {OCR_SCRIPT}")
     cmd = [
@@ -326,7 +356,9 @@ def extract_ocr_pdf(path: Path, pages: tuple[int, int], digest: str,
     section: str | None = None
     total_chars = 0
     for pno in sorted(ocr):
-        raw_lines = [ln["text"] for ln in ocr[pno]]
+        page = ocr[pno] or {}
+        ordered = _order_ocr_lines(list(page.get("lines") or []), page.get("width"))
+        raw_lines = [ln["text"] for ln in ordered]
         raw = "\n".join(raw_lines)
         pua = len(_PUA.findall(raw))
         text = normalize_text(raw)
@@ -340,17 +372,19 @@ def extract_ocr_pdf(path: Path, pages: tuple[int, int], digest: str,
             elif _SECTION.match(line) or _SECTION2.match(line):
                 section = line[:80]
         printed = _printed_page(lines)
-        for idx, (head, block) in enumerate(_split_page(lines)):
+        for idx, (head, block) in enumerate(_split_page(lines, fine=True)):
             body = "\n".join(block).strip()
             utype = _unit_type(block)
+            assessment = ocr_quality.assess(body, unit_type=utype)
             uid = f"tmu-{digest[8:16]}-p{pno:03d}-u{idx:02d}"
             units.append(UnitDraft(
                 unit_id=uid, page=pno, unit_type=utype,
                 title=_title(head, pno), text=body,
                 chapter=chapter, section=section, printed_page=printed,
-                quality_status="needs_review", quality_reason="ocr_unverified",
+                quality_status=assessment.status, quality_reason=assessment.reason,
                 text_origin="ocr:windows_media_ocr",
-                metadata={"ocr_lines": len(raw_lines), "pua": pua},
+                metadata={"ocr_lines": len(raw_lines), "pua": pua,
+                          "ocr_quality": assessment.features},
             ))
     doc = pymupdf.open(path)
     total_pages = doc.page_count
@@ -512,15 +546,16 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
                       (unit_id,material_id,chapter,section,unit_type,title,text,
                        pdf_page_start,pdf_page_end,printed_page_start,printed_page_end,
                        source_hash,line_refs,binding_status,eligible,metadata,
-                       quality_status,quality_reason,text_origin)
-                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                       quality_status,quality_reason,text_origin,quality_evidence)
+                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
                 """, (
                     u.unit_id, material_id, u.chapter or chapter or "", u.section or "",
                     u.unit_type, u.title, u.text, u.page, u.page,
                     u.printed_page, u.printed_page, digest, "[]", "not_bound",
-                    u.quality_status == "accepted",
+                    ocr_quality.eligible(u.quality_status),
                     json.dumps(u.metadata, ensure_ascii=False),
                     u.quality_status, u.quality_reason, u.text_origin,
+                    json.dumps(u.metadata.get("ocr_quality") or {}, ensure_ascii=False),
                 ))
                 for ci, (cstart, ctext) in enumerate(_chunks(u.text)):
                     cur.execute(f"""

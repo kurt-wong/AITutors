@@ -1,0 +1,222 @@
+{
+ "generated_at": "2026-12-04",
+ "browser": "Microsoft Edge via Playwright (headless)",
+ "base": "http://127.0.0.1:3000",
+ "passed": 11,
+ "total": 11,
+ "scenarios": [
+  {
+   "id": "A",
+   "name": "OCR auto-accepted trusted retrieval",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "cites_qingdan": true,
+    "page_33": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/A.png",
+   "outputs": [
+    {
+     "seconds": 20,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33 [S2] 知识节点 双线桥法 (kfch2:化学:be0e4226d156354f) [S3] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p005-u01 PDF页 5 [S4] 知识节点 得失电子守恒规律 (kfch2:化学:c76ed0c98a6c7ba3) [S5] 知识节点 氧化还原反应 (kfch2:化学:3a74542918c0b4d8) [S6] 知识节点 kfcc2:eff3999404019e84 (kfcc2:eff3999404019e84) [S7] 知识节点 还原反应 (kfch2:化学:1e8048ea96c4b072)\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.5万\ntokens\n缓存命中率\n82.2%\n能举个得失电子数不相等的反例吗\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "OCR human-verified trusted retrieval",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "cites_qingdan": true,
+    "page_30": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/B.png",
+   "outputs": [
+    {
+     "seconds": 16,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p030-u01 PDF页 30 [S2] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p006-u00 PDF页 6 [S3] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p004-u01 PDF页 4 [S4] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p005-u01 PDF页 5 [S5] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p009-u00 PDF页 9 [S6] 知识节点 弱电解质 (kfch2:化学:5fea2626d88e2de2) [S7] 知识节点 强电解质 (kfch2:化学:660585e631c04da8)\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.5万\ntokens\n缓存命中率\n71.0%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Untrusted OCR stays out of evidence",
+   "pass": true,
+   "checks": {
+    "no_qingdan": true,
+    "no_page_24": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/C.png",
+   "outputs": []
+  },
+  {
+   "id": "D",
+   "name": "Cross-page example + answer",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "question_page_10": true,
+    "answer_page_11": true,
+    "physics": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/D.png",
+   "outputs": [
+    {
+     "seconds": 17,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] QCore 题目 100820e0-f6b6-4cb0-b22e-c1da19e8a5b5 revision=6a19a1f5-2e82-49da-b9ea-2931ae045b71 [S2] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p011-u00 PDF页 11 [S3] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p012-u00 PDF页 12 [S4] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p010-u00 PDF页 10 [S5] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p011-u00 PDF页 11\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n3.1万\ntokens\n缓存命中率\n83.2%\nC 和 D 的解析还没讲完，继续\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Explicit version preference",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "cites_std": true,
+    "page_2": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/E.png",
+   "outputs": [
+    {
+     "seconds": 20,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u02 PDF页 2 [S2] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u02 PDF页 2 [S3] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u00 PDF页 2 [S4] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u01 PDF页 2 [S5] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u01 PDF页 1 [S6] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-ba0842f2-p001-u01 PDF页 1 [S7] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u04 PDF页 1\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.6万\ntokens\n缓存命中率\n85.3%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "name": "Unspecified version shows both",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "both_editions": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/F.png",
+   "outputs": [
+    {
+     "seconds": 12,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-ba0842f2-p001-u02 PDF页 1 [S2] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u02 PDF页 1 [S3] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u01 PDF页 1 [S4] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p013-u00 PDF页 13 [S5] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u05 PDF页 2 [S6] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u04 PDF页 2 [S7] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p008-u00 PDF页 8\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.3万\ntokens\n缓存命中率\n80.6%\n第6条匀强磁场的磁感线还没说完\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Follow-up retains material context",
+   "pass": true,
+   "checks": {
+    "two_turns": true,
+    "second_sources": true,
+    "second_physics": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/G.png",
+   "outputs": [
+    {
+     "seconds": 150,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u01 PDF页 2 [S2] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u02 PDF页 2 [S3] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u04 PDF页 1 [S4] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u02 PDF页 2 [S5] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u00 PDF页 2 [S6] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u03 PDF页 2 [S7] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u01 PDF页 2\n\n安培力方向的三种情形\nB 入纸 / B 出纸 / B 与 I 斜交 时 B、I、F 的方向关系\n打开\n输出文件\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n9.2万\ntokens\n缓存命中率\n96.7%\n能结合图再讲一下磁场和电流斜交的情况吗？\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    },
+    {
+     "seconds": 183,
+     "timed_out_wait": true,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u01 PDF页 2 [S2] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u02 PDF页 2 [S3] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u04 PDF页 1 [S4] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u02 PDF页 2 [S5] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u00 PDF页 2 [S6] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u03 PDF页 2 [S7] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u01 PDF页 2\n\n安培力方向的三种情形\nB 入纸 / B 出纸 / B 与 I 斜交 时 B、I、F 的方向关系\n打开\n输出文件\n复制\n朗读\n删除\n9.2万\ntokens\n缓存命中率\n96.7%\n聊天\n那洛伦兹力的方向怎么判断？\n复制\n调用工具中…\n· 3m 2s\n· 1 次工具调用\n正在探索\nThe user asks about Lorentz force direction. I should build on the previous answer: left-hand rule, four fingers point to正电荷运动方向 /负电荷反方向; F⊥…\n\n这个问题和安培力属于同一个知识体系：洛伦兹力仍然用左手定则判断。不过，电荷正负会改变四指指向。我会画四格图，对比正电荷、负电荷、v∥B 时 F=0，以及斜交四种情况。\n\n运行代码\nPython\n能结合图再讲一下磁场和电流斜交的情况吗？\n→ Tab 补全\n资源\ndeepse"
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "name": "Negative question abstains",
+   "pass": true,
+   "checks": {
+    "no_sources": true,
+    "insufficient": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/H.png",
+   "outputs": []
+  },
+  {
+   "id": "I",
+   "name": "Slow response shows visible progress",
+   "pass": true,
+   "checks": {
+    "progress_seen": true,
+    "completes": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/I.png",
+   "outputs": [
+    {
+     "seconds": 50,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p009-u00 PDF页 9 [S2] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S3] 知识节点 胶体的介稳性 (kfch2:化学:41267a5f7df2cb9f) [S4] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.8万\ntokens\n缓存命中率\n84.7%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "J",
+   "name": "Reload mid-turn recovers without duplicate answer",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "single_answer": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/J.png",
+   "outputs": [
+    {
+     "seconds": 0,
+     "timed_out_wait": false,
+     "progress_seen": false,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-ba0842f2-p001-u02 PDF页 1 [S2] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u02 PDF页 1 [S3] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u01 PDF页 1 [S4] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p013-u00 PDF页 13 [S5] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u05 PDF页 2 [S6] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u04 PDF页 2 [S7] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p008-u00 PDF页 8\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.3万\ntokens\n缓存命中率\n80.6%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "K",
+   "name": "Completed answer survives reload",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "reload_sources": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p3_chat_e2e/K.png",
+   "outputs": [
+    {
+     "seconds": 13,
+     "timed_out_wait": false,
+     "progress_seen": true,
+     "source_footer": "来源： [S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S2] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.1万\ntokens\n缓存命中率\n94.4%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    },
+    {
+     "seconds": 0,
+     "timed_out_wait": false,
+     "progress_seen": false,
+     "source_footer": "来源： [S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-u004 PDF页 7 [S2] 教辅《2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化》 章节=第一章 物质及其变化 unit tmu-2d693273-p033-u01 PDF页 33\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.1万\ntokens\n缓存命中率\n94.4%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1439 @@
+{
+ "generated_at": "2026-12-04",
+ "scope": "isolated validation only; production Unified Retrieval is unchanged",
+ "provider": {
+  "runtime": "Ollama 127.0.0.1:11434",
+  "embedding_model": "bge-m3:567m",
+  "dimensions": 1024,
+  "deep_tutor_adapter": "deeptutor.services.embedding.adapters.ollama.OllamaEmbeddingAdapter",
+  "adapter_runtime": "PASS after loopback proxy fix",
+  "adapter_bug": "httpx trust_env=True routed 127.0.0.1 through the system proxy and returned 502; loopback now sets trust_env=False"
+ },
+ "corpus": {
+  "units": 42,
+  "materials": {
+   "lm-c0cc8bdd7ca5d9ee": "P1 化学 必刷题",
+   "lm-448c2ffe4fcc5096": "P2 生物 5·3B",
+   "lm-25ba1dd77b522d00": "P2 物理 5·3A 新高考版",
+   "lm-425bfc002d693273": "P2 扫描知识清单"
+  },
+  "trusted_only": true,
+  "ocr_trusted_units": 2
+ },
+ "embedding_runtime": {
+  "model": "bge-m3:567m",
+  "dim": 1024,
+  "units": 42,
+  "seconds": 1.3
+ },
+ "metrics": {
+  "fts": {
+   "positive": 20,
+   "negative": 4,
+   "recall_at_5": 0.8,
+   "mrr": 0.8139,
+   "precision_at_5": 0.875,
+   "source_accuracy": 0.95,
+   "page_accuracy": 0.85,
+   "negative_pass": 1.0
+  },
+  "dense": {
+   "positive": 20,
+   "negative": 4,
+   "recall_at_5": 0.95,
+   "mrr": 0.8833,
+   "precision_at_5": 0.71,
+   "source_accuracy": 1.0,
+   "page_accuracy": 0.85,
+   "negative_pass": 1.0
+  },
+  "hybrid": {
+   "positive": 20,
+   "negative": 4,
+   "recall_at_5": 0.95,
+   "mrr": 0.875,
+   "precision_at_5": 0.71,
+   "source_accuracy": 1.0,
+   "page_accuracy": 0.9,
+   "negative_pass": 1.0
+  }
+ },
+ "cases": {
+  "fts": [
+   {
+    "case": "F01",
+    "query": "同素异形体是什么",
+    "expected": "tmu-7ca5d9ee-p07-u004",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-u004",
+     "tmu-2d693273-p033-u01"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 0.5,
+    "top_score": 0.0
+   },
+   {
+    "case": "F02",
+    "query": "CuO 和 NH3 反应的例题及解答",
+    "expected": "tmu-7ca5d9ee-p22-u024",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 22,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p22-u024"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 22,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F03",
+    "query": "氧化物分类树状图",
+    "expected": "tmu-7ca5d9ee-p07-img",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-img"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F04",
+    "query": "伴性遗传的概念",
+    "expected": "tmu-4fcc5096-p002-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p002-u02",
+     "tmu-4fcc5096-p006-u00",
+     "tmu-4fcc5096-p001-u01",
+     "tmu-4fcc5096-p010-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F05",
+    "query": "人类遗传病有哪些类型",
+    "expected": "tmu-4fcc5096-p002-u02",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u02",
+     "tmu-4fcc5096-p002-u03",
+     "tmu-4fcc5096-p003-u00",
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p010-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F06",
+    "query": "遗传病的产前诊断方法",
+    "expected": "tmu-4fcc5096-p003-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 3,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p003-u00",
+     "tmu-4fcc5096-p010-u00",
+     "tmu-4fcc5096-p009-u01",
+     "tmu-4fcc5096-p002-u02",
+     "tmu-4fcc5096-p002-u03"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 3,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F07",
+    "query": "XY染色体同源区段的遗传",
+    "expected": "tmu-4fcc5096-p002-u01",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u01",
+     "tmu-4fcc5096-p009-u01",
+     "tmu-4fcc5096-p003-u01",
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p002-u02"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F08",
+    "query": "安培力的方向怎么判断",
+    "expected": "tmu-7b522d00-p001-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 1,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p002-u02",
+     "tmu-7b522d00-p002-u00",
+     "tmu-7b522d00-p002-u01"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 1,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F09",
+    "query": "洛伦兹力的方向判定",
+    "expected": "tmu-7b522d00-p002-u02",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p002-u02",
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p009-u00",
+     "tmu-7b522d00-p005-u00",
+     "tmu-7b522d00-p002-u03"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F10",
+    "query": "回旋加速器的工作原理",
+    "expected": "tmu-7b522d00-p010-u00",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 10,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p010-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 10,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F11",
+    "query": "带电粒子在匀强磁场中的运动",
+    "expected": "tmu-7b522d00-p002-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p002-u04",
+     "tmu-7b522d00-p013-u00",
+     "tmu-7b522d00-p003-u01",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p005-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F12",
+    "query": "电解质在水溶液中反应的实质",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.5,
+    "top_score": 0.0
+   },
+   {
+    "case": "F13",
+    "query": "电解质在水溶液中反应的实质",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.5,
+    "top_score": 0.0
+   },
+   {
+    "case": "F14",
+    "query": "氧化还原反应中电子转移的数目",
+    "expected": "tmu-2d693273-p033-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 33,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p033-u01"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 33,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "N01",
+    "query": "胶体的渗析操作",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "N02",
+    "query": "量子纠缠在高中化学中如何应用",
+    "expected": null,
+    "material": null,
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S01",
+    "query": "为什么氧气和臭氧的性质差别很大",
+    "expected": "tmu-7ca5d9ee-p07-u004",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": true,
+    "precision": 0.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S02",
+    "query": "男孩子更容易得红绿色盲的原因",
+    "expected": "tmu-4fcc5096-p002-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": null,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u01"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S03",
+    "query": "怎样判断电流受到的磁场力方向",
+    "expected": "tmu-7b522d00-p001-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 1,
+    "rank": 6,
+    "top_ids": [
+     "tmu-7b522d00-p008-u00",
+     "tmu-7b522d00-p002-u01",
+     "tmu-7b522d00-p001-u02",
+     "tmu-7b522d00-p001-u01",
+     "tmu-7b522d00-p002-u02"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 8,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S04",
+    "query": "带电粒子在磁场里为什么会转圈",
+    "expected": "tmu-7b522d00-p002-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 9,
+    "top_ids": [
+     "tmu-7b522d00-p005-u00",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p004-u02",
+     "tmu-7b522d00-p013-u00",
+     "tmu-7b522d00-p012-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 5,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S05",
+    "query": "胶体为什么不容易沉淀",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S06",
+    "query": "电解质溶于水为什么能导电",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S07",
+    "query": "氧化还原反应里电子得失怎么计算",
+    "expected": "tmu-2d693273-p033-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 33,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p033-u01"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 33,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "N03",
+    "query": "胶体的介稳性",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   }
+  ],
+  "dense": [
+   {
+    "case": "F01",
+    "query": "同素异形体是什么",
+    "expected": "tmu-7ca5d9ee-p07-u004",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-u004",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p005-u00",
+     "tmu-4fcc5096-p008-u00",
+     "tmu-4fcc5096-p002-u01"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.5755435744765875
+   },
+   {
+    "case": "F02",
+    "query": "CuO 和 NH3 反应的例题及解答",
+    "expected": "tmu-7ca5d9ee-p22-u024",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 22,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p033-u01",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p008-u00"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 22,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.6806506287218473
+   },
+   {
+    "case": "F03",
+    "query": "氧化物分类树状图",
+    "expected": "tmu-7ca5d9ee-p07-img",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-img",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7ca5d9ee-p07-u004",
+     "tmu-2d693273-p033-u01",
+     "tmu-7b522d00-p012-u00"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 0.6,
+    "top_score": 0.6126675239286498
+   },
+   {
+    "case": "F04",
+    "query": "伴性遗传的概念",
+    "expected": "tmu-4fcc5096-p002-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p002-u01",
+     "tmu-4fcc5096-p006-u00",
+     "tmu-4fcc5096-p008-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6550865892268672
+   },
+   {
+    "case": "F05",
+    "query": "人类遗传病有哪些类型",
+    "expected": "tmu-4fcc5096-p002-u02",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u02",
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p002-u01",
+     "tmu-4fcc5096-p003-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6160273703246543
+   },
+   {
+    "case": "F06",
+    "query": "遗传病的产前诊断方法",
+    "expected": "tmu-4fcc5096-p003-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 3,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p003-u00",
+     "tmu-4fcc5096-p003-u01",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p008-u00",
+     "tmu-4fcc5096-p010-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 3,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6409213860684952
+   },
+   {
+    "case": "F07",
+    "query": "XY染色体同源区段的遗传",
+    "expected": "tmu-4fcc5096-p002-u01",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u01",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p006-u00",
+     "tmu-4fcc5096-p009-u01",
+     "tmu-4fcc5096-p008-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6159595786911353
+   },
+   {
+    "case": "F08",
+    "query": "安培力的方向怎么判断",
+    "expected": "tmu-7b522d00-p001-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 1,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p002-u01",
+     "tmu-7b522d00-p002-u00",
+     "tmu-7b522d00-p002-u02",
+     "tmu-7b522d00-p009-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 1,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6216634317004092
+   },
+   {
+    "case": "F09",
+    "query": "洛伦兹力的方向判定",
+    "expected": "tmu-7b522d00-p002-u02",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p002-u02",
+     "tmu-7b522d00-p009-u00",
+     "tmu-7b522d00-p005-u00",
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p002-u03"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6216525204956578
+   },
+   {
+    "case": "F10",
+    "query": "回旋加速器的工作原理",
+    "expected": "tmu-7b522d00-p010-u00",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 10,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p011-u00",
+     "tmu-7b522d00-p003-u00",
+     "tmu-7b522d00-p009-u00",
+     "tmu-7b522d00-p007-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 10,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.5552320956238647
+   },
+   {
+    "case": "F11",
+    "query": "带电粒子在匀强磁场中的运动",
+    "expected": "tmu-7b522d00-p002-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p002-u04",
+     "tmu-7b522d00-p002-u03",
+     "tmu-7b522d00-p013-u00",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p011-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.7350975032066308
+   },
+   {
+    "case": "F12",
+    "query": "电解质在水溶液中反应的实质",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p033-u01",
+     "tmu-4fcc5096-p010-u01",
+     "tmu-7b522d00-p007-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.4,
+    "top_score": 0.6167627444747208
+   },
+   {
+    "case": "F13",
+    "query": "电解质在水溶液中反应的实质",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p033-u01",
+     "tmu-7b522d00-p007-u00",
+     "tmu-7b522d00-p011-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.4,
+    "top_score": 0.6174390084899082
+   },
+   {
+    "case": "F14",
+    "query": "氧化还原反应中电子转移的数目",
+    "expected": "tmu-2d693273-p033-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 33,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p033-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p007-u00",
+     "tmu-7b522d00-p003-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 33,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.5889689812505943
+   },
+   {
+    "case": "N01",
+    "query": "胶体的渗析操作",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p007-u00",
+     "tmu-7b522d00-p012-u00",
+     "tmu-2d693273-p030-u01"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 22,
+    "hit_material": false,
+    "precision": 0.2,
+    "top_score": 0.42798149849258954
+   },
+   {
+    "case": "N02",
+    "query": "量子纠缠在高中化学中如何应用",
+    "expected": null,
+    "material": null,
+    "page": null,
+    "rank": null,
+    "top_ids": [
+     "tmu-7b522d00-p010-u00",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-4fcc5096-p010-u01",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p012-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 10,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.49241174393605885
+   },
+   {
+    "case": "S01",
+    "query": "为什么氧气和臭氧的性质差别很大",
+    "expected": "tmu-7ca5d9ee-p07-u004",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 2,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-img",
+     "tmu-7ca5d9ee-p07-u004",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p030-u01",
+     "tmu-4fcc5096-p009-u01"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 0.6,
+    "top_score": 0.5625513190776712
+   },
+   {
+    "case": "S02",
+    "query": "男孩子更容易得红绿色盲的原因",
+    "expected": "tmu-4fcc5096-p002-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 2,
+    "top_ids": [
+     "tmu-4fcc5096-p006-u00",
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p003-u01",
+     "tmu-4fcc5096-p002-u01"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 6,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.5529606884890144
+   },
+   {
+    "case": "S03",
+    "query": "怎样判断电流受到的磁场力方向",
+    "expected": "tmu-7b522d00-p001-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 1,
+    "rank": 2,
+    "top_ids": [
+     "tmu-7b522d00-p002-u00",
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p012-u00",
+     "tmu-7b522d00-p002-u01",
+     "tmu-7b522d00-p013-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6610735212024079
+   },
+   {
+    "case": "S04",
+    "query": "带电粒子在磁场里为什么会转圈",
+    "expected": "tmu-7b522d00-p002-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 6,
+    "top_ids": [
+     "tmu-7b522d00-p013-u00",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p003-u01",
+     "tmu-7b522d00-p011-u00",
+     "tmu-7b522d00-p005-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 13,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.6690131375281801
+   },
+   {
+    "case": "S05",
+    "query": "胶体为什么不容易沉淀",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [
+     "tmu-7b522d00-p011-u00",
+     "tmu-7b522d00-p013-u00",
+     "tmu-2d693273-p030-u01",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p006-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 11,
+    "hit_material": false,
+    "precision": 0.2,
+    "top_score": 0.4153210472882299
+   },
+   {
+    "case": "S06",
+    "query": "电解质溶于水为什么能导电",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p011-u00",
+     "tmu-2d693273-p033-u01"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.4,
+    "top_score": 0.64673908627523
+   },
+   {
+    "case": "S07",
+    "query": "氧化还原反应里电子得失怎么计算",
+    "expected": "tmu-2d693273-p033-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 33,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p033-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p011-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 33,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.6282663667588124
+   },
+   {
+    "case": "N03",
+    "query": "胶体的介稳性",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [
+     "tmu-7b522d00-p013-u00",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p008-u00",
+     "tmu-7b522d00-p002-u00",
+     "tmu-7b522d00-p012-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 13,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.4242938948642169
+   }
+  ],
+  "hybrid": [
+   {
+    "case": "F01",
+    "query": "同素异形体是什么",
+    "expected": "tmu-7ca5d9ee-p07-u004",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-u004",
+     "tmu-2d693273-p033-u01",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p005-u00",
+     "tmu-4fcc5096-p008-u00"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.0
+   },
+   {
+    "case": "F02",
+    "query": "CuO 和 NH3 反应的例题及解答",
+    "expected": "tmu-7ca5d9ee-p22-u024",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 22,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p033-u01",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p008-u00"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 22,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.0
+   },
+   {
+    "case": "F03",
+    "query": "氧化物分类树状图",
+    "expected": "tmu-7ca5d9ee-p07-img",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-img",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7ca5d9ee-p07-u004",
+     "tmu-2d693273-p033-u01",
+     "tmu-7b522d00-p012-u00"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 0.6,
+    "top_score": 0.0
+   },
+   {
+    "case": "F04",
+    "query": "伴性遗传的概念",
+    "expected": "tmu-4fcc5096-p002-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p006-u00",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p002-u01",
+     "tmu-4fcc5096-p002-u02"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F05",
+    "query": "人类遗传病有哪些类型",
+    "expected": "tmu-4fcc5096-p002-u02",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u02",
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p003-u00",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p002-u03"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F06",
+    "query": "遗传病的产前诊断方法",
+    "expected": "tmu-4fcc5096-p003-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 3,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p003-u00",
+     "tmu-4fcc5096-p010-u00",
+     "tmu-4fcc5096-p008-u00",
+     "tmu-4fcc5096-p002-u03",
+     "tmu-4fcc5096-p004-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 3,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F07",
+    "query": "XY染色体同源区段的遗传",
+    "expected": "tmu-4fcc5096-p002-u01",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u01",
+     "tmu-4fcc5096-p009-u01",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p003-u01",
+     "tmu-4fcc5096-p002-u00"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F08",
+    "query": "安培力的方向怎么判断",
+    "expected": "tmu-7b522d00-p001-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 1,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p002-u02",
+     "tmu-7b522d00-p002-u01",
+     "tmu-7b522d00-p002-u00",
+     "tmu-7b522d00-p009-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 1,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F09",
+    "query": "洛伦兹力的方向判定",
+    "expected": "tmu-7b522d00-p002-u02",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p002-u02",
+     "tmu-7b522d00-p009-u00",
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p005-u00",
+     "tmu-7b522d00-p002-u03"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F10",
+    "query": "回旋加速器的工作原理",
+    "expected": "tmu-7b522d00-p010-u00",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 10,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p011-u00",
+     "tmu-7b522d00-p003-u00",
+     "tmu-7b522d00-p009-u00",
+     "tmu-7b522d00-p007-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 10,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F11",
+    "query": "带电粒子在匀强磁场中的运动",
+    "expected": "tmu-7b522d00-p002-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 1,
+    "top_ids": [
+     "tmu-7b522d00-p002-u04",
+     "tmu-7b522d00-p013-u00",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p003-u01",
+     "tmu-7b522d00-p005-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "F12",
+    "query": "电解质在水溶液中反应的实质",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p033-u01",
+     "tmu-4fcc5096-p010-u01",
+     "tmu-7b522d00-p007-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.4,
+    "top_score": 0.0
+   },
+   {
+    "case": "F13",
+    "query": "电解质在水溶液中反应的实质",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p033-u01",
+     "tmu-7b522d00-p007-u00",
+     "tmu-7b522d00-p011-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.4,
+    "top_score": 0.0
+   },
+   {
+    "case": "F14",
+    "query": "氧化还原反应中电子转移的数目",
+    "expected": "tmu-2d693273-p033-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 33,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p033-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p007-u00",
+     "tmu-7b522d00-p003-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 33,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.0
+   },
+   {
+    "case": "N01",
+    "query": "胶体的渗析操作",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "N02",
+    "query": "量子纠缠在高中化学中如何应用",
+    "expected": null,
+    "material": null,
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S01",
+    "query": "为什么氧气和臭氧的性质差别很大",
+    "expected": "tmu-7ca5d9ee-p07-u004",
+    "material": "lm-c0cc8bdd7ca5d9ee",
+    "page": 7,
+    "rank": 2,
+    "top_ids": [
+     "tmu-7ca5d9ee-p07-img",
+     "tmu-7ca5d9ee-p07-u004",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-2d693273-p030-u01",
+     "tmu-4fcc5096-p009-u01"
+    ],
+    "top1_material": "lm-c0cc8bdd7ca5d9ee",
+    "top1_page": 7,
+    "hit_material": true,
+    "precision": 0.6,
+    "top_score": 0.0
+   },
+   {
+    "case": "S02",
+    "query": "男孩子更容易得红绿色盲的原因",
+    "expected": "tmu-4fcc5096-p002-u00",
+    "material": "lm-448c2ffe4fcc5096",
+    "page": 2,
+    "rank": 3,
+    "top_ids": [
+     "tmu-4fcc5096-p002-u01",
+     "tmu-4fcc5096-p006-u00",
+     "tmu-4fcc5096-p002-u00",
+     "tmu-4fcc5096-p004-u00",
+     "tmu-4fcc5096-p003-u01"
+    ],
+    "top1_material": "lm-448c2ffe4fcc5096",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S03",
+    "query": "怎样判断电流受到的磁场力方向",
+    "expected": "tmu-7b522d00-p001-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 1,
+    "rank": 2,
+    "top_ids": [
+     "tmu-7b522d00-p002-u01",
+     "tmu-7b522d00-p001-u04",
+     "tmu-7b522d00-p001-u01",
+     "tmu-7b522d00-p008-u00",
+     "tmu-7b522d00-p002-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 2,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S04",
+    "query": "带电粒子在磁场里为什么会转圈",
+    "expected": "tmu-7b522d00-p002-u04",
+    "material": "lm-25ba1dd77b522d00",
+    "page": 2,
+    "rank": 6,
+    "top_ids": [
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p013-u00",
+     "tmu-7b522d00-p005-u00",
+     "tmu-7b522d00-p012-u00",
+     "tmu-7b522d00-p011-u00"
+    ],
+    "top1_material": "lm-25ba1dd77b522d00",
+    "top1_page": 6,
+    "hit_material": true,
+    "precision": 1.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S05",
+    "query": "胶体为什么不容易沉淀",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   },
+   {
+    "case": "S06",
+    "query": "电解质溶于水为什么能导电",
+    "expected": "tmu-2d693273-p030-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 30,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p030-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p011-u00",
+     "tmu-2d693273-p033-u01"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 30,
+    "hit_material": true,
+    "precision": 0.4,
+    "top_score": 0.0
+   },
+   {
+    "case": "S07",
+    "query": "氧化还原反应里电子得失怎么计算",
+    "expected": "tmu-2d693273-p033-u01",
+    "material": "lm-425bfc002d693273",
+    "page": 33,
+    "rank": 1,
+    "top_ids": [
+     "tmu-2d693273-p033-u01",
+     "tmu-7ca5d9ee-p22-u024",
+     "tmu-7b522d00-p010-u00",
+     "tmu-7b522d00-p006-u00",
+     "tmu-7b522d00-p011-u00"
+    ],
+    "top1_material": "lm-425bfc002d693273",
+    "top1_page": 33,
+    "hit_material": true,
+    "precision": 0.2,
+    "top_score": 0.0
+   },
+   {
+    "case": "N03",
+    "query": "胶体的介稳性",
+    "expected": null,
+    "material": "lm-425bfc002d693273",
+    "page": null,
+    "rank": null,
+    "top_ids": [],
+    "top1_material": null,
+    "top1_page": null,
+    "hit_material": false,
+    "precision": 0.0,
+    "top_score": 0.0
+   }
+  ]
+ },
+ "findings": [
+  "Dense retrieval improves semantic recall on paraphrased questions (0.8000 -> 0.9500) and MRR (0.8139 -> 0.8833) versus production-gated trigram FTS.",
+  "Dense precision@5 is lower (0.7100 vs 0.8750); it returns more same-topic but wrong-source units.",
+  "Hybrid RRF keeps dense recall, improves page accuracy to 0.9000, but precision stays 0.7100; it does not beat FTS precision.",
+  "Dense always returns top-k; negative questions need a calibrated similarity threshold/abstention. Top-1 negative similarity was 0.41-0.49, so 0.52 is a candidate threshold on this sample.",
+  "FTS negatives pass with the production 2-gram coverage gate; without the gate raw trigram FTS returns false hits."
+ ],
+ "decision": {
+  "production_switch": "NO",
+  "reason": "small sample, no reranker, precision regression, and DT knowledge-base/rag-tool E2E not yet exercised",
+  "recommended_next": [
+   "prototype an FTS-heavy weighted hybrid with an abstention threshold on a larger real query set",
+   "exercise DeepTutor native KB ingest from Library units and the rag Chat tool in an isolated home",
+   "only then decide whether hybrid belongs in Unified Retrieval"
+  ]
+ },
+ "limitations": [
+  "43 trusted units from 4 materials; no QCore/other materials",
+  "no cross-encoder reranker",
+  "DeepTutor native KnowledgeBase/rag-tool end-to-end not yet run; adapter and LlamaIndex capability only",
+  "P3 mainline OCR/cross-page work continues separately"
+ ]
+}

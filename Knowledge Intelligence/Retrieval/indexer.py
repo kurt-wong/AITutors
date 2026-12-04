@@ -155,6 +155,9 @@ def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
         return None
 
     def gen():
+        from . import ocr_quality
+        from . import material_relations
+        rels = material_relations.relation_map()
         for u in rows:
             status = u.get("quality_status") or u.get("binding_status") or "needs_review"
             text = "\n".join(x for x in (u.get("title"), u.get("text")) if x)
@@ -168,10 +171,10 @@ def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
                 "source_status": status,
                 "trust_level": (
                     "teaching_material_accepted"
-                    if status == "accepted"
+                    if ocr_quality.eligible(status)
                     else "teaching_material_needs_review"
                 ),
-                "eligible": bool(u.get("eligible")) and status == "accepted",
+                "eligible": bool(u.get("eligible")) and ocr_quality.eligible(status),
                 "text": text,
                 "metadata": {
                     "material_id": u["material_id"],
@@ -190,6 +193,10 @@ def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
                     "quality_status": u.get("quality_status"),
                     "quality_reason": u.get("quality_reason"),
                     "text_origin": u.get("text_origin"),
+                    "quality_evidence": u.get("quality_evidence"),
+                    "verification_method": u.get("verification_method"),
+                    "verification_scope": u.get("verification_scope"),
+                    "related_units": rels.get(u["unit_id"], []),
                 },
                 "evidence_refs": [
                     {"kind": "learning_material", "material_id": u["material_id"],

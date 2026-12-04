@@ -1,0 +1,3107 @@
+{
+ "generated_at": "2026-12-04",
+ "metrics": {
+  "recall_at_5": 1,
+  "precision_at_5": 0.729,
+  "mrr": 0.8643,
+  "source_accuracy": 0.9143,
+  "page_accuracy": 0.8,
+  "hit_at_1": 0.7714,
+  "evidence_coverage": 1.0,
+  "negative_pass_rate": 1.0,
+  "needs_review_leakage": 0,
+  "cross_page_joint_recall": 1.0,
+  "positive_cases": 35,
+  "negative_cases": 6,
+  "total_cases": 41,
+  "failed_cases": []
+ },
+ "cases": [
+  {
+   "id": "T01",
+   "query": "伴性遗传的概念是什么",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u00"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.508359,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "eligible": true,
+     "score": 0.431704,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "eligible": true,
+     "score": 0.411062,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "score": 0.406986,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "score": 0.406493,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "score": 0.398262,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p002-u02",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.366169,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T02",
+   "query": "人类遗传病有哪些类型",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u02"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u02",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.54529,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.529081,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p002-u03",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.526971,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "eligible": true,
+     "score": 0.501565,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "score": 0.49943,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "score": 0.49896,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "score": 0.418598,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T03",
+   "query": "遗传病的产前诊断方法",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p003-u00"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 3,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p003-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 3,
+     "eligible": true,
+     "score": 0.51215,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "score": 0.483309,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p009-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 9,
+     "eligible": true,
+     "score": 0.448342,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "score": 0.369581,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "eligible": true,
+     "score": 0.326843,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p002-u03",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.318606,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p002-u02",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.318003,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T04",
+   "query": "XY染色体同源区段的遗传",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u01"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.904425,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p009-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 9,
+     "eligible": true,
+     "score": 0.48685,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "score": 0.458061,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p003-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 3,
+     "eligible": true,
+     "score": 0.415385,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "score": 0.398962,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "eligible": true,
+     "score": 0.379599,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.36223,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T05",
+   "query": "等高线地形图中海拔和相对高度",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p003-u02"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 3,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p003-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "score": 0.594597,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "score": 0.501795,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p009-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 9,
+     "eligible": true,
+     "score": 0.413907,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p014-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "eligible": true,
+     "score": 0.369472,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p004-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 4,
+     "eligible": true,
+     "score": 0.353867,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "score": 0.342608,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-655b8811-p012-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 12,
+     "eligible": true,
+     "score": 0.311955,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T06",
+   "query": "地形剖面图的绘制步骤",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p005-u01"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 5,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "score": 0.610113,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "score": 0.476352,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p010-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 10,
+     "eligible": true,
+     "score": 0.460679,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p014-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "eligible": true,
+     "score": 0.447871,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p014-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "eligible": true,
+     "score": 0.380976,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-655b8811-p013-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 13,
+     "eligible": true,
+     "score": 0.378721,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-655b8811-p012-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 12,
+     "eligible": true,
+     "score": 0.378481,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T07",
+   "query": "比例尺与图幅的计算",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p003-u01"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 3,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p003-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "score": 0.685264,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "score": 0.461164,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p002-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 2,
+     "eligible": true,
+     "score": 0.395052,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "score": 0.320351,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p003-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "score": 0.319967,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T08",
+   "query": "等值线的判读方法",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p006-u00"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 6,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p006-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 6,
+     "eligible": true,
+     "score": 0.504337,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p016-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 16,
+     "eligible": true,
+     "score": 0.487761,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "score": 0.421761,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "score": 0.352077,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T09",
+   "query": "安培力的方向怎么判断",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p001-u04"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 1,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.540539,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.508681,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.484861,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.46749,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.453645,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p002-u03",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.449778,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p002-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.449601,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision_at_5": 0.5714285714285714,
+   "source_accuracy": false,
+   "page_accuracy": false,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T10",
+   "query": "洛伦兹力的方向判定",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p002-u02"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.683515,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u04",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.582685,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "score": 0.444056,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.430734,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p008-u00",
+      "relation_type": "question_answer",
+      "question_number": "4",
+      "question_page": 8,
+      "answer_page": 9
+     }
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "score": 0.440942,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p002-u03",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.437257,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "score": 0.433593,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.7142857142857143,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T11",
+   "query": "带电粒子在匀强磁场中的运动",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p002-u04"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.935079,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.935029,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p003-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 3,
+     "eligible": true,
+     "score": 0.770803,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p013-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 13,
+     "eligible": true,
+     "score": 0.668887,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "eligible": true,
+     "score": 0.668484,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "score": 0.657156,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p008-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 8,
+     "eligible": true,
+     "score": 0.646638,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.5714285714285714,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T12",
+   "query": "回旋加速器的工作原理",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p010-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 10,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p011-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 11,
+     "eligible": true,
+     "score": 0.68621,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "score": 0.665624,
+     "related_via": {
+      "unit_id": "tmu-ba0842f2-p011-u00",
+      "relation_type": "question_answer",
+      "question_number": "1",
+      "question_page": 11,
+      "answer_page": 12
+     }
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "score": 0.545544,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "score": 0.529178,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p010-u00",
+      "relation_type": "question_answer",
+      "question_number": "1",
+      "question_page": 10,
+      "answer_page": 11
+     }
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "score": 0.446746,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision_at_5": 0.4,
+   "source_accuracy": false,
+   "page_accuracy": false,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T13",
+   "query": "磁感线的特点",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p001-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 1,
+   "note": "edition_variant",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p001-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "score": 0.78053,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p001-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.66048,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.497709,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.442928,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.44291,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "score": 0.439796,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.426602,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p008-u00",
+      "relation_type": "question_answer",
+      "question_number": "4",
+      "question_page": 8,
+      "answer_page": 9
+     }
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.2857142857142857,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T14",
+   "query": "安培力的大小与什么有关",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p002-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 2,
+   "note": "edition_variant",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.486064,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.420592,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.404228,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.316511,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.309775,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p001-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "score": 0.30843,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "eligible": true,
+     "score": 0.307883,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.5714285714285714,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T15",
+   "query": "化学能源电池的电极反应式",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p001-u02"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 1,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "eligible": true,
+     "score": 0.611091,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p001-u03",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 1,
+     "eligible": true,
+     "score": 0.57116,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "score": 0.529447,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p001-u02",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 1,
+     "eligible": true,
+     "score": 0.525234,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p008-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 8,
+     "eligible": true,
+     "score": 0.486038,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "score": 0.482163,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "score": 0.467205,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.25,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": false,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T16",
+   "query": "金属腐蚀快慢的规律",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p004-u00"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 4,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p004-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "eligible": true,
+     "score": 0.905336,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T17",
+   "query": "离子交换膜在电化学装置中的作用",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p005-u01"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 5,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "score": 0.673889,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p016-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 16,
+     "eligible": true,
+     "score": 0.40814,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "score": 0.382026,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p017-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 17,
+     "eligible": true,
+     "score": 0.364828,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "score": 0.32473,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "score": 0.317992,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "eligible": true,
+     "score": 0.316546,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T18",
+   "query": "用惰性电极电解电解质溶液的类型",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p002-u01"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 2,
+   "note": "concept",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p002-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "score": 0.933504,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p003-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 3,
+     "eligible": true,
+     "score": 0.506299,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "score": 0.422062,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p016-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 16,
+     "eligible": true,
+     "score": 0.372086,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-2d693273-p030-u01",
+     "material_id": "lm-425bfc002d693273",
+     "page": 30,
+     "eligible": true,
+     "score": 0.331939,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "score": 0.331869,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "score": 0.324241,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.8571428571428571,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T19",
+   "query": "同素异形体是什么",
+   "subject": "化学",
+   "units": [
+    "tmu-7ca5d9ee-p07-u004"
+   ],
+   "mats": [
+    "lm-c0cc8bdd7ca5d9ee"
+   ],
+   "page": 7,
+   "note": "p1_regression",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7ca5d9ee-p07-u004",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 7,
+     "eligible": true,
+     "score": 0.575751,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-2d693273-p033-u01",
+     "material_id": "lm-425bfc002d693273",
+     "page": 33,
+     "eligible": true,
+     "score": 0.40144,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.5,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T20",
+   "query": "CuO 和 NH3 反应的例题及解答",
+   "subject": "化学",
+   "units": [
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "mats": [
+    "lm-c0cc8bdd7ca5d9ee"
+   ],
+   "page": 22,
+   "note": "p1_example",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7ca5d9ee-p22-u024",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 22,
+     "eligible": true,
+     "score": 0.470502,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "score": 0.400073,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "eligible": true,
+     "score": 0.355344,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "score": 0.335005,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p013-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 13,
+     "eligible": true,
+     "score": 0.323725,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p008-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 8,
+     "eligible": true,
+     "score": 0.311215,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "score": 0.308618,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.14285714285714285,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T21",
+   "query": "安培力方向判断的左手定则",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p001-u04",
+    "tmu-ba0842f2-p002-u01"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00",
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 1,
+   "note": "cross_material",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.55282,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u03",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.552402,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.480408,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.441914,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.40147,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "score": 0.373948,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.36273,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p008-u00",
+      "relation_type": "question_answer",
+      "question_number": "4",
+      "question_page": 8,
+      "answer_page": 9
+     }
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": false,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T22",
+   "query": "氧化还原反应的本质",
+   "subject": "化学",
+   "units": [
+    "tmu-fa9a835c-p004-u01"
+   ],
+   "mats": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "page": 4,
+   "note": "cross_material",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p004-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "eligible": true,
+     "score": 0.634179,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-2d693273-p033-u01",
+     "material_id": "lm-425bfc002d693273",
+     "page": 33,
+     "eligible": true,
+     "score": 0.458147,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "eligible": true,
+     "score": 0.442081,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "score": 0.430629,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "score": 0.395512,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "score": 0.390194,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "score": 0.384461,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.8571428571428571,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "N01",
+   "query": "量子纠缠在高中化学中如何应用",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "negative",
+   "related": null,
+   "hits": [],
+   "hit_at_1": null,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "joint_recall": null,
+   "negative_pass": true,
+   "leakage": 0
+  },
+  {
+   "id": "N02",
+   "query": "莎士比亚悲剧哈姆雷特的主题",
+   "subject": "语文",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "negative",
+   "related": null,
+   "hits": [],
+   "hit_at_1": null,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "joint_recall": null,
+   "negative_pass": true,
+   "leakage": 0
+  },
+  {
+   "id": "N03",
+   "query": "胶体的渗析操作",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "needs_review_leakage",
+   "related": null,
+   "hits": [],
+   "hit_at_1": null,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "joint_recall": null,
+   "negative_pass": true,
+   "leakage": 0
+  },
+  {
+   "id": "X01",
+   "query": "例3 挡板 带电粒子 求磁感应强度范围",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p007-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 7,
+   "note": "cross_page",
+   "related": "tmu-7b522d00-p008-u00",
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p007-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 7,
+     "eligible": true,
+     "score": 0.607586,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "score": 0.589358,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p007-u00",
+      "relation_type": "question_answer",
+      "question_number": "3",
+      "question_page": 7,
+      "answer_page": 8
+     }
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p005-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 5,
+     "eligible": true,
+     "score": 0.479353,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p006-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 6,
+     "eligible": true,
+     "score": 0.464972,
+     "related_via": {
+      "unit_id": "tmu-ba0842f2-p005-u00",
+      "relation_type": "question_answer",
+      "question_number": "3",
+      "question_page": 5,
+      "answer_page": 6
+     }
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "score": 0.449507,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p013-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 13,
+     "eligible": true,
+     "score": 0.449122,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "score": 0.426543,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.7142857142857143,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X02",
+   "query": "例4 叠加场 小球 匀速直线运动",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p008-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 8,
+   "note": "cross_page",
+   "related": "tmu-7b522d00-p009-u00",
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "score": 0.660605,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.640787,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p008-u00",
+      "relation_type": "question_answer",
+      "question_number": "4",
+      "question_page": 8,
+      "answer_page": 9
+     }
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p006-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 6,
+     "eligible": true,
+     "score": 0.587595,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "score": 0.569967,
+     "related_via": {
+      "unit_id": "tmu-ba0842f2-p006-u00",
+      "relation_type": "question_answer",
+      "question_number": "4",
+      "question_page": 6,
+      "answer_page": 7
+     }
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "score": 0.451806,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.449767,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.422396,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.42857142857142855,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X03",
+   "query": "课标版 例1 有界磁场 多解问题",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p003-u00"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 3,
+   "note": "cross_page_version",
+   "related": "tmu-ba0842f2-p004-u00",
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p005-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 5,
+     "eligible": true,
+     "score": 0.609778,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p003-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 3,
+     "eligible": true,
+     "score": 0.548414,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "eligible": true,
+     "score": 0.531962,
+     "related_via": {
+      "unit_id": "tmu-ba0842f2-p003-u00",
+      "relation_type": "question_answer",
+      "question_number": "1",
+      "question_page": 3,
+      "answer_page": 4
+     }
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p004-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 4,
+     "eligible": true,
+     "score": 0.359847,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p009-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 9,
+     "eligible": true,
+     "score": 0.341803,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p010-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 10,
+     "eligible": true,
+     "score": 0.331549,
+     "related_via": {
+      "unit_id": "tmu-ba0842f2-p009-u00",
+      "relation_type": "question_answer",
+      "question_number": "7",
+      "question_page": 9,
+      "answer_page": 10
+     }
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "score": 0.335807,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision_at_5": 0.5714285714285714,
+   "source_accuracy": false,
+   "page_accuracy": false,
+   "joint_recall": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X04",
+   "query": "新高考版 例2 回旋加速器",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p010-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 10,
+   "note": "cross_page_version",
+   "related": "tmu-7b522d00-p011-u00",
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "score": 0.438983,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "score": 0.425814,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p010-u00",
+      "relation_type": "question_answer",
+      "question_number": "1",
+      "question_page": 10,
+      "answer_page": 11
+     }
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p011-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 11,
+     "eligible": true,
+     "score": 0.43831,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "score": 0.425161,
+     "related_via": {
+      "unit_id": "tmu-ba0842f2-p011-u00",
+      "relation_type": "question_answer",
+      "question_number": "1",
+      "question_page": 11,
+      "answer_page": 12
+     }
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "score": 0.280417,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.4,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X05",
+   "query": "回旋加速器 例题的答案解析",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p011-u00"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 11,
+   "note": "cross_page_answer",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "eligible": true,
+     "score": 0.338983,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p011-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 11,
+     "eligible": true,
+     "score": 0.328814,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p010-u00",
+      "relation_type": "question_answer",
+      "question_number": "1",
+      "question_page": 10,
+      "answer_page": 11
+     }
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "eligible": true,
+     "score": 0.296667,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p011-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 11,
+     "eligible": true,
+     "score": 0.27331,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision_at_5": 0.5,
+   "source_accuracy": true,
+   "page_accuracy": false,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X06",
+   "query": "电解质在水溶液中反应的实质",
+   "subject": "化学",
+   "units": [
+    "tmu-2d693273-p030-u01"
+   ],
+   "mats": [
+    "lm-425bfc002d693273"
+   ],
+   "page": 30,
+   "note": "ocr_human_verified",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-2d693273-p030-u01",
+     "material_id": "lm-425bfc002d693273",
+     "page": 30,
+     "eligible": true,
+     "score": 0.7569,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "score": 0.423235,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "eligible": true,
+     "score": 0.376965,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p007-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 7,
+     "eligible": true,
+     "score": 0.368884,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "eligible": true,
+     "score": 0.368542,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "eligible": true,
+     "score": 0.347444,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p002-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "score": 0.347153,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.14285714285714285,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X07",
+   "query": "氧化还原反应中电子转移的数目",
+   "subject": "化学",
+   "units": [
+    "tmu-2d693273-p033-u01"
+   ],
+   "mats": [
+    "lm-425bfc002d693273"
+   ],
+   "page": 33,
+   "note": "ocr_auto_accepted",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-2d693273-p033-u01",
+     "material_id": "lm-425bfc002d693273",
+     "page": 33,
+     "eligible": true,
+     "score": 0.686018,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "eligible": true,
+     "score": 0.481218,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "eligible": true,
+     "score": 0.369406,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "eligible": true,
+     "score": 0.365194,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p004-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "eligible": true,
+     "score": 0.360621,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "eligible": true,
+     "score": 0.333853,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "eligible": true,
+     "score": 0.309461,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.14285714285714285,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X08",
+   "query": "胶体的介稳性",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "ocr_untrusted_negative",
+   "related": null,
+   "hits": [],
+   "hit_at_1": null,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "joint_recall": null,
+   "negative_pass": true,
+   "leakage": 0
+  },
+  {
+   "id": "X09",
+   "query": "胶体的渗析操作",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "ocr_untrusted_negative",
+   "related": null,
+   "hits": [],
+   "hit_at_1": null,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "joint_recall": null,
+   "negative_pass": true,
+   "leakage": 0
+  },
+  {
+   "id": "X10",
+   "query": "课标版 安培力的大小",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p002-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2"
+   ],
+   "page": 2,
+   "note": "version_explicit",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.613048,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.528529,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.507403,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.392701,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.371824,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.37168,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p001-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "score": 0.370335,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.42857142857142855,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X11",
+   "query": "新高考版 洛伦兹力的方向",
+   "subject": "物理",
+   "units": [
+    "tmu-7b522d00-p002-u02"
+   ],
+   "mats": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "version_explicit",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.509765,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u04",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.492268,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "score": 0.487806,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.473172,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p008-u00",
+      "relation_type": "question_answer",
+      "question_number": "4",
+      "question_page": 8,
+      "answer_page": 9
+     }
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "eligible": true,
+     "score": 0.484692,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "eligible": true,
+     "score": 0.477343,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.454104,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.7142857142857143,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X12",
+   "query": "磁感线的特点",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p001-u02",
+    "tmu-7b522d00-p001-u02"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2",
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 1,
+   "note": "version_unspecified",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p001-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "score": 0.78053,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p001-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.66048,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.497709,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.442928,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.44291,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "eligible": true,
+     "score": 0.439796,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-7b522d00-p009-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 9,
+     "eligible": true,
+     "score": 0.426602,
+     "related_via": {
+      "unit_id": "tmu-7b522d00-p008-u00",
+      "relation_type": "question_answer",
+      "question_number": "4",
+      "question_page": 8,
+      "answer_page": 9
+     }
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X13",
+   "query": "磁场对电流的作用 安培力方向",
+   "subject": "物理",
+   "units": [
+    "tmu-ba0842f2-p002-u01",
+    "tmu-7b522d00-p002-u01"
+   ],
+   "mats": [
+    "lm-b08713dfba0842f2",
+    "lm-25ba1dd77b522d00"
+   ],
+   "page": 2,
+   "note": "version_unspecified",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.668822,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u03",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.612101,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "eligible": true,
+     "score": 0.482448,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p001-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "eligible": true,
+     "score": 0.476869,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "eligible": true,
+     "score": 0.461574,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.446987,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "eligible": true,
+     "score": 0.391281,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": true,
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X14",
+   "query": "生物 伴性遗传 红绿色盲",
+   "subject": "生物",
+   "units": [
+    "tmu-4fcc5096-p002-u00"
+   ],
+   "mats": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "page": 2,
+   "note": "cross_subject",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.688607,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "eligible": true,
+     "score": 0.669392,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p001-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 1,
+     "eligible": true,
+     "score": 0.453967,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "eligible": true,
+     "score": 0.429812,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "eligible": true,
+     "score": 0.425736,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "eligible": true,
+     "score": 0.425243,
+     "related_via": null
+    },
+    {
+     "rank": 7,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "eligible": true,
+     "score": 0.425016,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X15",
+   "query": "地理 等高线 相对高度计算",
+   "subject": "地理",
+   "units": [
+    "tmu-655b8811-p003-u02"
+   ],
+   "mats": [
+    "lm-21193115655b8811"
+   ],
+   "page": 3,
+   "note": "cross_subject",
+   "related": null,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "eligible": true,
+     "score": 0.68825,
+     "related_via": null
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p003-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "score": 0.641888,
+     "related_via": null
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "eligible": true,
+     "score": 0.450292,
+     "related_via": null
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p003-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "eligible": true,
+     "score": 0.358725,
+     "related_via": null
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p006-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 6,
+     "eligible": true,
+     "score": 0.351062,
+     "related_via": null
+    },
+    {
+     "rank": 6,
+     "unit_id": "tmu-655b8811-p009-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 9,
+     "eligible": true,
+     "score": 0.320777,
+     "related_via": null
+    }
+   ],
+   "hit_at_1": false,
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": false,
+   "joint_recall": null,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "X16",
+   "query": "量子纠缠在高中化学中如何应用",
+   "subject": "化学",
+   "units": [],
+   "mats": [],
+   "page": null,
+   "note": "negative",
+   "related": null,
+   "hits": [],
+   "hit_at_1": null,
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "joint_recall": null,
+   "negative_pass": true,
+   "leakage": 0
+  }
+ ]
+}

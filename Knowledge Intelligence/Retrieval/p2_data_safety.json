@@ -27,8 +27,8 @@
    "qc_quiz_attempts": 10,
    "qc_learning_evidence": 10,
    "qc_error_records": 0,
-   "sessions": 71,
-   "messages": 147
+   "sessions": 89,
+   "messages": 185
   }
  },
  "hashes": {
@@ -130,9 +130,9 @@
   "qcore_student_integration_01"
  ],
  "unit_totals": [
-  164,
+  201,
   100
  ],
- "chunk_total": 263,
+ "chunk_total": 286,
  "kfc_link_total": 8
 }
