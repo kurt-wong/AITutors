@@ -1,0 +1,58 @@
+﻿{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-PADDLEOCR-VL-1.6-INTEGRATION-AND-SCANNED-DOCUMENT-PIPELINE-01",
+ "status": "integrated_additive_versioned",
+ "pipeline": {
+  "engine": "PaddleOCR-VL",
+  "pipeline_version": "v1.6",
+  "device": "gpu",
+  "model_dir": "runs/paddlex_cache/official_models/PaddleOCR-VL-1.6",
+  "layout_model_dir": "runs/paddlex_cache/official_models/PP-DocLayoutV3",
+  "artifact": "Knowledge Intelligence/runs/p3_paddle/paddle_ocr.json",
+  "artifact_sha256": "f0f952421ba15766129535ca018403fab12f3b70d2a0a35062789b9b3e65cb63",
+  "ocr_run_id": "pvl16-425bfc",
+  "material_id": "lm-425bfc002d693273",
+  "pages": 23
+ },
+ "insert": {
+  "units": 172,
+  "chunks": 194,
+  "trusted": 10,
+  "rejected": 64,
+  "unverified": 98
+ },
+ "history_untouched": {
+  "old_knowledge_list_units": 64,
+  "old_statuses": {"ocr_rejected": 35, "ocr_unverified": 29},
+  "old_trusted": 0,
+  "old_other_units": 137,
+  "total_old_units": 201
+ },
+ "library_after": {
+  "units": 373,
+  "eligible_measured": 110,
+  "chunks": 480,
+  "index_teaching_units": 373,
+  "ocr_runs": 1
+ },
+ "quality_gates": {
+  "ozone_formula": "pvl16-...-p033-u08 rejected, reason formula_fact_risk",
+  "p30_layout_order": "4 p30 units downgraded to ocr_unverified, reason layout_order_risk_p30",
+  "old_windows_ocr": "diagnostic only; cannot be selected as trusted ingestion"
+ },
+ "browser": {
+  "scenario": "P: 鑳朵綋鐨勪粙绋虫€ф槸浠€涔堬紵",
+  "result": "PASS",
+  "checks": {"has_sources": true, "cites_qingdan": true, "page_24": true},
+  "evidence": "DeepTutor/runs/p3_chat_e2e/P.json"
+ },
+ "protected": {
+  "qcore_production_counts": [175, 193, 175, 375, 424, 193, 796, 133, 585],
+  "qcore_published": [169, 6],
+  "learning_records": "10/10/0",
+  "kfc_manifest": "9cbc31c3d7a8f8ba",
+  "v01_usable_manifest": "56076aee5556b3dc",
+  "minio_consistency": "7/7",
+  "preprocessing_dirty": 8
+ }
+}
+

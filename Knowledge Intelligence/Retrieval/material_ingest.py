@@ -433,6 +433,23 @@ def ensure_p2_schema() -> None:
             cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS quality_status TEXT")
             cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS quality_reason TEXT")
             cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS text_origin TEXT")
+            cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS ocr_run_id TEXT")
+            cur.execute(f"""
+                CREATE TABLE IF NOT EXISTS {SCHEMA}.material_ocr_run (
+                    run_id TEXT PRIMARY KEY,
+                    material_id TEXT NOT NULL REFERENCES {SCHEMA}.material(material_id),
+                    engine TEXT NOT NULL,
+                    pipeline_version TEXT NOT NULL,
+                    model_dir TEXT,
+                    layout_model_dir TEXT,
+                    device TEXT,
+                    artifact_sha256 TEXT,
+                    page_count INTEGER,
+                    status TEXT NOT NULL DEFAULT 'completed',
+                    manifest JSONB,
+                    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+                )
+            """)
             cur.execute(f"""
                 CREATE TABLE IF NOT EXISTS {SCHEMA}.material_relation (
                   relation_id TEXT PRIMARY KEY,
@@ -483,6 +500,82 @@ def _sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+def _insert_paddle_variant(material_id: str, digest: str, units: list[UnitDraft],
+                           *, ocr_run_id: str, meta: dict[str, Any],
+                           pages: tuple[int, int] | None) -> dict[str, Any]:
+    """Add a versioned PaddleOCR-VL unit set without touching older units.
+
+    The same PDF material can therefore carry a Windows OCR history and a new
+    PaddleOCR-VL run side by side.  Only this run's rows are replaced on retry.
+    """
+    run_tag = "pvl16"
+    rewritten: list[UnitDraft] = []
+    for u in units:
+        u.unit_id = u.unit_id.replace("tmu-", f"tmu-{run_tag}-", 1)
+        rewritten.append(u)
+    with material_library.connect() as c:
+        with c.cursor() as cur:
+            cur.execute(f"SELECT 1 FROM {SCHEMA}.material WHERE material_id=%s", (material_id,))
+            if not cur.fetchone():
+                raise RuntimeError(f"variant material does not exist: {material_id}")
+            cur.execute(f"""
+                DELETE FROM {SCHEMA}.material_chunk
+                WHERE unit_id IN (SELECT unit_id FROM {SCHEMA}.material_unit WHERE ocr_run_id=%s)
+            """, (ocr_run_id,))
+            cur.execute(f"DELETE FROM {SCHEMA}.material_unit WHERE ocr_run_id=%s", (ocr_run_id,))
+            cur.execute(f"""
+                INSERT INTO {SCHEMA}.material_ocr_run
+                  (run_id,material_id,engine,pipeline_version,model_dir,layout_model_dir,
+                   device,artifact_sha256,page_count,status,manifest)
+                VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,'completed',%s)
+                ON CONFLICT (run_id) DO UPDATE SET
+                  artifact_sha256=EXCLUDED.artifact_sha256,
+                  page_count=EXCLUDED.page_count, manifest=EXCLUDED.manifest,
+                  status='completed'
+            """, (ocr_run_id, material_id, meta.get("engine"), meta.get("pipeline_version"),
+                  meta.get("model_dir"), meta.get("layout_model_dir"), meta.get("device"),
+                  meta.get("sha256"), len(rewritten), json.dumps(meta, ensure_ascii=False)))
+            for u in rewritten:
+                cur.execute(f"""
+                    INSERT INTO {SCHEMA}.material_unit
+                      (unit_id,material_id,chapter,section,unit_type,title,text,
+                       pdf_page_start,pdf_page_end,printed_page_start,printed_page_end,
+                       source_hash,line_refs,binding_status,eligible,metadata,
+                       quality_status,quality_reason,text_origin,quality_evidence,ocr_run_id)
+                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                """, (
+                    u.unit_id, material_id, u.chapter or "", u.section or "",
+                    u.unit_type, u.title, u.text, u.page, u.page,
+                    u.printed_page, u.printed_page, digest, "[]", "not_bound",
+                    ocr_quality.eligible(u.quality_status),
+                    json.dumps(u.metadata, ensure_ascii=False),
+                    u.quality_status, u.quality_reason, u.text_origin,
+                    json.dumps(u.metadata.get("ocr_quality") or {}, ensure_ascii=False),
+                    ocr_run_id,
+                ))
+                for ci, (_, ctext) in enumerate(_chunks(u.text)):
+                    cur.execute(f"""
+                        INSERT INTO {SCHEMA}.material_chunk
+                          (chunk_id,unit_id,material_id,chunk_index,text,pdf_page_start,
+                           pdf_page_end,source_hash,metadata)
+                        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                    """, (
+                        f"{u.unit_id}#c{ci}", u.unit_id, material_id, ci, ctext,
+                        u.page, u.page, digest,
+                        json.dumps({"source_document_id": f"p2-src-{digest[:16]}",
+                                    "ocr_run_id": ocr_run_id}, ensure_ascii=False),
+                    ))
+        c.commit()
+    return {
+        "material_id": material_id, "ocr_run_id": ocr_run_id,
+        "engine": meta.get("engine"), "pipeline_version": meta.get("pipeline_version"),
+        "units": len(rewritten),
+        "trusted": sum(1 for u in rewritten if ocr_quality.eligible(u.quality_status)),
+        "chunks": sum(len(_chunks(u.text)) for u in rewritten),
+        "pages": pages, "status": "completed",
+    }
+
+
 def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
            grade: str | None = None, edition: str | None = None,
            chapter: str | None = None, pages: tuple[int, int] | None = None,
@@ -492,7 +585,9 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
            related_material_id: str | None = None,
            relation_type: str | None = None,
            allow_windows_ocr: bool = False,
-           dry_run: bool = False) -> dict[str, Any]:
+           dry_run: bool = False,
+           ocr_run_id: str | None = None,
+           ocr_run_meta: dict[str, Any] | None = None) -> dict[str, Any]:
     if not pdf.is_file():
         raise FileNotFoundError(pdf)
     if use_ocr and not allow_windows_ocr:
@@ -542,6 +637,16 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
             "stats": stats,
             "sample_titles": [u.title for u in units[:5]],
         }
+    if ocr_run_id:
+        meta = dict(ocr_engine_metadata(ocr_json) if use_ocr else {})
+        meta.update(ocr_run_meta or {})
+        meta.setdefault("engine", "PaddleOCR-VL")
+        meta.setdefault("pipeline_version", "v1.6")
+        meta.setdefault("model_dir", "runs/paddlex_cache/official_models/PaddleOCR-VL-1.6")
+        meta.setdefault("layout_model_dir", "runs/paddlex_cache/official_models/PP-DocLayoutV3")
+        meta.setdefault("device", "gpu")
+        return _insert_paddle_variant(
+            material_id, digest, units, ocr_run_id=ocr_run_id, meta=meta, pages=pages)
     object_key = f"materials/{material_id}/original.pdf"
     s3 = material_library._minio()
     size = pdf.stat().st_size
@@ -713,6 +818,8 @@ def main() -> int:
     ap.add_argument("--ocr", action="store_true")
     ap.add_argument("--ocr-json", type=Path, default=None)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--ocr-run-id", default=None,
+                    help="attach Paddle units as a versioned OCR run (does not delete older units)")
     ap.add_argument("--allow-windows-ocr-diagnostic", action="store_true",
                     help="diagnostic only; never trusted")
     ap.add_argument("--version-group", default=None)
@@ -733,6 +840,7 @@ def main() -> int:
         related_material_id=args.related_material, relation_type=args.relation,
         allow_windows_ocr=args.allow_windows_ocr_diagnostic,
         dry_run=args.dry_run,
+        ocr_run_id=args.ocr_run_id,
     )
     print(json.dumps(result, ensure_ascii=False, indent=1))
     return 0

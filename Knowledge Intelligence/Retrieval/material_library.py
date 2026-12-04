@@ -145,6 +145,7 @@ def ensure_schema() -> None:
             cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS verification_method TEXT")
             cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS verification_scope TEXT")
             cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS verified_at TIMESTAMPTZ")
+            cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS ocr_run_id TEXT")
             cur.execute(f"""
                 UPDATE {SCHEMA}.material_unit
                 SET quality_status = CASE WHEN binding_status='accepted' THEN 'accepted'
@@ -287,6 +288,7 @@ def iter_units() -> Iterator[dict[str, Any]]:
                        u.printed_page_end,u.source_hash,u.line_refs,u.binding_status,
                        u.eligible,u.metadata,u.quality_status,u.quality_reason,u.text_origin,
                        u.quality_evidence,u.verification_method,u.verification_scope,u.verified_at,
+                       u.ocr_run_id,
                        m.title AS material_title,
                        m.material_type,m.subject,m.file_hash,m.page_count
                 FROM {SCHEMA}.material_unit u

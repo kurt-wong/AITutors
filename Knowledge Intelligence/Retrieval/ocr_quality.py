@@ -34,7 +34,7 @@ _NUMBERED = re.compile(r"^\d{1,2}\s*[.．、]\s*")
 # PaddleOCR-VL and Windows OCR both read the ozone equation 3O2 -> 2O3 as
 # "30 ... 20".  A bare numeric check would be too broad, so require the
 # reaction context (ozone / allotrope / "一定条件") as well.
-_OZONE_MISREAD = re.compile(r"(?:30.{0,15}20|20.{0,15}30)")
+_OZONE_MISREAD = re.compile(r"(?:30.{0,80}20|20.{0,80}30)")
 _OZONE_CONTEXT = re.compile(r"同素异形体|臭氧|一定条件")
 
 
