@@ -156,7 +156,7 @@ def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
 
     def gen():
         for u in rows:
-            status = u.get("binding_status") or "needs_review"
+            status = u.get("quality_status") or u.get("binding_status") or "needs_review"
             text = "\n".join(x for x in (u.get("title"), u.get("text")) if x)
             yield {
                 "source_type": "teaching_material",
@@ -171,7 +171,7 @@ def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
                     if status == "accepted"
                     else "teaching_material_needs_review"
                 ),
-                "eligible": bool(u.get("eligible")),
+                "eligible": bool(u.get("eligible")) and status == "accepted",
                 "text": text,
                 "metadata": {
                     "material_id": u["material_id"],
@@ -182,9 +182,14 @@ def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
                     "printed_page_start": u.get("printed_page_start"),
                     "printed_page_end": u.get("printed_page_end"),
                     "chapter": u.get("chapter"),
+                    "section": u.get("section"),
                     "line_refs": u.get("line_refs"),
                     "source_hash": u.get("source_hash"),
                     "title": u.get("title"),
+                    "binding_status": u.get("binding_status"),
+                    "quality_status": u.get("quality_status"),
+                    "quality_reason": u.get("quality_reason"),
+                    "text_origin": u.get("text_origin"),
                 },
                 "evidence_refs": [
                     {"kind": "learning_material", "material_id": u["material_id"],

@@ -1,0 +1,134 @@
+{
+ "qcore_production": {
+  "counts": {
+   "qcore_questions": 175,
+   "qcore_revisions": 193,
+   "qcore_question_instances": 175,
+   "qcore_answer_rows": 375,
+   "qcore_asset_refs": 424,
+   "qcore_candidates": 193,
+   "qcore_evidence_records": 796,
+   "qcore_material_refs": 133,
+   "qcore_state_history": 585
+  },
+  "latest_publication": [
+   [
+    null,
+    175
+   ]
+  ]
+ },
+ "learning_records": {
+  "chat_history.db": {
+   "qc_quiz_attempts": 10,
+   "qc_learning_evidence": 10,
+   "qc_error_records": 0,
+   "sessions": 60,
+   "messages": 123
+  }
+ },
+ "hashes": {
+  "kfc_manifest": {
+   "sha256": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+   "size": 4151
+  },
+  "v01_usable_manifest": {
+   "sha256": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea",
+   "size": 15749
+  },
+  "p1_pdf": {
+   "sha256": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+   "size": 159197381
+  },
+  "knowledge_list_pdf": {
+   "sha256": "425bfc002d6932730bde785cc85b82a7f8ef826aa71e0f16aaceb1d002e348c4",
+   "size": 472770213
+  }
+ },
+ "material_consistency": [
+  {
+   "material_id": "lm-21193115655b8811",
+   "db_hash": "21193115655b881128d3bf4da5a45984a89e05d45c14ef9084c26c9b60527215",
+   "object_key": "materials/lm-21193115655b8811/original.pdf",
+   "object_size": 3537084,
+   "object_sha": "21193115655b881128d3bf4da5a45984a89e05d45c14ef9084c26c9b60527215",
+   "page_count": 17,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-25ba1dd77b522d00",
+   "db_hash": "25ba1dd77b522d00a41a3ecd87c836e9a7a5b53bef30905d7cced5ee4d727bd2",
+   "object_key": "materials/lm-25ba1dd77b522d00/original.pdf",
+   "object_size": 2075777,
+   "object_sha": "25ba1dd77b522d00a41a3ecd87c836e9a7a5b53bef30905d7cced5ee4d727bd2",
+   "page_count": 13,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-425bfc002d693273",
+   "db_hash": "425bfc002d6932730bde785cc85b82a7f8ef826aa71e0f16aaceb1d002e348c4",
+   "object_key": "materials/lm-425bfc002d693273/original.pdf",
+   "object_size": 472770213,
+   "object_sha": "425bfc002d6932730bde785cc85b82a7f8ef826aa71e0f16aaceb1d002e348c4",
+   "page_count": 467,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-448c2ffe4fcc5096",
+   "db_hash": "448c2ffe4fcc5096c3a56d1118902918ed596ac167e0ab6a6c2c71f067e63cc5",
+   "object_key": "materials/lm-448c2ffe4fcc5096/original.pdf",
+   "object_size": 6054806,
+   "object_sha": "448c2ffe4fcc5096c3a56d1118902918ed596ac167e0ab6a6c2c71f067e63cc5",
+   "page_count": 10,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-5a4192c4fa9a835c",
+   "db_hash": "5a4192c4fa9a835ca91287bfa8bcf6a283b0839fded9b5cecf0d15074260a0e2",
+   "object_key": "materials/lm-5a4192c4fa9a835c/original.pdf",
+   "object_size": 6021956,
+   "object_sha": "5a4192c4fa9a835ca91287bfa8bcf6a283b0839fded9b5cecf0d15074260a0e2",
+   "page_count": 17,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-b08713dfba0842f2",
+   "db_hash": "b08713dfba0842f222ef17d594b6e4b7ea5b6f267546590953168daf4db5bc9d",
+   "object_key": "materials/lm-b08713dfba0842f2/original.pdf",
+   "object_size": 1522311,
+   "object_sha": "b08713dfba0842f222ef17d594b6e4b7ea5b6f267546590953168daf4db5bc9d",
+   "page_count": 12,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-c0cc8bdd7ca5d9ee",
+   "db_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+   "object_key": "materials/lm-c0cc8bdd7ca5d9ee/original.pdf",
+   "object_size": 159197381,
+   "object_sha": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+   "page_count": 66,
+   "consistent": true
+  }
+ ],
+ "databases": [
+  "qcore_answer_fidelity_03_pgtest",
+  "qcore_answer_fidelity_03_pgtest_migrate",
+  "qcore_d9_drill_01",
+  "qcore_dev_test",
+  "qcore_english_repair_01",
+  "qcore_g4_final_01",
+  "qcore_ge01_test",
+  "qcore_prebulk_accept_01",
+  "qcore_qiqi_repair_01",
+  "qcore_qiqi_rereocr_01",
+  "qcore_semantic_expansion_01",
+  "qcore_six_subject_accept_01",
+  "qcore_student_integration_01"
+ ],
+ "unit_totals": [
+  164,
+  100
+ ],
+ "chunk_total": 263,
+ "kfc_link_total": 8
+}

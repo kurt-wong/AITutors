@@ -1,0 +1,368 @@
+{
+ "generated_at": "2026-12-04",
+ "materials": [
+  {
+   "material_id": "lm-25ba1dd77b522d00",
+   "title": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+   "material_type": "knowledge_notes",
+   "subject": "物理",
+   "grade": "高三",
+   "edition": "2024版 新高考版",
+   "file_hash": "25ba1dd77b522d00a41a3ecd87c836e9a7a5b53bef30905d7cced5ee4d727bd2",
+   "page_count": 13,
+   "pdf_page_start": 1,
+   "pdf_page_end": 13,
+   "printed_page_start": 2,
+   "printed_page_end": 3,
+   "bucket": "aitutors-learning-materials",
+   "object_key": "materials/lm-25ba1dd77b522d00/original.pdf",
+   "processing_status": "processed",
+   "version_group": "25ba1dd77b522d00",
+   "version_label": "",
+   "unit_breakdown": [
+    {
+     "unit_type": "example",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 1
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 14
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "needs_review",
+     "reason": "insufficient_text",
+     "count": 3
+    },
+    {
+     "unit_type": "solution",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 6
+    }
+   ],
+   "units": 24,
+   "accepted": 21,
+   "binding_accepted": 0,
+   "chunks": 33,
+   "minio_bytes": 2075777,
+   "minio_sha256": "25ba1dd77b522d00a41a3ecd87c836e9a7a5b53bef30905d7cced5ee4d727bd2",
+   "minio_consistent": true
+  },
+  {
+   "material_id": "lm-b08713dfba0842f2",
+   "title": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册",
+   "material_type": "knowledge_notes",
+   "subject": "物理",
+   "grade": "高三",
+   "edition": "2024版 课标版",
+   "file_hash": "b08713dfba0842f222ef17d594b6e4b7ea5b6f267546590953168daf4db5bc9d",
+   "page_count": 12,
+   "pdf_page_start": 1,
+   "pdf_page_end": 12,
+   "printed_page_start": 1,
+   "printed_page_end": 3,
+   "bucket": "aitutors-learning-materials",
+   "object_key": "materials/lm-b08713dfba0842f2/original.pdf",
+   "processing_status": "processed",
+   "version_group": "b08713dfba0842f2",
+   "version_label": "课标版（与新高考版并列）",
+   "unit_breakdown": [
+    {
+     "unit_type": "explanation",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 13
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "needs_review",
+     "reason": "insufficient_text",
+     "count": 2
+    },
+    {
+     "unit_type": "solution",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 6
+    }
+   ],
+   "units": 21,
+   "accepted": 19,
+   "binding_accepted": 0,
+   "chunks": 31,
+   "minio_bytes": 1522311,
+   "minio_sha256": "b08713dfba0842f222ef17d594b6e4b7ea5b6f267546590953168daf4db5bc9d",
+   "minio_consistent": true
+  },
+  {
+   "material_id": "lm-5a4192c4fa9a835c",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "material_type": "solution_book",
+   "subject": "化学",
+   "grade": "高三",
+   "edition": "2024版",
+   "file_hash": "5a4192c4fa9a835ca91287bfa8bcf6a283b0839fded9b5cecf0d15074260a0e2",
+   "page_count": 17,
+   "pdf_page_start": 1,
+   "pdf_page_end": 17,
+   "printed_page_start": 1,
+   "printed_page_end": 4,
+   "bucket": "aitutors-learning-materials",
+   "object_key": "materials/lm-5a4192c4fa9a835c/original.pdf",
+   "processing_status": "processed",
+   "version_group": "5a4192c4fa9a835c",
+   "version_label": "",
+   "unit_breakdown": [
+    {
+     "unit_type": "explanation",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 5
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "needs_review",
+     "reason": "insufficient_text",
+     "count": 3
+    },
+    {
+     "unit_type": "solution",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 16
+    }
+   ],
+   "units": 24,
+   "accepted": 21,
+   "binding_accepted": 0,
+   "chunks": 44,
+   "minio_bytes": 6021956,
+   "minio_sha256": "5a4192c4fa9a835ca91287bfa8bcf6a283b0839fded9b5cecf0d15074260a0e2",
+   "minio_consistent": true
+  },
+  {
+   "material_id": "lm-21193115655b8811",
+   "title": "2024版 5·3B 地理 专题一 地球与地图",
+   "material_type": "solution_book",
+   "subject": "地理",
+   "grade": "高三",
+   "edition": "2024版",
+   "file_hash": "21193115655b881128d3bf4da5a45984a89e05d45c14ef9084c26c9b60527215",
+   "page_count": 17,
+   "pdf_page_start": 1,
+   "pdf_page_end": 17,
+   "printed_page_start": null,
+   "printed_page_end": null,
+   "bucket": "aitutors-learning-materials",
+   "object_key": "materials/lm-21193115655b8811/original.pdf",
+   "processing_status": "processed",
+   "version_group": "21193115655b8811",
+   "version_label": "",
+   "unit_breakdown": [
+    {
+     "unit_type": "explanation",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 8
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "needs_review",
+     "reason": "insufficient_text",
+     "count": 2
+    },
+    {
+     "unit_type": "solution",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 12
+    }
+   ],
+   "units": 22,
+   "accepted": 20,
+   "binding_accepted": 0,
+   "chunks": 33,
+   "minio_bytes": 3537084,
+   "minio_sha256": "21193115655b881128d3bf4da5a45984a89e05d45c14ef9084c26c9b60527215",
+   "minio_consistent": true
+  },
+  {
+   "material_id": "lm-448c2ffe4fcc5096",
+   "title": "2024版 5·3B 生物 专题10 伴性遗传与人类遗传病",
+   "material_type": "solution_book",
+   "subject": "生物",
+   "grade": "高三",
+   "edition": "2024版",
+   "file_hash": "448c2ffe4fcc5096c3a56d1118902918ed596ac167e0ab6a6c2c71f067e63cc5",
+   "page_count": 10,
+   "pdf_page_start": 1,
+   "pdf_page_end": 10,
+   "printed_page_start": 1,
+   "printed_page_end": 143,
+   "bucket": "aitutors-learning-materials",
+   "object_key": "materials/lm-448c2ffe4fcc5096/original.pdf",
+   "processing_status": "processed",
+   "version_group": "448c2ffe4fcc5096",
+   "version_label": "",
+   "unit_breakdown": [
+    {
+     "unit_type": "explanation",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 6
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "needs_review",
+     "reason": "insufficient_text",
+     "count": 3
+    },
+    {
+     "unit_type": "solution",
+     "quality_status": "accepted",
+     "reason": "extraction_ok",
+     "count": 10
+    }
+   ],
+   "units": 19,
+   "accepted": 16,
+   "binding_accepted": 0,
+   "chunks": 31,
+   "minio_bytes": 6054806,
+   "minio_sha256": "448c2ffe4fcc5096c3a56d1118902918ed596ac167e0ab6a6c2c71f067e63cc5",
+   "minio_consistent": true
+  },
+  {
+   "material_id": "lm-425bfc002d693273",
+   "title": "2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化",
+   "material_type": "reference",
+   "subject": "化学",
+   "grade": "高中",
+   "edition": "2025版",
+   "file_hash": "425bfc002d6932730bde785cc85b82a7f8ef826aa71e0f16aaceb1d002e348c4",
+   "page_count": 467,
+   "pdf_page_start": 18,
+   "pdf_page_end": 40,
+   "printed_page_start": 1,
+   "printed_page_end": 203,
+   "bucket": "aitutors-learning-materials",
+   "object_key": "materials/lm-425bfc002d693273/original.pdf",
+   "processing_status": "processed",
+   "version_group": "425bfc002d693273",
+   "version_label": "",
+   "unit_breakdown": [
+    {
+     "unit_type": "explanation",
+     "quality_status": "needs_review",
+     "reason": "ocr_unverified",
+     "count": 23
+    },
+    {
+     "unit_type": "solution",
+     "quality_status": "needs_review",
+     "reason": "ocr_unverified",
+     "count": 4
+    }
+   ],
+   "units": 27,
+   "accepted": 0,
+   "binding_accepted": 0,
+   "chunks": 64,
+   "minio_bytes": 472770213,
+   "minio_sha256": "425bfc002d6932730bde785cc85b82a7f8ef826aa71e0f16aaceb1d002e348c4",
+   "minio_consistent": true
+  },
+  {
+   "material_id": "lm-c0cc8bdd7ca5d9ee",
+   "title": "26版 化学 必刷题 狂K重点（必修一）",
+   "material_type": "solution_book",
+   "subject": "化学",
+   "grade": "高一",
+   "edition": "26版",
+   "file_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+   "page_count": 66,
+   "pdf_page_start": 7,
+   "pdf_page_end": 23,
+   "printed_page_start": 1,
+   "printed_page_end": 17,
+   "bucket": "aitutors-learning-materials",
+   "object_key": "materials/lm-c0cc8bdd7ca5d9ee/original.pdf",
+   "processing_status": "processed",
+   "version_group": null,
+   "version_label": null,
+   "unit_breakdown": [
+    {
+     "unit_type": "example",
+     "quality_status": "accepted",
+     "reason": "p1_accepted",
+     "count": 1
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "accepted",
+     "reason": "p1_accepted",
+     "count": 1
+    },
+    {
+     "unit_type": "explanation",
+     "quality_status": "needs_review",
+     "reason": "p1_needs_review",
+     "count": 15
+    },
+    {
+     "unit_type": "image",
+     "quality_status": "accepted",
+     "reason": "p1_accepted",
+     "count": 1
+    },
+    {
+     "unit_type": "solution",
+     "quality_status": "needs_review",
+     "reason": "p1_needs_review",
+     "count": 2
+    },
+    {
+     "unit_type": "summary",
+     "quality_status": "needs_review",
+     "reason": "p1_needs_review",
+     "count": 6
+    },
+    {
+     "unit_type": "table",
+     "quality_status": "needs_review",
+     "reason": "p1_needs_review",
+     "count": 1
+    }
+   ],
+   "units": 27,
+   "accepted": 3,
+   "binding_accepted": 3,
+   "chunks": 27,
+   "minio_bytes": 159197381,
+   "minio_sha256": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
+   "minio_consistent": true
+  }
+ ],
+ "totals": {
+  "materials": 7,
+  "units": 164,
+  "accepted": 100,
+  "chunks": 263,
+  "types": [
+   "knowledge_notes",
+   "reference",
+   "solution_book"
+  ],
+  "subjects": [
+   "化学",
+   "地理",
+   "物理",
+   "生物"
+  ]
+ }
+}

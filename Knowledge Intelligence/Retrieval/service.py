@@ -48,6 +48,44 @@ def classify_intent(query: str) -> Intent:
     return "knowledge_explanation"
 
 
+def _terms2(query: str) -> list[str]:
+    """Two-character shingles used as a relevance gate.
+
+    Trigram FTS OR-matching is high-recall but can return documents that share
+    only a generic fragment (e.g. ``体的``), which makes negative questions look
+    like they have evidence.  Coverage of the query's 2-gram shingles is a cheap
+    deterministic check that the document actually discusses the query.
+    """
+    runs = re.findall(r"[\u4e00-\u9fffA-Za-z0-9]{2,}", query)
+    out: list[str] = []
+    for run in runs:
+        for i in range(len(run) - 1):
+            t = run[i:i + 2]
+            if t in STOP_TERMS or t in out:
+                continue
+            out.append(t)
+    return out
+
+
+def _coverage(query: str, text: str) -> tuple[float, int, int]:
+    terms = _terms2(query)
+    if not terms:
+        return 0.0, 0, 0
+    present = sum(1 for t in terms if t in text)
+    return present / len(terms), present, len(terms)
+
+
+def _passes_coverage(query: str, text: str) -> bool:
+    ratio, present, total = _coverage(query, text)
+    if total == 0:
+        return True
+    if total >= 5:
+        return ratio >= 0.5 or present >= 3
+    if total >= 2:
+        return present >= 2 or ratio >= 0.5
+    return present >= 1
+
+
 def _fts_query(query: str) -> str | None:
     runs = re.findall(r"[\u4e00-\u9fffA-Za-z0-9]{2,}", query)
     grams: list[str] = []
@@ -168,20 +206,34 @@ def retrieve(req: RetrievalRequest) -> RetrievalResponse:
                 rows = conn.execute(sql, (*like_args, *args, max(req.top_k * 8, 24))).fetchall()
         hits: list[RetrievalHit] = []
         for r in rows:
+            text = r["text"] or ""
+            if not _passes_coverage(req.query, text):
+                continue
+            coverage, _, _ = _coverage(req.query, text)
             rank = rank_by_id.get(r["doc_id"])
             if rank is None:
-                # LIKE fallback: rank by query-term overlap in text
                 terms = _like_terms(req.query)
-                overlap = sum(1 for t in terms if t in (r["text"] or ""))
-                score = 1.0 / (1.0 + max(1, len(terms) - overlap))
+                overlap = sum(1 for t in terms if t in text)
+                lexical = overlap / max(1, len(terms))
             else:
-                score = 1.0 / (1.0 + rank)
+                lexical = 1.0 / (1.0 + rank)
+            score = 0.65 * coverage + 0.35 * lexical
+            # A page that actually carries an example/solution should win when
+            # the student asks for an example, instead of a later exercise page.
+            ctype = r["content_type"] or ""
+            if intent == "example_learning" and ctype == "example":
+                score += 0.08
+            elif intent in ("knowledge_explanation", "summary") and ctype == "explanation":
+                score += 0.03
             # Exact source title/name is a stronger signal than a generic
             # trigram overlap (especially when KFC has many sibling nodes).
             meta = json.loads(r["metadata"] or "{}")
             name = str(meta.get("canonical_name") or meta.get("title") or "")
             if name and req.query.strip() and req.query.strip() in name:
                 score += 0.25
+            elif name:
+                title_cov, _, _ = _coverage(req.query, name)
+                score += 0.15 * title_cov
             hits.append(_hit(r, score))
         # deterministic source alternation: relevance first, then source identity
         hits.sort(key=lambda h: (-h.relevance_score, h.source_type, h.source_id))
@@ -193,7 +245,7 @@ def retrieve(req: RetrievalRequest) -> RetrievalResponse:
             "candidate_rows": len(rows),
             "routed_sources": list(source_types),
             "auxiliary_allowed": req.allow_auxiliary,
-            "status_gate": "qcore published only; teaching accepted only; KFC candidate only",
+            "status_gate": "qcore published only; teaching quality_status=accepted only; KFC candidate only",
         }
         return RetrievalResponse(req.query, intent, hits[: req.top_k], diagnostics)
     finally:

@@ -1,0 +1,1447 @@
+{
+ "generated_at": "2026-12-04",
+ "metrics": {
+  "cases": 25,
+  "positive_cases": 22,
+  "negative_cases": 3,
+  "recall_at_5": 1.0,
+  "precision_at_5": 0.8242,
+  "mrr": 0.8371,
+  "source_accuracy": 0.8636,
+  "page_accuracy": 0.7273,
+  "evidence_coverage": 1.0,
+  "negative_pass_rate": 1.0,
+  "needs_review_leakage": 0,
+  "failed_cases": []
+ },
+ "cases": [
+  {
+   "id": "T01",
+   "query": "伴性遗传的概念是什么",
+   "subject": "生物",
+   "note": "concept",
+   "expected_units": [
+    "tmu-4fcc5096-p002-u00"
+   ],
+   "expected_materials": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "expected_page": 2,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "score": 0.478582,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "score": 0.431465,
+     "eligible": true,
+     "title": "P　　　　红眼(♀) × 奶油眼("
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "score": 0.411168,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "score": 0.40729,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "score": 0.40685,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T02",
+   "query": "人类遗传病有哪些类型",
+   "subject": "生物",
+   "note": "concept",
+   "expected_units": [
+    "tmu-4fcc5096-p002-u02"
+   ],
+   "expected_materials": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "expected_page": 2,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u02",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "score": 0.515605,
+     "eligible": true,
+     "title": "一、人类遗传病的概念与类型"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p008-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 8,
+     "score": 0.501672,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "score": 0.499609,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p002-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "score": 0.499347,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "score": 0.499216,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T03",
+   "query": "遗传病的产前诊断方法",
+   "subject": "生物",
+   "note": "concept",
+   "expected_units": [
+    "tmu-4fcc5096-p003-u00"
+   ],
+   "expected_materials": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "expected_page": 3,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p003-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 3,
+     "score": 0.51226,
+     "eligible": true,
+     "title": "2.人类遗传病的诊断和预防"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p010-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 10,
+     "score": 0.483422,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p009-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 9,
+     "score": 0.448313,
+     "eligible": true,
+     "title": "一、选择题"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "score": 0.370225,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p007-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 7,
+     "score": 0.326596,
+     "eligible": true,
+     "title": "P　　　　红眼(♀) × 奶油眼("
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T04",
+   "query": "XY染色体同源区段的遗传",
+   "subject": "生物",
+   "note": "concept",
+   "expected_units": [
+    "tmu-4fcc5096-p002-u01"
+   ],
+   "expected_materials": [
+    "lm-448c2ffe4fcc5096"
+   ],
+   "expected_page": 2,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-4fcc5096-p002-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 2,
+     "score": 0.904438,
+     "eligible": true,
+     "title": "知识拓展　XY染色体同源区段的遗传"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-4fcc5096-p009-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 9,
+     "score": 0.486913,
+     "eligible": true,
+     "title": "一、选择题"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-4fcc5096-p004-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 4,
+     "score": 0.458418,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-4fcc5096-p006-u00",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 6,
+     "score": 0.399209,
+     "eligible": true,
+     "title": "专题10　伴性遗传与人类遗传病"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-4fcc5096-p003-u01",
+     "material_id": "lm-448c2ffe4fcc5096",
+     "page": 3,
+     "score": 0.385664,
+     "eligible": true,
+     "title": "考点2　遗传方式的判断与基因定位"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T05",
+   "query": "等高线地形图中海拔和相对高度",
+   "subject": "地理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-655b8811-p003-u02"
+   ],
+   "expected_materials": [
+    "lm-21193115655b8811"
+   ],
+   "expected_page": 3,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p003-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "score": 0.564671,
+     "eligible": true,
+     "title": "一、等高线地形图"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "score": 0.471845,
+     "eligible": true,
+     "title": "二、地形剖面图"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p009-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 9,
+     "score": 0.413993,
+     "eligible": true,
+     "title": "专题一　地球与地图"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p014-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "score": 0.369614,
+     "eligible": true,
+     "title": "二、非选择题（共10分）"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p004-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 4,
+     "score": 0.323987,
+     "eligible": true,
+     "title": "方法技巧　地形特征类题目答题思路"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T06",
+   "query": "地形剖面图的绘制步骤",
+   "subject": "地理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-655b8811-p005-u01"
+   ],
+   "expected_materials": [
+    "lm-21193115655b8811"
+   ],
+   "expected_page": 5,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "score": 0.580145,
+     "eligible": true,
+     "title": "二、地形剖面图"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p010-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 10,
+     "score": 0.460868,
+     "eligible": true,
+     "title": "7．在同学们绘制的地形剖面图中，依据上图甲、乙两处连线绘"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p014-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "score": 0.447948,
+     "eligible": true,
+     "title": "一、选择题（每题3分，共15分）"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "score": 0.446439,
+     "eligible": true,
+     "title": "专题一　地球与地图"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p014-u02",
+     "material_id": "lm-21193115655b8811",
+     "page": 14,
+     "score": 0.38113,
+     "eligible": true,
+     "title": "二、非选择题（共10分）"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T07",
+   "query": "比例尺与图幅的计算",
+   "subject": "地理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-655b8811-p003-u01"
+   ],
+   "expected_materials": [
+    "lm-21193115655b8811"
+   ],
+   "expected_page": 3,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p003-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "score": 0.655321,
+     "eligible": true,
+     "title": "知识拓展"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "score": 0.431272,
+     "eligible": true,
+     "title": "二、地形剖面图"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p002-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 2,
+     "score": 0.365539,
+     "eligible": true,
+     "title": "续表"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "score": 0.290685,
+     "eligible": true,
+     "title": "专题一　地球与地图"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-655b8811-p003-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 3,
+     "score": 0.290663,
+     "eligible": true,
+     "title": "专题一　地球与地图"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T08",
+   "query": "等值线的判读方法",
+   "subject": "地理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-655b8811-p006-u00"
+   ],
+   "expected_materials": [
+    "lm-21193115655b8811"
+   ],
+   "expected_page": 6,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-655b8811-p016-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 16,
+     "score": 0.487849,
+     "eligible": true,
+     "title": "7．"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-655b8811-p006-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 6,
+     "score": 0.474397,
+     "eligible": true,
+     "title": "图表研读"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-655b8811-p001-u00",
+     "material_id": "lm-21193115655b8811",
+     "page": 1,
+     "score": 0.391932,
+     "eligible": true,
+     "title": "专题一　地球与地图"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-655b8811-p005-u01",
+     "material_id": "lm-21193115655b8811",
+     "page": 5,
+     "score": 0.322115,
+     "eligible": true,
+     "title": "二、地形剖面图"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": false,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T09",
+   "query": "安培力的方向怎么判断",
+   "subject": "物理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-7b522d00-p001-u04"
+   ],
+   "expected_materials": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "expected_page": 1,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.510733,
+     "eligible": true,
+     "title": "一、安培力的方向"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.478969,
+     "eligible": true,
+     "title": "二、安培力的大小"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "score": 0.455059,
+     "eligible": true,
+     "title": "一、安培力"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.437664,
+     "eligible": true,
+     "title": "一、对洛伦兹力的理解"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.423931,
+     "eligible": true,
+     "title": "年高考"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision_at_5": 0.6,
+   "source_accuracy": false,
+   "page_accuracy": false,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T10",
+   "query": "洛伦兹力的方向判定",
+   "subject": "物理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-7b522d00-p002-u02"
+   ],
+   "expected_materials": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "expected_page": 2,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.653683,
+     "eligible": true,
+     "title": "一、对洛伦兹力的理解"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u04",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.552854,
+     "eligible": true,
+     "title": "一、洛伦兹力"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "score": 0.444187,
+     "eligible": true,
+     "title": "年高考"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p007-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 7,
+     "score": 0.44113,
+     "eligible": true,
+     "title": "年高考"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p006-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 6,
+     "score": 0.433712,
+     "eligible": true,
+     "title": "年高考"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.6,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T11",
+   "query": "带电粒子在匀强磁场中的运动",
+   "subject": "物理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-7b522d00-p002-u04"
+   ],
+   "expected_materials": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "expected_page": 2,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.905199,
+     "eligible": true,
+     "title": "三、带电粒子在匀强磁场中的运动"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.905148,
+     "eligible": true,
+     "title": "二、带电粒子在匀强磁场中的运动"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p003-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 3,
+     "score": 0.740938,
+     "eligible": true,
+     "title": "四、带电粒子在有界匀强磁场中的运动"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p013-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 13,
+     "score": 0.668966,
+     "eligible": true,
+     "title": "专题十磁场"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "score": 0.668566,
+     "eligible": true,
+     "title": "专题十磁场"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.6,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T12",
+   "query": "回旋加速器的工作原理",
+   "subject": "物理",
+   "note": "concept",
+   "expected_units": [
+    "tmu-7b522d00-p010-u00"
+   ],
+   "expected_materials": [
+    "lm-25ba1dd77b522d00"
+   ],
+   "expected_page": 10,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p011-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 11,
+     "score": 0.656206,
+     "eligible": true,
+     "title": "年高考"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p010-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 10,
+     "score": 0.515544,
+     "eligible": true,
+     "title": "年高考"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 12,
+     "score": 0.446741,
+     "eligible": true,
+     "title": "专题十磁场"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision_at_5": 0.3333333333333333,
+   "source_accuracy": false,
+   "page_accuracy": false,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T13",
+   "query": "磁感线的特点",
+   "subject": "物理",
+   "note": "edition_variant",
+   "expected_units": [
+    "tmu-ba0842f2-p001-u02"
+   ],
+   "expected_materials": [
+    "lm-b08713dfba0842f2"
+   ],
+   "expected_page": 1,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p001-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 1,
+     "score": 0.750671,
+     "eligible": true,
+     "title": "二、磁感线及其特点"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p001-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "score": 0.630778,
+     "eligible": true,
+     "title": "二、磁感线特点"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "score": 0.468198,
+     "eligible": true,
+     "title": "一、磁场、磁感应强度"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "score": 0.440141,
+     "eligible": true,
+     "title": "年高考"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-ba0842f2-p002-u05",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.413245,
+     "eligible": true,
+     "title": "二、带电粒子在匀强磁场中的运动"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.4,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T14",
+   "query": "安培力的大小与什么有关",
+   "subject": "物理",
+   "note": "edition_variant",
+   "expected_units": [
+    "tmu-ba0842f2-p002-u02"
+   ],
+   "expected_materials": [
+    "lm-b08713dfba0842f2"
+   ],
+   "expected_page": 2,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-ba0842f2-p002-u02",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.456239,
+     "eligible": true,
+     "title": "二、安培力的大小"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.390745,
+     "eligible": true,
+     "title": "一、对洛伦兹力的理解"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p002-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.374397,
+     "eligible": true,
+     "title": "年高考"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p004-u00",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 4,
+     "score": 0.307912,
+     "eligible": true,
+     "title": "专题十磁场"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "score": 0.291044,
+     "eligible": true,
+     "title": "年高考"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 0.4,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T15",
+   "query": "化学能源电池的电极反应式",
+   "subject": "化学",
+   "note": "concept",
+   "expected_units": [
+    "tmu-fa9a835c-p001-u02"
+   ],
+   "expected_materials": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "expected_page": 1,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p009-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 9,
+     "score": 0.611089,
+     "eligible": true,
+     "title": "专题十　化学反应与电能"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p001-u03",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 1,
+     "score": 0.541302,
+     "eligible": true,
+     "title": "三、原电池电极反应式的书写"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p002-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "score": 0.529524,
+     "eligible": true,
+     "title": "1.判断正误，正确的画“”，错误的画“×”。"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p001-u02",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 1,
+     "score": 0.495352,
+     "eligible": true,
+     "title": "二、化学能源"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p008-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 8,
+     "score": 0.48614,
+     "eligible": true,
+     "title": "6.(2019北京，27，14分)氢能源是最具应用前景的能源之一，"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 0.25,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": false,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T16",
+   "query": "金属腐蚀快慢的规律",
+   "subject": "化学",
+   "note": "concept",
+   "expected_units": [
+    "tmu-fa9a835c-p004-u00"
+   ],
+   "expected_materials": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "expected_page": 4,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p004-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "score": 0.905353,
+     "eligible": true,
+     "title": "方法技巧　判断金属腐蚀快慢的规律"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T17",
+   "query": "离子交换膜在电化学装置中的作用",
+   "subject": "化学",
+   "note": "concept",
+   "expected_units": [
+    "tmu-fa9a835c-p005-u01"
+   ],
+   "expected_materials": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "expected_page": 5,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "score": 0.673914,
+     "eligible": true,
+     "title": "三、“隔膜”在电化学装置中的应用"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p016-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 16,
+     "score": 0.408139,
+     "eligible": true,
+     "title": "质生成。经检验，阳极产物中含铁物质仅有K2FeO4和"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "score": 0.382255,
+     "eligible": true,
+     "title": "电解原理及其应用"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p017-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 17,
+     "score": 0.364972,
+     "eligible": true,
+     "title": "专题十　化学反应与电能"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "score": 0.324546,
+     "eligible": true,
+     "title": "的小"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T18",
+   "query": "用惰性电极电解电解质溶液的类型",
+   "subject": "化学",
+   "note": "concept",
+   "expected_units": [
+    "tmu-fa9a835c-p002-u01"
+   ],
+   "expected_materials": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "expected_page": 2,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p002-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 2,
+     "score": 0.903522,
+     "eligible": true,
+     "title": "三、用惰性电极电解电解质溶液的类型"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p003-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 3,
+     "score": 0.50629,
+     "eligible": true,
+     "title": "专题十　化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p012-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 12,
+     "score": 0.422006,
+     "eligible": true,
+     "title": "A.电极a是负极"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p016-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 16,
+     "score": 0.37189,
+     "eligible": true,
+     "title": "质生成。经检验，阳极产物中含铁物质仅有K2FeO4和"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "score": 0.331657,
+     "eligible": true,
+     "title": "三、“隔膜”在电化学装置中的应用"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T19",
+   "query": "同素异形体是什么",
+   "subject": "化学",
+   "note": "p1_regression",
+   "expected_units": [
+    "tmu-7ca5d9ee-p07-u004"
+   ],
+   "expected_materials": [
+    "lm-c0cc8bdd7ca5d9ee"
+   ],
+   "expected_page": 7,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7ca5d9ee-p07-u004",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 7,
+     "score": 0.545959,
+     "eligible": true,
+     "title": "2 · 同素异形体一一一一闭对： 质"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T20",
+   "query": "CuO 和 NH3 反应的例题及解答",
+   "subject": "化学",
+   "note": "p1_example",
+   "expected_units": [
+    "tmu-7ca5d9ee-p22-u024"
+   ],
+   "expected_materials": [
+    "lm-c0cc8bdd7ca5d9ee"
+   ],
+   "expected_page": 22,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p014-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 14,
+     "score": 0.401048,
+     "eligible": true,
+     "title": "的小"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-7ca5d9ee-p22-u024",
+     "material_id": "lm-c0cc8bdd7ca5d9ee",
+     "page": 22,
+     "score": 0.390658,
+     "eligible": true,
+     "title": "《 例 （1）已知具有氧化性， 能够和氨气反应生成两种单质， 请写出在"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "score": 0.355131,
+     "eligible": true,
+     "title": "专题十　化学反应与电能"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "score": 0.334866,
+     "eligible": true,
+     "title": "初始pH"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p013-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 13,
+     "score": 0.322382,
+     "eligible": true,
+     "title": "专题十　化学反应与电能"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 0.5,
+   "precision_at_5": 0.2,
+   "source_accuracy": false,
+   "page_accuracy": false,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T21",
+   "query": "安培力方向判断的左手定则",
+   "subject": "物理",
+   "note": "cross_material",
+   "expected_units": [
+    "tmu-7b522d00-p001-u04",
+    "tmu-ba0842f2-p002-u01"
+   ],
+   "expected_materials": [
+    "lm-25ba1dd77b522d00",
+    "lm-b08713dfba0842f2"
+   ],
+   "expected_page": 1,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-7b522d00-p002-u01",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 2,
+     "score": 0.522939,
+     "eligible": true,
+     "title": "二、安培力作用下导体运动情况的判断方法"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-ba0842f2-p002-u03",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.52252,
+     "eligible": true,
+     "title": "三、安培力作用下导体运动情况的判断方法"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-7b522d00-p001-u04",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 1,
+     "score": 0.450546,
+     "eligible": true,
+     "title": "一、安培力"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-ba0842f2-p002-u01",
+     "material_id": "lm-b08713dfba0842f2",
+     "page": 2,
+     "score": 0.412167,
+     "eligible": true,
+     "title": "一、安培力的方向"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "material_id": "lm-25ba1dd77b522d00",
+     "page": 8,
+     "score": 0.373979,
+     "eligible": true,
+     "title": "年高考"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 0.3333333333333333,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": false,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "T22",
+   "query": "氧化还原反应的本质",
+   "subject": "化学",
+   "note": "cross_material",
+   "expected_units": [
+    "tmu-fa9a835c-p004-u01"
+   ],
+   "expected_materials": [
+    "lm-5a4192c4fa9a835c"
+   ],
+   "expected_page": 4,
+   "hits": [
+    {
+     "rank": 1,
+     "unit_id": "tmu-fa9a835c-p004-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 4,
+     "score": 0.603733,
+     "eligible": true,
+     "title": "一、运用氧化还原反应基本概念分析新型电化学装置"
+    },
+    {
+     "rank": 2,
+     "unit_id": "tmu-fa9a835c-p011-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 11,
+     "score": 0.443339,
+     "eligible": true,
+     "title": "专题十　化学反应与电能"
+    },
+    {
+     "rank": 3,
+     "unit_id": "tmu-fa9a835c-p006-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 6,
+     "score": 0.431559,
+     "eligible": true,
+     "title": "初始pH"
+    },
+    {
+     "rank": 4,
+     "unit_id": "tmu-fa9a835c-p005-u01",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 5,
+     "score": 0.393053,
+     "eligible": true,
+     "title": "三、“隔膜”在电化学装置中的应用"
+    },
+    {
+     "rank": 5,
+     "unit_id": "tmu-fa9a835c-p010-u00",
+     "material_id": "lm-5a4192c4fa9a835c",
+     "page": 10,
+     "score": 0.388124,
+     "eligible": true,
+     "title": "电解原理及其应用"
+    }
+   ],
+   "recall_at_5": true,
+   "mrr": 1.0,
+   "precision_at_5": 1.0,
+   "source_accuracy": true,
+   "page_accuracy": true,
+   "negative_pass": null,
+   "leakage": 0
+  },
+  {
+   "id": "N01",
+   "query": "量子纠缠在高中化学中如何应用",
+   "subject": "化学",
+   "note": "negative",
+   "expected_units": [],
+   "expected_materials": [],
+   "expected_page": null,
+   "hits": [],
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "negative_pass": true,
+   "leakage": 0
+  },
+  {
+   "id": "N02",
+   "query": "莎士比亚悲剧哈姆雷特的主题",
+   "subject": "语文",
+   "note": "negative",
+   "expected_units": [],
+   "expected_materials": [],
+   "expected_page": null,
+   "hits": [],
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "negative_pass": true,
+   "leakage": 0
+  },
+  {
+   "id": "N03",
+   "query": "胶体的渗析操作",
+   "subject": "化学",
+   "note": "needs_review_leakage",
+   "expected_units": [],
+   "expected_materials": [],
+   "expected_page": null,
+   "hits": [],
+   "recall_at_5": null,
+   "mrr": 0.0,
+   "precision_at_5": null,
+   "source_accuracy": null,
+   "page_accuracy": null,
+   "negative_pass": true,
+   "leakage": 0
+  }
+ ]
+}

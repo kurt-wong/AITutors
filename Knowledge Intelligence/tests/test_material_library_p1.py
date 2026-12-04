@@ -31,10 +31,14 @@ def test_material_storage_counts_and_hash():
     assert m["file_hash"] == "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da"
     assert m["bucket"] == "aitutors-learning-materials"
     assert m["object_key"].endswith("/original.pdf")
-    units = list(material_library.iter_units())
+    units = [
+        u for u in material_library.iter_units()
+        if u["material_id"] == "lm-c0cc8bdd7ca5d9ee"
+    ]
     assert len(units) == 27
     assert sum(1 for u in units if u["binding_status"] == "accepted") == 3
     assert sum(1 for u in units if u["binding_status"] == "needs_review") == 24
+    assert sum(1 for u in units if u["quality_status"] == "accepted") == 3
 
 
 def test_units_keep_page_and_unit_identity():

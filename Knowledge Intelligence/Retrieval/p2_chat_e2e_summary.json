@@ -1,0 +1,136 @@
+{
+ "generated_at": "2026-12-04",
+ "base": "http://127.0.0.1:3000",
+ "browser": "Microsoft Edge via Playwright (headless)",
+ "passed": 6,
+ "total": 6,
+ "scenarios": [
+  {
+   "id": "A",
+   "name": "知识总结：人类遗传病",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "cites_bio_material": true,
+    "page_2": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p2_chat_e2e/A.png",
+   "outputs": [
+    {
+     "query": "人类遗传病有哪些类型？",
+     "seconds": 14,
+     "timed_out_wait": false,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p002-u02 PDF页 2 [S2] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p002-u00 PDF页 2 [S3] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p002-u03 PDF页 2 [S4] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p008-u00 PDF页 8 [S5] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p006-u00 PDF页 6\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.5万\ntokens\n缓存命中率\n75.5%\n那伴Y染色体遗传有什么特点？\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "例题及解答：CuO 与 NH3",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "cites_p1_material": true,
+    "page_22": true,
+    "has_equation": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p2_chat_e2e/B.png",
+   "outputs": [
+    {
+     "query": "教辅中 CuO 和 NH3 反应的例题及其解答是什么？",
+     "seconds": 22,
+     "timed_out_wait": false,
+     "source_footer": "来源： [S1] QCore 题目 d4f36ee7-5753-45fa-97e2-098eaa54cbec revision=3966b30c-1dcc-48df-9a72-c946d369e55b [S2] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p22-u024 PDF页 22 [S3] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p014-u00 PDF页 14 [S4] QCore 题目 0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9 revision=060793aa-89a4-41e5-b820-acd8d047bcd5 [S5] 教辅《2024版 5·3B 化学 专题十 化学反应与电能》 章节=专题十　化学反应与电能 unit tmu-fa9a835c-p011-u00 PDF页 11\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n5.5万\ntokens\n缓存命中率\n74.8%\n那第二小题的离子方程式也写一下吧\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n3%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "图像内容：氧化物分类树状图",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "cites_p1_material": true,
+    "page_7": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p2_chat_e2e/C.png",
+   "outputs": [
+    {
+     "query": "教辅中氧化物分类树状图展示了什么？",
+     "seconds": 15,
+     "timed_out_wait": false,
+     "source_footer": "来源： [S1] 教辅《26版 化学 必刷题 狂K重点（必修一）》 章节=第一章 物质及其变化 unit tmu-7ca5d9ee-p07-img PDF页 7 [S2] 知识节点 不成盐氧化物 (kfch2:化学:133576e142e1e718) [S3] 知识节点 还原产物 (kfch2:化学:a545fb8bbb8ccc54)\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n2.8万\ntokens\n缓存命中率\n78.3%\n那 Mn₂O₇ 和酸反应生成什么盐？\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "跨资料：磁感线特点（两个版本）",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "two_editions": true,
+    "page_number": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p2_chat_e2e/D.png",
+   "outputs": [
+    {
+     "query": "磁感线的特点是什么？",
+     "seconds": 9,
+     "timed_out_wait": false,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-ba0842f2-p001-u02 PDF页 1 [S2] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u02 PDF页 1 [S3] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p001-u01 PDF页 1 [S4] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u05 PDF页 2 [S5] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u04 PDF页 2\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.1万\ntokens\n缓存命中率\n90.2%\n那磁感线和电场线到底有什么区别？\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "连续追问：安培力 → 洛伦兹力",
+   "pass": true,
+   "checks": {
+    "two_turns": true,
+    "second_has_sources": true,
+    "second_physics": true,
+    "second_page_2": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p2_chat_e2e/E.png",
+   "outputs": [
+    {
+     "query": "安培力的方向怎么判断？",
+     "seconds": 183,
+     "timed_out_wait": true,
+     "source_footer": ""
+    },
+    {
+     "query": "那洛伦兹力的方向怎么判断？",
+     "seconds": 21,
+     "timed_out_wait": false,
+     "source_footer": "来源： [S1] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p002-u04 PDF页 2 [S2] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十 unit tmu-7b522d00-p002-u02 PDF页 2 [S3] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p008-u00 PDF页 8 [S4] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p007-u00 PDF页 7 [S5] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p004-u00 PDF页 4\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n2万\ntokens\n缓存命中率\n81.5%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认\n发送"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "name": "无匹配资料：量子纠缠",
+   "pass": true,
+   "checks": {
+    "no_source_footer": true,
+    "insufficient": true
+   },
+   "console_errors": [],
+   "screenshot": "DeepTutor/runs/p2_chat_e2e/F.png",
+   "outputs": [
+    {
+     "query": "量子纠缠在高中化学中如何应用？",
+     "seconds": 183,
+     "timed_out_wait": true,
+     "source_footer": ""
+    }
+   ]
+  }
+ ]
+}

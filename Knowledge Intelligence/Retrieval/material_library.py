@@ -135,6 +135,25 @@ def ensure_schema() -> None:
                   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
                 )
             """)
+            # P2 additive columns; P1 rows keep their original decision.
+            cur.execute(f"ALTER TABLE {SCHEMA}.material ADD COLUMN IF NOT EXISTS version_group TEXT")
+            cur.execute(f"ALTER TABLE {SCHEMA}.material ADD COLUMN IF NOT EXISTS version_label TEXT")
+            cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS quality_status TEXT")
+            cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS quality_reason TEXT")
+            cur.execute(f"ALTER TABLE {SCHEMA}.material_unit ADD COLUMN IF NOT EXISTS text_origin TEXT")
+            cur.execute(f"""
+                UPDATE {SCHEMA}.material_unit
+                SET quality_status = CASE WHEN binding_status='accepted' THEN 'accepted'
+                                          ELSE 'needs_review' END,
+                    quality_reason = CASE WHEN binding_status='accepted' THEN 'p1_accepted'
+                                          ELSE 'p1_needs_review' END
+                WHERE quality_status IS NULL
+            """)
+            cur.execute(f"""
+                UPDATE {SCHEMA}.material_unit
+                SET text_origin = COALESCE(metadata->>'text_origin', 'ocr:windows_media_ocr')
+                WHERE text_origin IS NULL
+            """)
         c.commit()
 
 
@@ -209,13 +228,15 @@ def ingest_sample() -> dict[str, Any]:
                     INSERT INTO {SCHEMA}.material_unit
                       (unit_id,material_id,chapter,section,unit_type,title,text,
                        pdf_page_start,pdf_page_end,printed_page_start,printed_page_end,
-                       source_hash,line_refs,binding_status,eligible,metadata)
-                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                       source_hash,line_refs,binding_status,eligible,metadata,
+                       quality_status,quality_reason,text_origin)
+                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
                     ON CONFLICT (unit_id) DO UPDATE SET
                       text=EXCLUDED.text, pdf_page_start=EXCLUDED.pdf_page_start,
                       pdf_page_end=EXCLUDED.pdf_page_end, line_refs=EXCLUDED.line_refs,
                       binding_status=EXCLUDED.binding_status, eligible=EXCLUDED.eligible,
-                      metadata=EXCLUDED.metadata
+                      metadata=EXCLUDED.metadata, quality_status=EXCLUDED.quality_status,
+                      quality_reason=EXCLUDED.quality_reason, text_origin=EXCLUDED.text_origin
                 """, (
                     uid, material_id, source.get("chapter") or "", u.get("title") or "",
                     u.get("material_type") or "material", u.get("title") or "",
@@ -226,6 +247,9 @@ def ingest_sample() -> dict[str, Any]:
                     json.dumps({"source_document_id": u.get("source_document_id"),
                                 "title": u.get("title"), "text_origin": u.get("text_origin"),
                                 "material_type": u.get("material_type")}, ensure_ascii=False),
+                    status,
+                    "p1_accepted" if status == "accepted" else "p1_needs_review",
+                    u.get("text_origin") or "ocr:windows_media_ocr",
                 ))
                 cur.execute(f"""
                     INSERT INTO {SCHEMA}.material_chunk
@@ -257,7 +281,8 @@ def iter_units() -> Iterator[dict[str, Any]]:
                 SELECT u.unit_id,u.material_id,u.chapter,u.section,u.unit_type,u.title,
                        u.text,u.pdf_page_start,u.pdf_page_end,u.printed_page_start,
                        u.printed_page_end,u.source_hash,u.line_refs,u.binding_status,
-                       u.eligible,u.metadata,m.title AS material_title,
+                       u.eligible,u.metadata,u.quality_status,u.quality_reason,u.text_origin,
+                       m.title AS material_title,
                        m.material_type,m.subject,m.file_hash,m.page_count
                 FROM {SCHEMA}.material_unit u
                 JOIN {SCHEMA}.material m USING (material_id)
