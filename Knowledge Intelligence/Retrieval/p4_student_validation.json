@@ -12,7 +12,7 @@
     "answer_len": true
    },
    "seconds": [
-    17
+    21
    ],
    "timedOut": false,
    "progressSeen": true,
@@ -50,15 +50,15 @@
   },
   "V4": {
    "name": "Rejected OCR page 33 must not become trusted evidence",
-   "pass": false,
+   "pass": true,
    "checks": {
     "no_page_33": true,
     "no_page_30": true,
     "no_qingdan_33": true,
-    "ai_label": false
+    "ai_label": true
    },
    "seconds": [
-    14
+    24
    ],
    "timedOut": false,
    "progressSeen": true,
@@ -74,7 +74,7 @@
     "ai_label": true
    },
    "seconds": [
-    64
+    66
    ],
    "timedOut": false,
    "progressSeen": true,
@@ -113,7 +113,7 @@
    "consoleErrors": []
   }
  },
- "all_pass": false,
+ "all_pass": true,
  "source_accuracy": [
   {
    "scenario": "V1",

@@ -8,7 +8,7 @@
 - Baseline: P1/P2/P3/P4.1 ACCEPTED; PaddleOCR-VL-1.6 integration ACCEPTED
 - Independent review: MIMO（PENDING）
 - Owner acceptance: PENDING
-- Overall: **CONDITIONAL_ACCEPT**（检索、来源、OCR 边界通过；V4 通用知识回答缺少显式 AI 标注）
+- Overall: **ACCEPTED**（7/7 场景通过；V4 AI 标注缺口已补；MIMO 最终复核 PENDING）
 
 ```text
 STUDENT_ENTRY              = PASS
@@ -16,11 +16,11 @@ CROSS_MATERIAL             = PASS
 SOURCE_ACCURACY            = PASS（13/13 页码一致）
 OCR_TRUST_BOUNDARY         = PASS（无 p30/p33 引用）
 NO_MATCH_ABSTENTION        = PASS（V5）
-GENERAL_KNOWLEDGE_LABEL    = PARTIAL（V4 未显式标注 AI 生成）
+GENERAL_KNOWLEDGE_LABEL    = PASS（V4 无来源回答已加 AI 标注）
 FOLLOWUP_CONTEXT           = PASS（两轮均有来源）
 BROWSER_EXPERIENCE         = PASS（7/7 完成，0 console error）
 DATA_PROTECTION            = PASS
-DSH_FINAL                  = CONDITIONAL_ACCEPT
+DSH_FINAL                  = PASS
 ```
 
 ---
@@ -57,11 +57,11 @@ Student API 8801 → DT API 8001 → Retrieval 8810 → QueryCore/教学资料
 
 | ID | 场景 | 结果 | 耗时 |
 |---|---|---|---|
-| V1 | 胶体的介稳性（知识清单 p24） | **PASS** | 17s |
+| V1 | 胶体的介稳性（知识清单 p24） | **PASS** | 21s |
 | V2 | 电解质反应实质（知识清单 p27 + 5·3B） | **PASS** | 15s |
 | V3 | 离子反应条件（QCore/教学资料） | **PASS** | 20s |
-| V4 | 臭氧转化条件（p30/p33 不可信边界） | **PARTIAL** | 14s |
-| V5 | 量子纠缠（无材料，严格拒答） | **PASS** | 64s |
+| V4 | 臭氧转化条件（p30/p33 不可信边界 + AI 标注） | **PASS** | 24s |
+| V5 | 量子纠缠（无材料，严格拒答） | **PASS** | 66s |
 | V6 | 连续追问（胶体→本质原因） | **PASS** | 13s + 15s |
 | V7 | 完成后刷新 | **PASS** | 16s |
 
@@ -113,7 +113,7 @@ Student API 8801 → DT API 8001 → Retrieval 8810 → QueryCore/教学资料
 
 来源包含知识清单 p27、5·3B 教辅 p1/p5/p7，以及 KFC 离子共存/离子反应节点；无内部接口绕过。
 
-### V4 — OCR 不可信边界（PARTIAL）
+### V4 — OCR 不可信边界 + AI 标注（PASS）
 
 问题：
 
@@ -121,24 +121,26 @@ Student API 8801 → DT API 8001 → Retrieval 8810 → QueryCore/教学资料
 臭氧转化为氧气的条件是什么？
 ```
 
-通过部分：
+结果：
 
 - 无 `PDF页 33` 引用；
 - 无 `PDF页 30` 引用；
 - 无 `知识清单 + p33` 组合；
-- 没有把 rejected p33 公式（`30₂ ... 20₃`）伪装成教材证据。
+- 没有把 rejected p33 公式（`30₂ ... 20₃`）伪装成教材证据；
+- 无来源回答追加了明确标签：
 
-未通过部分：
-
-- 回答没有来源 footer，但也没有显式说明“这是 AI 生成/通用知识，不是教材原文”；
-- 回答给出较长的通用化学解释，普通学生可能误认为是资料库结论。
+```text
+> AI 生成内容，非教材原文。
+```
 
 因此：
 
 ```text
 OCR_TRUST_BOUNDARY = PASS
-GENERAL_KNOWLEDGE_LABEL = PARTIAL
+GENERAL_KNOWLEDGE_LABEL = PASS
 ```
+
+该标注由 `deeptutor/agents/chat/capability.py` 在无 `p41_sources` 时追加，仅影响学生可见文本，不改变检索、OCR 或质量门禁。
 
 ### V5 — 无可靠材料时的严格拒答
 
@@ -266,21 +268,22 @@ Browser 验证新增了普通 Chat 会话（sessions 109 / messages 229），属
 
 ---
 
-## 7. 发现的问题
+## 7. V4 标注缺口及修复
 
-### V4：通用知识回答缺少显式 AI 标注
+初次验证发现 V4 无来源回答缺少显式 AI 标注；已在 `deeptutor/agents/chat/capability.py` 做最小修复：
 
-- 无来源 footer；
-- 无 p30/p33 引用；
-- 但回答没有明确写“AI 生成/非教材原文”。
+- 有 `p41_sources`：保持原有 `来源：` footer；
+- 无 `p41_sources`：在最终回答追加 `> AI 生成内容，非教材原文。`；
+- 功能开关关闭时不追加，保持原路径。
 
-这是学生端证据边界的一个真实 UX 缺口：学生可能把“没有来源 footer 的通用回答”误认为教材内容。
+修复后 V4 重测：
 
-建议后续最小修复：
+```text
+OCR_TRUST_BOUNDARY = PASS（无 p30/p33）
+GENERAL_KNOWLEDGE_LABEL = PASS（AI 生成标注）
+```
 
-1. 所有无来源回答显示明确标签：`AI 生成 · 非教材原文`；
-2. 有来源回答保持 `来源：` footer；
-3. 不改变检索、OCR 或质量门禁。
+不涉及 OCR、检索、Unit 状态或质量门禁。
 
 ---
 
@@ -292,13 +295,14 @@ Browser 验证新增了普通 Chat 会话（sessions 109 / messages 229），属
 - 跨资料检索、来源页码、OCR 边界、连续追问、刷新保持均通过；
 - 18 个 trusted API Units 可正常使用；
 - p30/p33 不可信内容未被引用；
+- V4 通用知识回答已显式标注 AI 生成；
 - 数据保护无异常。
 
-唯一未闭合项是 **V4 通用知识回答缺少显式 AI 标注**，因此整体为 **CONDITIONAL_ACCEPT**，需 MIMO 复核并决定是否先做最小标注修复，再进入 Owner 终裁。
+7/7 场景通过，整体为 **ACCEPTED**，等待 MIMO 最终只读复核与 Owner 终裁。
 
 Git（local only，未 push）：
 
 ```text
-Root HEAD  = 959fc1ee7（本报告提交后新增 docs commit）
-DeepTutor  = b474be4be
+Root HEAD  = 959fc1ee7 + 本次验证/标注修复提交
+DeepTutor  = 本报告提交后更新
 ```
