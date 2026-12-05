@@ -1,7 +1,7 @@
 # AGENTS.md — AITutors 项目规则
 
 > 项目级长期规则，跨会话、跨 Agent 生效。修改需 Owner 明示。
-> 最后更新：2026-12-05（Owner 裁决：根目录只保留核心模块，临时/测试产物统一归档）
+> 最后更新：2026-12-05（Owner 裁决：根目录清洁规则 + OCR API token 获取规则）
 
 ## 0. 适用范围
 
@@ -87,6 +87,19 @@ Manifest 必须能区分：
 - 不得为通过校验而改数据、改题或排除题目。
 - 不得在 DB 手工补答案绕过上游修复；修复后重导受影响 Unit。
 - DeepTutor 阶段 B 暂停，待 Owner 授权。
+
+### 5.1 OCR API token 获取（2026-12-05 Owner 裁决）
+
+1. `OCR_API_TOKEN` 位于 **Windows User 环境变量**，不是 DSH 进程环境变量。
+2. 调用 Preprocessing PaddleOCR-VL-1.6 API 前，先读取并注入当前进程：
+
+```powershell
+$env:OCR_API_TOKEN = [Environment]::GetEnvironmentVariable('OCR_API_TOKEN','User')
+```
+
+3. 不要使用 `ARCHIVE/Aitutors-preprocessing/data/.ocr_config` 中的旧 token；它曾返回 401。
+4. 若 API 返回 401，先检查 process / User 环境变量差异，不得改用 Windows OCR 或本地 Paddle fallback。
+5. 不得把 token 值写入仓库、日志、报告或聊天记录。
 
 ## 6. Question 交付标准与源元素关联原则（2026-11-13 Owner 裁决）
 
@@ -205,6 +218,7 @@ Manifest 必须能区分：
 | 2026-11-19 | 新增 §6.9：`OCR_SOURCE_ERROR` 作为独立 Admission 阻断原因（pending）；禁止下游补句/替换/隐藏/重绘；OCR API 更新后重跑，不在旧 Revision 修订 | Owner 会话裁决（Q5/Q13/Q14 OCR 归因） |
 | 2026-11-30 | 新增 §7：项目记忆协议（`.agents/memory/`：notes → checkpoint → MEMORY.md，稳定条目才提升；记忆是索引非事实源）；原 §7 变更记录顺延为 §8 | Owner 会话裁决 |
 | 2026-12-05 | 新增 §9：根目录清洁规则；根目录只保留核心模块与项目级配置，临时/测试/日志/截图统一移入 `ARCHIVE/root-cleanup-YYYY-MM-DD/` | Owner 会话裁决 |
+| 2026-12-05 | 新增 §5.1：OCR_API_TOKEN 位于 Windows User 环境变量；调用 AIStudio API 前注入进程，不使用 ARCHIVE 旧 token，不记录 token 值 | Owner 会话裁决 |
 
 ## 9. 根目录清洁规则（2026-12-05 Owner 裁决）
 
