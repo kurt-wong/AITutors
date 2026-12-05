@@ -2,3 +2,4 @@
 _pytest_tmp/
 results/.cache.jsonl
 results/.cache_dual.jsonl
+results/.cache_v3.jsonl
