@@ -1,0 +1,4909 @@
+{
+ "reasons": {
+  "QUESTION_OUTSIDE_COVERAGE": 29,
+  "RETRIEVAL_MISS_RANKED_WRONG": 6,
+  "OK": 73,
+  "FIXED_BY_RELAXED_FALLBACK": 9,
+  "RETRIEVAL_MISS_EMPTY_AFTER_GATE": 3
+ },
+ "rows": [
+  {
+   "question_id": "Q001",
+   "subject": "语文",
+   "question": "文言文虚词“之”的用法有哪些？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     54,
+     0.3287
+    ]
+   ]
+  },
+  {
+   "question_id": "Q002",
+   "subject": "语文",
+   "question": "病句辨析的常见方法是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    53,
+    54,
+    59,
+    67
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_RANKED_WRONG",
+   "top_pages": [
+    [
+     40,
+     0.2815
+    ]
+   ]
+  },
+  {
+   "question_id": "Q003",
+   "subject": "语文",
+   "question": "古诗词鉴赏有哪些表达技巧？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     20,
+     0.245
+    ],
+    [
+     35,
+     0.23
+    ],
+    [
+     71,
+     0.23
+    ]
+   ]
+  },
+  {
+   "question_id": "Q004",
+   "subject": "语文",
+   "question": "议论文作文如何安排结构？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    27,
+    35
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     27,
+     0.3615
+    ],
+    [
+     35,
+     0.2919
+    ]
+   ]
+  },
+  {
+   "question_id": "Q005",
+   "subject": "语文",
+   "question": "常见修辞手法及其作用是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    23,
+    24,
+    26,
+    61,
+    75,
+    75,
+    77,
+    80,
+    82,
+    84,
+    86,
+    86,
+    99
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     86,
+     0.2894
+    ],
+    [
+     40,
+     0.2638
+    ],
+    [
+     23,
+     0.2481
+    ]
+   ]
+  },
+  {
+   "question_id": "Q006",
+   "subject": "语文",
+   "question": "文言文断句的方法是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     38,
+     0.2744
+    ],
+    [
+     15,
+     0.2558
+    ],
+    [
+     30,
+     0.2433
+    ]
+   ]
+  },
+  {
+   "question_id": "Q007",
+   "subject": "语文",
+   "question": "现代文阅读中标题有什么作用？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    32,
+    35,
+    36,
+    38,
+    41,
+    24
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_RANKED_WRONG",
+   "top_pages": [
+    [
+     47,
+     0.1902
+    ],
+    [
+     86,
+     0.1821
+    ],
+    [
+     25,
+     0.1729
+    ]
+   ]
+  },
+  {
+   "question_id": "Q008",
+   "subject": "语文",
+   "question": "诗歌鉴赏如何分析意象？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    76
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_RANKED_WRONG",
+   "top_pages": [
+    [
+     86,
+     0.3714
+    ],
+    [
+     86,
+     0.347
+    ]
+   ]
+  },
+  {
+   "question_id": "Q009",
+   "subject": "语文",
+   "question": "语言运用得体要注意什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    87,
+    91,
+    91,
+    92,
+    92
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_RANKED_WRONG",
+   "top_pages": [
+    [
+     95,
+     0.4133
+    ],
+    [
+     100,
+     0.3945
+    ],
+    [
+     40,
+     0.331
+    ]
+   ]
+  },
+  {
+   "question_id": "Q010",
+   "subject": "语文",
+   "question": "小说人物形象如何分析？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    43,
+    25
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     43,
+     0.3738
+    ],
+    [
+     25,
+     0.354
+    ]
+   ]
+  },
+  {
+   "question_id": "Q011",
+   "subject": "数学",
+   "question": "如何判断函数的单调性？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    76,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    28,
+    33,
+    34,
+    35,
+    36,
+    38,
+    41,
+    45,
+    50,
+    61,
+    62,
+    64,
+    70,
+    71,
+    76,
+    79,
+    81,
+    82,
+    84,
+    86,
+    88,
+    89,
+    90,
+    93,
+    94,
+    106,
+    107,
+    110,
+    139,
+    140,
+    142,
+    185,
+    206,
+    238,
+    355
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     107,
+     0.6467
+    ],
+    [
+     28,
+     0.6084
+    ],
+    [
+     90,
+     0.5945
+    ]
+   ]
+  },
+  {
+   "question_id": "Q012",
+   "subject": "数学",
+   "question": "三角函数诱导公式有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    5,
+    123,
+    124,
+    126,
+    136,
+    139,
+    152
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     124,
+     0.5221
+    ],
+    [
+     5,
+     0.521
+    ],
+    [
+     120,
+     0.3596
+    ]
+   ]
+  },
+  {
+   "question_id": "Q013",
+   "subject": "数学",
+   "question": "等差数列的通项公式是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    7,
+    8,
+    182,
+    184,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    204,
+    205,
+    212,
+    213,
+    216,
+    217,
+    218,
+    220,
+    221,
+    222,
+    224,
+    225,
+    226,
+    227,
+    332,
+    352,
+    394
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     182,
+     0.6973
+    ],
+    [
+     8,
+     0.601
+    ],
+    [
+     222,
+     0.5764
+    ]
+   ]
+  },
+  {
+   "question_id": "Q014",
+   "subject": "数学",
+   "question": "等比数列前n项和怎么求？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    8,
+    101,
+    184,
+    185,
+    192,
+    193,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    224,
+    225,
+    227,
+    332,
+    352
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     221,
+     0.574
+    ],
+    [
+     209,
+     0.543
+    ],
+    [
+     8,
+     0.4886
+    ]
+   ]
+  },
+  {
+   "question_id": "Q015",
+   "subject": "数学",
+   "question": "如何用导数求切线方程？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    12,
+    13,
+    97,
+    103,
+    104,
+    105,
+    106,
+    108,
+    109,
+    111,
+    113,
+    115,
+    310,
+    314,
+    315,
+    316,
+    354,
+    374,
+    376
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     4,
+     0.4722
+    ],
+    [
+     104,
+     0.469
+    ],
+    [
+     376,
+     0.3899
+    ]
+   ]
+  },
+  {
+   "question_id": "Q016",
+   "subject": "数学",
+   "question": "椭圆的离心率怎么求？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    12,
+    13,
+    321,
+    325,
+    327,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    341,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    379
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     333,
+     0.5491
+    ],
+    [
+     332,
+     0.5469
+    ],
+    [
+     329,
+     0.5305
+    ]
+   ]
+  },
+  {
+   "question_id": "Q017",
+   "subject": "数学",
+   "question": "平面向量数量积怎么计算？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    7,
+    166,
+    167,
+    171
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     7,
+     0.5229
+    ],
+    [
+     166,
+     0.471
+    ],
+    [
+     171,
+     0.3671
+    ]
+   ]
+  },
+  {
+   "question_id": "Q018",
+   "subject": "数学",
+   "question": "一元二次不等式怎么解？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    41,
+    66,
+    3,
+    9,
+    10,
+    28,
+    34,
+    41,
+    42,
+    66,
+    82,
+    83,
+    84,
+    86,
+    94,
+    107,
+    113,
+    146,
+    153,
+    156,
+    185,
+    199,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    238,
+    241,
+    242,
+    251
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     230,
+     0.5675
+    ],
+    [
+     3,
+     0.5468
+    ],
+    [
+     66,
+     0.5323
+    ]
+   ]
+  },
+  {
+   "question_id": "Q019",
+   "subject": "数学",
+   "question": "古典概型概率怎么计算？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    14,
+    403,
+    404
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     14,
+     0.4625
+    ],
+    [
+     403,
+     0.459
+    ],
+    [
+     404,
+     0.374
+    ]
+   ]
+  },
+  {
+   "question_id": "Q020",
+   "subject": "数学",
+   "question": "线面平行的判定定理是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    10,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     260,
+     0.5704
+    ],
+    [
+     10,
+     0.5557
+    ],
+    [
+     259,
+     0.5552
+    ]
+   ]
+  },
+  {
+   "question_id": "Q021",
+   "subject": "物理",
+   "question": "牛顿第二定律的表达式和适用条件是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    44,
+    5,
+    10,
+    11
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     44,
+     0.2883
+    ],
+    [
+     5,
+     0.2652
+    ],
+    [
+     10,
+     0.2527
+    ]
+   ]
+  },
+  {
+   "question_id": "Q022",
+   "subject": "物理",
+   "question": "动能定理的内容是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    10,
+    6,
+    12
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     10,
+     0.3403
+    ],
+    [
+     11,
+     0.3301
+    ],
+    [
+     6,
+     0.3021
+    ]
+   ]
+  },
+  {
+   "question_id": "Q023",
+   "subject": "物理",
+   "question": "机械能守恒的条件是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    6
+   ],
+   "gold_rank_before": 2,
+   "gold_rank_after": 2,
+   "reason": "OK",
+   "top_pages": [
+    [
+     4,
+     0.2742
+    ],
+    [
+     6,
+     0.2731
+    ],
+    [
+     7,
+     0.2649
+    ]
+   ]
+  },
+  {
+   "question_id": "Q024",
+   "subject": "物理",
+   "question": "电场强度怎么定义？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    7,
+    8,
+    10,
+    6,
+    8
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     8,
+     0.3865
+    ],
+    [
+     9,
+     0.3749
+    ],
+    [
+     6,
+     0.3572
+    ]
+   ]
+  },
+  {
+   "question_id": "Q025",
+   "subject": "物理",
+   "question": "带电粒子在磁场中如何运动？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     3,
+     0.6639
+    ],
+    [
+     2,
+     0.6611
+    ],
+    [
+     2,
+     0.6608
+    ]
+   ]
+  },
+  {
+   "question_id": "Q026",
+   "subject": "物理",
+   "question": "楞次定律怎么判断感应电流方向？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     2,
+     0.335
+    ],
+    [
+     2,
+     0.3341
+    ],
+    [
+     11,
+     0.3045
+    ]
+   ]
+  },
+  {
+   "question_id": "Q027",
+   "subject": "物理",
+   "question": "光的折射定律是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     62,
+     0.252
+    ],
+    [
+     51,
+     0.2471
+    ]
+   ]
+  },
+  {
+   "question_id": "Q028",
+   "subject": "物理",
+   "question": "动量守恒的条件是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     4,
+     0.3013
+    ]
+   ]
+  },
+  {
+   "question_id": "Q029",
+   "subject": "物理",
+   "question": "平抛运动怎么分解？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    83,
+    83,
+    86,
+    87,
+    7,
+    13,
+    6
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     83,
+     0.4818
+    ],
+    [
+     7,
+     0.4678
+    ],
+    [
+     8,
+     0.4537
+    ]
+   ]
+  },
+  {
+   "question_id": "Q030",
+   "subject": "物理",
+   "question": "伏安法测电阻怎么连接电路？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q031",
+   "subject": "化学",
+   "question": "氧化还原反应的本质是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    5,
+    10,
+    12,
+    21,
+    23,
+    24,
+    25,
+    32,
+    33,
+    40,
+    41,
+    44,
+    46,
+    47,
+    52,
+    57,
+    58,
+    59,
+    73,
+    74,
+    87,
+    88,
+    93,
+    94,
+    95,
+    110,
+    118,
+    130,
+    143,
+    165,
+    167,
+    178,
+    179,
+    180,
+    181,
+    182,
+    182,
+    185,
+    186,
+    187,
+    203,
+    261,
+    264,
+    273,
+    275,
+    292,
+    294,
+    310,
+    312,
+    313,
+    314,
+    315,
+    316,
+    316,
+    317,
+    318,
+    319,
+    321,
+    322,
+    327,
+    335,
+    338,
+    351,
+    362,
+    365,
+    367,
+    370,
+    372,
+    375,
+    379,
+    399,
+    400,
+    401,
+    402,
+    435,
+    439,
+    454,
+    484,
+    489,
+    494,
+    495,
+    11,
+    23,
+    27,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    39,
+    40,
+    41,
+    43,
+    44,
+    62,
+    63,
+    64,
+    80,
+    92,
+    101,
+    105,
+    120,
+    160,
+    161,
+    162,
+    170,
+    173,
+    176,
+    195,
+    201,
+    4,
+    33,
+    34
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     62,
+     0.6291
+    ],
+    [
+     95,
+     0.6288
+    ],
+    [
+     315,
+     0.6232
+    ]
+   ]
+  },
+  {
+   "question_id": "Q032",
+   "subject": "化学",
+   "question": "离子方程式怎么写？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    12,
+    32,
+    33,
+    40,
+    46,
+    59,
+    77,
+    92,
+    112,
+    142,
+    172,
+    173,
+    173,
+    175,
+    176,
+    177,
+    177,
+    178,
+    182,
+    185,
+    186,
+    198,
+    205,
+    242,
+    248,
+    250,
+    270,
+    281,
+    302,
+    313,
+    328,
+    331,
+    338,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    366,
+    375,
+    400,
+    401,
+    428,
+    433,
+    439,
+    442,
+    452,
+    453,
+    467,
+    469,
+    496,
+    22,
+    27,
+    28,
+    29,
+    30,
+    52,
+    54,
+    57,
+    62,
+    75,
+    77,
+    94,
+    95,
+    105,
+    114,
+    170,
+    194,
+    1,
+    3,
+    6,
+    14,
+    17,
+    29
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     28,
+     0.5926
+    ],
+    [
+     177,
+     0.583
+    ],
+    [
+     12,
+     0.5826
+    ]
+   ]
+  },
+  {
+   "question_id": "Q033",
+   "subject": "化学",
+   "question": "化学平衡移动的影响因素有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    61,
+    69,
+    70,
+    108,
+    109,
+    111,
+    143,
+    192,
+    200,
+    302,
+    465,
+    69,
+    180,
+    181,
+    188,
+    190,
+    191,
+    193,
+    194
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     192,
+     0.5909
+    ],
+    [
+     69,
+     0.484
+    ],
+    [
+     70,
+     0.4677
+    ]
+   ]
+  },
+  {
+   "question_id": "Q034",
+   "subject": "化学",
+   "question": "原电池的工作原理是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    24,
+    40,
+    85,
+    143,
+    150,
+    164,
+    181,
+    186,
+    187,
+    187,
+    188,
+    189,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    356,
+    399,
+    460,
+    461,
+    487,
+    38,
+    70,
+    160,
+    161,
+    162,
+    163,
+    164,
+    166,
+    167,
+    170,
+    171,
+    172,
+    173,
+    176,
+    1,
+    2,
+    4,
+    4,
+    5,
+    9,
+    11,
+    12
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     321,
+     0.6168
+    ],
+    [
+     160,
+     0.593
+    ],
+    [
+     166,
+     0.5602
+    ]
+   ]
+  },
+  {
+   "question_id": "Q035",
+   "subject": "化学",
+   "question": "电解池的电极反应怎么写？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    5,
+    7,
+    9,
+    21,
+    22,
+    24,
+    32,
+    33,
+    40,
+    41,
+    42,
+    52,
+    52,
+    53,
+    71,
+    80,
+    81,
+    86,
+    87,
+    88,
+    92,
+    106,
+    110,
+    111,
+    112,
+    124,
+    143,
+    150,
+    167,
+    168,
+    169,
+    170,
+    172,
+    172,
+    173,
+    173,
+    174,
+    176,
+    177,
+    177,
+    178,
+    181,
+    185,
+    186,
+    187,
+    187,
+    188,
+    188,
+    189,
+    201,
+    205,
+    269,
+    293,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    328,
+    329,
+    330,
+    331,
+    332,
+    344,
+    347,
+    354,
+    399,
+    400,
+    401,
+    405,
+    406,
+    426,
+    428,
+    434,
+    444,
+    447,
+    453,
+    460,
+    461,
+    462,
+    463,
+    466,
+    487,
+    496,
+    6,
+    7,
+    10,
+    15,
+    21,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    38,
+    51,
+    53,
+    55,
+    57,
+    62,
+    63,
+    66,
+    68,
+    69,
+    74,
+    119,
+    160,
+    161,
+    162,
+    163,
+    164,
+    166,
+    166,
+    167,
+    168,
+    169,
+    169,
+    170,
+    171,
+    172,
+    172,
+    173,
+    174,
+    188,
+    189,
+    190,
+    191,
+    195,
+    198,
+    208,
+    209,
+    211,
+    213,
+    233,
+    316,
+    1,
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    26,
+    26,
+    27,
+    29
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     164,
+     0.5958
+    ],
+    [
+     170,
+     0.576
+    ],
+    [
+     166,
+     0.5617
+    ]
+   ]
+  },
+  {
+   "question_id": "Q036",
+   "subject": "化学",
+   "question": "常见有机物官能团有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    18,
+    35,
+    82,
+    91,
+    143,
+    394,
+    395,
+    399,
+    430,
+    436,
+    497,
+    214,
+    233,
+    241,
+    241,
+    242,
+    243,
+    249,
+    249,
+    251,
+    255,
+    258,
+    260,
+    273,
+    275,
+    280,
+    281,
+    285,
+    292,
+    295,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    315
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     242,
+     0.5087
+    ],
+    [
+     243,
+     0.4426
+    ],
+    [
+     301,
+     0.4326
+    ]
+   ]
+  },
+  {
+   "question_id": "Q037",
+   "subject": "化学",
+   "question": "物质的量相关计算怎么做？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    12,
+    20,
+    21,
+    21,
+    22,
+    22,
+    24,
+    25,
+    27,
+    47,
+    51,
+    53,
+    53,
+    55,
+    56,
+    61,
+    62,
+    63,
+    67,
+    70,
+    71,
+    72,
+    73,
+    74,
+    80,
+    96,
+    97,
+    109,
+    137,
+    142,
+    143,
+    150,
+    151,
+    151,
+    152,
+    152,
+    153,
+    153,
+    154,
+    154,
+    154,
+    155,
+    155,
+    162,
+    171,
+    174,
+    174,
+    175,
+    186,
+    191,
+    192,
+    193,
+    193,
+    194,
+    194,
+    195,
+    196,
+    197,
+    225,
+    231,
+    233,
+    234,
+    256,
+    282,
+    282,
+    283,
+    283,
+    284,
+    286,
+    287,
+    288,
+    288,
+    288,
+    288,
+    289,
+    290,
+    291,
+    296,
+    301,
+    302,
+    303,
+    306,
+    307,
+    308,
+    309,
+    310,
+    312,
+    313,
+    314,
+    322,
+    325,
+    329,
+    332,
+    337,
+    339,
+    341,
+    345,
+    348,
+    349,
+    351,
+    354,
+    355,
+    356,
+    358,
+    358,
+    371,
+    372,
+    374,
+    377,
+    387,
+    389,
+    391,
+    394,
+    400,
+    401,
+    402,
+    426,
+    429,
+    431,
+    435,
+    440,
+    441,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    455,
+    456,
+    457,
+    460,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    473,
+    474,
+    476,
+    477,
+    478,
+    496,
+    497,
+    15,
+    16,
+    17,
+    19,
+    22,
+    24,
+    30,
+    32,
+    40,
+    45,
+    94,
+    100,
+    153,
+    155,
+    156,
+    158,
+    174,
+    174,
+    175,
+    178,
+    179,
+    182,
+    183,
+    184,
+    185,
+    186,
+    188,
+    191,
+    207,
+    224,
+    238,
+    258,
+    265,
+    282,
+    336,
+    337,
+    337,
+    343,
+    5,
+    8,
+    11,
+    14,
+    15,
+    16,
+    60,
+    60
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     341,
+     0.4495
+    ],
+    [
+     174,
+     0.449
+    ],
+    [
+     156,
+     0.4346
+    ]
+   ]
+  },
+  {
+   "question_id": "Q038",
+   "subject": "化学",
+   "question": "元素周期律有哪些表现？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    37,
+    58,
+    97,
+    98,
+    162,
+    163,
+    163,
+    165,
+    227,
+    237,
+    237,
+    244,
+    245,
+    246,
+    248,
+    249,
+    258,
+    276,
+    399,
+    458,
+    105,
+    116,
+    117,
+    118,
+    77,
+    88,
+    91
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     88,
+     0.5243
+    ],
+    [
+     116,
+     0.4584
+    ],
+    [
+     237,
+     0.4482
+    ]
+   ]
+  },
+  {
+   "question_id": "Q039",
+   "subject": "化学",
+   "question": "盐类水解的规律是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    5,
+    7,
+    11,
+    12,
+    17,
+    17,
+    18,
+    21,
+    22,
+    27,
+    28,
+    31,
+    33,
+    34,
+    40,
+    41,
+    42,
+    46,
+    47,
+    51,
+    51,
+    52,
+    53,
+    67,
+    71,
+    80,
+    94,
+    112,
+    113,
+    130,
+    133,
+    136,
+    137,
+    142,
+    149,
+    167,
+    170,
+    173,
+    173,
+    174,
+    174,
+    175,
+    175,
+    176,
+    178,
+    204,
+    205,
+    224,
+    264,
+    275,
+    347,
+    352,
+    364,
+    366,
+    390,
+    391,
+    392,
+    402,
+    429,
+    450,
+    453,
+    466,
+    467,
+    468,
+    469,
+    470,
+    473,
+    475,
+    476,
+    477,
+    485,
+    485,
+    491,
+    494,
+    496,
+    497,
+    498,
+    499,
+    21,
+    22,
+    23,
+    27,
+    30,
+    31,
+    45,
+    46,
+    46,
+    50,
+    51,
+    52,
+    55,
+    56,
+    57,
+    58,
+    60,
+    61,
+    62,
+    67,
+    74,
+    114,
+    127,
+    152,
+    159,
+    180,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    228,
+    229,
+    230,
+    231,
+    231,
+    232,
+    233,
+    233,
+    234,
+    247,
+    267,
+    268,
+    279,
+    280,
+    280,
+    285,
+    290,
+    291,
+    292,
+    292,
+    293,
+    293,
+    295,
+    303,
+    304,
+    305,
+    306,
+    312,
+    316,
+    338,
+    6
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     33,
+     0.5332
+    ],
+    [
+     175,
+     0.5255
+    ],
+    [
+     4,
+     0.4964
+    ]
+   ]
+  },
+  {
+   "question_id": "Q040",
+   "subject": "化学",
+   "question": "气体摩尔体积是多少？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    21,
+    51,
+    96,
+    97,
+    150,
+    151,
+    152,
+    152,
+    286,
+    287,
+    301,
+    302,
+    402,
+    17,
+    24
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     287,
+     0.617
+    ],
+    [
+     152,
+     0.6057
+    ],
+    [
+     17,
+     0.5542
+    ]
+   ]
+  },
+  {
+   "question_id": "Q041",
+   "subject": "生物",
+   "question": "光合作用的光反应和暗反应是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    23,
+    24,
+    32,
+    92,
+    95,
+    96,
+    98,
+    98,
+    99,
+    99,
+    99,
+    100,
+    25,
+    26
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     99,
+     0.4145
+    ],
+    [
+     96,
+     0.4024
+    ],
+    [
+     98,
+     0.3639
+    ]
+   ]
+  },
+  {
+   "question_id": "Q042",
+   "subject": "生物",
+   "question": "细胞呼吸的过程是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    86,
+    86,
+    90,
+    92
+   ],
+   "gold_rank_before": 4,
+   "gold_rank_after": 4,
+   "reason": "OK",
+   "top_pages": [
+    [
+     88,
+     0.4465
+    ],
+    [
+     88,
+     0.4442
+    ],
+    [
+     57,
+     0.4046
+    ]
+   ]
+  },
+  {
+   "question_id": "Q043",
+   "subject": "生物",
+   "question": "基因分离定律的实质是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    5
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     5,
+     0.2859
+    ]
+   ]
+  },
+  {
+   "question_id": "Q044",
+   "subject": "生物",
+   "question": "伴性遗传有什么特点？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    1,
+    2,
+    2,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     2,
+     0.4805
+    ],
+    [
+     2,
+     0.4164
+    ],
+    [
+     1,
+     0.3879
+    ]
+   ]
+  },
+  {
+   "question_id": "Q045",
+   "subject": "生物",
+   "question": "DNA复制的过程是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     15,
+     0.5069
+    ],
+    [
+     17,
+     0.4072
+    ],
+    [
+     16,
+     0.359
+    ]
+   ]
+  },
+  {
+   "question_id": "Q046",
+   "subject": "生物",
+   "question": "蛋白质合成包括哪些步骤？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    56
+   ],
+   "gold_rank_before": 4,
+   "gold_rank_after": 4,
+   "reason": "OK",
+   "top_pages": [
+    [
+     17,
+     0.4055
+    ],
+    [
+     57,
+     0.3919
+    ],
+    [
+     60,
+     0.3809
+    ]
+   ]
+  },
+  {
+   "question_id": "Q047",
+   "subject": "生物",
+   "question": "生态系统能量流动的特点是什么？",
+   "gold_grade": "E2",
+   "gold_pages": [
+    25
+   ],
+   "gold_rank_before": 3,
+   "gold_rank_after": 3,
+   "reason": "OK",
+   "top_pages": [
+    [
+     24,
+     0.2997
+    ],
+    [
+     19,
+     0.2991
+    ],
+    [
+     25,
+     0.2946
+    ]
+   ]
+  },
+  {
+   "question_id": "Q048",
+   "subject": "生物",
+   "question": "酶的特性有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    25,
+    45,
+    50,
+    57,
+    57,
+    58,
+    58,
+    59,
+    60,
+    67,
+    75,
+    77,
+    79,
+    79,
+    82,
+    83,
+    84,
+    88,
+    97,
+    99,
+    99,
+    4,
+    8,
+    9,
+    10,
+    10,
+    15,
+    16
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     58,
+     0.3593
+    ]
+   ]
+  },
+  {
+   "question_id": "Q049",
+   "subject": "生物",
+   "question": "细胞膜的结构和功能是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    19,
+    35,
+    42,
+    47,
+    48,
+    48,
+    49,
+    49,
+    53,
+    56,
+    57,
+    57,
+    58,
+    59,
+    69,
+    5,
+    5
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     59,
+     0.464
+    ],
+    [
+     35,
+     0.4334
+    ],
+    [
+     49,
+     0.4316
+    ]
+   ]
+  },
+  {
+   "question_id": "Q050",
+   "subject": "生物",
+   "question": "免疫调节的过程是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     57,
+     0.3046
+    ]
+   ]
+  },
+  {
+   "question_id": "Q051",
+   "subject": "政治",
+   "question": "我国人民代表大会制度的基本内容是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     31,
+     0.389
+    ],
+    [
+     84,
+     0.3414
+    ],
+    [
+     54,
+     0.3394
+    ]
+   ]
+  },
+  {
+   "question_id": "Q052",
+   "subject": "政治",
+   "question": "我国基本经济制度包括哪些内容？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    54
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     54,
+     0.4349
+    ],
+    [
+     84,
+     0.3699
+    ],
+    [
+     31,
+     0.365
+    ]
+   ]
+  },
+  {
+   "question_id": "Q053",
+   "subject": "历史",
+   "question": "辛亥革命的历史意义是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    96,
+    97,
+    23,
+    24
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     97,
+     0.4735
+    ],
+    [
+     23,
+     0.4127
+    ],
+    [
+     24,
+     0.3517
+    ]
+   ]
+  },
+  {
+   "question_id": "Q054",
+   "subject": "历史",
+   "question": "秦朝中央集权制度的特点是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    31,
+    32,
+    32,
+    35,
+    36,
+    37,
+    37,
+    38,
+    42,
+    47,
+    48,
+    49,
+    54,
+    56,
+    57,
+    58,
+    76,
+    96,
+    7,
+    12,
+    14,
+    15,
+    38
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     32,
+     0.5758
+    ],
+    [
+     31,
+     0.4705
+    ],
+    [
+     37,
+     0.4517
+    ]
+   ]
+  },
+  {
+   "question_id": "Q055",
+   "subject": "地理",
+   "question": "等高线地形图如何判读？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    1,
+    3,
+    3,
+    4,
+    5,
+    6,
+    9,
+    12,
+    13,
+    14,
+    21,
+    23,
+    25,
+    25,
+    25,
+    76
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     3,
+     0.6213
+    ],
+    [
+     25,
+     0.5638
+    ],
+    [
+     21,
+     0.5386
+    ]
+   ]
+  },
+  {
+   "question_id": "Q056",
+   "subject": "地理",
+   "question": "洋流对气候有什么影响？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    6,
+    15,
+    53,
+    61,
+    62,
+    62,
+    63,
+    63
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     63,
+     0.3643
+    ],
+    [
+     63,
+     0.3367
+    ],
+    [
+     56,
+     0.3157
+    ]
+   ]
+  },
+  {
+   "question_id": "Q057",
+   "subject": "英语",
+   "question": "什么是定语从句？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q058",
+   "subject": "英语",
+   "question": "非谓语动词有哪些形式？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q059",
+   "subject": "英语",
+   "question": "现在完成时和一般过去时有什么区别？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q060",
+   "subject": "英语",
+   "question": "虚拟语气怎么用？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q061",
+   "subject": "数学",
+   "question": "二次函数的最大值怎么求？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    3,
+    9,
+    28,
+    30,
+    31,
+    34,
+    36,
+    37,
+    49,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    73,
+    79,
+    89,
+    90,
+    107,
+    110,
+    111,
+    138,
+    140,
+    142,
+    146,
+    147,
+    148,
+    149,
+    153,
+    156,
+    173,
+    174,
+    194,
+    196,
+    199,
+    200,
+    211,
+    233,
+    236,
+    240,
+    242,
+    251,
+    252,
+    298,
+    311,
+    312,
+    319,
+    327,
+    328,
+    343,
+    344,
+    351,
+    355,
+    388,
+    392,
+    397,
+    409,
+    411,
+    412
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     149,
+     0.5477
+    ],
+    [
+     199,
+     0.4871
+    ],
+    [
+     65,
+     0.4814
+    ]
+   ]
+  },
+  {
+   "question_id": "Q062",
+   "subject": "数学",
+   "question": "指数函数的图像有什么特点？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    3,
+    4,
+    6,
+    28,
+    30,
+    33,
+    36,
+    38,
+    39,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    55,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    77,
+    78,
+    79,
+    80,
+    81,
+    84,
+    87,
+    89,
+    91,
+    96,
+    104,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    146,
+    147,
+    148,
+    185,
+    189,
+    194,
+    202,
+    233,
+    295,
+    319,
+    406,
+    409
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     81,
+     0.4898
+    ],
+    [
+     3,
+     0.4429
+    ],
+    [
+     69,
+     0.4353
+    ]
+   ]
+  },
+  {
+   "question_id": "Q063",
+   "subject": "数学",
+   "question": "对数的运算法则有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    3,
+    4,
+    24,
+    25,
+    28,
+    36,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    89,
+    96,
+    97,
+    100,
+    216,
+    217
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     4,
+     0.4048
+    ],
+    [
+     25,
+     0.3873
+    ],
+    [
+     3,
+     0.3845
+    ]
+   ]
+  },
+  {
+   "question_id": "Q064",
+   "subject": "数学",
+   "question": "直线与圆的位置关系怎么判断？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    7,
+    11,
+    12,
+    13,
+    171,
+    300,
+    301,
+    309,
+    313,
+    314,
+    315,
+    317,
+    318,
+    319,
+    362
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     314,
+     0.6189
+    ],
+    [
+     309,
+     0.5707
+    ],
+    [
+     313,
+     0.5669
+    ]
+   ]
+  },
+  {
+   "question_id": "Q065",
+   "subject": "数学",
+   "question": "随机抽样有哪些方法？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    391
+   ],
+   "gold_rank_before": 2,
+   "gold_rank_after": 2,
+   "reason": "OK",
+   "top_pages": [
+    [
+     394,
+     0.4647
+    ],
+    [
+     391,
+     0.4147
+    ],
+    [
+     407,
+     0.3809
+    ]
+   ]
+  },
+  {
+   "question_id": "Q066",
+   "subject": "物理",
+   "question": "摩擦力的方向怎么判断？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    37,
+    43,
+    43,
+    44,
+    46,
+    48,
+    50,
+    51,
+    51,
+    56,
+    57,
+    58,
+    62,
+    63,
+    63,
+    64,
+    68,
+    69,
+    74,
+    77,
+    77,
+    78,
+    79,
+    79,
+    80,
+    81,
+    82,
+    83,
+    86,
+    87,
+    98,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     64,
+     0.5066
+    ],
+    [
+     48,
+     0.4553
+    ],
+    [
+     2,
+     0.4551
+    ]
+   ]
+  },
+  {
+   "question_id": "Q067",
+   "subject": "物理",
+   "question": "电场线有什么特点？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    19,
+    79,
+    81,
+    86,
+    87,
+    95,
+    1,
+    1,
+    2,
+    3,
+    8,
+    9,
+    13,
+    1,
+    1,
+    5
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     8,
+     0.376
+    ],
+    [
+     9,
+     0.3648
+    ]
+   ]
+  },
+  {
+   "question_id": "Q068",
+   "subject": "物理",
+   "question": "电容的定义式是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    43,
+    44,
+    63,
+    73,
+    1,
+    2,
+    1
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     44,
+     0.2676
+    ],
+    [
+     1,
+     0.2525
+    ],
+    [
+     1,
+     0.2505
+    ]
+   ]
+  },
+  {
+   "question_id": "Q069",
+   "subject": "物理",
+   "question": "变压器的原理是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    57,
+    79,
+    9,
+    10,
+    11,
+    9,
+    11,
+    12
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     11,
+     0.2391
+    ],
+    [
+     13,
+     0.232
+    ],
+    [
+     9,
+     0.2357
+    ]
+   ]
+  },
+  {
+   "question_id": "Q070",
+   "subject": "物理",
+   "question": "核反应方程怎么写？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_EMPTY_AFTER_GATE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q071",
+   "subject": "化学",
+   "question": "物质的分类方法有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    24,
+    24,
+    55,
+    67,
+    69,
+    81,
+    87,
+    88,
+    95,
+    101,
+    106,
+    110,
+    123,
+    146,
+    148,
+    166,
+    168,
+    168,
+    169,
+    187,
+    215,
+    365,
+    394,
+    395,
+    479,
+    484,
+    490,
+    6,
+    7,
+    14,
+    69,
+    73,
+    107,
+    110,
+    128,
+    137,
+    158,
+    162,
+    166,
+    215,
+    230,
+    231,
+    236,
+    237,
+    241,
+    242,
+    268,
+    276,
+    285,
+    287,
+    288,
+    290,
+    291,
+    292,
+    296,
+    20,
+    20,
+    20,
+    24,
+    94
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     67,
+     0.5419
+    ],
+    [
+     95,
+     0.4599
+    ],
+    [
+     319,
+     0.451
+    ]
+   ]
+  },
+  {
+   "question_id": "Q072",
+   "subject": "化学",
+   "question": "离子共存问题怎么判断？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    5,
+    10,
+    11,
+    12,
+    12,
+    32,
+    41,
+    44,
+    45,
+    46,
+    47,
+    71,
+    175,
+    178,
+    204,
+    322,
+    338,
+    338,
+    342,
+    369,
+    374,
+    401,
+    405,
+    427,
+    440,
+    453,
+    454,
+    455,
+    494,
+    495,
+    25,
+    30,
+    31,
+    32,
+    60,
+    62,
+    93,
+    105,
+    178,
+    188,
+    29
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     11,
+     0.5413
+    ],
+    [
+     45,
+     0.5399
+    ],
+    [
+     405,
+     0.4835
+    ]
+   ]
+  },
+  {
+   "question_id": "Q073",
+   "subject": "化学",
+   "question": "气体摩尔体积是多少？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    7,
+    8,
+    20,
+    21,
+    21,
+    42,
+    43,
+    51,
+    62,
+    63,
+    96,
+    97,
+    142,
+    150,
+    151,
+    152,
+    152,
+    153,
+    181,
+    196,
+    224,
+    258,
+    284,
+    286,
+    287,
+    289,
+    290,
+    291,
+    301,
+    302,
+    312,
+    316,
+    327,
+    339,
+    354,
+    365,
+    402,
+    426,
+    438,
+    447,
+    448,
+    450,
+    451,
+    453,
+    456,
+    461,
+    496,
+    16,
+    17,
+    22,
+    24,
+    97,
+    129,
+    133,
+    157,
+    239,
+    3
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     287,
+     0.617
+    ],
+    [
+     152,
+     0.6057
+    ],
+    [
+     17,
+     0.5542
+    ]
+   ]
+  },
+  {
+   "question_id": "Q074",
+   "subject": "化学",
+   "question": "酯化反应的条件是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    5,
+    9,
+    17,
+    18,
+    19,
+    20,
+    23,
+    26,
+    27,
+    30,
+    31,
+    32,
+    41,
+    67,
+    73,
+    74,
+    76,
+    87,
+    94,
+    95,
+    118,
+    122,
+    132,
+    135,
+    136,
+    140,
+    143,
+    154,
+    155,
+    167,
+    168,
+    178,
+    186,
+    197,
+    198,
+    203,
+    206,
+    207,
+    210,
+    214,
+    215,
+    216,
+    216,
+    217,
+    219,
+    222,
+    224,
+    284,
+    294,
+    316,
+    331,
+    332,
+    333,
+    334,
+    335,
+    367,
+    369,
+    387,
+    388,
+    390,
+    392,
+    393,
+    394,
+    436,
+    452,
+    455,
+    475,
+    477,
+    486,
+    486,
+    489,
+    494,
+    495,
+    497,
+    498,
+    22,
+    23,
+    24,
+    28,
+    39,
+    40,
+    53,
+    54,
+    59,
+    60,
+    66,
+    76,
+    80,
+    81,
+    83,
+    91,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    120,
+    139,
+    151,
+    153,
+    180,
+    221,
+    222,
+    227,
+    227,
+    228,
+    228,
+    229,
+    229,
+    233,
+    238,
+    263,
+    264,
+    270,
+    271,
+    278,
+    278,
+    285,
+    292,
+    293,
+    304,
+    305,
+    314,
+    321,
+    322,
+    325,
+    326,
+    327,
+    329,
+    333,
+    334,
+    344,
+    346,
+    36
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     278,
+     0.5248
+    ],
+    [
+     188,
+     0.4933
+    ],
+    [
+     320,
+     0.4753
+    ]
+   ]
+  },
+  {
+   "question_id": "Q075",
+   "subject": "化学",
+   "question": "原电池的正负极怎么判断？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    5,
+    24,
+    40,
+    85,
+    143,
+    150,
+    164,
+    181,
+    186,
+    187,
+    187,
+    188,
+    188,
+    189,
+    205,
+    277,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    356,
+    399,
+    444,
+    457,
+    460,
+    461,
+    462,
+    487,
+    38,
+    70,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    170,
+    171,
+    172,
+    173,
+    176,
+    1,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5,
+    7,
+    9,
+    11,
+    12,
+    13,
+    16,
+    17,
+    24,
+    26
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     161,
+     0.599
+    ],
+    [
+     160,
+     0.5779
+    ],
+    [
+     162,
+     0.5604
+    ]
+   ]
+  },
+  {
+   "question_id": "Q076",
+   "subject": "生物",
+   "question": "细胞学说的内容是什么？",
+   "gold_grade": "E2",
+   "gold_pages": [
+    17
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     17,
+     0.3429
+    ]
+   ]
+  },
+  {
+   "question_id": "Q077",
+   "subject": "生物",
+   "question": "ATP的结构和功能是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    18,
+    19,
+    19,
+    25,
+    35,
+    37,
+    38,
+    43,
+    47,
+    48,
+    48,
+    49,
+    50,
+    53,
+    57,
+    59,
+    60,
+    61,
+    69,
+    72,
+    79,
+    82,
+    83,
+    83,
+    84,
+    88,
+    92,
+    97,
+    99,
+    3,
+    5,
+    9,
+    5,
+    15,
+    16,
+    24
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     82,
+     0.3949
+    ],
+    [
+     59,
+     0.3361
+    ],
+    [
+     69,
+     0.3105
+    ]
+   ]
+  },
+  {
+   "question_id": "Q078",
+   "subject": "生物",
+   "question": "基因表达的过程是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    57,
+    61,
+    10,
+    17
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     10,
+     0.4225
+    ],
+    [
+     57,
+     0.3859
+    ],
+    [
+     69,
+     0.3731
+    ]
+   ]
+  },
+  {
+   "question_id": "Q079",
+   "subject": "生物",
+   "question": "种群密度怎么调查？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q080",
+   "subject": "生物",
+   "question": "生态金字塔是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q081",
+   "subject": "英语",
+   "question": "名词复数的变化规则是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    53,
+    4
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_EMPTY_AFTER_GATE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q082",
+   "subject": "英语",
+   "question": "冠词a和the的用法区别是什么？",
+   "gold_grade": "E2",
+   "gold_pages": [
+    53
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_EMPTY_AFTER_GATE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q083",
+   "subject": "英语",
+   "question": "常见介词搭配有哪些？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q084",
+   "subject": "英语",
+   "question": "形容词比较级怎么构成？",
+   "gold_grade": "E2",
+   "gold_pages": [
+    53
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     53,
+     0.2303
+    ]
+   ]
+  },
+  {
+   "question_id": "Q085",
+   "subject": "英语",
+   "question": "被动语态的构成是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q086",
+   "subject": "英语",
+   "question": "不定式和动名词有什么区别？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q087",
+   "subject": "英语",
+   "question": "动名词作主语怎么用？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q088",
+   "subject": "英语",
+   "question": "宾语从句的语序是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q089",
+   "subject": "英语",
+   "question": "条件状语从句用什么时态？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q090",
+   "subject": "英语",
+   "question": "虚拟语气在if从句中怎么用？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q091",
+   "subject": "英语",
+   "question": "主谓一致有哪些规则？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q092",
+   "subject": "语文",
+   "question": "文言实词一词多义怎么判断？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    37,
+    52,
+    54
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     54,
+     0.3156
+    ]
+   ]
+  },
+  {
+   "question_id": "Q093",
+   "subject": "语文",
+   "question": "词类活用有哪些类型？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q094",
+   "subject": "语文",
+   "question": "古今异义词怎么辨析？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     52,
+     0.3371
+    ],
+    [
+     52,
+     0.3371
+    ]
+   ]
+  },
+  {
+   "question_id": "Q095",
+   "subject": "语文",
+   "question": "语句衔接题怎么做？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    39,
+    40,
+    45,
+    48,
+    49,
+    26,
+    32,
+    33,
+    34,
+    36,
+    54,
+    64,
+    67,
+    71,
+    75,
+    78,
+    80,
+    80,
+    86,
+    87,
+    88,
+    88,
+    89,
+    89,
+    90,
+    91,
+    99,
+    100
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     88,
+     0.2456
+    ]
+   ]
+  },
+  {
+   "question_id": "Q096",
+   "subject": "语文",
+   "question": "谦敬辞怎么正确使用？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    53,
+    87,
+    91,
+    91,
+    92,
+    92,
+    93,
+    94
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_RANKED_WRONG",
+   "top_pages": [
+    [
+     27,
+     0.3314
+    ]
+   ]
+  },
+  {
+   "question_id": "Q097",
+   "subject": "政治",
+   "question": "宏观调控的手段有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    53,
+    62,
+    62,
+    72
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     62,
+     0.4471
+    ],
+    [
+     62,
+     0.4228
+    ],
+    [
+     72,
+     0.3098
+    ]
+   ]
+  },
+  {
+   "question_id": "Q098",
+   "subject": "政治",
+   "question": "新发展理念包括哪些内容？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    2,
+    44,
+    48,
+    49,
+    50,
+    54,
+    55,
+    59,
+    62,
+    66,
+    67,
+    68,
+    68,
+    69,
+    70,
+    70,
+    71,
+    72,
+    73,
+    79,
+    85,
+    90,
+    90,
+    21
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     72,
+     0.4532
+    ],
+    [
+     54,
+     0.4511
+    ],
+    [
+     70,
+     0.3868
+    ]
+   ]
+  },
+  {
+   "question_id": "Q099",
+   "subject": "政治",
+   "question": "人民代表大会有哪些职权？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     23,
+     0.2689
+    ],
+    [
+     89,
+     0.2689
+    ],
+    [
+     20,
+     0.2522
+    ]
+   ]
+  },
+  {
+   "question_id": "Q100",
+   "subject": "政治",
+   "question": "民族区域自治制度是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": [
+    [
+     31,
+     0.3233
+    ],
+    [
+     85,
+     0.3079
+    ]
+   ]
+  },
+  {
+   "question_id": "Q101",
+   "subject": "政治",
+   "question": "文化自信的来源是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    3,
+    40,
+    76
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     3,
+     0.3149
+    ],
+    [
+     40,
+     0.2881
+    ],
+    [
+     40,
+     0.278
+    ]
+   ]
+  },
+  {
+   "question_id": "Q102",
+   "subject": "政治",
+   "question": "矛盾分析法怎么用？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    20,
+    24,
+    27,
+    28,
+    29,
+    33,
+    35,
+    35,
+    43,
+    43,
+    44,
+    45,
+    50,
+    51,
+    72,
+    81,
+    82,
+    82,
+    85,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    17,
+    19
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     14,
+     0.4133
+    ],
+    [
+     24,
+     0.3883
+    ],
+    [
+     35,
+     0.3883
+    ]
+   ]
+  },
+  {
+   "question_id": "Q103",
+   "subject": "政治",
+   "question": "实践和认识的关系是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    26,
+    29,
+    35,
+    40,
+    40,
+    45,
+    48,
+    50,
+    52,
+    62,
+    67,
+    77,
+    82,
+    84,
+    85,
+    85,
+    89,
+    90,
+    90,
+    96,
+    98,
+    5,
+    11,
+    12,
+    13,
+    14,
+    19,
+    21,
+    23
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     26,
+     0.421
+    ],
+    [
+     50,
+     0.4167
+    ],
+    [
+     11,
+     0.3973
+    ]
+   ]
+  },
+  {
+   "question_id": "Q104",
+   "subject": "政治",
+   "question": "依法治国的基本要求是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    2,
+    28,
+    29,
+    33,
+    43,
+    44,
+    44,
+    48,
+    49,
+    51,
+    51,
+    52,
+    53,
+    67,
+    68,
+    68,
+    68,
+    69,
+    69,
+    70,
+    72,
+    74,
+    75,
+    75,
+    77,
+    89,
+    10,
+    12
+   ],
+   "gold_rank_before": 2,
+   "gold_rank_after": 2,
+   "reason": "OK",
+   "top_pages": [
+    [
+     81,
+     0.4673
+    ],
+    [
+     52,
+     0.4436
+    ],
+    [
+     76,
+     0.3731
+    ]
+   ]
+  },
+  {
+   "question_id": "Q105",
+   "subject": "历史",
+   "question": "商鞅变法的内容和影响是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    27,
+    29,
+    48,
+    64,
+    92,
+    95,
+    6,
+    19,
+    26,
+    28,
+    43,
+    45,
+    47
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     43,
+     0.2999
+    ],
+    [
+     92,
+     0.2992
+    ],
+    [
+     93,
+     0.2781
+    ]
+   ]
+  },
+  {
+   "question_id": "Q106",
+   "subject": "历史",
+   "question": "汉武帝大一统的措施有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    26,
+    34,
+    36,
+    37,
+    37,
+    61,
+    76,
+    9
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     36,
+     0.5547
+    ],
+    [
+     37,
+     0.3962
+    ],
+    [
+     61,
+     0.2527
+    ]
+   ]
+  },
+  {
+   "question_id": "Q107",
+   "subject": "历史",
+   "question": "科举制的形成和影响是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    24,
+    24,
+    31,
+    32,
+    32,
+    34,
+    38,
+    41,
+    42,
+    46,
+    47,
+    47,
+    49,
+    51,
+    56,
+    57,
+    58,
+    61,
+    63,
+    63,
+    67,
+    70,
+    75,
+    76,
+    79,
+    79,
+    83,
+    84,
+    92,
+    93,
+    93,
+    97,
+    10,
+    26,
+    32,
+    35,
+    37,
+    43,
+    44,
+    46,
+    48
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     10,
+     0.3704
+    ],
+    [
+     32,
+     0.3644
+    ],
+    [
+     38,
+     0.3312
+    ]
+   ]
+  },
+  {
+   "question_id": "Q108",
+   "subject": "历史",
+   "question": "洋务运动的口号和作用是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    84,
+    87,
+    89,
+    21
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     89,
+     0.3366
+    ],
+    [
+     93,
+     0.2924
+    ],
+    [
+     43,
+     0.2758
+    ]
+   ]
+  },
+  {
+   "question_id": "Q109",
+   "subject": "历史",
+   "question": "新文化运动的主要内容是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    76,
+    92,
+    96,
+    97,
+    23,
+    24,
+    26,
+    30,
+    34,
+    37,
+    43
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     23,
+     0.4379
+    ],
+    [
+     38,
+     0.3789
+    ],
+    [
+     37,
+     0.3747
+    ]
+   ]
+  },
+  {
+   "question_id": "Q110",
+   "subject": "历史",
+   "question": "新中国成立的历史意义是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    37,
+    61,
+    76,
+    79,
+    92,
+    93,
+    97,
+    16,
+    23,
+    32,
+    46
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     32,
+     0.4367
+    ],
+    [
+     92,
+     0.3855
+    ],
+    [
+     61,
+     0.3501
+    ]
+   ]
+  },
+  {
+   "question_id": "Q111",
+   "subject": "历史",
+   "question": "工业革命的影响有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    24,
+    24,
+    31,
+    32,
+    32,
+    34,
+    38,
+    41,
+    42,
+    46,
+    49,
+    51,
+    56,
+    57,
+    58,
+    61,
+    63,
+    67,
+    70,
+    75,
+    76,
+    79,
+    79,
+    83,
+    84,
+    92,
+    93,
+    93,
+    97,
+    10,
+    26,
+    32,
+    35,
+    37,
+    39,
+    43,
+    44,
+    46,
+    48
+   ],
+   "gold_rank_before": 2,
+   "gold_rank_after": 2,
+   "reason": "OK",
+   "top_pages": [
+    [
+     66,
+     0.4303
+    ],
+    [
+     97,
+     0.3827
+    ],
+    [
+     39,
+     0.3666
+    ]
+   ]
+  },
+  {
+   "question_id": "Q112",
+   "subject": "历史",
+   "question": "冷战形成的原因是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    27,
+    32,
+    36,
+    37,
+    39,
+    41,
+    42,
+    43,
+    46,
+    53,
+    53,
+    58,
+    59,
+    66,
+    67,
+    70,
+    76,
+    79,
+    79,
+    90,
+    90,
+    97,
+    99,
+    6,
+    10,
+    23,
+    43,
+    46,
+    48
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     48,
+     0.4781
+    ],
+    [
+     39,
+     0.3856
+    ],
+    [
+     41,
+     0.3753
+    ]
+   ]
+  },
+  {
+   "question_id": "Q113",
+   "subject": "地理",
+   "question": "大气受热过程是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    6,
+    15,
+    31,
+    32,
+    34,
+    35,
+    35,
+    45,
+    46,
+    47,
+    50
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     50,
+     0.4746
+    ]
+   ]
+  },
+  {
+   "question_id": "Q114",
+   "subject": "地理",
+   "question": "气压带风带怎么分布？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    15,
+    92
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "RETRIEVAL_MISS_RANKED_WRONG",
+   "top_pages": [
+    [
+     16,
+     0.2857
+    ],
+    [
+     35,
+     0.2857
+    ]
+   ]
+  },
+  {
+   "question_id": "Q115",
+   "subject": "地理",
+   "question": "水循环的环节有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    55,
+    56
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     55,
+     0.2631
+    ],
+    [
+     56,
+     0.2459
+    ]
+   ]
+  },
+  {
+   "question_id": "Q116",
+   "subject": "地理",
+   "question": "河流地貌是怎么形成的？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    1,
+    5,
+    49,
+    66,
+    74,
+    75
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     66,
+     0.4519
+    ],
+    [
+     74,
+     0.4512
+    ],
+    [
+     75,
+     0.4195
+    ]
+   ]
+  },
+  {
+   "question_id": "Q117",
+   "subject": "地理",
+   "question": "人口迁移的原因有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    12,
+    13,
+    14,
+    16,
+    31,
+    35,
+    63,
+    91,
+    97,
+    98
+   ],
+   "gold_rank_before": 1,
+   "gold_rank_after": 1,
+   "reason": "OK",
+   "top_pages": [
+    [
+     97,
+     0.303
+    ]
+   ]
+  },
+  {
+   "question_id": "Q118",
+   "subject": "地理",
+   "question": "农业区位因素有哪些？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    3,
+    9,
+    15,
+    16,
+    34,
+    35,
+    46,
+    53,
+    56,
+    58,
+    59,
+    62,
+    74,
+    79,
+    85,
+    88,
+    89,
+    90,
+    90,
+    97
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 2,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     92,
+     0.2466
+    ],
+    [
+     97,
+     0.2452
+    ],
+    [
+     15,
+     0.2407
+    ]
+   ]
+  },
+  {
+   "question_id": "Q119",
+   "subject": "地理",
+   "question": "工业集聚的好处是什么？",
+   "gold_grade": "NO_EVIDENCE",
+   "gold_pages": [],
+   "gold_rank_before": null,
+   "gold_rank_after": null,
+   "reason": "QUESTION_OUTSIDE_COVERAGE",
+   "top_pages": []
+  },
+  {
+   "question_id": "Q120",
+   "subject": "地理",
+   "question": "区域协调发展是什么？",
+   "gold_grade": "E3",
+   "gold_pages": [
+    4,
+    10,
+    31,
+    38,
+    56,
+    63,
+    70,
+    76,
+    89,
+    91,
+    92,
+    97,
+    99
+   ],
+   "gold_rank_before": null,
+   "gold_rank_after": 1,
+   "reason": "FIXED_BY_RELAXED_FALLBACK",
+   "top_pages": [
+    [
+     38,
+     0.2527
+    ]
+   ]
+  }
+ ]
+}

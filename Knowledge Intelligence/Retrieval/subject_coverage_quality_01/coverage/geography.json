@@ -1,0 +1,189 @@
+{
+ "subject": "地理",
+ "eligible_units": 93,
+ "topics": [
+  {
+   "topic": "地球与地图",
+   "status": "COVERED_TRUSTED",
+   "hits": 28,
+   "evidence": [
+    {
+     "unit_id": "tmu-655b8811-p001-u00",
+     "page": 1,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "等高线",
+      "经纬",
+      "地图"
+     ],
+     "len": 745
+    },
+    {
+     "unit_id": "tmu-655b8811-p002-u00",
+     "page": 2,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "经纬",
+      "地图"
+     ],
+     "len": 1026
+    }
+   ]
+  },
+  {
+   "topic": "大气",
+   "status": "COVERED_TRUSTED",
+   "hits": 23,
+   "evidence": [
+    {
+     "unit_id": "tmu-655b8811-p003-u02",
+     "page": 3,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "气候"
+     ],
+     "len": 944
+    },
+    {
+     "unit_id": "tmu-655b8811-p004-u00",
+     "page": 4,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "气候"
+     ],
+     "len": 748
+    }
+   ]
+  },
+  {
+   "topic": "水",
+   "status": "COVERED_TRUSTED",
+   "hits": 30,
+   "evidence": [
+    {
+     "unit_id": "tmu-655b8811-p001-u00",
+     "page": 1,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "河流"
+     ],
+     "len": 745
+    },
+    {
+     "unit_id": "tmu-655b8811-p003-u02",
+     "page": 3,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "河流"
+     ],
+     "len": 944
+    }
+   ]
+  },
+  {
+   "topic": "地貌",
+   "status": "COVERED_TRUSTED",
+   "hits": 21,
+   "evidence": [
+    {
+     "unit_id": "tmu-655b8811-p001-u00",
+     "page": 1,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "地貌"
+     ],
+     "len": 745
+    },
+    {
+     "unit_id": "tmu-655b8811-p004-u00",
+     "page": 4,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "地貌"
+     ],
+     "len": 748
+    }
+   ]
+  },
+  {
+   "topic": "人口城市",
+   "status": "COVERED_TRUSTED",
+   "hits": 6,
+   "evidence": [
+    {
+     "unit_id": "tmu-655b8811-p006-u00",
+     "page": 6,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "人口"
+     ],
+     "len": 604
+    },
+    {
+     "unit_id": "tmu-655b8811-p016-u00",
+     "page": 16,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "城市化"
+     ],
+     "len": 998
+    }
+   ]
+  },
+  {
+   "topic": "农业工业",
+   "status": "COVERED_TRUSTED",
+   "hits": 13,
+   "evidence": [
+    {
+     "unit_id": "tmu-655b8811-p004-u00",
+     "page": 4,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "农业",
+      "工业",
+      "区位"
+     ],
+     "len": 748
+    },
+    {
+     "unit_id": "tmu-655b8811-p010-u00",
+     "page": 10,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "农业"
+     ],
+     "len": 628
+    }
+   ]
+  },
+  {
+   "topic": "区域",
+   "status": "COVERED_TRUSTED",
+   "hits": 14,
+   "evidence": [
+    {
+     "unit_id": "tmu-655b8811-p001-u00",
+     "page": 1,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "区域"
+     ],
+     "len": 745
+    },
+    {
+     "unit_id": "tmu-655b8811-p002-u00",
+     "page": 2,
+     "material": "2024版 5·3B 地理 专题一 地球与地图",
+     "anchors": [
+      "区域"
+     ],
+     "len": 1026
+    }
+   ]
+  }
+ ],
+ "covered_trusted": 7,
+ "covered_partial": 0,
+ "not_found": 0
+}

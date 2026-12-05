@@ -1,0 +1,65 @@
+{
+ "化学": {
+  "materials": 5,
+  "units": 1913,
+  "eligible": 1243,
+  "chunks": 2697,
+  "trusted": 1243
+ },
+ "历史": {
+  "materials": 2,
+  "units": 516,
+  "eligible": 129,
+  "chunks": 713,
+  "trusted": 129
+ },
+ "地理": {
+  "materials": 2,
+  "units": 450,
+  "eligible": 93,
+  "chunks": 593,
+  "trusted": 93
+ },
+ "政治": {
+  "materials": 2,
+  "units": 680,
+  "eligible": 135,
+  "chunks": 843,
+  "trusted": 135
+ },
+ "数学": {
+  "materials": 3,
+  "units": 943,
+  "eligible": 409,
+  "chunks": 1473,
+  "trusted": 409
+ },
+ "物理": {
+  "materials": 4,
+  "units": 530,
+  "eligible": 96,
+  "chunks": 691,
+  "trusted": 96
+ },
+ "生物": {
+  "materials": 3,
+  "units": 705,
+  "eligible": 112,
+  "chunks": 851,
+  "trusted": 112
+ },
+ "英语": {
+  "materials": 2,
+  "units": 635,
+  "eligible": 5,
+  "chunks": 963,
+  "trusted": 5
+ },
+ "语文": {
+  "materials": 2,
+  "units": 603,
+  "eligible": 173,
+  "chunks": 754,
+  "trusted": 173
+ }
+}

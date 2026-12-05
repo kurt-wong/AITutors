@@ -1,0 +1,18 @@
+{
+ "code_changes": [
+  {
+   "file": "Knowledge Intelligence/Retrieval/service.py",
+   "change": "strict coverage gate 未产生 hit 时，执行一次 relaxed recovery（coverage>=0.3 或 present>=2），仍受 subject/eligible SQL 过滤",
+   "evidence": "120 条真实问题中 9 条由该回退恢复 gold；subject/untrusted 泄漏仍为 0",
+   "risk": "recall 提升可能带来更多弱相关候选；由 Chat 的 E1 隔离与排名处理"
+  }
+ ],
+ "data_changes": [],
+ "not_changed": [
+  "FTS 索引",
+  "OCR 工件",
+  "trust 状态",
+  "QCore",
+  "MinIO 原始对象"
+ ]
+}

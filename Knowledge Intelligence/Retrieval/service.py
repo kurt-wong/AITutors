@@ -238,37 +238,49 @@ def retrieve(req: RetrievalRequest) -> RetrievalResponse:
                 for t in terms:
                     like_args.extend([f"%{t}%", f"%{t}%"])
                 rows = conn.execute(sql, (*like_args, *args, max(req.top_k * 8, 24))).fetchall()
-        hits: list[RetrievalHit] = []
-        for r in rows:
-            text = r["text"] or ""
-            if not _passes_coverage(req.query, text):
-                continue
-            coverage, _, _ = _coverage(req.query, text)
-            rank = rank_by_id.get(r["doc_id"])
-            if rank is None:
-                terms = _like_terms(req.query)
-                overlap = sum(1 for t in terms if t in text)
-                lexical = overlap / max(1, len(terms))
-            else:
-                lexical = 1.0 / (1.0 + rank)
-            score = 0.65 * coverage + 0.35 * lexical
-            # A page that actually carries an example/solution should win when
-            # the student asks for an example, instead of a later exercise page.
-            ctype = r["content_type"] or ""
-            if intent == "example_learning" and ctype == "example":
-                score += 0.08
-            elif intent in ("knowledge_explanation", "summary") and ctype == "explanation":
-                score += 0.03
-            # Exact source title/name is a stronger signal than a generic
-            # trigram overlap (especially when KFC has many sibling nodes).
-            meta = json.loads(r["metadata"] or "{}")
-            name = str(meta.get("canonical_name") or meta.get("title") or "")
-            if name and req.query.strip() and req.query.strip() in name:
-                score += 0.25
-            elif name:
-                title_cov, _, _ = _coverage(req.query, name)
-                score += 0.15 * title_cov
-            hits.append(_hit(r, score))
+        def _score_rows(relaxed: bool = False) -> list[RetrievalHit]:
+            out: list[RetrievalHit] = []
+            for r in rows:
+                text = r["text"] or ""
+                coverage, present, total = _coverage(req.query, text)
+                if relaxed:
+                    # Recovery pass for real content that the strict gate drops
+                    # (common for long Chinese questions).  Subject/eligible
+                    # clauses are already applied in SQL.
+                    if total and coverage < 0.3 and present < 2:
+                        continue
+                elif not _passes_coverage(req.query, text):
+                    continue
+                rank = rank_by_id.get(r["doc_id"])
+                if rank is None:
+                    terms = _like_terms(req.query)
+                    overlap = sum(1 for t in terms if t in text)
+                    lexical = overlap / max(1, len(terms))
+                else:
+                    lexical = 1.0 / (1.0 + rank)
+                score = 0.65 * coverage + 0.35 * lexical
+                # A page that actually carries an example/solution should win when
+                # the student asks for an example, instead of a later exercise page.
+                ctype = r["content_type"] or ""
+                if intent == "example_learning" and ctype == "example":
+                    score += 0.08
+                elif intent in ("knowledge_explanation", "summary") and ctype == "explanation":
+                    score += 0.03
+                # Exact source title/name is a stronger signal than a generic
+                # trigram overlap (especially when KFC has many sibling nodes).
+                meta = json.loads(r["metadata"] or "{}")
+                name = str(meta.get("canonical_name") or meta.get("title") or "")
+                if name and req.query.strip() and req.query.strip() in name:
+                    score += 0.25
+                elif name:
+                    title_cov, _, _ = _coverage(req.query, name)
+                    score += 0.15 * title_cov
+                out.append(_hit(r, score))
+            return out
+
+        hits = _score_rows()
+        if not hits and rows:
+            hits = _score_rows(relaxed=True)
         # deterministic source alternation: relevance first, then source identity
         hits.sort(key=lambda h: (-h.relevance_score, h.source_type, h.source_id))
         # route preference gets a small boost, never bypasses status filters

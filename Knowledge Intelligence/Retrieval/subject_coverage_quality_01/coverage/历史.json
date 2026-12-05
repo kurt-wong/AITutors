@@ -1,0 +1,162 @@
+{
+ "subject": "历史",
+ "eligible_units": 129,
+ "topics": [
+  {
+   "topic": "先秦秦汉",
+   "status": "COVERED_TRUSTED",
+   "hits": 7,
+   "evidence": [
+    {
+     "unit_id": "tmu-003985b1-p029-u00",
+     "page": 29,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "百家争鸣"
+     ],
+     "len": 781
+    },
+    {
+     "unit_id": "tmu-003985b1-p031-u04",
+     "page": 31,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "秦朝"
+     ],
+     "len": 396
+    }
+   ]
+  },
+  {
+   "topic": "隋唐",
+   "status": "COVERED_TRUSTED",
+   "hits": 18,
+   "evidence": [
+    {
+     "unit_id": "tmu-003985b1-p038-u00",
+     "page": 38,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "唐朝",
+      "科举",
+      "贞观"
+     ],
+     "len": 872
+    },
+    {
+     "unit_id": "tmu-003985b1-p043-u03",
+     "page": 43,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "贞观"
+     ],
+     "len": 160
+    }
+   ]
+  },
+  {
+   "topic": "宋元明清",
+   "status": "COVERED_TRUSTED",
+   "hits": 17,
+   "evidence": [
+    {
+     "unit_id": "tmu-003985b1-p058-u05",
+     "page": 58,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "宋朝"
+     ],
+     "len": 790
+    },
+    {
+     "unit_id": "tmu-003985b1-p062-u01",
+     "page": 62,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "宋朝"
+     ],
+     "len": 380
+    }
+   ]
+  },
+  {
+   "topic": "近代史",
+   "status": "COVERED_TRUSTED",
+   "hits": 6,
+   "evidence": [
+    {
+     "unit_id": "tmu-003985b1-p083-u08",
+     "page": 83,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "鸦片战争"
+     ],
+     "len": 635
+    },
+    {
+     "unit_id": "tmu-003985b1-p096-u13",
+     "page": 96,
+     "material": "2025版 高中知识清单 历史 新教材版全国通用",
+     "anchors": [
+      "辛亥革命"
+     ],
+     "len": 202
+    }
+   ]
+  },
+  {
+   "topic": "现代史",
+   "status": "COVERED_TRUSTED",
+   "hits": 2,
+   "evidence": [
+    {
+     "unit_id": "tmu-e361d3ec-p032-u00",
+     "page": 32,
+     "material": "高中历史通关宝典 重要考点图解",
+     "anchors": [
+      "新中国成立",
+      "改革开放"
+     ],
+     "len": 672
+    },
+    {
+     "unit_id": "tmu-e361d3ec-p033-u00",
+     "page": 33,
+     "material": "高中历史通关宝典 重要考点图解",
+     "anchors": [
+      "改革开放"
+     ],
+     "len": 266
+    }
+   ]
+  },
+  {
+   "topic": "世界史",
+   "status": "COVERED_TRUSTED",
+   "hits": 3,
+   "evidence": [
+    {
+     "unit_id": "tmu-e361d3ec-p039-u00",
+     "page": 39,
+     "material": "高中历史通关宝典 重要考点图解",
+     "anchors": [
+      "工业革命"
+     ],
+     "len": 926
+    },
+    {
+     "unit_id": "tmu-e361d3ec-p047-u00",
+     "page": 47,
+     "material": "高中历史通关宝典 重要考点图解",
+     "anchors": [
+      "二战"
+     ],
+     "len": 918
+    }
+   ]
+  }
+ ],
+ "covered_trusted": 6,
+ "covered_partial": 0,
+ "not_found": 0
+}

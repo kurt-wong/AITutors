@@ -1,0 +1,322 @@
+{
+ "subject": "语文",
+ "eligible_units": 173,
+ "topics": [
+  {
+   "topic": "文言实词",
+   "status": "COVERED_TRUSTED",
+   "hits": 3,
+   "evidence": [
+    {
+     "unit_id": "tmu-d216246d-p037-u00",
+     "page": 37,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "实词"
+     ],
+     "len": 490
+    },
+    {
+     "unit_id": "tmu-d216246d-p052-u00",
+     "page": 52,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "实词"
+     ],
+     "len": 786
+    }
+   ]
+  },
+  {
+   "topic": "文言虚词",
+   "status": "COVERED_TRUSTED",
+   "hits": 159,
+   "evidence": [
+    {
+     "unit_id": "tmu-585249c3-p004-u00",
+     "page": 4,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "之",
+      "而",
+      "以"
+     ],
+     "len": 777
+    },
+    {
+     "unit_id": "tmu-585249c3-p005-u00",
+     "page": 5,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "之",
+      "而",
+      "以"
+     ],
+     "len": 691
+    }
+   ]
+  },
+  {
+   "topic": "特殊句式",
+   "status": "COVERED_TRUSTED",
+   "hits": 2,
+   "evidence": [
+    {
+     "unit_id": "tmu-d216246d-p079-u01",
+     "page": 79,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "被动句"
+     ],
+     "len": 177
+    },
+    {
+     "unit_id": "tmu-d216246d-p099-u02",
+     "page": 99,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "特殊句式"
+     ],
+     "len": 356
+    }
+   ]
+  },
+  {
+   "topic": "词类活用",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "古今异义",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "文言翻译",
+   "status": "COVERED_TRUSTED",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-585249c3-p022-u00",
+     "page": 22,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "翻译"
+     ],
+     "len": 781
+    }
+   ]
+  },
+  {
+   "topic": "文言断句",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "诗词意象",
+   "status": "COVERED_TRUSTED",
+   "hits": 4,
+   "evidence": [
+    {
+     "unit_id": "tmu-d216246d-p075-u02",
+     "page": 75,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "意境"
+     ],
+     "len": 302
+    },
+    {
+     "unit_id": "tmu-d216246d-p076-u01",
+     "page": 76,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "意象"
+     ],
+     "len": 410
+    }
+   ]
+  },
+  {
+   "topic": "表现手法",
+   "status": "COVERED_TRUSTED",
+   "hits": 14,
+   "evidence": [
+    {
+     "unit_id": "tmu-585249c3-p035-u00",
+     "page": 35,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "表现手法"
+     ],
+     "len": 543
+    },
+    {
+     "unit_id": "tmu-d216246d-p023-u01",
+     "page": 23,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "修辞"
+     ],
+     "len": 1106
+    }
+   ]
+  },
+  {
+   "topic": "思想情感",
+   "status": "COVERED_TRUSTED",
+   "hits": 9,
+   "evidence": [
+    {
+     "unit_id": "tmu-585249c3-p021-u00",
+     "page": 21,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "情感"
+     ],
+     "len": 671
+    },
+    {
+     "unit_id": "tmu-585249c3-p022-u00",
+     "page": 22,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "情感"
+     ],
+     "len": 781
+    }
+   ]
+  },
+  {
+   "topic": "病句辨析",
+   "status": "COVERED_TRUSTED",
+   "hits": 6,
+   "evidence": [
+    {
+     "unit_id": "tmu-d216246d-p053-u05",
+     "page": 53,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "病句"
+     ],
+     "len": 235
+    },
+    {
+     "unit_id": "tmu-d216246d-p054-u03",
+     "page": 54,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "病句"
+     ],
+     "len": 1007
+    }
+   ]
+  },
+  {
+   "topic": "语句衔接排序",
+   "status": "COVERED_TRUSTED",
+   "hits": 19,
+   "evidence": [
+    {
+     "unit_id": "tmu-585249c3-p039-u00",
+     "page": 39,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "衔接"
+     ],
+     "len": 728
+    },
+    {
+     "unit_id": "tmu-585249c3-p040-u03",
+     "page": 40,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "衔接"
+     ],
+     "len": 455
+    }
+   ]
+  },
+  {
+   "topic": "压缩扩展仿写",
+   "status": "COVERED_TRUSTED",
+   "hits": 3,
+   "evidence": [
+    {
+     "unit_id": "tmu-d216246d-p070-u02",
+     "page": 70,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "压缩语段"
+     ],
+     "len": 336
+    },
+    {
+     "unit_id": "tmu-d216246d-p072-u00",
+     "page": 72,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "压缩语段"
+     ],
+     "len": 1101
+    }
+   ]
+  },
+  {
+   "topic": "语言得体",
+   "status": "COVERED_TRUSTED",
+   "hits": 8,
+   "evidence": [
+    {
+     "unit_id": "tmu-d216246d-p053-u04",
+     "page": 53,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "谦敬"
+     ],
+     "len": 295
+    },
+    {
+     "unit_id": "tmu-d216246d-p087-u00",
+     "page": 87,
+     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "anchors": [
+      "得体"
+     ],
+     "len": 167
+    }
+   ]
+  },
+  {
+   "topic": "修辞",
+   "status": "COVERED_TRUSTED",
+   "hits": 33,
+   "evidence": [
+    {
+     "unit_id": "tmu-585249c3-p006-u00",
+     "page": 6,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "比喻"
+     ],
+     "len": 684
+    },
+    {
+     "unit_id": "tmu-585249c3-p028-u00",
+     "page": 28,
+     "material": "高中语文通关宝典 阅读答题模板",
+     "anchors": [
+      "排比"
+     ],
+     "len": 895
+    }
+   ]
+  }
+ ],
+ "covered_trusted": 12,
+ "covered_partial": 0,
+ "not_found": 3
+}

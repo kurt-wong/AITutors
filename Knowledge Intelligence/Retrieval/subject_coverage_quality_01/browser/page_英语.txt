@@ -1,0 +1,177 @@
+AITutors
+Chat
+练习
+学习记录
+题库
+设置
+
+学习以 Chat 为主；题库保存原始 PDF 试卷。
+
+定语从句关系代词用法
+点击重命名会话
+自定义页面
+在聊天中写 Markdown
+会话活动、附件与预览
+聊天操作
+聊天
+定语从句的关系代词怎么用？
+复制
+编辑
+已完成
+· 23s
+· 2 次工具调用
+正在探索
+The user asks a grammar question about English attributive clauses (relative clauses) and relative pronouns. There's a "NO TRUSTED EVIDENCE"…
+
+我先确认工作区里有没有可用的语法教材或讲义材料，再决定怎么标注答案来源。
+
+Workspace Search
+Workspace Search
+正在探索
+Only a passing mention in a writing template manual — no actual grammar teaching material. So I must state that no reliable material evidenc…
+
+工作区里只在一份写作模板清单里见到「定语从句」这个词（outputs/chat/unified_1796455814453_e0895e08/.../英语写作模板手册.md 第 296 行，属于自查项清单），没有找到任何语法教材、讲义或课标材料可以引用。所以下面这份讲解是基于通用语法知识的 AI 生成内容，不是材料出处的结论，也没有可标注的页码或引文。你可以当作系统梳理来用，但涉及考试细节时，请以你手上的教材为准。
+
+一、先抓住一个本质：关系代词是「一个词干三份活」
+
+选关系代词之所以容易出错，是因为大家只想「指人还是指物」。真正的判断依据是它同时承担三件事：
+
+代词 —— 代替前面的先行词；
+连词 —— 把从句挂到主句上；
+成分 —— 在从句内部充当主语、宾语、定语。
+
+第 3 条最容易丢掉。一旦忘了它在从句里当成分，就会写出「多一个代词」的病句：
+
+✗ This is the book which I bought it yesterday. ✓ This is the book which/that I bought yesterday.
+
+which 已经在从句里当了 bought 的宾语，it 就纯属重复。
+
+二、六个关系代词的分工表
+关系代词	先行词	在从句中作	是否可用于非限制性
+who	人	主语（口语也可作宾语）	可
+whom	人	宾语，尤其介词后	可
+whose	人 / 物	定语（＝所属）	可
+which	物 / 整个主句	主语、宾语	可
+that	人 / 物	主语、宾语	不可
+as	人 / 物 / 整句	主语、宾语	可（更常见）
+
+由此可以直接推出三个高频结论：
+
+whose 后面必须紧跟名词：whose car、whose windows，不能说 whose is red（那是 which is red）。
+whose 可以指物，不必强行换成 of which：a house whose roof leaks 完全正确。
+that 永远进不了逗号：非限制性从句里只能用 who / whom / whose / which。
+三、限制性 vs 非限制性：逗号改变的是信息地位
+	限制性（无逗号）	非限制性（有逗号）
+作用	限定「是哪一个」，删掉句子就不成立	补充说明，删掉主干仍完整
+可用 that	可以	不可以
+可否省略关系代词（作宾语时）	可以（记作 
+∅
+∅）	不可以
+中文对应	「……的那个」	「，他／它……」另起一句
+
+限制性：The students who failed the test must retake it.（只有不及格的那批人要重考） 非限制性：The students, who failed the test, must retake it.（全体学生都没及格，顺便一提）
+
+这一组对照能解释为什么逗号不是装饰：它决定的是句子的真值。
+
+四、只能用 that 的六种情形
+
+记住一句话：先行词被「限定到唯一」或「类别不明」时，用 that。
+
+先行词是不定代词：all, everything, anything, nothing, little, much, few；
+先行词被 all / any / no / only / few / little / much / every 修饰；
+先行词被序数词或最高级修饰：the first thing that…，the best film that…；
+先行词既有人又有物：the people and the things that he saw；
+主句以 who / which 开头，避免撞词：Who that knows him would trust him?
+There be 句型中：There is nothing that can stop us.
+五、只能用 which 的四种情形
+介词之后：in which, on which, about which（指人则用 whom）；
+非限制性从句中指物，或指代整个主句；
+先行词本身是 that / those：That which he said is true.
+一个先行词后接两个并列定语从句时，通常第一个用 that、第二个用 which。
+六、介词 + 关系代词：两条硬规则 + 一个语序问题
+指物用 which，指人用 whom；that 和 who 都不能跟在介词后面。 ✗ the man about that we talked → ✓ the man about whom we talked
+介词可以留在句尾，此时关系代词可用 that 或省略： ✓ the man (whom/who/that / 
+∅
+∅) we talked about
+数量词、代词、比较级/最高级可提到 of 前： some of which, most of whom, the larger of which
+
+顺带划一条边界：如果从句缺的是状语（时间、地点、原因），那就不该用关系代词，而用 when / where / why 或「介词 + which」。the day when we met 里 when 代替的是 on that day，从句并不缺主语或宾语——这是「关系代词 vs 关系副词」的分水岭。
+
+七、as 与 which 的分工
+	as	which
+位置	可句首、句中、句尾	不能句首
+语义	「正如」，多为众所周知、预期之中	「这一点」，常带意外或评价
+固定框架	the same…as, such…as, as is known to all	…, which surprised us
+
+As is known to all, the earth moves around the sun.（可句首） ✗ Which is known to all, …（错误） He was late again, which made the teacher angry.（意外、消极评价）
+
+另有一个易混点：the same book as you have 是「和你那本同一种」，the same book that you have 是「就是你那一本」。
+
+八、什么时候可以「不写」
+限制性从句中作宾语：可省，the book ($\varnothing$) I bought；
+作主语：不可省；
+非限制性从句中：任何情况都不可省。
+九、主谓一致
+
+关系代词作主语时，从句谓语的单复数看先行词，不看主句：
+
+I, who am your teacher, must tell you the truth. He is one of the students who have passed.（who 指 students）
+
+十、三步判定流程（做题照这个走）
+找先行词 → 指人？指物？还是整个主句？
+看从句缺什么 → 缺主语/宾语 → 关系代词；缺定语（「……的」）→ whose；缺状语 → when/where/why 或介词+which。
+看结构限制 → 有逗号吗？前面有介词吗？先行词被最高级/序数词/不定代词修饰吗？
+
+三步都过一遍，大多数选择题会自己出答案。
+
+十一、六道自测（先遮住答案）
+This is the house ____ windows face south.
+The man ____ you spoke to is my uncle.
+He failed again, ____ surprised nobody.
+This is the best film ____ I have ever seen.
+____ is known to all, the earth moves around the sun.
+The scientist about ____ we talked is famous.
+
+答案：1. whose（作定语）｜2. whom/who/that 或省略（作宾语）｜3. which（指整句，且不能句首）｜4. that（最高级修饰）｜5. As（句首）｜6. whom（介词后指人）
+
+需要的话，我可以按你的实际用途再收窄一版：高考/四六级选择题的命题套路、写作里怎么用定语从句提分，或者把上面六题扩成 20 题的专项练习——告诉我方向就行。
+
+AI 生成内容，非教材原文。
+
+复制
+朗读
+0.75×
+1×
+1.25×
+1.5×
+2×
+重试
+删除
+2.4万
+tokens
+缓存命中率
+97.2%
+那 which
+→ Tab 补全
+资源
+deepseek-flash
+deepseek-flash
+2%
+录制语音
+发送
+收起
+模式
+模式
+技能
+自动
+技能. 自动
+连接器
+自动
+连接器. 自动
+创建
+创建
+伙伴
+伙伴
+偏好
+默认
+偏好. 默认

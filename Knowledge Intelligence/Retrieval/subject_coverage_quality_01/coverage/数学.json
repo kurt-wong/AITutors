@@ -1,0 +1,307 @@
+{
+ "subject": "数学",
+ "eligible_units": 409,
+ "topics": [
+  {
+   "topic": "函数与单调性",
+   "status": "COVERED_TRUSTED",
+   "hits": 41,
+   "evidence": [
+    {
+     "unit_id": "tmu-30fde116-p076-u00",
+     "page": 76,
+     "material": "2025版 高中知识清单 数学 新教材版全国通用",
+     "anchors": [
+      "单调性"
+     ],
+     "len": 171
+    },
+    {
+     "unit_id": "tmu-397391ab-p001-u00",
+     "page": 1,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "单调性",
+      "函数的单调"
+     ],
+     "len": 570
+    }
+   ]
+  },
+  {
+   "topic": "基本初等函数",
+   "status": "COVERED_TRUSTED",
+   "hits": 20,
+   "evidence": [
+    {
+     "unit_id": "tmu-30fde116-p062-u01",
+     "page": 62,
+     "material": "2025版 高中知识清单 数学 新教材版全国通用",
+     "anchors": [
+      "幂函数"
+     ],
+     "len": 125
+    },
+    {
+     "unit_id": "tmu-397391ab-p003-u00",
+     "page": 3,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "指数函数",
+      "对数函数",
+      "幂函数"
+     ],
+     "len": 728
+    }
+   ]
+  },
+  {
+   "topic": "三角函数",
+   "status": "COVERED_TRUSTED",
+   "hits": 53,
+   "evidence": [
+    {
+     "unit_id": "tmu-397391ab-p005-u00",
+     "page": 5,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "三角函数",
+      "诱导公式",
+      "正弦",
+      "余弦"
+     ],
+     "len": 697
+    },
+    {
+     "unit_id": "tmu-397391ab-p006-u00",
+     "page": 6,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "三角函数",
+      "正弦",
+      "余弦"
+     ],
+     "len": 860
+    }
+   ]
+  },
+  {
+   "topic": "数列",
+   "status": "COVERED_TRUSTED",
+   "hits": 54,
+   "evidence": [
+    {
+     "unit_id": "tmu-397391ab-p007-u00",
+     "page": 7,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "数列",
+      "等差数列"
+     ],
+     "len": 660
+    },
+    {
+     "unit_id": "tmu-397391ab-p008-u00",
+     "page": 8,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "数列",
+      "等差数列",
+      "等比数列"
+     ],
+     "len": 813
+    }
+   ]
+  },
+  {
+   "topic": "导数",
+   "status": "COVERED_TRUSTED",
+   "hits": 28,
+   "evidence": [
+    {
+     "unit_id": "tmu-397391ab-p004-u00",
+     "page": 4,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "导数",
+      "切线",
+      "极值"
+     ],
+     "len": 808
+    },
+    {
+     "unit_id": "tmu-397391ab-p012-u00",
+     "page": 12,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "切线"
+     ],
+     "len": 757
+    }
+   ]
+  },
+  {
+   "topic": "不等式",
+   "status": "COVERED_TRUSTED",
+   "hits": 35,
+   "evidence": [
+    {
+     "unit_id": "tmu-30fde116-p041-u03",
+     "page": 41,
+     "material": "2025版 高中知识清单 数学 新教材版全国通用",
+     "anchors": [
+      "不等式"
+     ],
+     "len": 214
+    },
+    {
+     "unit_id": "tmu-30fde116-p066-u07",
+     "page": 66,
+     "material": "2025版 高中知识清单 数学 新教材版全国通用",
+     "anchors": [
+      "不等式"
+     ],
+     "len": 140
+    }
+   ]
+  },
+  {
+   "topic": "平面向量",
+   "status": "COVERED_TRUSTED",
+   "hits": 39,
+   "evidence": [
+    {
+     "unit_id": "tmu-397391ab-p006-u00",
+     "page": 6,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "向量"
+     ],
+     "len": 860
+    },
+    {
+     "unit_id": "tmu-397391ab-p007-u00",
+     "page": 7,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "向量",
+      "数量积"
+     ],
+     "len": 660
+    }
+   ]
+  },
+  {
+   "topic": "解析几何",
+   "status": "COVERED_TRUSTED",
+   "hits": 65,
+   "evidence": [
+    {
+     "unit_id": "tmu-397391ab-p012-u00",
+     "page": 12,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "椭圆",
+      "双曲线",
+      "离心率"
+     ],
+     "len": 757
+    },
+    {
+     "unit_id": "tmu-397391ab-p013-u00",
+     "page": 13,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "椭圆",
+      "双曲线",
+      "抛物线",
+      "离心率"
+     ],
+     "len": 718
+    }
+   ]
+  },
+  {
+   "topic": "立体几何",
+   "status": "COVERED_TRUSTED",
+   "hits": 27,
+   "evidence": [
+    {
+     "unit_id": "tmu-397391ab-p010-u00",
+     "page": 10,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "立体几何",
+      "线面",
+      "二面角"
+     ],
+     "len": 701
+    },
+    {
+     "unit_id": "tmu-397391ab-p011-u00",
+     "page": 11,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "线面"
+     ],
+     "len": 673
+    }
+   ]
+  },
+  {
+   "topic": "概率统计",
+   "status": "COVERED_TRUSTED",
+   "hits": 22,
+   "evidence": [
+    {
+     "unit_id": "tmu-397391ab-p014-u00",
+     "page": 14,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "概率",
+      "统计",
+      "古典概型"
+     ],
+     "len": 671
+    },
+    {
+     "unit_id": "tmu-397391ab-p391-u00",
+     "page": 391,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "统计"
+     ],
+     "len": 718
+    }
+   ]
+  },
+  {
+   "topic": "例题与解法",
+   "status": "COVERED_TRUSTED",
+   "hits": 18,
+   "evidence": [
+    {
+     "unit_id": "tmu-30fde116-p041-u03",
+     "page": 41,
+     "material": "2025版 高中知识清单 数学 新教材版全国通用",
+     "anchors": [
+      "例"
+     ],
+     "len": 214
+    },
+    {
+     "unit_id": "tmu-397391ab-p012-u00",
+     "page": 12,
+     "material": "高中数学【58讲大招390例】解析版",
+     "anchors": [
+      "例"
+     ],
+     "len": 757
+    }
+   ]
+  }
+ ],
+ "covered_trusted": 11,
+ "covered_partial": 0,
+ "not_found": 0
+}

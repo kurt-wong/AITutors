@@ -1,0 +1,202 @@
+{
+ "subject": "生物",
+ "eligible_units": 112,
+ "topics": [
+  {
+   "topic": "分子组成",
+   "status": "COVERED_TRUSTED",
+   "hits": 26,
+   "evidence": [
+    {
+     "unit_id": "tmu-3c987823-p019-u01",
+     "page": 19,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "蛋白质",
+      "核酸"
+     ],
+     "len": 269
+    },
+    {
+     "unit_id": "tmu-3c987823-p019-u05",
+     "page": 19,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "蛋白质",
+      "核酸"
+     ],
+     "len": 224
+    }
+   ]
+  },
+  {
+   "topic": "细胞结构",
+   "status": "COVERED_TRUSTED",
+   "hits": 25,
+   "evidence": [
+    {
+     "unit_id": "tmu-3c987823-p019-u05",
+     "page": 19,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "细胞膜"
+     ],
+     "len": 224
+    },
+    {
+     "unit_id": "tmu-3c987823-p023-u03",
+     "page": 23,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "细胞核"
+     ],
+     "len": 230
+    }
+   ]
+  },
+  {
+   "topic": "细胞代谢",
+   "status": "COVERED_TRUSTED",
+   "hits": 43,
+   "evidence": [
+    {
+     "unit_id": "tmu-3c987823-p023-u03",
+     "page": 23,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "光合作用"
+     ],
+     "len": 230
+    },
+    {
+     "unit_id": "tmu-3c987823-p024-u06",
+     "page": 24,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "光合作用"
+     ],
+     "len": 254
+    }
+   ]
+  },
+  {
+   "topic": "遗传与变异",
+   "status": "COVERED_TRUSTED",
+   "hits": 30,
+   "evidence": [
+    {
+     "unit_id": "tmu-3c987823-p018-u00",
+     "page": 18,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "基因",
+      "变异"
+     ],
+     "len": 412
+    },
+    {
+     "unit_id": "tmu-3c987823-p019-u05",
+     "page": 19,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "DNA"
+     ],
+     "len": 224
+    }
+   ]
+  },
+  {
+   "topic": "细胞生命历程",
+   "status": "COVERED_TRUSTED",
+   "hits": 7,
+   "evidence": [
+    {
+     "unit_id": "tmu-3c987823-p018-u00",
+     "page": 18,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "分化"
+     ],
+     "len": 412
+    },
+    {
+     "unit_id": "tmu-3c987823-p018-u01",
+     "page": 18,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "分化"
+     ],
+     "len": 158
+    }
+   ]
+  },
+  {
+   "topic": "稳态与调节",
+   "status": "COVERED_PARTIAL",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-9889925a-p020-u00",
+     "page": 20,
+     "material": "高中生物通关宝典 重要考点图解",
+     "anchors": [
+      "内环境"
+     ],
+     "len": 148
+    }
+   ]
+  },
+  {
+   "topic": "生物与环境",
+   "status": "COVERED_TRUSTED",
+   "hits": 5,
+   "evidence": [
+    {
+     "unit_id": "tmu-3c987823-p019-u01",
+     "page": 19,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "种群",
+      "群落",
+      "生态系统"
+     ],
+     "len": 269
+    },
+    {
+     "unit_id": "tmu-9889925a-p024-u01",
+     "page": 24,
+     "material": "高中生物通关宝典 重要考点图解",
+     "anchors": [
+      "生态系统"
+     ],
+     "len": 204
+    }
+   ]
+  },
+  {
+   "topic": "生物进化",
+   "status": "COVERED_TRUSTED",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-3c987823-p056-u02",
+     "page": 56,
+     "material": "2025版 高中知识清单 生物 新教材版全国通用",
+     "anchors": [
+      "进化"
+     ],
+     "len": 523
+    }
+   ]
+  },
+  {
+   "topic": "生物技术",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  }
+ ],
+ "covered_trusted": 7,
+ "covered_partial": 1,
+ "not_found": 1
+}

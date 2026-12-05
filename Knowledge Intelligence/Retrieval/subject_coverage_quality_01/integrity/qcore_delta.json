@@ -1,0 +1,33 @@
+{
+ "counts": {
+  "qcore_questions": 175,
+  "qcore_revisions": 193,
+  "qcore_question_instances": 175,
+  "qcore_answer_rows": 375,
+  "qcore_asset_refs": 424,
+  "qcore_candidates": 193,
+  "qcore_evidence_records": 796,
+  "qcore_material_refs": 133,
+  "qcore_state_history": 585,
+  "published": {
+   "published": 169,
+   "unpublished": 6
+  }
+ },
+ "expected": {
+  "qcore_questions": 175,
+  "qcore_revisions": 193,
+  "qcore_question_instances": 175,
+  "qcore_answer_rows": 375,
+  "qcore_asset_refs": 424,
+  "qcore_candidates": 193,
+  "qcore_evidence_records": 796,
+  "qcore_material_refs": 133,
+  "qcore_state_history": 585,
+  "published": {
+   "published": 169,
+   "unpublished": 6
+  }
+ },
+ "delta_zero": true
+}

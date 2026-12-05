@@ -1,0 +1,295 @@
+{
+ "subject": "化学",
+ "eligible_units": 1243,
+ "topics": [
+  {
+   "topic": "物质结构与周期律",
+   "status": "COVERED_TRUSTED",
+   "hits": 111,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p025-u01",
+     "page": 25,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "周期表"
+     ],
+     "len": 835
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p037-u00",
+     "page": 37,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "元素周期律"
+     ],
+     "len": 704
+    }
+   ]
+  },
+  {
+   "topic": "化学键",
+   "status": "COVERED_TRUSTED",
+   "hits": 131,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p024-u03",
+     "page": 24,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "共价键"
+     ],
+     "len": 300
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p055-u01",
+     "page": 55,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "共价键"
+     ],
+     "len": 374
+    }
+   ]
+  },
+  {
+   "topic": "反应与能量",
+   "status": "COVERED_TRUSTED",
+   "hits": 30,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p022-u02",
+     "page": 22,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "反应热",
+      "热化学"
+     ],
+     "len": 382
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p053-u01",
+     "page": 53,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "反应热",
+      "热化学"
+     ],
+     "len": 345
+    }
+   ]
+  },
+  {
+   "topic": "速率与平衡",
+   "status": "COVERED_TRUSTED",
+   "hits": 60,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p023-u06",
+     "page": 23,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "化学平衡"
+     ],
+     "len": 168
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p024-u03",
+     "page": 24,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "化学平衡"
+     ],
+     "len": 300
+    }
+   ]
+  },
+  {
+   "topic": "电解质溶液",
+   "status": "COVERED_TRUSTED",
+   "hits": 263,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p004-u01",
+     "page": 4,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "水解"
+     ],
+     "len": 837
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p005-u00",
+     "page": 5,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "水解"
+     ],
+     "len": 1580
+    }
+   ]
+  },
+  {
+   "topic": "氧化还原",
+   "status": "COVERED_TRUSTED",
+   "hits": 171,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p004-u01",
+     "page": 4,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "氧化还原"
+     ],
+     "len": 837
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p005-u00",
+     "page": 5,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "氧化还原"
+     ],
+     "len": 1580
+    }
+   ]
+  },
+  {
+   "topic": "电化学",
+   "status": "COVERED_TRUSTED",
+   "hits": 178,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p004-u01",
+     "page": 4,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "原电池",
+      "电解",
+      "电极"
+     ],
+     "len": 837
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p005-u00",
+     "page": 5,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "电解",
+      "电极"
+     ],
+     "len": 1580
+    }
+   ]
+  },
+  {
+   "topic": "无机物性质",
+   "status": "COVERED_TRUSTED",
+   "hits": 613,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p002-u01",
+     "page": 2,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "钠",
+      "铁",
+      "氯",
+      "硫"
+     ],
+     "len": 652
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p003-u01",
+     "page": 3,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "铁",
+      "氯"
+     ],
+     "len": 587
+    }
+   ]
+  },
+  {
+   "topic": "有机化学",
+   "status": "COVERED_TRUSTED",
+   "hits": 286,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p002-u01",
+     "page": 2,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "有机",
+      "烃"
+     ],
+     "len": 652
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p003-u00",
+     "page": 3,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "烃"
+     ],
+     "len": 295
+    }
+   ]
+  },
+  {
+   "topic": "化学实验",
+   "status": "COVERED_TRUSTED",
+   "hits": 314,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p009-u00",
+     "page": 9,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "实验"
+     ],
+     "len": 584
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p012-u02",
+     "page": 12,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "实验",
+      "操作"
+     ],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "topic": "化学计算",
+   "status": "COVERED_TRUSTED",
+   "hits": 291,
+   "evidence": [
+    {
+     "unit_id": "tmu-7c44ea4a-p001-u00",
+     "page": 1,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "计算"
+     ],
+     "len": 1315
+    },
+    {
+     "unit_id": "tmu-7c44ea4a-p005-u00",
+     "page": 5,
+     "material": "2026高考化学知识点考点归纳总专题",
+     "anchors": [
+      "计算"
+     ],
+     "len": 1580
+    }
+   ]
+  }
+ ],
+ "covered_trusted": 11,
+ "covered_partial": 0,
+ "not_found": 0
+}

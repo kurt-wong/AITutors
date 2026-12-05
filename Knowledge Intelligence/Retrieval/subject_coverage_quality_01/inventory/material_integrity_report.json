@@ -1,0 +1,15 @@
+{
+ "materials": 25,
+ "with_local_pdf": 19,
+ "without_local_pdf": [
+  "lm-5a4192c4fa9a835c",
+  "lm-94887de67c44ea4a",
+  "lm-21193115655b8811",
+  "lm-25ba1dd77b522d00",
+  "lm-b08713dfba0842f2",
+  "lm-448c2ffe4fcc5096"
+ ],
+ "local_pdfs_total": 106,
+ "unimported_pdfs": 88,
+ "hash_recorded": 25
+}

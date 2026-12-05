@@ -1,0 +1,15 @@
+{
+ "dirty_count": 8,
+ "dirty": [
+  " M bugs.md",
+  " M data/ocr_page_usage.json",
+  " M log.md",
+  " M logs/ocr_batch_log.txt",
+  " M ocr_service/batch_convert_pdf.py",
+  " M prd.md",
+  " M scripts/pac_ocr_runner.py",
+  " M scripts/reslice_pipeline.py"
+ ],
+ "head": "5c3f4d388b01b38b9a06eafef7ae4cde1dd925f0",
+ "preserved": true
+}

@@ -1,0 +1,134 @@
+{
+ "subject": "英语",
+ "eligible_units": 5,
+ "topics": [
+  {
+   "topic": "词类与句子成分",
+   "status": "COVERED_TRUSTED",
+   "hits": 2,
+   "evidence": [
+    {
+     "unit_id": "tmu-63e8d5ba-p053-u05",
+     "page": 53,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "名词",
+      "代词",
+      "冠词"
+     ],
+     "len": 159
+    },
+    {
+     "unit_id": "tmu-75df765e-p004-u09",
+     "page": 4,
+     "material": "高中英语通关宝典 语法知识随身记",
+     "anchors": [
+      "名词"
+     ],
+     "len": 231
+    }
+   ]
+  },
+  {
+   "topic": "形容词副词",
+   "status": "COVERED_PARTIAL",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-63e8d5ba-p053-u05",
+     "page": 53,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "形容词"
+     ],
+     "len": 159
+    }
+   ]
+  },
+  {
+   "topic": "介词连词",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "时态",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "语态",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "非谓语动词",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "定语从句",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "名词性从句",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "状语从句",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "虚拟语气",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "主谓一致",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "倒装强调省略",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "语法辨析",
+   "status": "COVERED_TRUSTED",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-63e8d5ba-p009-u00",
+     "page": 9,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "易混"
+     ],
+     "len": 258
+    }
+   ]
+  }
+ ],
+ "covered_trusted": 2,
+ "covered_partial": 1,
+ "not_found": 10,
+ "trusted_content_note": {
+  "eligible_units": 5,
+  "total_units": 635,
+  "status": "PRESENT_UNTRUSTED",
+  "note": "仅 5 个 eligible 单元（封面/目录/说明）；语法正文未通过质量门禁"
+ }
+}

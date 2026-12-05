@@ -1,0 +1,197 @@
+{
+ "subject": "物理",
+ "eligible_units": 96,
+ "topics": [
+  {
+   "topic": "运动学",
+   "status": "COVERED_TRUSTED",
+   "hits": 24,
+   "evidence": [
+    {
+     "unit_id": "tmu-67ef26de-p032-u02",
+     "page": 32,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "匀变速"
+     ],
+     "len": 153
+    },
+    {
+     "unit_id": "tmu-67ef26de-p035-u02",
+     "page": 35,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "加速度"
+     ],
+     "len": 225
+    }
+   ]
+  },
+  {
+   "topic": "牛顿定律",
+   "status": "COVERED_TRUSTED",
+   "hits": 10,
+   "evidence": [
+    {
+     "unit_id": "tmu-67ef26de-p044-u05",
+     "page": 44,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "牛顿第二定律"
+     ],
+     "len": 465
+    },
+    {
+     "unit_id": "tmu-67ef26de-p046-u01",
+     "page": 46,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "牛顿第三定律"
+     ],
+     "len": 186
+    }
+   ]
+  },
+  {
+   "topic": "功与能",
+   "status": "COVERED_TRUSTED",
+   "hits": 7,
+   "evidence": [
+    {
+     "unit_id": "tmu-7b522d00-p002-u02",
+     "page": 2,
+     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "功"
+     ],
+     "len": 291
+    },
+    {
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "page": 8,
+     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "功"
+     ],
+     "len": 858
+    }
+   ]
+  },
+  {
+   "topic": "动量",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "静电场",
+   "status": "COVERED_TRUSTED",
+   "hits": 7,
+   "evidence": [
+    {
+     "unit_id": "tmu-7b522d00-p007-u00",
+     "page": 7,
+     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "电场强度"
+     ],
+     "len": 719
+    },
+    {
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "page": 8,
+     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "电场强度",
+      "电势"
+     ],
+     "len": 858
+    }
+   ]
+  },
+  {
+   "topic": "恒定电流",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "磁场",
+   "status": "COVERED_TRUSTED",
+   "hits": 40,
+   "evidence": [
+    {
+     "unit_id": "tmu-7b522d00-p001-u01",
+     "page": 1,
+     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "磁场"
+     ],
+     "len": 247
+    },
+    {
+     "unit_id": "tmu-7b522d00-p001-u02",
+     "page": 1,
+     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "磁场"
+     ],
+     "len": 179
+    }
+   ]
+  },
+  {
+   "topic": "电磁感应",
+   "status": "COVERED_TRUSTED",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-7b522d00-p008-u00",
+     "page": 8,
+     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "电磁感应"
+     ],
+     "len": 858
+    }
+   ]
+  },
+  {
+   "topic": "振动与波",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "光学",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "热学",
+   "status": "NOT_FOUND",
+   "hits": 0,
+   "evidence": []
+  },
+  {
+   "topic": "近代物理",
+   "status": "COVERED_TRUSTED",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-ba0842f2-p012-u00",
+     "page": 12,
+     "material": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册",
+     "anchors": [
+      "原子核"
+     ],
+     "len": 895
+    }
+   ]
+  }
+ ],
+ "covered_trusted": 7,
+ "covered_partial": 0,
+ "not_found": 5
+}
