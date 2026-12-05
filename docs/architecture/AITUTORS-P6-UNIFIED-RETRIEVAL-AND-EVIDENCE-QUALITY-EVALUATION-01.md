@@ -152,10 +152,11 @@ Preprocessing 5c3f4d3 + 8 modified（未动）
 ## J. Git
 
 ```text
-Root        本次实验提交（报告 + p6_experiments + 证据），见 git log
-            branch main；origin/main..HEAD 见提交后计数；NOT PUSHED
-DeepTutor   289b95d88（未变；gitlink 一致）
+Root        2b382a54e  feat(p6): retrieval evidence-quality experiments and gate prototype
+            branch main；origin/main..HEAD = 0 / 14（本报告附带的 docs 说明提交随后）
+DeepTutor   289b95d88（未变；gitlink 一致；deeptutor/ 无 diff）
 Preprocess. 5c3f4d3（0/0；8 dirty 保留）
+Push        NOT PUSHED
 ```
 
 ---
