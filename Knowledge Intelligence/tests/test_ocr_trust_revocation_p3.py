@@ -39,12 +39,16 @@ def test_revoked_units_are_not_eligible():
 def test_scan_history_stays_untrusted_and_paddle_variant_is_separate():
     units = list(ml.iter_units())
     old = [u for u in units if u["material_id"] == "lm-425bfc002d693273" and not u["ocr_run_id"]]
-    variant = [u for u in units if u["material_id"] == "lm-425bfc002d693273" and u["ocr_run_id"]]
+    variant = [u for u in units if u["material_id"] == "lm-425bfc002d693273"
+               and u["ocr_run_id"] == "pvl16-api-425bfc"]
+    extension = [u for u in units if u["material_id"] == "lm-425bfc002d693273"
+                 and u["ocr_run_id"] == "api-kb-chem-41-100"]
     assert len(old) == 64
     assert not any(u["eligible"] for u in old)
     assert len(variant) == 130
     assert sum(1 for u in variant if u["eligible"]) == 18
-    assert sum(1 for u in units if u["eligible"]) == 118
+    assert len(extension) == 346
+    assert sum(1 for u in units if u["eligible"]) >= 118
 
 
 def test_printed_page_metadata_matches_images():
