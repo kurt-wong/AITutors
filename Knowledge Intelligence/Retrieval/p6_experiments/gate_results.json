@@ -1,0 +1,1222 @@
+[
+ {
+  "query_id": "Q001",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q002",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q003",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q004",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q005",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q006",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q007",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q008",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q009",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q010",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q011",
+  "subject": "语文",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q012",
+  "subject": "语文",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.273,
+   "unseen_topic_phrases": 9
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.273,
+   "unseen_topic_phrases": 9
+  }
+ },
+ {
+  "query_id": "Q013",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q014",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "RELEVANT_BUT_UNSUPPORTED",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q015",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q016",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q017",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q018",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "RELEVANT_BUT_UNSUPPORTED",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q019",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q020",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q021",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q022",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q023",
+  "subject": "数学",
+  "level": "E3",
+  "A": {
+   "state": "RELEVANT_BUT_UNSUPPORTED",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "RELEVANT_BUT_UNSUPPORTED",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q024",
+  "subject": "数学",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.333,
+   "unseen_topic_phrases": 1
+  }
+ },
+ {
+  "query_id": "Q025",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q026",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q027",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q028",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q029",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q030",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q031",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q032",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q033",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q034",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q035",
+  "subject": "物理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q036",
+  "subject": "物理",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.0,
+   "unseen_topic_phrases": 1
+  }
+ },
+ {
+  "query_id": "Q037",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "RELEVANT_BUT_UNSUPPORTED",
+   "coverage": 0.857,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "RELEVANT_BUT_UNSUPPORTED",
+   "coverage": 0.857,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q038",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q039",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q040",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q041",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q042",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 0.778,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q043",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q044",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q045",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q046",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q047",
+  "subject": "化学",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q048",
+  "subject": "化学",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.5,
+   "unseen_topic_phrases": 2
+  }
+ },
+ {
+  "query_id": "Q049",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q050",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q051",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q052",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q053",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q054",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q055",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q056",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q057",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q058",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q059",
+  "subject": "生物",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q060",
+  "subject": "生物",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.308,
+   "unseen_topic_phrases": 11
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.308,
+   "unseen_topic_phrases": 11
+  }
+ },
+ {
+  "query_id": "Q061",
+  "subject": "政治",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q062",
+  "subject": "政治",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q063",
+  "subject": "政治",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q064",
+  "subject": "政治",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q065",
+  "subject": "政治",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "PARTIALLY_SUFFICIENT",
+   "coverage": 0.455,
+   "unseen_topic_phrases": 1
+  },
+  "C": {
+   "state": "PARTIALLY_SUFFICIENT",
+   "coverage": 0.455,
+   "unseen_topic_phrases": 1
+  }
+ },
+ {
+  "query_id": "Q066",
+  "subject": "政治",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.6,
+   "unseen_topic_phrases": 2
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 0.6,
+   "unseen_topic_phrases": 2
+  }
+ },
+ {
+  "query_id": "Q067",
+  "subject": "历史",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q068",
+  "subject": "历史",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q069",
+  "subject": "历史",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q070",
+  "subject": "历史",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q071",
+  "subject": "历史",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q072",
+  "subject": "历史",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.0,
+   "unseen_topic_phrases": 8
+  }
+ },
+ {
+  "query_id": "Q073",
+  "subject": "地理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q074",
+  "subject": "地理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q075",
+  "subject": "地理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q076",
+  "subject": "地理",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q077",
+  "subject": "地理",
+  "level": "E3",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q078",
+  "subject": "地理",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.25,
+   "unseen_topic_phrases": 2
+  }
+ },
+ {
+  "query_id": "Q079",
+  "subject": "英语",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q080",
+  "subject": "英语",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q081",
+  "subject": "英语",
+  "level": "E3",
+  "A": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  },
+  "C": {
+   "state": "SUFFICIENT",
+   "coverage": 1.0,
+   "unseen_topic_phrases": 0
+  }
+ },
+ {
+  "query_id": "Q082",
+  "subject": "英语",
+  "level": "NO_EVIDENCE",
+  "A": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "reason": "no hits"
+  },
+  "C": {
+   "state": "NO_TRUSTED_EVIDENCE",
+   "coverage": 0.0,
+   "unseen_topic_phrases": 4
+  }
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "A": {
+  "states": {
+   "SUFFICIENT": 66,
+   "NO_TRUSTED_EVIDENCE": 13,
+   "RELEVANT_BUT_UNSUPPORTED": 2,
+   "PARTIALLY_SUFFICIENT": 1
+  },
+  "positive_supported_rate": 0.9167,
+  "negative_rejected_rate": 1.0
+ },
+ "C": {
+  "states": {
+   "SUFFICIENT": 69,
+   "NO_TRUSTED_EVIDENCE": 8,
+   "RELEVANT_BUT_UNSUPPORTED": 4,
+   "PARTIALLY_SUFFICIENT": 1
+  },
+  "positive_supported_rate": 0.9444,
+  "negative_rejected_rate": 0.9
+ }
+}

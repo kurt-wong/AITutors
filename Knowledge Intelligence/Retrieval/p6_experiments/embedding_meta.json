@@ -1,0 +1,10 @@
+{
+ "model": "bge-m3:567m",
+ "dim": 1024,
+ "units": 2395,
+ "corpus_seconds": 56.5,
+ "query_seconds": 3.9,
+ "batch": 16,
+ "normalized": true,
+ "created": "2026-12-05T20:30:11"
+}

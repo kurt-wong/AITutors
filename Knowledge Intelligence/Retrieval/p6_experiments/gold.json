@@ -1,0 +1,1582 @@
+[
+ {
+  "query_id": "Q001",
+  "subject": "语文",
+  "query_text": "什么是作文素材集锦？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-585249c3-p004-u00"
+  ],
+  "gold_material_ids": [
+   "lm-cdb73eb8585249c3"
+  ],
+  "gold_pages": [
+   4
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 777"
+ },
+ {
+  "query_id": "Q002",
+  "subject": "语文",
+  "query_text": "第二章理想信念是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-585249c3-p008-u00"
+  ],
+  "gold_material_ids": [
+   "lm-cdb73eb8585249c3"
+  ],
+  "gold_pages": [
+   8
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 592"
+ },
+ {
+  "query_id": "Q003",
+  "subject": "语文",
+  "query_text": "请解释6 岁的百万富翁。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-585249c3-p013-u00"
+  ],
+  "gold_material_ids": [
+   "lm-cdb73eb8585249c3"
+  ],
+  "gold_pages": [
+   13
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 704"
+ },
+ {
+  "query_id": "Q004",
+  "subject": "语文",
+  "query_text": "真正的勇气有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-585249c3-p018-u00"
+  ],
+  "gold_material_ids": [
+   "lm-cdb73eb8585249c3"
+  ],
+  "gold_pages": [
+   18
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 652"
+ },
+ {
+  "query_id": "Q005",
+  "subject": "语文",
+  "query_text": "最炫文言风怎么理解？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-585249c3-p022-u00"
+  ],
+  "gold_material_ids": [
+   "lm-cdb73eb8585249c3"
+  ],
+  "gold_pages": [
+   22
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 781"
+ },
+ {
+  "query_id": "Q006",
+  "subject": "语文",
+  "query_text": "什么是作文模板？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-585249c3-p027-u00"
+  ],
+  "gold_material_ids": [
+   "lm-cdb73eb8585249c3"
+  ],
+  "gold_pages": [
+   27
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 508"
+ },
+ {
+  "query_id": "Q007",
+  "subject": "语文",
+  "query_text": "④不少于800字。是什么？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-585249c3-p043-u02"
+  ],
+  "gold_material_ids": [
+   "lm-cdb73eb8585249c3"
+  ],
+  "gold_pages": [
+   43
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 226"
+ },
+ {
+  "query_id": "Q008",
+  "subject": "语文",
+  "query_text": "请解释③结合情境，分析情感。。",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-d216246d-p025-u03"
+  ],
+  "gold_material_ids": [
+   "lm-ac141f2ed216246d"
+  ],
+  "gold_pages": [
+   25
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 221"
+ },
+ {
+  "query_id": "Q009",
+  "subject": "语文",
+  "query_text": "麻雀飞大海——没着落有哪些内容？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-d216246d-p036-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ac141f2ed216246d"
+  ],
+  "gold_pages": [
+   36
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 286"
+ },
+ {
+  "query_id": "Q010",
+  "subject": "语文",
+  "query_text": "再大的困难都不怕，何况这点小事！怎么理解？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-d216246d-p042-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ac141f2ed216246d"
+  ],
+  "gold_pages": [
+   42
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 876"
+ },
+ {
+  "query_id": "Q011",
+  "subject": "语文",
+  "query_text": "什么是辨析色彩不能体现特殊情感倾向的词。？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-d216246d-p052-u01"
+  ],
+  "gold_material_ids": [
+   "lm-ac141f2ed216246d"
+  ],
+  "gold_pages": [
+   52
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 401"
+ },
+ {
+  "query_id": "Q012",
+  "subject": "语文",
+  "query_text": "《红楼梦》后四十回的作者是谁？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q013",
+  "subject": "数学",
+  "query_text": "什么是存在量词命题的真假判断？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-30fde116-p037-u02"
+  ],
+  "gold_material_ids": [
+   "lm-b19b005a30fde116"
+  ],
+  "gold_pages": [
+   37
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 241"
+ },
+ {
+  "query_id": "Q014",
+  "subject": "数学",
+  "query_text": "第3 讲是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-397391ab-p028-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   28
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 980"
+ },
+ {
+  "query_id": "Q015",
+  "subject": "数学",
+  "query_text": "请解释(2) 先对所给条件等价变形:。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-397391ab-p071-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   71
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 1137"
+ },
+ {
+  "query_id": "Q016",
+  "subject": "数学",
+  "query_text": "= 0 得x = ea-1.有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-397391ab-p111-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   111
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 984"
+ },
+ {
+  "query_id": "Q017",
+  "subject": "数学",
+  "query_text": "第25 讲怎么理解？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-397391ab-p151-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   151
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 456"
+ },
+ {
+  "query_id": "Q018",
+  "subject": "数学",
+  "query_text": "什么是- 1)d,？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-397391ab-p188-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   188
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 636"
+ },
+ {
+  "query_id": "Q019",
+  "subject": "数学",
+  "query_text": "已知数列an是什么？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-397391ab-p218-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   218
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 1297"
+ },
+ {
+  "query_id": "Q020",
+  "subject": "数学",
+  "query_text": "请解释通关三、公理3。",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-397391ab-p254-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   254
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 492"
+ },
+ {
+  "query_id": "Q021",
+  "subject": "数学",
+  "query_text": "结论七、中心对称有哪些内容？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-397391ab-p305-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   305
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 1104"
+ },
+ {
+  "query_id": "Q022",
+  "subject": "数学",
+  "query_text": "第51 讲怎么理解？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-397391ab-p340-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   340
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 538"
+ },
+ {
+  "query_id": "Q023",
+  "subject": "数学",
+  "query_text": "什么是2 FF？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-397391ab-p371-u00"
+  ],
+  "gold_material_ids": [
+   "lm-ef032ea4397391ab"
+  ],
+  "gold_pages": [
+   371
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 1212"
+ },
+ {
+  "query_id": "Q024",
+  "subject": "数学",
+  "query_text": "什么是泰勒展开？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q025",
+  "subject": "物理",
+  "query_text": "什么是机械运动的基本形式 $ ^{①} $？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-67ef26de-p019-u02"
+  ],
+  "gold_material_ids": [
+   "lm-db34248967ef26de"
+  ],
+  "gold_pages": [
+   19
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 257"
+ },
+ {
+  "query_id": "Q026",
+  "subject": "物理",
+  "query_text": "伽利略对自由落体运动的研究是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-67ef26de-p035-u02"
+  ],
+  "gold_material_ids": [
+   "lm-db34248967ef26de"
+  ],
+  "gold_pages": [
+   35
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 225"
+ },
+ {
+  "query_id": "Q027",
+  "subject": "物理",
+  "query_text": "请解释受力分析的一般步骤。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-67ef26de-p048-u04"
+  ],
+  "gold_material_ids": [
+   "lm-db34248967ef26de"
+  ],
+  "gold_pages": [
+   48
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 325"
+ },
+ {
+  "query_id": "Q028",
+  "subject": "物理",
+  "query_text": "① 物体受力分析小有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-67ef26de-p057-u04"
+  ],
+  "gold_material_ids": [
+   "lm-db34248967ef26de"
+  ],
+  "gold_pages": [
+   57
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 218"
+ },
+ {
+  "query_id": "Q029",
+  "subject": "物理",
+  "query_text": "3 运动的合成怎么理解？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-67ef26de-p078-u00"
+  ],
+  "gold_material_ids": [
+   "lm-db34248967ef26de"
+  ],
+  "gold_pages": [
+   78
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 191"
+ },
+ {
+  "query_id": "Q030",
+  "subject": "物理",
+  "query_text": "什么是解决匀速圆周运动多解问题的方法？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-67ef26de-p095-u05"
+  ],
+  "gold_material_ids": [
+   "lm-db34248967ef26de"
+  ],
+  "gold_pages": [
+   95
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 196"
+ },
+ {
+  "query_id": "Q031",
+  "subject": "物理",
+  "query_text": "二、安培力作用下导体运动情况的判断方法是什么？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-7b522d00-p002-u01"
+  ],
+  "gold_material_ids": [
+   "lm-25ba1dd77b522d00"
+  ],
+  "gold_pages": [
+   2
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 267"
+ },
+ {
+  "query_id": "Q032",
+  "subject": "物理",
+  "query_text": "请解释一、常规临界问题。",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-7b522d00-p004-u01"
+  ],
+  "gold_material_ids": [
+   "lm-25ba1dd77b522d00"
+  ],
+  "gold_pages": [
+   4
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 291"
+ },
+ {
+  "query_id": "Q033",
+  "subject": "物理",
+  "query_text": "专题十磁场有哪些内容？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-7b522d00-p009-u00"
+  ],
+  "gold_material_ids": [
+   "lm-25ba1dd77b522d00"
+  ],
+  "gold_pages": [
+   9
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 811"
+ },
+ {
+  "query_id": "Q034",
+  "subject": "物理",
+  "query_text": "二、磁感线及其特点怎么理解？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-ba0842f2-p001-u02"
+  ],
+  "gold_material_ids": [
+   "lm-b08713dfba0842f2"
+  ],
+  "gold_pages": [
+   1
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 186"
+ },
+ {
+  "query_id": "Q035",
+  "subject": "物理",
+  "query_text": "什么是三、安培力作用下导体运动情况的判断方法？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-ba0842f2-p002-u03"
+  ],
+  "gold_material_ids": [
+   "lm-b08713dfba0842f2"
+  ],
+  "gold_pages": [
+   2
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 317"
+ },
+ {
+  "query_id": "Q036",
+  "subject": "物理",
+  "query_text": "什么是量子纠缠？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q037",
+  "subject": "化学",
+  "query_text": "什么是第1 页共500 页？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-7c44ea4a-p001-u00"
+  ],
+  "gold_material_ids": [
+   "lm-94887de67c44ea4a"
+  ],
+  "gold_pages": [
+   1
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 1315"
+ },
+ {
+  "query_id": "Q038",
+  "subject": "化学",
+  "query_text": "第59 页共500 页是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-7c44ea4a-p059-u00"
+  ],
+  "gold_material_ids": [
+   "lm-94887de67c44ea4a"
+  ],
+  "gold_pages": [
+   59
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 976"
+ },
+ {
+  "query_id": "Q039",
+  "subject": "化学",
+  "query_text": "请解释第145 页共500 页。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-7c44ea4a-p145-u00"
+  ],
+  "gold_material_ids": [
+   "lm-94887de67c44ea4a"
+  ],
+  "gold_pages": [
+   145
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 211"
+ },
+ {
+  "query_id": "Q040",
+  "subject": "化学",
+  "query_text": "第215 页共500 页有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-7c44ea4a-p215-u00"
+  ],
+  "gold_material_ids": [
+   "lm-94887de67c44ea4a"
+  ],
+  "gold_pages": [
+   215
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 945"
+ },
+ {
+  "query_id": "Q041",
+  "subject": "化学",
+  "query_text": "第284 页共500 页怎么理解？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-7c44ea4a-p284-u00"
+  ],
+  "gold_material_ids": [
+   "lm-94887de67c44ea4a"
+  ],
+  "gold_pages": [
+   284
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 434"
+ },
+ {
+  "query_id": "Q042",
+  "subject": "化学",
+  "query_text": "什么是第362 页共500 页？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-7c44ea4a-p362-u00"
+  ],
+  "gold_material_ids": [
+   "lm-94887de67c44ea4a"
+  ],
+  "gold_pages": [
+   362
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 601"
+ },
+ {
+  "query_id": "Q043",
+  "subject": "化学",
+  "query_text": "第458 页共500 页是什么？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-7c44ea4a-p458-u00"
+  ],
+  "gold_material_ids": [
+   "lm-94887de67c44ea4a"
+  ],
+  "gold_pages": [
+   458
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 1182"
+ },
+ {
+  "query_id": "Q044",
+  "subject": "化学",
+  "query_text": "请解释④晶胞密度：＝。",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-8ffaf237-p051-u00"
+  ],
+  "gold_material_ids": [
+   "lm-3a21ba8e8ffaf237"
+  ],
+  "gold_pages": [
+   51
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 942"
+ },
+ {
+  "query_id": "Q045",
+  "subject": "化学",
+  "query_text": "二、范德华力与物质性质有哪些内容？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-8ffaf237-p137-u02"
+  ],
+  "gold_material_ids": [
+   "lm-3a21ba8e8ffaf237"
+  ],
+  "gold_pages": [
+   137
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 213"
+ },
+ {
+  "query_id": "Q046",
+  "subject": "化学",
+  "query_text": "三、煤的综合应用怎么理解？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-8ffaf237-p223-u01"
+  ],
+  "gold_material_ids": [
+   "lm-3a21ba8e8ffaf237"
+  ],
+  "gold_pages": [
+   223
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 277"
+ },
+ {
+  "query_id": "Q047",
+  "subject": "化学",
+  "query_text": "什么是（3）聚乙烯？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-8ffaf237-p286-u00"
+  ],
+  "gold_material_ids": [
+   "lm-3a21ba8e8ffaf237"
+  ],
+  "gold_pages": [
+   286
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 396"
+ },
+ {
+  "query_id": "Q048",
+  "subject": "化学",
+  "query_text": "什么是配位场理论？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q049",
+  "subject": "生物",
+  "query_text": "什么是2 细胞是基本的生命系统？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-3c987823-p018-u00"
+  ],
+  "gold_material_ids": [
+   "lm-d2b3e6573c987823"
+  ],
+  "gold_pages": [
+   18
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 412"
+ },
+ {
+  "query_id": "Q050",
+  "subject": "生物",
+  "query_text": "显微镜成像特点和物像移动规律是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-3c987823-p022-u01"
+  ],
+  "gold_material_ids": [
+   "lm-d2b3e6573c987823"
+  ],
+  "gold_pages": [
+   22
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 192"
+ },
+ {
+  "query_id": "Q051",
+  "subject": "生物",
+  "query_text": "请解释蛋白质的检测和观察。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-3c987823-p029-u01"
+  ],
+  "gold_material_ids": [
+   "lm-d2b3e6573c987823"
+  ],
+  "gold_pages": [
+   29
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 258"
+ },
+ {
+  "query_id": "Q052",
+  "subject": "生物",
+  "query_text": "真核细胞蛋白质分选的主要途径有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-3c987823-p057-u00"
+  ],
+  "gold_material_ids": [
+   "lm-d2b3e6573c987823"
+  ],
+  "gold_pages": [
+   57
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 348"
+ },
+ {
+  "query_id": "Q053",
+  "subject": "生物",
+  "query_text": "核仁核糖体由两个亚单位构成，即大、小亚基怎么理解？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-3c987823-p061-u04"
+  ],
+  "gold_material_ids": [
+   "lm-d2b3e6573c987823"
+  ],
+  "gold_pages": [
+   61
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 285"
+ },
+ {
+  "query_id": "Q054",
+  "subject": "生物",
+  "query_text": "什么是探究物质跨膜运输方式的实验设计思路？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-3c987823-p072-u01"
+  ],
+  "gold_material_ids": [
+   "lm-d2b3e6573c987823"
+  ],
+  "gold_pages": [
+   72
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 153"
+ },
+ {
+  "query_id": "Q055",
+  "subject": "生物",
+  "query_text": "化能合成作用与光合作用的比较是什么？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-3c987823-p099-u04"
+  ],
+  "gold_material_ids": [
+   "lm-d2b3e6573c987823"
+  ],
+  "gold_pages": [
+   99
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 162"
+ },
+ {
+  "query_id": "Q056",
+  "subject": "生物",
+  "query_text": "请解释二、人类遗传病的调查、检测与预防。",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-4fcc5096-p002-u03"
+  ],
+  "gold_material_ids": [
+   "lm-448c2ffe4fcc5096"
+  ],
+  "gold_pages": [
+   2
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 154"
+ },
+ {
+  "query_id": "Q057",
+  "subject": "生物",
+  "query_text": "专题10　伴性遗传与人类遗传病有哪些内容？",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-4fcc5096-p006-u00"
+  ],
+  "gold_material_ids": [
+   "lm-448c2ffe4fcc5096"
+  ],
+  "gold_pages": [
+   6
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 1446"
+ },
+ {
+  "query_id": "Q058",
+  "subject": "生物",
+  "query_text": "二、非选择题怎么理解？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-4fcc5096-p010-u01"
+  ],
+  "gold_material_ids": [
+   "lm-448c2ffe4fcc5096"
+  ],
+  "gold_pages": [
+   10
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 875"
+ },
+ {
+  "query_id": "Q059",
+  "subject": "生物",
+  "query_text": "什么是兴奋在神经元之间的传递。？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-9889925a-p021-u01"
+  ],
+  "gold_material_ids": [
+   "lm-4d45de8a9889925a"
+  ],
+  "gold_pages": [
+   21
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 497"
+ },
+ {
+  "query_id": "Q060",
+  "subject": "生物",
+  "query_text": "什么是CRISPR-Cas9基因编辑？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q061",
+  "subject": "政治",
+  "query_text": "什么是图文导引？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-0cfa60b1-p005-u00"
+  ],
+  "gold_material_ids": [
+   "lm-86f8bac30cfa60b1"
+  ],
+  "gold_pages": [
+   5
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 185"
+ },
+ {
+  "query_id": "Q062",
+  "subject": "政治",
+  "query_text": "④社会主要矛盾发生了变化是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-0cfa60b1-p035-u03"
+  ],
+  "gold_material_ids": [
+   "lm-86f8bac30cfa60b1"
+  ],
+  "gold_pages": [
+   35
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 313"
+ },
+ {
+  "query_id": "Q063",
+  "subject": "政治",
+  "query_text": "请解释3 我国的社会保障 ★★。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-0cfa60b1-p076-u00"
+  ],
+  "gold_material_ids": [
+   "lm-86f8bac30cfa60b1"
+  ],
+  "gold_pages": [
+   76
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 309"
+ },
+ {
+  "query_id": "Q064",
+  "subject": "政治",
+  "query_text": "④“全面小康、摆脱贫困是我们党给人民的交代”有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-0cfa60b1-p093-u03"
+  ],
+  "gold_material_ids": [
+   "lm-86f8bac30cfa60b1"
+  ],
+  "gold_pages": [
+   93
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 276"
+ },
+ {
+  "query_id": "Q065",
+  "subject": "政治",
+  "query_text": "我国人民代表大会制度的基本内容是什么？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q066",
+  "subject": "政治",
+  "query_text": "我国的国家机构有哪些？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q067",
+  "subject": "历史",
+  "query_text": "什么是印度河和恒河流域——古印度文明？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-003985b1-p007-u03"
+  ],
+  "gold_material_ids": [
+   "lm-39f78dc5003985b1"
+  ],
+  "gold_pages": [
+   7
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 282"
+ },
+ {
+  "query_id": "Q068",
+  "subject": "历史",
+  "query_text": "中外历史纲要（上）是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-003985b1-p038-u00"
+  ],
+  "gold_material_ids": [
+   "lm-39f78dc5003985b1"
+  ],
+  "gold_pages": [
+   38
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 872"
+ },
+ {
+  "query_id": "Q069",
+  "subject": "历史",
+  "query_text": "请解释奠定了今天我国多民族国家的疆域版图。。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-003985b1-p075-u05"
+  ],
+  "gold_material_ids": [
+   "lm-39f78dc5003985b1"
+  ],
+  "gold_pages": [
+   75
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 562"
+ },
+ {
+  "query_id": "Q070",
+  "subject": "历史",
+  "query_text": "③体现了民主共和理念。有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-003985b1-p097-u05"
+  ],
+  "gold_material_ids": [
+   "lm-39f78dc5003985b1"
+  ],
+  "gold_pages": [
+   97
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 361"
+ },
+ {
+  "query_id": "Q071",
+  "subject": "历史",
+  "query_text": "考点链接怎么理解？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-e361d3ec-p019-u00"
+  ],
+  "gold_material_ids": [
+   "lm-f61f76cbe361d3ec"
+  ],
+  "gold_pages": [
+   19
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 351"
+ },
+ {
+  "query_id": "Q072",
+  "subject": "历史",
+  "query_text": "三星堆文明属于哪个朝代？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q073",
+  "subject": "地理",
+  "query_text": "什么是专题一　地球与地图？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-655b8811-p001-u00"
+  ],
+  "gold_material_ids": [
+   "lm-21193115655b8811"
+  ],
+  "gold_pages": [
+   1
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 745"
+ },
+ {
+  "query_id": "Q074",
+  "subject": "地理",
+  "query_text": "①水库坝址是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-bd95f978-p023-u03"
+  ],
+  "gold_material_ids": [
+   "lm-7aad6619bd95f978"
+  ],
+  "gold_pages": [
+   23
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 299"
+ },
+ {
+  "query_id": "Q075",
+  "subject": "地理",
+  "query_text": "请解释②水平分布：由低纬向高纬递减。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-bd95f978-p053-u02"
+  ],
+  "gold_material_ids": [
+   "lm-7aad6619bd95f978"
+  ],
+  "gold_pages": [
+   53
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 201"
+ },
+ {
+  "query_id": "Q076",
+  "subject": "地理",
+  "query_text": "易混辨析有哪些内容？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-bd95f978-p076-u00"
+  ],
+  "gold_material_ids": [
+   "lm-7aad6619bd95f978"
+  ],
+  "gold_pages": [
+   76
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 343"
+ },
+ {
+  "query_id": "Q077",
+  "subject": "地理",
+  "query_text": "知识拓展怎么理解？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-bd95f978-p091-u05"
+  ],
+  "gold_material_ids": [
+   "lm-7aad6619bd95f978"
+  ],
+  "gold_pages": [
+   91
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 186"
+ },
+ {
+  "query_id": "Q078",
+  "subject": "地理",
+  "query_text": "什么是拉尼娜现象？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ },
+ {
+  "query_id": "Q079",
+  "subject": "英语",
+  "query_text": "什么是高中三年 《知识清单》陪你一起走过！？",
+  "question_type": "definition",
+  "gold_unit_ids": [
+   "tmu-63e8d5ba-p002-u00"
+  ],
+  "gold_material_ids": [
+   "lm-91e554f463e8d5ba"
+  ],
+  "gold_pages": [
+   2
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 205"
+ },
+ {
+  "query_id": "Q080",
+  "subject": "英语",
+  "query_text": "使用说明是什么？",
+  "question_type": "explanation",
+  "gold_unit_ids": [
+   "tmu-63e8d5ba-p009-u00"
+  ],
+  "gold_material_ids": [
+   "lm-91e554f463e8d5ba"
+  ],
+  "gold_pages": [
+   9
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 258"
+ },
+ {
+  "query_id": "Q081",
+  "subject": "英语",
+  "query_text": "请解释县官行令宴国才。。",
+  "question_type": "summary",
+  "gold_unit_ids": [
+   "tmu-63e8d5ba-p053-u05"
+  ],
+  "gold_material_ids": [
+   "lm-91e554f463e8d5ba"
+  ],
+  "gold_pages": [
+   53
+  ],
+  "gold_evidence_level": "E3",
+  "answerable_status": "ANSWERABLE",
+  "annotation": "SYNTHETIC_FROM_UNIT",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "topic from unit title; text len 159"
+ },
+ {
+  "query_id": "Q082",
+  "subject": "英语",
+  "query_text": "什么是限制性定语从句？",
+  "question_type": "no_evidence_probe",
+  "gold_unit_ids": [],
+  "gold_material_ids": [],
+  "gold_pages": [],
+  "gold_evidence_level": "NO_EVIDENCE",
+  "answerable_status": "NOT_ANSWERABLE",
+  "annotation": "NEGATIVE_DESIGNED",
+  "human_review": "NEEDS_HUMAN_REVIEW",
+  "note": "trusted library is expected to lack this content"
+ }
+]
