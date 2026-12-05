@@ -1,8 +1,8 @@
 # P7 真实学习流程试运行 — 最终报告
 
 - Date: 2026-12-05
-- Verdict: **CONDITIONAL_ACCEPT**
-- Blocker: 修复后的 A3/E1 真实浏览器复验未完成（INCONCLUSIVE），需补跑一次
+- Verdict: **ACCEPTED FOR SMALL/MEDIUM-SCALE REAL USE**
+- Blocker: 无（P7-CLOSURE 已关闭）
 - Push: NOT PUSHED
 
 ## A. 系统是否跑通
@@ -27,7 +27,7 @@
 ## C. 问题分级
 
 **BLOCKER**
-1. A3 修复后的浏览器复验未完成（原缺陷已定位并修复，见 E2E 报告）。
+1. 无（P7-CLOSURE 已完成 A3 修复后复验，见 `P7_CLOSURE_REPORT.md`）。
 
 **KNOWN_LIMITATION**
 1. 语文知识类资料覆盖不足（答题模板/作文素材为主）；
@@ -40,4 +40,5 @@
 
 ## D. 是否建议进入小中规模真实使用
 
-**建议进入**，但先补一次 A3/E1 浏览器复验；除该复验外，核心流程（检索→证据→E1 分区→回答→来源→AI 披露）已可运行。
+**建议进入。** P7-CLOSURE 已完成 P7-21/P7-41/P7-51 各 2 次真实浏览器复验并留存原始工件；
+核心流程（检索→证据→E1 分区→回答→来源→AI 披露）已可运行。

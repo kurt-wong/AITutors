@@ -1,0 +1,61 @@
+{
+ "sample_id": "P7-51",
+ "PRE_FIX_SNAPSHOT": {
+  "source_file": "P7_SAMPLE_RESULTS.jsonl",
+  "status": "HAS_SUPPORT",
+  "support": [
+   {
+    "unit_id": "tmu-0cfa60b1-p054-u05",
+    "page": 54,
+    "title": "2025版 高中知识清单 政治 新教材版全国通用"
+   },
+   {
+    "unit_id": "tmu-0cfa60b1-p076-u00",
+    "page": 76,
+    "title": "2025版 高中知识清单 政治 新教材版全国通用"
+   }
+  ],
+  "note": "修复前旧快照，未覆盖"
+ },
+ "POST_FIX_RUNTIME": {
+  "sample_id": "P7-51",
+  "query": "我国人民代表大会制度的基本内容是什么？",
+  "runtime_support": [],
+  "runtime_expansion": [
+   {
+    "unit_id": "tmu-0cfa60b1-p031-u00",
+    "page": 31
+   },
+   {
+    "unit_id": "tmu-0cfa60b1-p084-u00",
+    "page": 84
+   },
+   {
+    "unit_id": "tmu-0cfa60b1-p054-u05",
+    "page": 54
+   },
+   {
+    "unit_id": "tmu-0cfa60b1-p090-u01",
+    "page": 90
+   },
+   {
+    "unit_id": "tmu-0cfa60b1-p081-u00",
+    "page": 81
+   },
+   {
+    "unit_id": "tmu-0cfa60b1-p076-u00",
+    "page": 76
+   },
+   {
+    "unit_id": "tmu-0cfa60b1-p023-u01",
+    "page": 23
+   }
+  ],
+  "answer_mode": "ai_generated",
+  "status": "EXPANSION_ONLY"
+ },
+ "consistent": true,
+ "note": "旧 HAS_SUPPORT 属修复前快照；修复后运行时无答案支持、仅 E1 拓展",
+ "post_matches_expected": true,
+ "pre_fix_snapshot_differs": true
+}
