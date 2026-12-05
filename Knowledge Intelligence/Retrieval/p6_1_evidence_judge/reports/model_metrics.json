@@ -1,0 +1,75 @@
+{
+ "qwythos-9b:latest": {
+  "samples": 20,
+  "statuses": {
+   "VALID": 14,
+   "RETRY_EXHAUSTED": 6
+  },
+  "grade_accuracy": 0.7857,
+  "valid_judged": 14,
+  "confusion": {
+   "E0->E0": 2,
+   "E1->E0": 3,
+   "E1->E1": 1,
+   "E3->E3": 6,
+   "NO_EVIDENCE->NO_EVIDENCE": 2
+  },
+  "per_grade_recall": {
+   "E3": 1.0,
+   "E2": null,
+   "E1": 0.25,
+   "E0": 1.0,
+   "NO_EVIDENCE": 1.0
+  },
+  "per_grade_precision": {
+   "E3": 1.0,
+   "E2": null,
+   "E1": 1.0,
+   "E0": 0.4,
+   "NO_EVIDENCE": 1.0
+  },
+  "e23_boundary_errors": 0,
+  "no_evidence_accuracy": 1.0,
+  "quotes_total": 15,
+  "invalid_quote_records": 0,
+  "avg_latency_s": 10.234,
+  "retried_records": 6,
+  "cached_records": 0
+ },
+ "vibethinker-3b:q8_0": {
+  "samples": 20,
+  "statuses": {
+   "RETRY_EXHAUSTED": 15,
+   "VALID": 5
+  },
+  "grade_accuracy": 0.0,
+  "valid_judged": 5,
+  "confusion": {
+   "E1->E2": 1,
+   "E2->E3": 1,
+   "E3->E2": 1,
+   "NO_EVIDENCE->E0": 2
+  },
+  "per_grade_recall": {
+   "E3": 0.0,
+   "E2": 0.0,
+   "E1": 0.0,
+   "E0": null,
+   "NO_EVIDENCE": 0.0
+  },
+  "per_grade_precision": {
+   "E3": 0.0,
+   "E2": 0.0,
+   "E1": null,
+   "E0": 0.0,
+   "NO_EVIDENCE": null
+  },
+  "e23_boundary_errors": 2,
+  "no_evidence_accuracy": 0.0,
+  "quotes_total": 3,
+  "invalid_quote_records": 0,
+  "avg_latency_s": 2.926,
+  "retried_records": 15,
+  "cached_records": 0
+ }
+}

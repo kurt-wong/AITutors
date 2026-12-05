@@ -1,0 +1,3 @@
+﻿__pycache__/
+_pytest_tmp/
+results/.cache.jsonl

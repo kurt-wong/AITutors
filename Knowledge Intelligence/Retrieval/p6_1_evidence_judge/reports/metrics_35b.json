@@ -1,0 +1,36 @@
+{
+ "qwen3.6-35b-128k:latest": {
+  "samples": 5,
+  "statuses": {
+   "VALID": 4,
+   "RETRY_EXHAUSTED": 1
+  },
+  "grade_accuracy": 0.25,
+  "valid_judged": 4,
+  "confusion": {
+   "E1->E0": 3,
+   "E3->E3": 1
+  },
+  "per_grade_recall": {
+   "E3": 1.0,
+   "E2": null,
+   "E1": 0.0,
+   "E0": null,
+   "NO_EVIDENCE": null
+  },
+  "per_grade_precision": {
+   "E3": 1.0,
+   "E2": null,
+   "E1": null,
+   "E0": 0.0,
+   "NO_EVIDENCE": null
+  },
+  "e23_boundary_errors": 0,
+  "no_evidence_accuracy": 0.0,
+  "quotes_total": 2,
+  "invalid_quote_records": 0,
+  "avg_latency_s": 36.379,
+  "retried_records": 1,
+  "cached_records": 0
+ }
+}

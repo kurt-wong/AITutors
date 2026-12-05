@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceJudgeOutput",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "sample_id", "grade", "supported_claims", "missing_claims",
+    "unsupported_claims", "contradiction_detected", "multi_evidence_required",
+    "evidence_quotes", "reasoning_summary"
+  ],
+  "properties": {
+    "sample_id": {"type": "string"},
+    "grade": {"enum": ["E3", "E2", "E1", "E0", "NO_EVIDENCE"]},
+    "supported_claims": {"type": "array", "items": {"type": "string"}},
+    "missing_claims": {"type": "array", "items": {"type": "string"}},
+    "unsupported_claims": {"type": "array", "items": {"type": "string"}},
+    "contradiction_detected": {"type": "boolean"},
+    "multi_evidence_required": {"type": "boolean"},
+    "evidence_quotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "quote", "supports"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "quote": {"type": "string", "minLength": 2},
+          "supports": {"type": "string"}
+        }
+      }
+    },
+    "reasoning_summary": {"type": "string", "minLength": 1, "maxLength": 500}
+  }
+}
