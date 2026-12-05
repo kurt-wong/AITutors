@@ -39,6 +39,47 @@ def parse_part_pages(part_md: Path) -> dict[int, str]:
     return {int(parts[i]): parts[i + 1] for i in range(1, len(parts), 2)}
 
 
+def raw_to_ocr_json(raw_path: Path, out_json: Path, expected_pages: int | None = None) -> dict:
+    """Convert one AIStudio jobs JSONL result into the ingest OCR shape."""
+    results = []
+    for line in raw_path.read_text(encoding="utf-8", errors="replace").splitlines():
+        if not line.strip():
+            continue
+        obj = json.loads(line)
+        for res in obj.get("result", {}).get("layoutParsingResults", []):
+            results.append(res)
+    if expected_pages is not None and len(results) != expected_pages:
+        raise RuntimeError(f"OCR API page count {len(results)} != expected {expected_pages}")
+    rows = []
+    for idx, res in enumerate(results, 1):
+        md = (res.get("markdown") or {}).get("text") or ""
+        pruned = res.get("prunedResult") or {}
+        lines = []
+        for para in re.split(r"\n\s*\n", md):
+            text = para.strip()
+            if not text or text.startswith("<div") or text.startswith("<img"):
+                continue
+            lines.append({"text": text, "bbox": [0, 0, pruned.get("width") or 0,
+                                                 pruned.get("height") or 0],
+                          "cx": 0, "cy": 0})
+        rows.append({"page": idx, "width": pruned.get("width"),
+                     "height": pruned.get("height"), "lines": lines})
+    artifact = {
+        "engine": "PaddleOCR-VL",
+        "pipeline_version": "v1.6",
+        "transport": "aistudio_api",
+        "model": MODEL,
+        "source_raw": str(raw_path),
+        "sha256": hashlib.sha256(
+            json.dumps(rows, ensure_ascii=False, sort_keys=True).encode("utf-8")
+        ).hexdigest(),
+        "pages": rows,
+    }
+    out_json.write_text(json.dumps(artifact, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"pages": len(rows), "lines": sum(len(p["lines"]) for p in rows),
+            "sha256": artifact["sha256"], "path": str(out_json)}
+
+
 def submit_pdf(pdf: Path, out_dir: Path, *, token: str | None = None,
                timeout_polls: int = 240) -> dict:
     """Submit one PDF to the existing AIStudio OCR job API and save raw JSONL.
