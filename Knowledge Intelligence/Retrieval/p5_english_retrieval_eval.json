@@ -1,0 +1,208 @@
+{
+ "summary": {
+  "cases": 20,
+  "bucket_counts": {
+   "A": 1,
+   "B": 17,
+   "C": 2
+  },
+  "cases_with_hits": 1,
+  "untrusted_leak_cases": 0,
+  "non_english_leak_cases": 0,
+  "source_types": [
+   "teaching_material"
+  ],
+  "subject": "英语"
+ },
+ "rows": [
+  {
+   "query": "什么是定语从句",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "非谓语动词有哪些形式",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "现在完成时和一般过去时有什么区别",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "虚拟语气在高中英语中如何使用",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "什么是主谓一致",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "名词性从句有哪些类型",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "状语从句怎么用",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "宾语从句的语序",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "被动语态的构成",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "情态动词的用法",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "介词搭配有哪些",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "固定搭配怎么记",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "完形填空怎么做",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "阅读理解技巧",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "英语写作模板",
+   "bucket": "C",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "单词记忆方法",
+   "bucket": "C",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "时态的用法",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "语法知识点总结",
+   "bucket": "A",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": false
+  },
+  {
+   "query": "从句有哪些",
+   "bucket": "B",
+   "n": 0,
+   "hits": [],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": true
+  },
+  {
+   "query": "What is the difference between restrictive and non-restrictive relative clauses?",
+   "bucket": "B",
+   "n": 1,
+   "hits": [
+    {
+     "unit_id": "tmu-75df765e-p004-u09",
+     "subject": "英语",
+     "page": 4,
+     "score": 0.2095,
+     "eligible": true,
+     "title": "高中英语通关宝典 语法知识随身记"
+    }
+   ],
+   "untrusted_leak": false,
+   "non_english_leak": false,
+   "honest": false
+  }
+ ]
+}
