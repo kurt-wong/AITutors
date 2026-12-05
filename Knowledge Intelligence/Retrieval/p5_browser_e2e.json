@@ -2,6 +2,7 @@
  "task": "AITUTORS-P5-CROSS-SUBJECT-CONTEXT-ISOLATION-AND-ENGLISH-RETRIEVAL-REMEDIATION-01",
  "date": "2026-12-05",
  "url": "http://127.0.0.1:3000/student/chat",
+ "engine": "isolated headless Edge (CDP 9333)",
  "scenario_A": [
   {
    "question": "辛亥革命的历史背景和影响",
@@ -40,11 +41,195 @@
    "answer_tail": "姿态投身建设；保证国家机关协调高效运转；维护国家统一和民族团结。（教材通识）\n\n六、答题模板（“基本内容”设问直接套）\n\n人民代表大会制度是我国的根本政治制度。其基本内容是：第一，国家的一切权力属于人民；第二，人民通过民主选举选出代表，组成各级人民代表大会，作为人民行使国家权力的机关；第三，由人民代表大会产生其他国家机关，其他国家机关依法行使各自职权，对人大负责、受人大监督；第四，国家机构实行民主集中制原则，即民主基础上的集中和集中指导下的民主相结合，体现在人大与人民、人大与其他国家机关、中央与地方三对关系上。\n\n三个易错提醒\n\n不要把“人民代表大会”（国家权力机关）与“人民代表大会制度”（根本政治制度）当作一回事：前者是机关，后者是制度。\n不要说“人民直接行使国家权力”：人民通过人大代表间接行使。\n不要把人大代表的权利（审议权、表决权、提案权、质询权）与人大及其常委会的职权（立法权、决定权、任免权、监督权）混淆。\n\n如果你正在准备这一模块的考试，我可以接着给你出一组针对性练习（“基本内容＋民主集中制＋易混辨析”共 6—8 题），也可以把上面内容整理成一页对照表。需要哪一个？\n\n来源： [S1] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p031-u00 PDF页 31 [S2] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p084-u00 PDF页 84 [S3] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p054-u05 PDF页 54 [S4] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p090-u01 PDF页 90 [S5] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p081-u00 PDF页 81 [S6] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p076-u00 PDF页 76 [S7] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p023-u01 PDF页 23\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n7.2万\ntokens\n缓存命中率\n95.8%\n第四条还没写完，继续说下去\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n4%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认"
   }
  ],
- "other_runs": [],
+ "scenarios": {
+  "B": {
+   "scenario": "B",
+   "turns": [
+    {
+     "question": "三角函数诱导公式",
+     "send": "sent",
+     "retried": true,
+     "seconds": 46.1,
+     "footer": "来源： [S1] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p124-u00 PDF页 124 [S2] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p005-u00 PDF页 5 [S3] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p120-u00 PDF页 120 [S4] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p100-u00 PDF页 100 [S5] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p138-u00 PDF页 138 [S6] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p152-u00 PDF页 152 [S7] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p139-u00 PDF页 139",
+     "ai_label": false,
+     "timed_out": false,
+     "answer_preview": "来源： [S1] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p124-u00 PDF页 124 [S2] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p005-u00 PDF页 5 [S3] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p120-u00 PDF页 120 [S4] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p100-u00 PDF页 100 [S5] 教辅《高中数学【58讲大招390例】解析版"
+    },
+    {
+     "question": "带电粒子在磁场中运动",
+     "send": "sent",
+     "retried": false,
+     "seconds": 42.6,
+     "footer": "来源： [S1] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p012-u00 PDF页 12 [S2] 教辅《2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-7b522d00-p004-u01 PDF页 4 [S3] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p011-u00 PDF页 11 [S4] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p012-u00 PDF页 12 [S5] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p005-u00 PDF页 5 [S6] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p006-u00 PDF页 6 [S7] 教辅《2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册》 章节=专题十磁场 unit tmu-ba0842f2-p010-u00 PDF页 10",
+     "ai_label": false,
+     "timed_out": false,
+     "answer_preview": "那“奇变偶不变，符号看象限”具体怎么用？\n→ Tab 补全"
+    }
+   ]
+  },
+  "C": {
+   "scenario": "C",
+   "turns": [
+    {
+     "question": "什么是定语从句",
+     "send": "sent",
+     "retried": false,
+     "seconds": 29.7,
+     "footer": null,
+     "ai_label": true,
+     "timed_out": false,
+     "last_blocks": [
+      "先说明证据情况： 这次没有检索到可引用的教材、课件或题库材料，因此下面内容是 AI 通用语法知识整理，不是来自你们教材的原文；具体术语和考点口径请以你手上的课本为准。\n\n一句话定义\n\n定语从句就是放在名词后面、用来修饰这个名词的从句，作用相当于一个形容词。被修饰的名词叫先行词，引导从句的词叫关系词。\n\n𝑡\nℎ\n𝑒\n \n𝑏\n𝑜\n𝑜\n𝑘\n⏟\n先行词\n \n𝑡\nℎ\n𝑎\n𝑡\n⏟\n关系词\n \n𝐼\n \n𝑏\n𝑜\n𝑢\n𝑔\nℎ\n𝑡\n \n𝑦\n𝑒\n𝑠\n𝑡\n𝑒\n𝑟\n𝑑\n𝑎\n𝑦\n⏟\n从句\n先行词\nthe book\n\t​\n\n\t​\n\n \n关系词\nthat\n\t​\n\n\t​\n\n \n从句\nI bought yesterday\n\t​\n\n\t​\n\n\n汉语里我们说“我昨天买的那本书”，修饰语在前；英语的定语从句在后，这是中国学生最容易感到别扭的地方。\n\n三个部件：先行词、关系词和从句\n\n关系词有两个作用：一是连接主句和从句，二是在从句里充当一个成分，即主语、宾语、定语或状语。第二点决定了该选哪个关系词：看从句缺什么成分。\n\n从句里缺的成分\t指人\t指物\t指时间、地点、原因\n主语\twho / that\twhich / that\t—\n宾语\twhom / who / that（可省）\twhich / that（可省）\t—\n定语（“……的”）\twhose\twhose / of which\t—\n状语\t—\t—\twhen / where / why（= 介词 + which）\n\n判断“缺主语或宾语”还是“缺状语”，是整道题的关键：\n\nThis is the house which he built.（built 缺宾语，因此用 which/that）\nThis is the house where he lived.（lived 不缺宾语，缺地点状语，因此用 where）\n\n同样一个 house，后面动词不同，关系词就不同，这正是考查点。\n\n限制性与非限制性\n\t限制性\t非限制性\n形式\t无逗号\t有逗号\n作用\t限定“哪一个”，删掉后句意不完整\t补充说明，删掉不影响主干\n关系词\twho/which/that 都可以\t不能用 that，只用 who/which/whom/whose\n例子\tThe students who passed went on.（只有通过的那部分学生）\tThe students, who passed, went on.（全体学生都通过了）\n\n这一点常考：非限制性从句里出现 that 基本就是错的；而且 which 在非限制性从句中还可以指代前面整句话：\n\nHe failed the exam, which made his parents angry.（which = 他考试没通过这件事）\n\n五个高频易错点\nthat 和 which 的分工：先行词是 all / everything / nothing / the only / the first / 最高级时，习惯用 that；介词后面只能用 which / whom，不能用 that。\n介词 + 关系代词：This is the pen with which I wrote the letter. 介词提前后不能用 that，也不能用 who（指人要用 whom）。\n关系代词作主语不能省：The man who lives next door…（who 不可删）；作宾语才能省：the book (that) I bought。\nwhose 表所属：I met a girl whose father is a doctor. = the father of whom is a doctor.\n别和同位语从句混：The news that he told me（定语从句，that 作 told 的宾语，可省）vs The news that he had won（同位语从句，that 不作成分、只起连接作用，不可省，从句内容 = news 本身）。\n一个快速自检法\n\n遇到长句，先圈出先行词，然后把从句单独拿出来读，看它缺什么成分：缺主语、缺宾语就选关系代词；成分齐全但缺“时间、地点、原因”这类状语，就选关系副词；如果从句意思完整，只是在解释先行词是什么内容，那就是同位语从句。\n\n如果你手头有课本的具体章节或某道错题，发给我，我可以按你教材的术语和考点顺序重新讲一遍，并配针对性练习。",
+      "AI 生成内容，非教材原文。",
+      "怎么判断从句里缺的是主语还是宾语？\n→ Tab 补全"
+     ]
+    },
+    {
+     "question": "伴性遗传",
+     "send": "sent",
+     "retried": true,
+     "seconds": 40.1,
+     "footer": "来源： [S1] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p001-u01 PDF页 1 [S2] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p002-u00 PDF页 2 [S3] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p008-u00 PDF页 8 [S4] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p004-u00 PDF页 4 [S5] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p006-u00 PDF页 6 [S6] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p010-u00 PDF页 10 [S7] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p002-u01 PDF页 2",
+     "ai_label": true,
+     "timed_out": false,
+     "last_blocks": [
+      "先说明证据情况： 这次没有检索到可引用的教材、课件或题库材料，因此下面内容是 AI 通用语法知识整理，不是来自你们教材的原文；具体术语和考点口径请以你手上的课本为准。\n\n一句话定义\n\n定语从句就是放在名词后面、用来修饰这个名词的从句，作用相当于一个形容词。被修饰的名词叫先行词，引导从句的词叫关系词。\n\n𝑡\nℎ\n𝑒\n \n𝑏\n𝑜\n𝑜\n𝑘\n⏟\n先行词\n \n𝑡\nℎ\n𝑎\n𝑡\n⏟\n关系词\n \n𝐼\n \n𝑏\n𝑜\n𝑢\n𝑔\nℎ\n𝑡\n \n𝑦\n𝑒\n𝑠\n𝑡\n𝑒\n𝑟\n𝑑\n𝑎\n𝑦\n⏟\n从句\n先行词\nthe book\n\t​\n\n\t​\n\n \n关系词\nthat\n\t​\n\n\t​\n\n \n从句\nI bought yesterday\n\t​\n\n\t​\n\n\n汉语里我们说“我昨天买的那本书”，修饰语在前；英语的定语从句在后，这是中国学生最容易感到别扭的地方。\n\n三个部件：先行词、关系词和从句\n\n关系词有两个作用：一是连接主句和从句，二是在从句里充当一个成分，即主语、宾语、定语或状语。第二点决定了该选哪个关系词：看从句缺什么成分。\n\n从句里缺的成分\t指人\t指物\t指时间、地点、原因\n主语\twho / that\twhich / that\t—\n宾语\twhom / who / that（可省）\twhich / that（可省）\t—\n定语（“……的”）\twhose\twhose / of which\t—\n状语\t—\t—\twhen / where / why（= 介词 + which）\n\n判断“缺主语或宾语”还是“缺状语”，是整道题的关键：\n\nThis is the house which he built.（built 缺宾语，因此用 which/that）\nThis is the house where he lived.（lived 不缺宾语，缺地点状语，因此用 where）\n\n同样一个 house，后面动词不同，关系词就不同，这正是考查点。\n\n限制性与非限制性\n\t限制性\t非限制性\n形式\t无逗号\t有逗号\n作用\t限定“哪一个”，删掉后句意不完整\t补充说明，删掉不影响主干\n关系词\twho/which/that 都可以\t不能用 that，只用 who/which/whom/whose\n例子\tThe students who passed went on.（只有通过的那部分学生）\tThe students, who passed, went on.（全体学生都通过了）\n\n这一点常考：非限制性从句里出现 that 基本就是错的；而且 which 在非限制性从句中还可以指代前面整句话：\n\nHe failed the exam, which made his parents angry.（which = 他考试没通过这件事）\n\n五个高频易错点\nthat 和 which 的分工：先行词是 all / everything / nothing / the only / the first / 最高级时，习惯用 that；介词后面只能用 which / whom，不能用 that。\n介词 + 关系代词：This is the pen with which I wrote the letter. 介词提前后不能用 that，也不能用 who（指人要用 whom）。\n关系代词作主语不能省：The man who lives next door…（who 不可删）；作宾语才能省：the book (that) I bought。\nwhose 表所属：I met a girl whose father is a doctor. = the father of whom is a doctor.\n别和同位语从句混：The news that he told me（定语从句，that 作 told 的宾语，可省）vs The news that he had won（同位语从句，that 不作成分、只起连接作用，不可省，从句内容 = news 本身）。\n一个快速自检法\n\n遇到长句，先圈出先行词，然后把从句单独拿出来读，看它缺什么成分：缺主语、缺宾语就选关系代词；成分齐全但缺“时间、地点、原因”这类状语，就选关系副词；如果从句意思完整，只是在解释先行词是什么内容，那就是同位语从句。\n\n如果你手头有课本的具体章节或某道错题，发给我，我可以按你教材的术语和考点顺序重新讲一遍，并配针对性练习。\n\nAI 生成内容，非教材原文。",
+      "证据与定位\n\n手上这批材料是高中生物 专题10「伴性遗传与人类遗传病」 的复习讲义，包含概念、三类遗传方式的特点、性别决定方式、正反交定位法、实践应用和一批高考真题 [S1][S2][S4][S5][S7]。下面按“概念—前提—三类模型—难点—判断方法—易错点”的顺序讲，凡是来自材料的结论都标了出处；我自己补充的记忆口诀和推理会单独标 AI 生成。\n\n一、概念：什么算“伴性遗传”\n\n材料的定义是：位于性染色体上的基因所控制的性状，在遗传上总是和性别相关联的现象 [S2]。\n\n这句话有两个必须同时满足的条件，缺一不可：\n\n基因位置：基因必须在性染色体（X、Y、Z、W）上，不在常染色体上；\n结果表现：性状的遗传与性别挂钩，正反交结果不同。\n\n所以判断一道题是不是伴性遗传，不能只看“男女发病率不同”，要看控制基因是否在性染色体上。比如从性遗传（如人类秃顶）男女表现不同，但基因在常染色体上，就不属于伴性遗传（AI 生成的补充辨析，材料未涉及）。\n\n二、前提：性别是怎么决定的\n\n不讲清性别决定，伴性遗传就无从谈起。材料给出两类方式 [S1]：\n\n方式\t实例\t机制\n性染色体决定\t果蝇、人（XY 型）；鸡等鸟类（ZW 型）\t看是否含特定性染色体\n染色体组数决定\t蜜蜂、白蚁\t受精卵（\n2\n𝑛\n2n）发育为雌性；未受精的卵细胞（\n𝑛\nn）发育为雄性\n\n蜜蜂这条要特别留意：雄蜂是单倍体，由未受精卵发育而来，它体内没有同源染色体，产生精子时是“假减数分裂”，精子染色体数与体细胞相同（不是一半）——这一点在真题里被专门设成错误选项 [S5]。\n\n三、三大类型：一张表对照\n\n材料给的核心表 [S2]：\n\n\t伴 X 隐性\t伴 X 显性\t伴 Y\n基因位置\t隐性致病基因及等位基因只位于 X，Y 上无等位基因\t显性致病基因及等位基因只位于 X，Y 上无等位基因\t致病基因仅位于 Y，X 上无等位基因\n典型基因型\t\n𝑋\n𝑏\n𝑋\n𝑏\nX\nb\nX\nb\n、\n𝑋\n𝑏\n𝑌\nX\nb\nY\t\n𝑋\n𝐴\n𝑋\n𝐴\nX\nA\nX\nA\n、\n𝑋\n𝐴\n𝑋\n𝑎\nX\nA\nX\na\n、\n𝑋\n𝐴\n𝑌\nX\nA\nY\t\n𝑋\n𝑌\n𝑀\nXY\nM\n（无显隐性之分）\n遗传特点\t①男性患者多于女性 ②往往隔代遗传 ③女性患者的父亲和儿子一定患病\t①女性患者多于男性 ②具有世代连续性 ③男性患者的母亲和女儿一定患病\t①患者全为男性 ②父传子、子传孙\n实例\t血友病、红绿色盲\t抗维生素 D 佝偻病\t外耳道多毛症\n\n这张表怎么用？ 三条特点其实是同一个机制在三种情况下的必然结果，理解比背诵更省力（AI 生成的推导）：\n\n伴 X 隐性：男性只有一条 X，拿到一个 \n𝑋\n𝑏\nX\nb\n 就发病，所以男患者多；男性患者的 X 必然来自母亲，且要传给女儿，所以 “交叉遗传”——外公→母亲（携带者）→外孙，表现上就“隔代”。\n伴 X 显性：只要有一个 \n𝑋\n𝐴\nX\nA\n 就发病，女性有两条 X，概率更高，所以女患者多；男性患者的 \n𝑋\n𝐴\nX\nA\n 只来自母亲、只传给女儿，所以“母亲和女儿一定患病”。\n伴 Y：X 与 Y 无同源区段上的等位基因，只能在父子间单向传递。\n四、几个必须会写的基因型\n\n材料反复强调“Y 染色体上无等位基因” [S2]，这一点决定了写法：\n\n伴 X 隐性女性：\n𝑋\n𝐵\n𝑋\n𝐵\nX\nB\nX\nB\n（正常）、\n𝑋\n𝐵\n𝑋\n𝑏\nX\nB\nX\nb\n（携带者，不发病）、\n𝑋\n𝑏\n𝑋\n𝑏\nX\nb\nX\nb\n（患病）；男性：\n𝑋\n𝐵\n𝑌\nX\nB\nY（正常）、\n𝑋\n𝑏\n𝑌\nX\nb\nY（患病）。\n男患者的女儿一定患病吗？ 材料真题明确判错：男患者 \n𝑋\n𝑎\n𝑌\nX\na\nY 的女儿必得 \n𝑋\n𝑎\nX\na\n，但若母亲给的是 \n𝑋\n𝐴\nX\nA\n，女儿是 \n𝑋\n𝐴\n𝑋\n𝑎\nX\nA\nX\na\n 携带者而不发病 [S5]。这句“男性患者多于女性”≠“男性的女儿都患病”，是最高频失分点。\n伴 X 显性男性患者 \n𝑋\n𝐴\n𝑌\nX\nA\nY 的女儿全部患病（必得 \n𝑋\n𝐴\nX\nA\n），儿子是否患病取决于母亲。\n五、难点：XY 同源区段\n\n材料专门做了“知识拓展” [S7]：X 和 Y 有一小段同源区段，基因可以在 X 上，也可以在 Y 上，于是出现“伴性但不等同于伴 X”的情况。\n\n雌性 3 种基因型：\n𝑋\n𝐵\n𝑋\n𝐵\nX\nB\nX\nB\n、\n𝑋\n𝐵\n𝑋\n𝑏\nX\nB\nX\nb\n、\n𝑋\n𝑏\n𝑋\n𝑏\nX\nb\nX\nb\n雄性 4 种基因型：\n𝑋\n𝐵\n𝑌\n𝐵\nX\nB\nY\nB\n、\n𝑋\n𝐵\n𝑌\n𝑏\nX\nB\nY\nb\n、\n𝑋\n𝑏\n𝑌\n𝐵\nX\nb\nY\nB\n、\n𝑋\n𝑏\n𝑌\n𝑏\nX\nb\nY\nb\n特点：遗传与性别有关，但父子、父女、母子、母女的结果都不同于伴 X [S7]\n\n举个例子看它为什么“特殊”（依材料图示 [S7]）：\n\n♀\n𝑋\n𝑏\n𝑋\n𝑏\n×\n𝑋\n𝑏\n𝑌\n𝐵\n♂\n⇒\n女儿全为 \n𝑋\n𝑏\n𝑋\n𝑏\n（隐性）\n,\n 儿子全为 \n𝑋\n𝑏\n𝑌\n𝐵\n（显性）\n♀X\nb\nX\nb\n×X\nb\nY\nB\n♂⇒女儿全为 X\nb\nX\nb\n（隐性）, 儿子全为 X\nb\nY\nB\n（显性）\n♀\n𝑋\n𝑏\n𝑋\n𝑏\n×\n𝑋\n𝐵\n𝑌\n𝑏\n♂\n⇒\n女儿全为 \n𝑋\n𝐵\n𝑋\n𝑏\n（显性）\n,\n 儿子全为 \n𝑋\n𝑏\n𝑌\n𝑏\n（隐性）\n♀X\nb\nX\nb\n×X\nB\nY\nb\n♂⇒女儿全为 X\nB\nX\nb\n（显性）, 儿子全为 X\nb\nY\nb\n（隐性）\n\n注意第一组：母亲是隐性纯合，儿子却是显性——这在纯伴 X 遗传中不可能出现，正是区分“伴 X”与“XY 同源区段”的判据。\n\n六、怎么判断遗传方式：两条路\n路线 A：从家系图推（不用杂交实验）\n\n材料真题给出的判据就是“无中生有” [S4]：Ⅰ-1、Ⅰ-2 正常而 Ⅱ-3 患病，故为隐性；再结合电泳条带确定为伴 X 隐性，于是 Ⅱ-3 的患病基因只传给女儿，Ⅱ-2 与正常男性婚配，生男孩患病 \n1\n2\n2\n1\n\t​\n\n、患病男孩 \n1\n4\n4\n1\n\t​\n\n [S4]。\n\n后面这组数字很有教学价值（AI 生成的拆解）：Ⅱ-2 是 \n𝑋\n𝐴\n𝑋\n𝑎\nX\nA\nX\na\n，\n\n“生男孩患病”：已知是男孩，问这个男孩患病的概率 \n=\n1\n2\n=\n2\n1\n\t​\n\n；\n“患病男孩”：既要是男孩、又要患病 \n=\n1\n2\n×\n1\n2\n=\n1\n4\n=\n2\n1\n\t​\n\n×\n2\n1\n\t​\n\n=\n4\n1\n\t​\n\n。\n\n两种问法答案差一倍，审题时必须分清“已经生了男孩”还是“生一个患病男孩”。\n\n材料还示范了“染色体检测电泳条带”如何锁定基因位置（条带乙对应患病基因）[S4]，这是近年高考的固定套路：系谱图定显隐，分子检测定位置。\n\n路线 B：正反交定位法\n\n材料整理的四条判据 [S4]：\n\n正反交结果\t结论\n不一致，且子代始终与母本一致\t细胞质遗传\n一致，且与性别无关\t常染色体\n不一致，且子代表现与性别相关\t伴 X 染色体\n一致，但 F₂及之后某一组雄性均为显性\tXY 同源区段\n\n最后一行就是上文的“同源区段陷阱”：正反交看起来一样，但细看某一组的雄性后代全是显性——这就是同源区段留下的痕迹 [S4]。\n\n另有一条材料提到的辅助手段：突变体杂交后让 F₁ 野生型自交，若子代野生型∶突变体 \n=\n1\n:\n1\n=1:1 则两基因在一对同源染色体上，若是 \n9\n:\n3\n:\n3\n:\n1\n9:3:3:1 的变式则在非同源染色体上 [S4]。\n\n记忆口诀（AI 生成，非教材原文，仅供快速判断）\n\n无中生有为隐性，隐性遗传看女病，女病男正非伴性； 有中生无为显性，显性遗传看男病，男病女正非伴性； 全男父子传，多半是伴 Y。\n\n“女病男正”指女患者的父亲或儿子正常 → 排除伴 X 隐性；“男病女正”指男患者的母亲或女儿正常 → 排除伴 X 显性。\n\n七、实践应用：两条最常考的用途\n\n材料给出两条 [S7]：\n\n1. 指导优生优育（推测后代发病率）\n\n丈夫正常、妻子患红绿色盲（\n𝑋\n𝑏\n𝑋\n𝑏\n×\n𝑋\n𝐵\n𝑌\nX\nb\nX\nb\n×X\nB\nY）→ 儿子全为 \n𝑋\n𝑏\n𝑌\nX\nb\nY 患病，女儿全为 \n𝑋\n𝐵\n𝑋\n𝑏\nX\nB\nX\nb\n 携带者 → 建议生女儿。\n丈夫患抗维生素 D 佝偻病、妻子正常（\n𝑋\n𝐴\n𝑌\n×\n𝑋\n𝑎\n𝑋\n𝑎\nX\nA\nY×X\na\nX\na\n）→ 女儿全患病，儿子全正常 → 建议生儿子。\n\n2. 依据性状判断性别（生产实践） 鸡为 ZW 型，雌性 ZW、雄性 ZZ [S7]。用芦花雌鸡 \n𝑍\n𝐵\n𝑊\nZ\nB\nW × 非芦花雄鸡 \n𝑍\n𝑏\n𝑍\n𝑏\nZ\nb\nZ\nb\n [S7]：\n\n𝑍\n𝐵\n𝑊\n×\n𝑍\n𝑏\n𝑍\n𝑏\n⇒\n子代 \n𝑍\n𝐵\n𝑍\n𝑏\n（芦花\n=\n♂）\n,\n \n𝑍\n𝑏\n𝑊\n（非芦花\n=\n♀）\nZ\nB\nW×Z\nb\nZ\nb\n⇒子代 Z\nB\nZ\nb\n（芦花=♂）, Z\nb\nW（非芦花=♀）\n\n于是一出雏就能按羽毛区分雌雄，蛋鸡场只留母雏，省饲料。这就是“伴性遗传的经济价值”这一考点的落点。\n\n八、易错点清单（直接来自材料真题的“错误选项”）\n\n这批判断题和选择题的答案，几乎就是一份错题本 [S5][S7]：\n\n“具有 Y 染色体的果蝇一定发育成雄性” —— 错 [S7]。（果蝇的性别取决于 X 染色体数与常染色体组数之比，\n𝑋\nX 太少时含 Y 也可能发育异常；果蝇的性别决定不是简单看 Y。）\n“X 连锁遗传病的遗传特点是传女不传男” —— 错 [S7]。伴 X 隐性恰恰是男性患者多，父子间不传、母传子才是它的特征。\n“生物细胞的每个染色体组都含有常染色体和性染色体” —— 错 [S7]。如蜜蜂雄蜂是单倍体，其“染色体组”里不含性染色体。\n“摩尔根的果蝇伴性遗传实验证明了基因自由组合定律” —— 错 [S7]。它证明的是基因在染色体上（伴性遗传），不是自由组合。\n“男患者的女儿一定患血友病” —— 错 [S5]，女儿可以是携带者 \n𝑋\n𝐴\n𝑋\n𝑎\nX\nA\nX\na\n。\n果蝇红白眼：白眼雌 × 红眼雄，子代雌红雄白，偶尔出现例外子代 —— 例外源于母本减数分裂异常（性染色体不分离），不能据此认为亲本产生“多种正常配子” [S5]。这类“例外子代”题几乎年年考，突破口永远是性染色体组成图。\n“多只长翅果蝇单对交配，子代长翅∶截翅 \n=\n3\n:\n1\n=3:1，据此无法判断基因在常染色体还是 X 上” —— 对 [S7]。\n3\n:\n1\n3:1 这一比例在两种位置下都可能出现，必须看子代性状是否与性别关联才能定位。\n伴 X 显性病家系中“父亲患病、母亲正常却生出患病男孩”，可能原因包括母亲卵细胞形成时基因突变、男孩胚胎早期有丝分裂时突变、父亲减数分裂Ⅰ时 X 与 Y 同源区段交换，但不会是次级精母细胞减数分裂Ⅱ性染色体未分离 [S5]——因为父亲给男孩的是 Y，X 上的显性基因根本传不过去。\n一句话收束\n\n伴性遗传的全部题目，本质都在回答三个问题：基因在哪个染色体上（常/X/Y/同源区段/细胞质）→ 亲本基因型是什么 → 子代按性别分开算概率。第一个问题用正反交和系谱图解决，第三个问题永远要分性别列表，而不是笼统算总数。\n\n如果你想让这套框架落地，我可以基于材料里的真题给你出一份分层练习（概念辨析 / 系谱图推断 / 概率计算 / 实验设计各几题），或者把上面这张三类型对照表做成可打印的一页速查表——你希望用哪种？",
+      "来源： [S1] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p001-u01 PDF页 1 [S2] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p002-u00 PDF页 2 [S3] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p008-u00 PDF页 8 [S4] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p004-u00 PDF页 4 [S5] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p006-u00 PDF页 6 [S6] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p010-u00 PDF页 10 [S7] 教辅《2024版 5·3B 生物 专题10 伴性遗传与人类遗传病》 章节=专题10　伴性遗传与人类遗传病 unit tmu-4fcc5096-p002-u01 PDF页 2"
+     ]
+    }
+   ]
+  },
+  "D": {
+   "scenario": "D",
+   "turns": [
+    {
+     "question": "辛亥革命的历史背景和影响",
+     "send": "sent",
+     "retried": true,
+     "seconds": 72.9,
+     "footer": "来源： [S1] 教辅《2025版 高中知识清单 历史 新教材版全国通用》 章节= unit tmu-003985b1-p097-u05 PDF页 97 [S2] 教辅《高中历史通关宝典 重要考点图解》 章节= unit tmu-e361d3ec-p024-u00 PDF页 24 [S3] 教辅《高中历史通关宝典 重要考点图解》 章节= unit tmu-e361d3ec-p045-u00 PDF页 45 [S4] 教辅《高中历史通关宝典 重要考点图解》 章节= unit tmu-e361d3ec-p023-u00 PDF页 23 [S5] 教辅《2025版 高中知识清单 历史 新教材版全国通用》 章节= unit tmu-003985b1-p092-u03 PDF页 92 [S6] 教辅《2025版 高中知识清单 历史 新教材版全国通用》 章节= unit tmu-003985b1-p031-u04 PDF页 31 [S7] 教辅《2025版 高中知识清单 历史 新教材版全国通用》 章节= unit tmu-003985b1-p042-u01 PDF页 42",
+     "ai_label": false,
+     "timed_out": false,
+     "answer_preview": "来源： [S1] 教辅《2025版 高中知识清单 历史 新教材版全国通用》 章节= unit tmu-003985b1-p097-u05 PDF页 97 [S2] 教辅《高中历史通关宝典 重要考点图解》 章节= unit tmu-e361d3ec-p024-u00 PDF页 24 [S3] 教辅《高中历史通关宝典 重要考点图解》 章节= unit tmu-e361d3ec-p045-u00 PDF页 45 [S4] 教辅《高中历史通关宝典 重要考点图解》 章节= unit tmu-e361d3ec-p023-u00 PDF页 23 [S5] 教辅《2025版 高中知识清单 历史 新教材版全国通"
+    },
+    {
+     "question": "英语写作模板",
+     "send": "sent",
+     "retried": false,
+     "seconds": 23.8,
+     "footer": null,
+     "ai_label": true,
+     "timed_out": false,
+     "answer_preview": "影响部分还没展开，接着讲吧。\n→ Tab 补全"
+    }
+   ]
+  },
+  "E1": {
+   "scenario": "E1",
+   "turns": [
+    {
+     "question": "什么是定语从句",
+     "send": "sent",
+     "retried": true,
+     "seconds": 24.7,
+     "footer": null,
+     "ai_label": true,
+     "timed_out": false,
+     "answer_preview": "AI 生成内容，非教材原文。"
+    }
+   ]
+  },
+  "E2": {
+   "scenario": "E2",
+   "turns": [
+    {
+     "question": "非谓语动词有哪些形式",
+     "send": "sent",
+     "retried": true,
+     "seconds": 18.7,
+     "footer": null,
+     "ai_label": true,
+     "timed_out": false,
+     "answer_preview": "AI 生成内容，非教材原文。"
+    }
+   ]
+  },
+  "E3": {
+   "scenario": "E3",
+   "turns": [
+    {
+     "question": "现在完成时和一般过去时有什么区别",
+     "send": "sent",
+     "retried": true,
+     "seconds": 21.7,
+     "footer": null,
+     "ai_label": true,
+     "timed_out": false,
+     "answer_preview": "AI 生成内容，非教材原文。"
+    }
+   ]
+  },
+  "E4": {
+   "scenario": "E4",
+   "turns": [
+    {
+     "question": "虚拟语气在高中英语中如何使用",
+     "send": "sent",
+     "retried": true,
+     "seconds": 21.7,
+     "footer": null,
+     "ai_label": true,
+     "timed_out": false,
+     "answer_preview": "AI 生成内容，非教材原文。"
+    }
+   ]
+  },
+  "E5": {
+   "scenario": "E5",
+   "turns": [
+    {
+     "question": "What is the difference between restrictive and non-restrictive relative clauses?",
+     "send": "sent",
+     "retried": true,
+     "seconds": 21.7,
+     "footer": "来源： [S1] 教辅《高中英语通关宝典 语法知识随身记》 章节= unit tmu-75df765e-p004-u09 PDF页 4",
+     "ai_label": true,
+     "timed_out": false,
+     "answer_preview": "来源： [S1] 教辅《高中英语通关宝典 语法知识随身记》 章节= unit tmu-75df765e-p004-u09 PDF页 4"
+    }
+   ]
+  },
+  "E6": {
+   "scenario": "E6",
+   "turns": [
+    {
+     "question": "语法知识点总结",
+     "send": "sent",
+     "retried": false,
+     "seconds": 122.9,
+     "footer": null,
+     "ai_label": false,
+     "timed_out": false,
+     "answer_preview": "workspace 里没有找到与「语法」相关的教材或笔记，目前只有一些历史会话的产出文件夹；你的提问也没有指明是哪种语言、哪个学段，所以先跟你确认两件事，我就能直接写出你要的那一份。"
+    },
+    {
+     "question": "它和刚才那个概念有什么区别",
+     "send": "sent",
+     "retried": true,
+     "seconds": 40.4,
+     "footer": null,
+     "ai_label": true,
+     "timed_out": false,
+     "answer_preview": "AI 生成内容，非教材原文。"
+    }
+   ]
+  }
+ },
  "notes": [
-  "Scenario A (fresh session): history -> history follow-up -> politics switch.",
-  "Each turn records the footer rendered for that turn only (last-12 message blocks).",
-  "Later B/C/D re-runs hit '无法连接模型服务商' on 2026-12-05T15:40+; those files were overwritten and are not treated as evidence.",
-  "D2 (英语写作模板) disclosure was confirmed in the rendered message block: 'AI 生成内容，非教材原文。' before the provider outage."
+  "Each turn is attributed only to message blocks added after that send.",
+  "A1-A3 recorded earlier the same day; B-E rerun 16:2x after the model provider recovered.",
+  "E5 footer is the single eligible English unit (p4 nouns page); the model also emitted AI wording, so ai_label=true is ambiguous.",
+  "E6 turn1 hit a 122.9s stall without footer/label and is reported as INCONCLUSIVE, not PASS."
  ]
 }
