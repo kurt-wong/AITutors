@@ -139,8 +139,8 @@ Preprocessing 5c3f4d3 + 8 modified（未动）
 
 ## 11. Git
 
-Root 新增 `p6_1_evidence_judge/` 与本报告；DeepTutor / Preprocessing 未修改。
-最终 HEAD、ahead/behind、dirty 以提交后核对为准；**NOT PUSHED**。
+Root `ea1be9874`（feat(p6.1)）新增 `p6_1_evidence_judge/` 与本报告；`origin/main..HEAD` = 0 / 17；
+DeepTutor / Preprocessing 未修改（Preprocessing 8 dirty 保留）。**NOT PUSHED**。
 
 ---
 
