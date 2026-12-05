@@ -52,7 +52,6 @@
    "e3_precision5": 0.3956,
    "unsupported5": 0.5488,
    "hit1": 0.8472,
-   "top1_wrong_rate": 0.1528,
    "no_evidence_returned": 0.4,
    "negatives": 10
   },
@@ -67,7 +66,6 @@
    "e3_precision5": 0.1639,
    "unsupported5": 0.8361,
    "hit1": 0.6667,
-   "top1_wrong_rate": 0.3333,
    "no_evidence_returned": 1.0,
    "negatives": 10
   },
@@ -82,8 +80,35 @@
    "e3_precision5": 0.1833,
    "unsupported5": 0.8167,
    "hit1": 0.7361,
-   "top1_wrong_rate": 0.2639,
    "no_evidence_returned": 1.0,
+   "negatives": 10
+  },
+  "D": {
+   "recall5": 0.9722,
+   "recall10": 0.9722,
+   "recall30": 0.9861,
+   "mrr": 0.9224,
+   "ndcg5": 0.9344,
+   "ndcg10": 0.9344,
+   "precision5": 0.1944,
+   "e3_precision5": 0.1944,
+   "unsupported5": 0.8056,
+   "hit1": 0.8889,
+   "no_evidence_returned": 1.0,
+   "negatives": 10
+  },
+  "E": {
+   "recall5": 0.9028,
+   "recall10": 0.9028,
+   "recall30": 0.9167,
+   "mrr": 0.8663,
+   "ndcg5": 0.8753,
+   "ndcg10": 0.8753,
+   "precision5": 0.3984,
+   "e3_precision5": 0.3984,
+   "unsupported5": 0.5461,
+   "hit1": 0.8333,
+   "no_evidence_returned": 0.4,
    "negatives": 10
   }
  },
@@ -94,63 +119,63 @@
     "recall5": 0.9091,
     "recall10": 0.9091,
     "mrr": 0.9091,
-    "precision5": 0.1864
+    "hit1": 0.9091
    },
    "历史": {
     "n": 5,
     "recall5": 0.8,
     "recall10": 1.0,
     "mrr": 0.8222,
-    "precision5": 0.2567
+    "hit1": 0.8
    },
    "地理": {
     "n": 5,
     "recall5": 0.8,
     "recall10": 0.8,
     "mrr": 0.8,
-    "precision5": 0.33
+    "hit1": 0.8
    },
    "政治": {
     "n": 4,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 1.0,
-    "precision5": 0.4
+    "hit1": 1.0
    },
    "数学": {
     "n": 11,
     "recall5": 0.6364,
     "recall10": 0.6364,
     "mrr": 0.6364,
-    "precision5": 0.3848
+    "hit1": 0.6364
    },
    "物理": {
     "n": 11,
     "recall5": 0.9091,
     "recall10": 0.9091,
     "mrr": 0.8706,
-    "precision5": 0.1985
+    "hit1": 0.8182
    },
    "生物": {
     "n": 11,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 0.9318,
-    "precision5": 0.3136
+    "hit1": 0.9091
    },
    "英语": {
     "n": 3,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 1.0,
-    "precision5": 1.0
+    "hit1": 1.0
    },
    "语文": {
     "n": 11,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 0.9545,
-    "precision5": 0.8212
+    "hit1": 0.9091
    }
   },
   "B": {
@@ -159,63 +184,63 @@
     "recall5": 0.2727,
     "recall10": 0.4545,
     "mrr": 0.2494,
-    "precision5": 0.0545
+    "hit1": 0.1818
    },
    "历史": {
     "n": 5,
     "recall5": 0.8,
     "recall10": 0.8,
     "mrr": 0.55,
-    "precision5": 0.16
+    "hit1": 0.4
    },
    "地理": {
     "n": 5,
     "recall5": 0.8,
     "recall10": 0.8,
     "mrr": 0.8182,
-    "precision5": 0.16
+    "hit1": 0.8
    },
    "政治": {
     "n": 4,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 0.8333,
-    "precision5": 0.2
+    "hit1": 0.75
    },
    "数学": {
     "n": 11,
     "recall5": 0.8182,
     "recall10": 0.8182,
     "mrr": 0.5788,
-    "precision5": 0.1636
+    "hit1": 0.4545
    },
    "物理": {
     "n": 11,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 0.9545,
-    "precision5": 0.2
+    "hit1": 0.9091
    },
    "生物": {
     "n": 11,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 0.9273,
-    "precision5": 0.2
+    "hit1": 0.9091
    },
    "英语": {
     "n": 3,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 1.0,
-    "precision5": 0.2
+    "hit1": 1.0
    },
    "语文": {
     "n": 11,
     "recall5": 0.9091,
     "recall10": 1.0,
     "mrr": 0.875,
-    "precision5": 0.1818
+    "hit1": 0.8182
    }
   },
   "C": {
@@ -224,74 +249,212 @@
     "recall5": 0.8182,
     "recall10": 0.9091,
     "mrr": 0.4875,
-    "precision5": 0.1636
+    "hit1": 0.2727
    },
    "历史": {
     "n": 5,
     "recall5": 0.8,
     "recall10": 1.0,
     "mrr": 0.725,
-    "precision5": 0.16
+    "hit1": 0.6
    },
    "地理": {
     "n": 5,
     "recall5": 0.8,
     "recall10": 0.8,
     "mrr": 0.8182,
-    "precision5": 0.16
+    "hit1": 0.8
    },
    "政治": {
     "n": 4,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 1.0,
-    "precision5": 0.2
+    "hit1": 1.0
    },
    "数学": {
     "n": 11,
     "recall5": 0.9091,
     "recall10": 0.9091,
     "mrr": 0.7576,
-    "precision5": 0.1818
+    "hit1": 0.6364
    },
    "物理": {
     "n": 11,
     "recall5": 0.9091,
     "recall10": 1.0,
     "mrr": 0.816,
-    "precision5": 0.1818
+    "hit1": 0.7273
    },
    "生物": {
     "n": 11,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 0.9273,
-    "precision5": 0.2
+    "hit1": 0.9091
    },
    "英语": {
     "n": 3,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 1.0,
-    "precision5": 0.2
+    "hit1": 1.0
    },
    "语文": {
     "n": 11,
     "recall5": 1.0,
     "recall10": 1.0,
     "mrr": 1.0,
-    "precision5": 0.2
+    "hit1": 1.0
+   }
+  },
+  "D": {
+   "化学": {
+    "n": 11,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 0.8939,
+    "hit1": 0.8182
+   },
+   "历史": {
+    "n": 5,
+    "recall5": 0.8,
+    "recall10": 0.8,
+    "mrr": 0.8095,
+    "hit1": 0.8
+   },
+   "地理": {
+    "n": 5,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 0.74,
+    "hit1": 0.6
+   },
+   "政治": {
+    "n": 4,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
+   },
+   "数学": {
+    "n": 11,
+    "recall5": 0.9091,
+    "recall10": 0.9091,
+    "mrr": 0.8485,
+    "hit1": 0.8182
+   },
+   "物理": {
+    "n": 11,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
+   },
+   "生物": {
+    "n": 11,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 0.9545,
+    "hit1": 0.9091
+   },
+   "英语": {
+    "n": 3,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
+   },
+   "语文": {
+    "n": 11,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
+   }
+  },
+  "E": {
+   "化学": {
+    "n": 11,
+    "recall5": 0.9091,
+    "recall10": 0.9091,
+    "mrr": 0.8182,
+    "hit1": 0.7273
+   },
+   "历史": {
+    "n": 5,
+    "recall5": 0.8,
+    "recall10": 0.8,
+    "mrr": 0.8074,
+    "hit1": 0.8
+   },
+   "地理": {
+    "n": 5,
+    "recall5": 0.8,
+    "recall10": 0.8,
+    "mrr": 0.7,
+    "hit1": 0.6
+   },
+   "政治": {
+    "n": 4,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
+   },
+   "数学": {
+    "n": 11,
+    "recall5": 0.6364,
+    "recall10": 0.6364,
+    "mrr": 0.5758,
+    "hit1": 0.5455
+   },
+   "物理": {
+    "n": 11,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
+   },
+   "生物": {
+    "n": 11,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 0.9545,
+    "hit1": 0.9091
+   },
+   "英语": {
+    "n": 3,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
+   },
+   "语文": {
+    "n": 11,
+    "recall5": 1.0,
+    "recall10": 1.0,
+    "mrr": 1.0,
+    "hit1": 1.0
    }
   }
  },
  "timing": {
-  "A_total_s": 1.05,
-  "B_total_s": 0.03,
-  "C_total_s": 0.0
+  "A": 1.76,
+  "B": 0.05,
+  "C": 0.0,
+  "D": 46.05,
+  "E": 15.36
  },
- "D": {
-  "state": "NOT_RUN",
-  "reason": "no local bge-reranker-v2-m3 and no torch/transformers; Ollama hosts only bge-m3/qwen models; no network install attempted"
+ "rerank": {
+  "url": "http://127.0.0.1:8687/v1/rerank",
+  "model": "bge-reranker-v2-m3",
+  "docs_per_query": 30,
+  "avg_seconds": 0.561,
+  "max_seconds": 0.891,
+  "avg_prompt_tokens": 9071.9,
+  "failed_docs": 56,
+  "failed_queries": 19
  },
  "gate": {
   "A": {
@@ -313,6 +476,19 @@
    },
    "positive_supported_rate": 0.9444,
    "negative_rejected_rate": 0.9
+  },
+  "D": {
+   "method": "D",
+   "threshold": 0.5,
+   "states": {
+    "SUFFICIENT": 66,
+    "NO_TRUSTED_EVIDENCE": 14,
+    "RELEVANT_BUT_UNSUPPORTED": 2
+   },
+   "positive_supported_rate": 0.9167,
+   "negative_rejected_rate": 1.0,
+   "positives": 72,
+   "negatives": 10
   }
  },
  "a3": {
@@ -554,21 +730,23 @@
    "C": false
   }
  },
- "production_data": {
-  "qcore_questions": 175,
-  "qcore_revisions": 193,
-  "qcore_question_instances": 175,
-  "qcore_answer_rows": 375,
-  "qcore_asset_refs": 424,
-  "qcore_candidates": 193,
-  "qcore_evidence_records": 796,
-  "qcore_material_refs": 133,
-  "qcore_state_history": 585,
-  "published": {
-   "published": 169,
-   "unpublished": 6
+ "a3_rerank": {
+  "query": "我国人民代表大会制度的基本内容是什么？",
+  "rerank_top1": -3.5964133739471436,
+  "threshold": 0.5,
+  "coverage_gate": {
+   "state": "PARTIALLY_SUFFICIENT",
+   "coverage": 0.455,
+   "unseen_topic_phrases": 1
   },
-  "kfc_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
-  "v01_manifest": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea"
+  "decision": "NO_TRUSTED_EVIDENCE"
+ },
+ "reranker_threshold_analysis": {
+  "positives_mean_top1": 3.595,
+  "negatives_mean_top1": -2.978,
+  "threshold_0.5": {
+   "positive_supported": 0.94,
+   "negative_rejected": 1.0
+  }
  }
 }

@@ -1,0 +1,13 @@
+{
+ "method": "D",
+ "threshold": 0.5,
+ "states": {
+  "SUFFICIENT": 66,
+  "NO_TRUSTED_EVIDENCE": 14,
+  "RELEVANT_BUT_UNSUPPORTED": 2
+ },
+ "positive_supported_rate": 0.9167,
+ "negative_rejected_rate": 1.0,
+ "positives": 72,
+ "negatives": 10
+}

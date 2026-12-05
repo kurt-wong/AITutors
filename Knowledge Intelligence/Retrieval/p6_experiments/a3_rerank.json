@@ -1,0 +1,11 @@
+{
+ "query": "我国人民代表大会制度的基本内容是什么？",
+ "rerank_top1": -3.5964133739471436,
+ "threshold": 0.5,
+ "coverage_gate": {
+  "state": "PARTIALLY_SUFFICIENT",
+  "coverage": 0.455,
+  "unseen_topic_phrases": 1
+ },
+ "decision": "NO_TRUSTED_EVIDENCE"
+}
