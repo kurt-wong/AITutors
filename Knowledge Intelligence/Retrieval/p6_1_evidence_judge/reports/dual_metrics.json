@@ -1,0 +1,53 @@
+{
+ "deepseek-flash(api)": {
+  "samples": 24,
+  "statuses": {
+   "VALID": 22,
+   "RETRY_EXHAUSTED": 2
+  },
+  "valid": 22,
+  "grade_accuracy": 0.8182,
+  "confusion": {
+   "E0->E0": 4,
+   "E1->E0": 4,
+   "E1->E1": 2,
+   "E2->E2": 4,
+   "E3->E3": 8
+  },
+  "e1_n": 6,
+  "e1_accuracy": 0.3333,
+  "e1_to_e0": 4,
+  "e2_n": 4,
+  "e2_accuracy": 1.0,
+  "invalid_quote_records": 0,
+  "invalid_json_records": 0,
+  "avg_latency_s": 8.516,
+  "quotes_total": 38
+ },
+ "qwythos-9b:latest": {
+  "samples": 24,
+  "statuses": {
+   "RETRY_EXHAUSTED": 13,
+   "VALID": 11
+  },
+  "valid": 11,
+  "grade_accuracy": 0.7273,
+  "confusion": {
+   "E0->E0": 2,
+   "E1->E0": 1,
+   "E1->E1": 3,
+   "E2->E2": 1,
+   "E3->E2": 2,
+   "E3->E3": 2
+  },
+  "e1_n": 4,
+  "e1_accuracy": 0.75,
+  "e1_to_e0": 1,
+  "e2_n": 1,
+  "e2_accuracy": 1.0,
+  "invalid_quote_records": 0,
+  "invalid_json_records": 0,
+  "avg_latency_s": 12.314,
+  "quotes_total": 8
+ }
+}
