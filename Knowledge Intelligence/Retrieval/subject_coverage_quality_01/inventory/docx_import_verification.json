@@ -1,0 +1,103 @@
+{
+ "imported_materials": 9,
+ "docx_sources": [
+  {
+   "title": "必背18个文言虚词（含小故事练习）",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背18个文言虚词+小故事练习(2).docx",
+   "docx_sha256": "17f1090ed7d5e9a1ce8fbc4d557418bd7f0ad2b96f6c6a555d5781b9692ec58d",
+   "pdf_pages": 14,
+   "html_pages": null
+  },
+  {
+   "title": "必背120个文言实词（1-40）",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背120个文言实词（1-40）.docx",
+   "docx_sha256": "33922f0b7e881d975dc9381bfa3af74baea4f9a672cab36a1fb2aee055e8e44e",
+   "pdf_pages": 40,
+   "html_pages": null
+  },
+  {
+   "title": "必背120个文言实词（41-80）",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背120个文言实词（41-80）.docx",
+   "docx_sha256": "fb735e188e62338b86db35be3f3c88ee3f219cd7e6c33817cd81cdfe8dbc787f",
+   "pdf_pages": 39,
+   "html_pages": null
+  },
+  {
+   "title": "必背120个文言实词（81-120）",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背120个文言实词（81-120）.docx",
+   "docx_sha256": "e2dc9c96c8edc0acabb6e21a2a68168b7aad5fa8932235090ab46042a171092d",
+   "pdf_pages": 37,
+   "html_pages": null
+  },
+  {
+   "title": "120个文言实词小故事",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\120个文言实词小故事.docx",
+   "docx_sha256": "642d7ce5729cecb2653188bb3d16053581a0c21736dd94c7398c8e476962a97b",
+   "pdf_pages": 18,
+   "html_pages": null
+  },
+  {
+   "title": "文言翻译方法",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\文言翻译.docx",
+   "docx_sha256": "fabba3689139009ee0ee69ee72b1f2d9ea34f3b926dd281233c65c4db3f2c400",
+   "pdf_pages": 12,
+   "html_pages": null
+  },
+  {
+   "title": "文言断句方法",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\文言断句.docx",
+   "docx_sha256": "b8264c8e14073fa17c5cc916c64a119e99845ee81d752a59b91b0d381eca922a",
+   "pdf_pages": 13,
+   "html_pages": null
+  },
+  {
+   "title": "文言语法：词类活用与特殊句式",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\2024年暑假初高衔接：文言文语法知识（词类活用、特殊句式）.docx",
+   "docx_sha256": "d432799a4f1fe44daa96c1ff53b40b5be5dc128b997bd3331aac2ee6dd41940a",
+   "pdf_pages": 10,
+   "html_pages": null
+  },
+  {
+   "title": "文言句式",
+   "docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\文言句式.docx",
+   "docx_sha256": "711a422ea55ea067c0969a9ae23740ddfa2bcbafb37021a58356042cf0346945",
+   "pdf_pages": 20,
+   "html_pages": null
+  }
+ ],
+ "library_totals": {
+  "materials": 34,
+  "units": 7189,
+  "eligible": 2606,
+  "chunks": 9981
+ },
+ "after_content_metrics": {
+  "recall1": 0.8085,
+  "recall5": 0.9043,
+  "mrr": 0.9392,
+  "no_evidence": 26,
+  "per_subject_recall5": {
+   "化学": 1.0,
+   "历史": 1.0,
+   "地理": 0.8889,
+   "政治": 1.0,
+   "数学": 1.0,
+   "物理": 0.9091,
+   "生物": 1.0,
+   "英语": 0.3333,
+   "语文": 0.6154
+  }
+ },
+ "browser_chinese_check": {
+  "subject": "语文",
+  "query": "文言虚词“之”的用法有哪些？",
+  "send": "sent",
+  "footer": true,
+  "expansion": false,
+  "ai": true,
+  "source_pages": [
+   "来源： [S1] 教辅《文言句式》 章节=文言文 unit tmu-8e4ae208-p020-u00 PDF页 20 [S2] 教辅《必背18个文言虚词（含小"
+  ]
+ },
+ "method": "docx -> text PDF (reportlab SimSun) -> existing pdf_text ingest；源 docx 未修改，hash 记录在 docx_source_map.json"
+}

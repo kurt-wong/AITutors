@@ -1,10 +1,10 @@
 # 资料资产盘点报告
 
-- Materials：25（DB `learning_materials.material`）
-- Units：6975；Eligible：2395
-- Chunks：9578
+- Materials：34（DB `learning_materials.material`）
+- Units：7189；Eligible：2606
+- Chunks：9981
 - 本地 PDF 目录：106 个；其中已映射 DB 材料 19 个；未映射 88 个
-- 已记录 file_hash：25/25
+- 已记录 file_hash：34/34
 
 | 学科 | 材料 | Units | Eligible | Trusted | Chunks |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | 物理 | 4 | 530 | 96 | 96 | 691 |
 | 生物 | 3 | 705 | 112 | 112 | 851 |
 | 英语 | 2 | 635 | 5 | 5 | 963 |
-| 语文 | 2 | 603 | 173 | 173 | 754 |
+| 语文 | 11 | 817 | 384 | 384 | 1157 |
 
 ## 未映射的本地 PDF
 
@@ -25,6 +25,6 @@
 
 ## 完整性
 
-- MinIO `aitutors-learning-materials` 对象 25 个，与 DB file_hash 匹配 25/25；
+- MinIO `aitutors-learning-materials` 对象 35 个，与 DB file_hash 匹配 34/35；
 - QCore DELTA 0：True；
 - Preprocessing dirty 8 项保留。

@@ -1,119 +1,196 @@
 {
  "subject": "语文",
- "eligible_units": 173,
+ "eligible_units": 384,
  "topics": [
   {
    "topic": "文言实词",
    "status": "COVERED_TRUSTED",
-   "hits": 3,
+   "hits": 19,
    "evidence": [
     {
-     "unit_id": "tmu-d216246d-p037-u00",
-     "page": 37,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-21e6fc5c-p001-u01",
+     "page": 1,
+     "material": "文言语法：词类活用与特殊句式",
      "anchors": [
       "实词"
      ],
-     "len": 490
+     "len": 984
     },
     {
-     "unit_id": "tmu-d216246d-p052-u00",
-     "page": 52,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-21e6fc5c-p002-u00",
+     "page": 2,
+     "material": "文言语法：词类活用与特殊句式",
      "anchors": [
-      "实词"
+      "实词",
+      "一词多义",
+      "通假"
      ],
-     "len": 786
+     "len": 1165
     }
    ]
   },
   {
    "topic": "文言虚词",
    "status": "COVERED_TRUSTED",
-   "hits": 159,
+   "hits": 370,
    "evidence": [
     {
-     "unit_id": "tmu-585249c3-p004-u00",
-     "page": 4,
-     "material": "高中语文通关宝典 阅读答题模板",
+     "unit_id": "tmu-21e6fc5c-p001-u01",
+     "page": 1,
+     "material": "文言语法：词类活用与特殊句式",
      "anchors": [
       "之",
+      "其",
       "而",
       "以"
      ],
-     "len": 777
+     "len": 984
     },
     {
-     "unit_id": "tmu-585249c3-p005-u00",
-     "page": 5,
-     "material": "高中语文通关宝典 阅读答题模板",
+     "unit_id": "tmu-21e6fc5c-p002-u00",
+     "page": 2,
+     "material": "文言语法：词类活用与特殊句式",
      "anchors": [
+      "虚词",
       "之",
+      "其",
       "而",
       "以"
      ],
-     "len": 691
+     "len": 1165
     }
    ]
   },
   {
    "topic": "特殊句式",
    "status": "COVERED_TRUSTED",
-   "hits": 2,
+   "hits": 37,
    "evidence": [
     {
-     "unit_id": "tmu-d216246d-p079-u01",
-     "page": 79,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-21e6fc5c-p003-u01",
+     "page": 3,
+     "material": "文言语法：词类活用与特殊句式",
      "anchors": [
-      "被动句"
+      "特殊句式",
+      "判断句",
+      "被动句",
+      "倒装句"
      ],
-     "len": 177
+     "len": 1081
     },
     {
-     "unit_id": "tmu-d216246d-p099-u02",
-     "page": 99,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-21e6fc5c-p004-u00",
+     "page": 4,
+     "material": "文言语法：词类活用与特殊句式",
      "anchors": [
-      "特殊句式"
+      "特殊句式",
+      "被动句"
      ],
-     "len": 356
+     "len": 1575
     }
    ]
   },
   {
    "topic": "词类活用",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 10,
+   "evidence": [
+    {
+     "unit_id": "tmu-21e6fc5c-p001-u01",
+     "page": 1,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "词类活用",
+      "活用"
+     ],
+     "len": 984
+    },
+    {
+     "unit_id": "tmu-21e6fc5c-p002-u00",
+     "page": 2,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "词类活用",
+      "活用"
+     ],
+     "len": 1165
+    }
+   ]
   },
   {
    "topic": "古今异义",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 3,
+   "evidence": [
+    {
+     "unit_id": "tmu-21e6fc5c-p002-u00",
+     "page": 2,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "古今异义"
+     ],
+     "len": 1165
+    },
+    {
+     "unit_id": "tmu-d3849fe9-p001-u01",
+     "page": 1,
+     "material": "文言翻译方法",
+     "anchors": [
+      "古今异义"
+     ],
+     "len": 747
+    }
+   ]
   },
   {
    "topic": "文言翻译",
    "status": "COVERED_TRUSTED",
-   "hits": 1,
+   "hits": 51,
    "evidence": [
     {
-     "unit_id": "tmu-585249c3-p022-u00",
-     "page": 22,
-     "material": "高中语文通关宝典 阅读答题模板",
+     "unit_id": "tmu-21e6fc5c-p001-u01",
+     "page": 1,
+     "material": "文言语法：词类活用与特殊句式",
      "anchors": [
       "翻译"
      ],
-     "len": 781
+     "len": 984
+    },
+    {
+     "unit_id": "tmu-21e6fc5c-p004-u00",
+     "page": 4,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "翻译"
+     ],
+     "len": 1575
     }
    ]
   },
   {
    "topic": "文言断句",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 37,
+   "evidence": [
+    {
+     "unit_id": "tmu-21e6fc5c-p003-u01",
+     "page": 3,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "断句"
+     ],
+     "len": 1081
+    },
+    {
+     "unit_id": "tmu-8e4ae208-p001-u00",
+     "page": 1,
+     "material": "文言句式",
+     "anchors": [
+      "断句"
+     ],
+     "len": 123
+    }
+   ]
   },
   {
    "topic": "诗词意象",
@@ -143,7 +220,7 @@
   {
    "topic": "表现手法",
    "status": "COVERED_TRUSTED",
-   "hits": 14,
+   "hits": 18,
    "evidence": [
     {
      "unit_id": "tmu-585249c3-p035-u00",
@@ -193,8 +270,17 @@
   {
    "topic": "病句辨析",
    "status": "COVERED_TRUSTED",
-   "hits": 6,
+   "hits": 7,
    "evidence": [
+    {
+     "unit_id": "tmu-21e6fc5c-p004-u00",
+     "page": 4,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "语病"
+     ],
+     "len": 1575
+    },
     {
      "unit_id": "tmu-d216246d-p053-u05",
      "page": 53,
@@ -203,23 +289,23 @@
       "病句"
      ],
      "len": 235
-    },
-    {
-     "unit_id": "tmu-d216246d-p054-u03",
-     "page": 54,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
-     "anchors": [
-      "病句"
-     ],
-     "len": 1007
     }
    ]
   },
   {
    "topic": "语句衔接排序",
    "status": "COVERED_TRUSTED",
-   "hits": 19,
+   "hits": 38,
    "evidence": [
+    {
+     "unit_id": "tmu-21e6fc5c-p005-u00",
+     "page": 5,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "语序"
+     ],
+     "len": 843
+    },
     {
      "unit_id": "tmu-585249c3-p039-u00",
      "page": 39,
@@ -228,15 +314,6 @@
       "衔接"
      ],
      "len": 728
-    },
-    {
-     "unit_id": "tmu-585249c3-p040-u03",
-     "page": 40,
-     "material": "高中语文通关宝典 阅读答题模板",
-     "anchors": [
-      "衔接"
-     ],
-     "len": 455
     }
    ]
   },
@@ -268,7 +345,7 @@
   {
    "topic": "语言得体",
    "status": "COVERED_TRUSTED",
-   "hits": 8,
+   "hits": 9,
    "evidence": [
     {
      "unit_id": "tmu-d216246d-p053-u04",
@@ -293,8 +370,17 @@
   {
    "topic": "修辞",
    "status": "COVERED_TRUSTED",
-   "hits": 33,
+   "hits": 102,
    "evidence": [
+    {
+     "unit_id": "tmu-21e6fc5c-p001-u01",
+     "page": 1,
+     "material": "文言语法：词类活用与特殊句式",
+     "anchors": [
+      "比喻"
+     ],
+     "len": 984
+    },
     {
      "unit_id": "tmu-585249c3-p006-u00",
      "page": 6,
@@ -303,20 +389,11 @@
       "比喻"
      ],
      "len": 684
-    },
-    {
-     "unit_id": "tmu-585249c3-p028-u00",
-     "page": 28,
-     "material": "高中语文通关宝典 阅读答题模板",
-     "anchors": [
-      "排比"
-     ],
-     "len": 895
     }
    ]
   }
  ],
- "covered_trusted": 12,
+ "covered_trusted": 15,
  "covered_partial": 0,
- "not_found": 3
+ "not_found": 0
 }

@@ -1,0 +1,83 @@
+[
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背18个文言虚词+小故事练习(2).docx",
+  "docx_sha256": "17f1090ed7d5e9a1ce8fbc4d557418bd7f0ad2b96f6c6a555d5781b9692ec58d",
+  "title": "必背18个文言虚词（含小故事练习）",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\99be6d6b1b.pdf",
+  "pages": 14,
+  "paragraphs_lines": 136,
+  "text_chars": 24362
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背120个文言实词（1-40）.docx",
+  "docx_sha256": "33922f0b7e881d975dc9381bfa3af74baea4f9a672cab36a1fb2aee055e8e44e",
+  "title": "必背120个文言实词（1-40）",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\a96691ca87.pdf",
+  "pages": 40,
+  "paragraphs_lines": 1395,
+  "text_chars": 30984
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背120个文言实词（41-80）.docx",
+  "docx_sha256": "fb735e188e62338b86db35be3f3c88ee3f219cd7e6c33817cd81cdfe8dbc787f",
+  "title": "必背120个文言实词（41-80）",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\d9b8ad1afd.pdf",
+  "pages": 39,
+  "paragraphs_lines": 1374,
+  "text_chars": 31421
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\必背120个文言实词（81-120）.docx",
+  "docx_sha256": "e2dc9c96c8edc0acabb6e21a2a68168b7aad5fa8932235090ab46042a171092d",
+  "title": "必背120个文言实词（81-120）",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\cf70c9a108.pdf",
+  "pages": 37,
+  "paragraphs_lines": 1333,
+  "text_chars": 28099
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\120个文言实词小故事.docx",
+  "docx_sha256": "642d7ce5729cecb2653188bb3d16053581a0c21736dd94c7398c8e476962a97b",
+  "title": "120个文言实词小故事",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\c1248c1e71.pdf",
+  "pages": 18,
+  "paragraphs_lines": 361,
+  "text_chars": 24621
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\文言翻译.docx",
+  "docx_sha256": "fabba3689139009ee0ee69ee72b1f2d9ea34f3b926dd281233c65c4db3f2c400",
+  "title": "文言翻译方法",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\d694eb6e2f.pdf",
+  "pages": 12,
+  "paragraphs_lines": 264,
+  "text_chars": 16074
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\文言断句.docx",
+  "docx_sha256": "b8264c8e14073fa17c5cc916c64a119e99845ee81d752a59b91b0d381eca922a",
+  "title": "文言断句方法",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\c1e95940ba.pdf",
+  "pages": 13,
+  "paragraphs_lines": 326,
+  "text_chars": 15546
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\2024年暑假初高衔接：文言文语法知识（词类活用、特殊句式）.docx",
+  "docx_sha256": "d432799a4f1fe44daa96c1ff53b40b5be5dc128b997bd3331aac2ee6dd41940a",
+  "title": "文言语法：词类活用与特殊句式",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\417189c19e.pdf",
+  "pages": 10,
+  "paragraphs_lines": 246,
+  "text_chars": 11146
+ },
+ {
+  "source_docx": "D:\\Project\\AITutors\\Knowledge Intelligence\\tests\\教辅书\\文言句式.docx",
+  "docx_sha256": "711a422ea55ea067c0969a9ae23740ddfa2bcbafb37021a58356042cf0346945",
+  "title": "文言句式",
+  "pdf": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\_docx_convert\\a5dbc41ca1.pdf",
+  "pages": 20,
+  "paragraphs_lines": 649,
+  "text_chars": 20372
+ }
+]

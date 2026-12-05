@@ -80,19 +80,14 @@
   "status": "NOT_FOUND"
  },
  {
-  "subject": "语文",
-  "topic": "词类活用",
+  "subject": "政治",
+  "topic": "人民代表大会制度具体内容",
   "status": "NOT_FOUND"
  },
  {
-  "subject": "语文",
-  "topic": "古今异义",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "语文",
-  "topic": "文言断句",
-  "status": "NOT_FOUND"
+  "subject": "英语",
+  "topic": "语法正文可信覆盖",
+  "status": "PRESENT_UNTRUSTED"
  },
  {
   "subject": "政治",

@@ -124,5 +124,11 @@
  ],
  "covered_trusted": 2,
  "covered_partial": 1,
- "not_found": 10
+ "not_found": 10,
+ "trusted_content_note": {
+  "eligible_units": 5,
+  "total_units": 635,
+  "status": "PRESENT_UNTRUSTED",
+  "note": "仅 5 个 eligible 单元（封面/目录/说明）；语法正文未通过质量门禁"
+ }
 }

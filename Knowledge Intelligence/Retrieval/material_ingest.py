@@ -71,6 +71,7 @@ class UnitDraft:
 
 
 def normalize_text(text: str) -> str:
+    text = (text or "").replace("\x00", "")
     """Normalize PDF/OCR text without rewriting the source content.
 
     Only digitization artifacts are repaired: private-use glyphs from symbol

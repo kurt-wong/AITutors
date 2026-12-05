@@ -1,5 +1,5 @@
 {
- "materials": 25,
+ "materials": 34,
  "with_local_pdf": 19,
  "without_local_pdf": [
   "lm-5a4192c4fa9a835c",
@@ -7,9 +7,18 @@
   "lm-21193115655b8811",
   "lm-25ba1dd77b522d00",
   "lm-b08713dfba0842f2",
-  "lm-448c2ffe4fcc5096"
+  "lm-448c2ffe4fcc5096",
+  "lm-1156fdf6b91ef033",
+  "lm-e7e874dea3e7e1bd",
+  "lm-8466e217ecca1b27",
+  "lm-76915793889e76a4",
+  "lm-b10260ccf84173a1",
+  "lm-24d1e0078e4ae208",
+  "lm-bd74e543d2e4fe52",
+  "lm-27ccda8fd3849fe9",
+  "lm-912bf50121e6fc5c"
  ],
  "local_pdfs_total": 106,
  "unimported_pdfs": 88,
- "hash_recorded": 25
+ "hash_recorded": 34
 }

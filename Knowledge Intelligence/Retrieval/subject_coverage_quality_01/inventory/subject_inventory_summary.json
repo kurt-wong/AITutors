@@ -56,10 +56,10 @@
   "trusted": 5
  },
  "语文": {
-  "materials": 2,
-  "units": 603,
-  "eligible": 173,
-  "chunks": 754,
-  "trusted": 173
+  "materials": 11,
+  "units": 817,
+  "eligible": 384,
+  "chunks": 1157,
+  "trusted": 384
  }
 }
