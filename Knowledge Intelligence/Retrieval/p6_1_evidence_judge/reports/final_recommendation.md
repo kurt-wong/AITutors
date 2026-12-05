@@ -185,3 +185,17 @@ PENDING。MIMO 应重点核查：20 条样本来源与标签、9B/3B 对照公�
 - 结果：DeepSeek 双维度 22/24 有效、总准确率 0.818，但 **E1 仅 2/6（E1→E0 4 条）**；本地 9B 11/24 有效、E1 3/4，但总有效率 46%。
 - 结论：**双维度没有修复 E1**；E1 应永久保留为人工类别。DeepSeek 仍是最佳离线候选（E2 4/4、E3 8/8、E0 4/4），但 E1 不得自动裁决。
 - 详见 `reports/p6_1_1_e1_boundary.md`；数据 `data/p6_1_gold_24.jsonl`，结果 `results/dual_*.jsonl`，指标 `reports/dual_metrics.json`。
+
+
+---
+
+## 16. P6.1.2 追加：E1 重定义为“相关拓展”后的 v3 验证（2026-12-05）
+
+Owner 新定义：E1 = RELATED_EXPANSION（相关拓展材料），不要求支持具体答案、不判断帮助程度。
+Judge v3 只输出 `SUFFICIENT / PARTIAL / RELATED_EXPANSION / UNRELATED`，程序派生 E3/E2/E1/E0，空证据强制 NO_EVIDENCE。
+
+- 样本：沿用 24 条（原 20 + 4 条新增；S23/S24 已在 P6.1.1 改标 E0），历史 Gold 未改；
+- 结果：DeepSeek **24/24 通过校验、准确率 0.917**，E1 **4/6**、E2 4/4、E3 8/8、E0 4/4、NE 2/2；
+- 本地 9B v3 仅 8/24 有效、E1 0/3，仍不可用；
+- E1 剩余误差（S11/S12）属跨主题较大的边界，不是“支持程度”误判；
+- 建议：E1 展示为“相关 · 拓展学习”；可在 DeepSeek + 严格引用校验下做离线预标注，边界样本人工复核；不接生产。

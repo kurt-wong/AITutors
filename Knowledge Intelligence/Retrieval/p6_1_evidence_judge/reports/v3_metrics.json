@@ -1,0 +1,51 @@
+{
+ "deepseek-flash(api)": {
+  "samples": 24,
+  "statuses": {
+   "VALID": 24
+  },
+  "valid": 24,
+  "grade_accuracy": 0.9167,
+  "confusion": {
+   "E0->E0": 4,
+   "E1->E0": 2,
+   "E1->E1": 4,
+   "E2->E2": 4,
+   "E3->E3": 8,
+   "NO_EVIDENCE->NO_EVIDENCE": 2
+  },
+  "e1_n": 6,
+  "e1_accuracy": 0.6667,
+  "e1_to_e0": 2,
+  "e2_n": 4,
+  "e2_accuracy": 1.0,
+  "invalid_quote_records": 0,
+  "invalid_json_records": 0,
+  "avg_latency_s": 7.281,
+  "quotes_total": 41
+ },
+ "qwythos-9b:latest": {
+  "samples": 24,
+  "statuses": {
+   "RETRY_EXHAUSTED": 16,
+   "VALID": 8
+  },
+  "valid": 8,
+  "grade_accuracy": 0.625,
+  "confusion": {
+   "E0->E0": 1,
+   "E1->E0": 3,
+   "E2->E2": 1,
+   "E3->E3": 3
+  },
+  "e1_n": 3,
+  "e1_accuracy": 0.0,
+  "e1_to_e0": 3,
+  "e2_n": 1,
+  "e2_accuracy": 1.0,
+  "invalid_quote_records": 0,
+  "invalid_json_records": 0,
+  "avg_latency_s": 10.589,
+  "quotes_total": 4
+ }
+}

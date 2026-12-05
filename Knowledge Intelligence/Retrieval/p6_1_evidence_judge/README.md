@@ -54,3 +54,9 @@ python scripts/metrics.py \
 - 仅离线实验；不改生产检索、不改 QCore、不改资料信任状态；
 - 不把模型输出当作 Gold；参考等级为 DSH 标注、待 MIMO 复核；
 - 20 条样本只用于可行性验证，不代表生产准确率。
+
+
+## v3（2026-12-05）
+
+E1 重定义为“相关拓展材料”（RELATED_EXPANSION）。`scripts/judge_v3.py` 只接收四类 assessment，
+由程序派生 E0–E3；`prompts/evidence_judge_v3.txt` 为对应协议。
