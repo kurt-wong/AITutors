@@ -1,0 +1,74 @@
+{
+ "语文": {
+  "files": 87,
+  "imported": 11,
+  "eligible": 384,
+  "scanned": 6,
+  "docx": 50,
+  "pdf": 37
+ },
+ "历史": {
+  "files": 5,
+  "imported": 2,
+  "eligible": 129,
+  "scanned": 3,
+  "docx": 0,
+  "pdf": 5
+ },
+ "地理": {
+  "files": 6,
+  "imported": 1,
+  "eligible": 73,
+  "scanned": 4,
+  "docx": 0,
+  "pdf": 6
+ },
+ "政治": {
+  "files": 4,
+  "imported": 2,
+  "eligible": 135,
+  "scanned": 4,
+  "docx": 0,
+  "pdf": 4
+ },
+ "数学": {
+  "files": 9,
+  "imported": 3,
+  "eligible": 409,
+  "scanned": 8,
+  "docx": 0,
+  "pdf": 9
+ },
+ "物理": {
+  "files": 8,
+  "imported": 2,
+  "eligible": 56,
+  "scanned": 7,
+  "docx": 0,
+  "pdf": 8
+ },
+ "生物": {
+  "files": 6,
+  "imported": 2,
+  "eligible": 96,
+  "scanned": 5,
+  "docx": 0,
+  "pdf": 6
+ },
+ "英语": {
+  "files": 20,
+  "imported": 17,
+  "eligible": 46,
+  "scanned": 4,
+  "docx": 0,
+  "pdf": 20
+ },
+ "化学": {
+  "files": 11,
+  "imported": 3,
+  "eligible": 1182,
+  "scanned": 7,
+  "docx": 0,
+  "pdf": 11
+ }
+}
