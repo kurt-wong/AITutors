@@ -188,7 +188,8 @@ OCR 工件 / p30/p33  未改；旧扫描 64 units 状态未动
 
 ```text
 DeepTutor  289b95d88  fix(chat): isolate current-turn subject/sources and route English grammar queries
-Root       见下一次提交（报告 + 证据 + gitlink 更新）
+Root       869a1919d  feat(p5): isolate cross-subject sources and fix English grammar routing
+           （本行 docs-only 更正提交随后，记录上述两个 SHA）
 Push       NOT PUSHED（本地提交，等待 Owner 单独授权）
 ```
 
