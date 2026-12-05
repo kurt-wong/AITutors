@@ -253,7 +253,7 @@ Preproc.   5c3f4d3    branch main；origin/main..HEAD = 0 / 0；8 项 tracked mo
 Push       NOT PUSHED（等待 Owner 单独授权）
 ```
 
-本轮未新增代码提交；仅核对，未 push、未 reset/clean/stash。
+本最终收尾提交（学科优先级基线 + A3 证据 + 本报告更新）为 docs-only，紧随上述提交，未 push；最终 HEAD 以 `git log` 为准。本轮未新增代码提交；仅核对，未 push、未 reset/clean/stash。
 
 ---
 
