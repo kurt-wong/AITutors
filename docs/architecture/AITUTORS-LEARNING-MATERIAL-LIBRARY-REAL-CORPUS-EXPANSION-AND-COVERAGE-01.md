@@ -132,7 +132,7 @@ PaddleOCR-VL-1.6 提交 / 轮询 / 结果下载成功
 | 三角函数的诱导公式是什么？（fresh page） | PASS | 15s | 高中数学 58 讲 p124 |
 | 新民主主义革命是什么？（fresh page） | PASS | 16s | 历史知识清单 p92 |
 
-注意：同一会话中先历史后政治时，政治查询沿用了历史来源；fresh page 后正常。跨学科连续追问需要明确学科切换策略。
+注意：同一会话中先历史后政治时，政治查询沿用了历史来源；fresh page 后正常。跨学科连续追问需要明确学科切换策略。首次数学冒烟曾 247s 无 footer（环境/模型慢），fresh page 后 15s PASS；本表记录 fresh 结果，首次失败保留在 `summary.json`。
 
 ---
 
@@ -173,3 +173,16 @@ Chat sessions      119 / messages 251（真实测试产生）
 - `Knowledge Intelligence/runs/p4_corpus/expansion_summary.json`
 - `Knowledge Intelligence/runs/p4_corpus/scans/summary.json`
 - `DeepTutor/runs/p4_corpus_smoke/fresh_summary.json`
+
+---
+
+## 9. Git
+
+```text
+MIMO 复核快照      = 6159cbb23（ahead 3，local only）
+R-01 修复提交      = 8164449（paddle_ocr_api.py raw_to_ocr_json）
+R-02/R-03 文档提交 = 紧随本次报告（ahead 5）
+Push               = NOT PUSHED
+```
+
+R-01 已把 `paddle_ocr_api.py` 的 AIStudio JSONL → ingest OCR 转换器纳入正式提交；R-03 已把英语/历史/物理真实工件路径写入 `p4_corpus_expansion.json`，状态与报告对齐为 `ACCEPTED`。

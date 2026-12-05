@@ -1,6 +1,6 @@
 {
  "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-REAL-CORPUS-EXPANSION-AND-COVERAGE-01",
- "status": "ACCEPTED_CANDIDATE",
+ "status": "ACCEPTED",
  "documents": [
   {
    "kind": "api_kb",
@@ -194,7 +194,7 @@
    "pages": 48
   }
  ],
- "document_count": 19,
+ "document_count": 18,
  "subjects": [
   "化学",
   "历史",
@@ -373,7 +373,8 @@
    "pages": 49,
    "material_id": "lm-cdb73eb8585249c3",
    "units": 82,
-   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\语文_49\\ocr.json"
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\语文_49\\ocr.json",
+   "artifact_exists": true
   },
   {
    "subject": "物理",
@@ -381,7 +382,8 @@
    "pages": 23,
    "material_id": "lm-19a5d6917ed5d36b",
    "units": 8,
-   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\api_scan_test\\ocr.json"
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\api_scan_test\\ocr.json",
+   "artifact_exists": true
   },
   {
    "subject": "生物",
@@ -389,7 +391,8 @@
    "pages": 33,
    "material_id": "lm-4d45de8a9889925a",
    "units": 90,
-   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\生物_33\\ocr.json"
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\生物_33\\ocr.json",
+   "artifact_exists": true
   },
   {
    "subject": "政治",
@@ -397,19 +400,25 @@
    "pages": 33,
    "material_id": "lm-d6bcb42efb4e8d60",
    "units": 211,
-   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\政治_33\\ocr.json"
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\政治_33\\ocr.json",
+   "artifact_exists": true
   },
   {
    "subject": "英语",
    "material_id": "lm-7badd4ba75df765e",
    "pages": 33,
-   "units": 194
+   "units": 194,
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\英语_33_retry\\ocr.json",
+   "artifact_exists": true
   },
   {
    "subject": "历史",
    "material_id": "lm-f61f76cbe361d3ec",
    "pages": 48,
-   "units": 57
+   "units": 57,
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\历史_48_retry\\ocr.json",
+   "artifact_exists": true
   }
- ]
+ ],
+ "document_note": "18 distinct new PDFs; the chemistry p41-100 extension is a second run on the existing chemistry material, not a new PDF."
 }
