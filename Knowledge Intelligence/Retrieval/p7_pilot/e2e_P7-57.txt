@@ -1,0 +1,118 @@
+Q: 什么是定语从句？
+footer=False expansion=False ai=True
+girl
+⏟
+先行词
+ 
+who
+⏟
+关系词
+ 
+is wearing red
+⏟
+从句
+ is my sister.
+先行词
+The girl
+	​
+
+	​
+
+ 
+关系词
+who
+	​
+
+	​
+
+ 
+从句
+is wearing red
+	​
+
+	​
+
+ is my sister.
+
+"The girl is my sister." + "She is wearing red." → 用 who 把重复的 she 替换掉，合并成一个句子。这就是定语从句的由来，抓住这个"合并"过程，比背规则有用得多。
+
+关系词怎么选
+
+选关系词看两件事：先行词是人还是物、关系词在从句里充当什么成分。
+
+先行词	从句中作	用
+人	主语	who / that
+人	宾语	whom / who / that（可省略）
+物	主语	which / that
+物	宾语	which / that（可省略）
+人或物	所属关系（"……的"）	whose
+时间 / 地点 / 原因	状语	when / where / why（= 介词 + which）
+
+几个对照例子：
+
+The book that/which lies on the desk is mine.（作主语，不能省）
+The book (that/which) I bought yesterday is boring.（作宾语，可省）
+The man whose car was stolen called the police.（whose 表所属）
+This is the house where I grew up.（= in which）
+两个高频区分
+
+1. 限制性 vs 非限制性
+
+限制性：没有逗号，是"必需信息"，删掉后句子意思就不完整或变了。 Students who study hard will pass.（只有努力的那些学生）
+非限制性：有逗号，是"补充说明"，相当于插一句"顺便说一下"，删掉不影响主句成立。此时只能用 which / who，不能用 that。 My brother, who lives in Beijing, is a doctor.（我只有一个哥哥，只是补充他在北京）
+
+2. 介词提前时不能用 that / who
+
+✅ the city in which he lives
+❌ the city in that he lives
+也可以说 the city which/that he lives in（介词留在句尾，口语更常见）
+一个自检动作
+
+拆句时先问自己：从句缺不缺主语或宾语？
+
+缺 → 用关系代词（who / which / that / whom / whose）。
+不缺（从句结构完整，只缺"时间/地点/原因"这类状语）→ 用关系副词（when / where / why）。
+
+这一条能解决大部分"该填 which 还是 where"的纠结。
+
+如果你想练手，可以把自己写的一句中文（比如"我昨天买的那本书很有意思"）发我，我陪你一步步拆成定语从句，看看关系词选得对不对。
+
+AI 生成内容，非教材原文。
+
+复制
+朗读
+0.75×
+1×
+1.25×
+1.5×
+2×
+重试
+删除
+1.1万
+tokens
+缓存命中率
+97.3%
+表格好像没显示完，能接着讲吗？
+→ Tab 补全
+资源
+deepseek-flash
+deepseek-flash
+1%
+录制语音
+发送
+收起
+模式
+模式
+技能
+自动
+技能. 自动
+连接器
+自动
+连接器. 自动
+创建
+创建
+伙伴
+伙伴
+偏好
+默认
+偏好. 默认
