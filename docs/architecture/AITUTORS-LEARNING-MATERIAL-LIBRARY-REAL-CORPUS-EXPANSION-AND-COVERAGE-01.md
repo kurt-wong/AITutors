@@ -180,9 +180,12 @@ Chat sessions      119 / messages 251（真实测试产生）
 
 ```text
 MIMO 复核快照      = 6159cbb23（ahead 3，local only）
-R-01 修复提交      = 8164449（paddle_ocr_api.py raw_to_ocr_json）
-R-02/R-03 文档提交 = 紧随本次报告（ahead 5）
+R-01 修复提交      = 816444930
+R-02/R-03 文档     = 95dcc001a
+测试修复           = d1173dca9
+MIMO 复核时 HEAD   = d1173dca9（ahead 6，local only）
+R-02 更正提交      = 本报告本次 docs-only 提交
 Push               = NOT PUSHED
 ```
 
-R-01 已把 `paddle_ocr_api.py` 的 AIStudio JSONL → ingest OCR 转换器纳入正式提交；R-03 已把英语/历史/物理真实工件路径写入 `p4_corpus_expansion.json`，状态与报告对齐为 `ACCEPTED`。
+R-01 已把 `paddle_ocr_api.py` 的 AIStudio JSONL → ingest OCR 转换器纳入正式提交；R-03 已把英语/历史/物理真实工件路径写入 `p4_corpus_expansion.json`，状态与报告对齐为 `ACCEPTED`。本报告 §9 的更正为 docs-only，不制造无关代码提交；更正后的最终 HEAD/ahead 以 `git log` 为权威。
