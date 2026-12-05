@@ -31,31 +31,6 @@
  },
  {
   "subject": "英语",
-  "topic": "介词连词",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "时态",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "语态",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "非谓语动词",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "定语从句",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
   "topic": "名词性从句",
   "status": "NOT_FOUND"
  },
@@ -76,16 +51,6 @@
  },
  {
   "subject": "英语",
-  "topic": "倒装强调省略",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "政治",
-  "topic": "人民代表大会制度具体内容",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
   "topic": "语法正文可信覆盖",
   "status": "PRESENT_UNTRUSTED"
  },
@@ -93,10 +58,5 @@
   "subject": "政治",
   "topic": "人民代表大会制度具体内容",
   "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "语法正文可信覆盖",
-  "status": "PRESENT_UNTRUSTED"
  }
 ]

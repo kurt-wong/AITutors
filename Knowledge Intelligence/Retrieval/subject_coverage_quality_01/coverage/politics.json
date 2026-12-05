@@ -157,15 +157,5 @@
  ],
  "covered_trusted": 6,
  "covered_partial": 0,
- "not_found": 0,
- "a3_check": {
-  "topic": "人民代表大会制度的具体内容",
-  "anchors": [
-   "人民代表大会",
-   "人大代表"
-  ],
-  "hits": 0,
-  "status": "NOT_FOUND",
-  "note": "库内无含“人民代表大会/人大代表”的可信正文；与 P7 A3 结论一致"
- }
+ "not_found": 0
 }
