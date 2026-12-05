@@ -28,8 +28,8 @@ P4.1                    ACCEPTED
 PaddleOCR-VL-1.6 集成   ACCEPTED
 学生真实使用验证        ACCEPTED
 真实语料扩充             ACCEPTED（语料本体）
-MIMO 最终复读           PENDING（R-01/R-03/R-04 已闭合，R-02 已更正）
-OWNER 终裁              PENDING
+MIMO 最终复读           ACCEPTED（R-01–R-04 全 CLOSED）
+OWNER 终裁              ACCEPTED（2026-12-05）
 ```
 
 当前资料库：
@@ -269,9 +269,11 @@ R-02 报告 Git 终态                     已改为
                                         Push=NOT PUSHED
 ```
 
-MIMO 上轮结论为 CONDITIONAL_ACCEPT，唯一残留是报告 §9；现已按上述内容更正，等待 MIMO 复读。
+2026-12-05 MIMO 复读结论：R-01–R-04 全部 **CLOSED**；真实语料扩充与完整交付报告均 **ACCEPTED**（回归 52 passed 由 MIMO 实跑）；`OWNER_ACCEPTANCE = PENDING` 交 Owner。
 
-**OWNER_ACCEPTANCE = PENDING。**
+**OWNER_ACCEPTANCE = ACCEPTED（2026-12-05）。**
+
+终裁时现场：HEAD `46e6b4b8f` / ahead 7 / local-only；远端基线 live 复核 Root `f692ce213`、DeepTutor `ed65fbf68`、Preprocessing `5c3f4d3`。终裁记录见 `AITUTORS-LEARNING-MATERIAL-LIBRARY-PHASE1-OWNER-CLOSURE-01.md`。**Push = NOT AUTHORIZED。**
 
 ---
 
@@ -313,6 +315,6 @@ Learning Material Library 已完成从技术链路到真实语料、学生端验
 - 质量门禁未放宽，未验证内容不进入 trusted；
 - 数据保护无异常；
 - 已推送基线为 Root `f692ce213` / DeepTutor `ed65fbf68`；
-- 语料扩充与 R-01–R-04 修正仍为本地提交，等待 MIMO 复读和 Owner 终裁，未 push。
+- 语料扩充与 R-01–R-04 修正为本地提交（终裁时 ahead 7），MIMO 复读与 Owner 终裁均已完成（ACCEPTED，2026-12-05）；**未 push**，等待单独推送授权。
 
 下一阶段重点不是继续堆底层技术，而是英语覆盖、跨学科上下文策略和剩余扫描资料；在这些真实缺口有证据前，不引入 Embedding/Reranker。

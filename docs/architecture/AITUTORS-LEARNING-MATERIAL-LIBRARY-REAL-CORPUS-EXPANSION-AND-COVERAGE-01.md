@@ -6,8 +6,8 @@
 - Executor: DSH
 - Date: 2026-12-05
 - Baseline: Learning Material Library P1/P2/P3/P4.1 ACCEPTED；PaddleOCR-VL-1.6 ACCEPTED；学生真实使用验证 ACCEPTED
-- Independent review: MIMO（PENDING）
-- Owner acceptance: PENDING
+- Independent review: MIMO（ACCEPTED，2026-12-05）
+- Owner acceptance: ACCEPTED（2026-12-05）
 - Overall: **ACCEPTED**（18 份新 PDF 导入；9 学科覆盖；覆盖缺口已披露）
 
 ```text
@@ -19,7 +19,7 @@ RETRIEVAL_PROBES        = 8 / 9
 BROWSER_SMOKE           = PASS
 QUALITY_GATE            = PASS（未放宽）
 DATA_PROTECTION         = PASS
-MIMO_REVIEW             = PENDING
+MIMO_REVIEW             = ACCEPTED
 ```
 
 ---
