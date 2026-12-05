@@ -6,9 +6,9 @@
 - Executor: DSH
 - Date: 2026-12-05
 - Baseline: P1 ACCEPTED / P2 ACCEPTED / P4.1 ACCEPTED / P3 ACCEPTED
-- Independent review: MIMO（PENDING）
-- Final acceptance: Owner（PENDING）
-- Overall: **CONDITIONAL_ACCEPT**
+- Independent review: MIMO（ACCEPTED）
+- Final acceptance: Owner（ACCEPTED）
+- Overall: **ACCEPTED**
 
 ```text
 P0_FALLBACK_AUDIT       = PASS
@@ -19,7 +19,7 @@ P4_QUALITY_GATES         = PASS（公式 + p30 layout gate）
 P5_REGRESSION            = PASS
 P5_DATA_SAFETY           = PASS
 P6_GIT                   = PARTIAL（local only; no push）
-DSH_FINAL                = CONDITIONAL_ACCEPT
+DSH_FINAL                = ACCEPTED
 ```
 
 ---
@@ -377,4 +377,4 @@ DeepTutor            = b474be4be
 
 扫描链路已改为项目既有的 **PaddleOCR-VL-1.6 AIStudio API**，本地部署已撤销；版本化增量接入保留了 P3 历史，同时让新的可信扫描内容进入 Chat 引用链。
 
-由于 p33 公式和 p30 版面仍暴露模型边界，且基准为字段级 GT，本任务结论保持 **CONDITIONAL_ACCEPT**；D-01/D-02 已完成修正，等待 MIMO 对元数据最终整改做独立复核，再由 Owner 裁决。
+p33 公式和 p30 版面仍暴露模型边界，且基准为字段级 GT；但这些内容已被门禁隔离。D-01/D-02 元数据已修正，MIMO 已接受本任务，Owner 已终裁，因此最终状态为 **ACCEPTED**。

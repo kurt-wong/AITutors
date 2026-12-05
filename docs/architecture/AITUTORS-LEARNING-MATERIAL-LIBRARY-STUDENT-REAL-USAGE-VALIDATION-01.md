@@ -6,8 +6,8 @@
 - Executor: DSH
 - Date: 2026-12-05
 - Baseline: P1/P2/P3/P4.1 ACCEPTED; PaddleOCR-VL-1.6 integration ACCEPTED
-- Independent review: MIMO（PENDING）
-- Owner acceptance: PENDING
+- Independent review: MIMO（ACCEPTED）
+- Owner acceptance: ACCEPTED
 - Overall: **ACCEPTED**（7/7 场景通过；V4 AI 标注缺口已补；MIMO 最终复核 PENDING）
 
 ```text
