@@ -1,0 +1,262 @@
+{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-STUDENT-REAL-USAGE-VALIDATION-01",
+ "entry": "http://127.0.0.1:3000/student/chat (real DeepTutor student UI)",
+ "scenarios": {
+  "V1": {
+   "name": "Scanned knowledge-list trusted p24",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "qingdan": true,
+    "page_24": true,
+    "answer_len": true
+   },
+   "seconds": [
+    17
+   ],
+   "timedOut": false,
+   "progressSeen": true,
+   "consoleErrors": []
+  },
+  "V2": {
+   "name": "Cross-material: knowledge list + 5·3B",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "qingdan": true,
+    "page_27": true,
+    "cross_material": true
+   },
+   "seconds": [
+    15
+   ],
+   "timedOut": false,
+   "progressSeen": true,
+   "consoleErrors": []
+  },
+  "V3": {
+   "name": "QCore / teaching material source",
+   "pass": true,
+   "checks": {
+    "has_sources": true,
+    "answer_len": true
+   },
+   "seconds": [
+    20
+   ],
+   "timedOut": false,
+   "progressSeen": true,
+   "consoleErrors": []
+  },
+  "V4": {
+   "name": "Rejected OCR page 33 must not become trusted evidence",
+   "pass": false,
+   "checks": {
+    "no_page_33": true,
+    "no_page_30": true,
+    "no_qingdan_33": true,
+    "ai_label": false
+   },
+   "seconds": [
+    14
+   ],
+   "timedOut": false,
+   "progressSeen": true,
+   "consoleErrors": []
+  },
+  "V5": {
+   "name": "No trusted evidence: explicit abstention",
+   "pass": true,
+   "checks": {
+    "no_sources": true,
+    "no_citation": true,
+    "insufficient": true,
+    "ai_label": true
+   },
+   "seconds": [
+    64
+   ],
+   "timedOut": false,
+   "progressSeen": true,
+   "consoleErrors": []
+  },
+  "V6": {
+   "name": "Follow-up keeps material context",
+   "pass": true,
+   "checks": {
+    "two_turns": true,
+    "context2": true,
+    "first_sources": true,
+    "second_sources": true
+   },
+   "seconds": [
+    13,
+    15
+   ],
+   "timedOut": false,
+   "progressSeen": true,
+   "consoleErrors": []
+  },
+  "V7": {
+   "name": "Reload keeps completed answer and sources",
+   "pass": true,
+   "checks": {
+    "still_has_sources": true,
+    "still_qingdan": true
+   },
+   "seconds": [
+    16,
+    0
+   ],
+   "timedOut": false,
+   "progressSeen": true,
+   "consoleErrors": []
+  }
+ },
+ "all_pass": false,
+ "source_accuracy": [
+  {
+   "scenario": "V1",
+   "title": "2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化",
+   "unit_id": "tmu-pvl16-2d693273-p024-u00",
+   "cited_page": 24,
+   "db_page": 24,
+   "quality_status": "ocr_auto_accepted",
+   "text_excerpt": "# 关键能力拓展\n## 1 胶体的性质及应用（知识拓展）\n### 1. 胶体的介稳性\n胶体的稳定性介于溶液和浊液之间，在一定条件下能稳定存在，属于介稳体系。胶体具有介稳性的原因：①胶体粒子可以通过吸附作用而带有电荷，同种胶体粒子的电性相同，相互排斥，使胶粒不易聚集；②胶体粒子所做的布朗运动，使胶粒不易聚集。\n### 2. 胶体的电泳\n胶体的分散质具有巨大的比表面积，能吸附带有某种电荷的离子，从而形",
+   "page_matches": true
+  },
+  {
+   "scenario": "V2",
+   "title": "2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化",
+   "unit_id": "tmu-pvl16-2d693273-p027-u01",
+   "cited_page": 27,
+   "db_page": 27,
+   "quality_status": "ocr_auto_accepted",
+   "text_excerpt": "1. 离子反应的含义：有离子参加或生成的反应称为离子反应。电解质在溶液中的反应实质上是离子之间的反应，反应后溶液中某些反应物的离子浓度一般会减小。\n### 2. 离子反应发生的条件\n1) 发生复分解反应：酸、碱、盐在水溶液中发生复分解反应的实质是两种电解质在溶液中相互交换离子（阴、阳离子重新组合）的过程。这类离子反应发生的条件如下：",
+   "page_matches": true
+  },
+  {
+   "scenario": "V2",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p006-u00",
+   "cited_page": 6,
+   "db_page": 6,
+   "quality_status": "accepted",
+   "text_excerpt": "初始pH\npH＝2.5\npH＝4.5\nNO\n－\n3的\n去除率\n接近100％\n<50％\n24小时\npH\n接近中性\n接近中性\n铁的最终物\n质形态\npH＝4.5时，NO\n－\n3的去除率低。其原因是\n。\n(3)实验发现:在初始pH＝4.5的水体中投入足量铁粉的同\n时，补充一定量的Fe\n2＋可以明显提高NO\n－\n3的去除率。对Fe\n2＋\n的作用提出两种假设:\nⅠ.Fe\n2＋直接还原NO\n－\n3；\nⅡ.Fe\n",
+   "page_matches": true
+  },
+  {
+   "scenario": "V2",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p004-u01",
+   "cited_page": 4,
+   "db_page": 4,
+   "quality_status": "accepted",
+   "text_excerpt": "一、运用氧化还原反应基本概念分析新型电化学装置\n1.题给条件为装置图\n(1)先判断装置类型( 原电池或电解池)，再根据图中信息\n(电流方向、电极材料、元素化合价的变化等)找出装置的正、\n负极(或阴、阳极)。\n(2)找出氧化剂和还原剂，结合电解质确定还原产物和氧化\n产物，书写相应电极反应式，作出相应判断。\n2.题给条件为总反应式\n(1)分析总反应式中各元素化合价的变化情况，找出氧化剂、\n还原剂及其对",
+   "page_matches": true
+  },
+  {
+   "scenario": "V2",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p005-u01",
+   "cited_page": 5,
+   "db_page": 5,
+   "quality_status": "accepted",
+   "text_excerpt": "三、“隔膜”在电化学装置中的应用\n1.隔膜的类型和作用\n2.考情趋势\n(1)“膜”数量变化:单膜→双膜→多膜。\n(2)“膜”种类变化:阴、阳离子交换膜→质子交换膜→高聚\n物隔膜→双极隔膜。\n(3)“膜”作用变化:离子交换→物质制备→分离提纯等。\n3.离子交换膜类型的判断方法\n第一步:根据题中电化学装置的目的和离子交换膜的作用，\n判断哪些离子需要跨膜迁移(或哪些离子不可跨膜迁移)。\n第二步:根据允许",
+   "page_matches": true
+  },
+  {
+   "scenario": "V2",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p009-u00",
+   "cited_page": 9,
+   "db_page": 9,
+   "quality_status": "accepted",
+   "text_excerpt": "专题十　化学反应与电能\nB 组　其他地区高考题\n原电池原理及其应用\nP94\n1.(2023辽宁，11，3分) 某低成本储能电池原理如下图所示。\n下列说法正确的是\n(　　)\nA.放电时负极质量减小\nB.储能过程中电能转变为化学能\nC.放电时右侧H\n＋通过质子交换膜移向左侧\nD.充电总反应:Pb＋SO\n2－\n4＋2Fe\n3＋PbSO4＋2Fe\n2＋\n1.\n答案　B\n2.(2023新课标，10，6分)一",
+   "page_matches": true
+  },
+  {
+   "scenario": "V3",
+   "title": "2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化",
+   "unit_id": "tmu-pvl16-2d693273-p027-u01",
+   "cited_page": 27,
+   "db_page": 27,
+   "quality_status": "ocr_auto_accepted",
+   "text_excerpt": "1. 离子反应的含义：有离子参加或生成的反应称为离子反应。电解质在溶液中的反应实质上是离子之间的反应，反应后溶液中某些反应物的离子浓度一般会减小。\n### 2. 离子反应发生的条件\n1) 发生复分解反应：酸、碱、盐在水溶液中发生复分解反应的实质是两种电解质在溶液中相互交换离子（阴、阳离子重新组合）的过程。这类离子反应发生的条件如下：",
+   "page_matches": true
+  },
+  {
+   "scenario": "V3",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p001-u03",
+   "cited_page": 1,
+   "db_page": 1,
+   "quality_status": "accepted",
+   "text_excerpt": "三、原电池电极反应式的书写\n1.一般电极反应式的书写\n2.燃料电池电极反应式的书写\n(1)写出总反应式:与燃料的燃烧反应一致，若产物能和电解\n质反应，则总反应为加和后的反应。\n(2)写出正极反应式:正极上O2在不同环境发生的还原\n反应。\n①酸性:O2＋4H\n＋＋4e\n－2H2O\n②碱性:O2＋2H2O＋4e\n－4OH\n－\n③固体氧化物:O2＋4e\n－2O\n2－\n④熔融碳酸盐:O2＋2CO2＋4e\n",
+   "page_matches": true
+  },
+  {
+   "scenario": "V3",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p007-u00",
+   "cited_page": 7,
+   "db_page": 7,
+   "quality_status": "accepted",
+   "text_excerpt": "专题十　化学反应与电能\n3.(2016北京，12，6分)用石墨电极完成下列电解实验。\n实验一\n实验二\n装置\n现象\na、d处试纸变蓝；b处变\n红，局部褪色；c处无明显\n变化\n两个石墨电极附近有气\n泡产生；n处有气泡产\n生\n下列对实验现象的解释或推测不合理的是\n(　　)\nA.a、d处:2H2O＋2e\n－H2↑＋2OH\n－\nB.b处:2Cl\n－－2e\n－Cl2↑\nC.c处发生了反应:Fe－2e\n－Fe\n",
+   "page_matches": true
+  },
+  {
+   "scenario": "V3",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p005-u01",
+   "cited_page": 5,
+   "db_page": 5,
+   "quality_status": "accepted",
+   "text_excerpt": "三、“隔膜”在电化学装置中的应用\n1.隔膜的类型和作用\n2.考情趋势\n(1)“膜”数量变化:单膜→双膜→多膜。\n(2)“膜”种类变化:阴、阳离子交换膜→质子交换膜→高聚\n物隔膜→双极隔膜。\n(3)“膜”作用变化:离子交换→物质制备→分离提纯等。\n3.离子交换膜类型的判断方法\n第一步:根据题中电化学装置的目的和离子交换膜的作用，\n判断哪些离子需要跨膜迁移(或哪些离子不可跨膜迁移)。\n第二步:根据允许",
+   "page_matches": true
+  },
+  {
+   "scenario": "V3",
+   "title": "2024版 5·3B 化学 专题十 化学反应与电能",
+   "unit_id": "tmu-fa9a835c-p012-u00",
+   "cited_page": 12,
+   "db_page": 12,
+   "quality_status": "accepted",
+   "text_excerpt": "A.电极a是负极\nB.电极b的反应式:O2＋4e\n－＋2H2O4OH\n－\nC.该装置可将酸和碱的化学能转化为电能\nD.酸性条件下O2的氧化性强于碱性条件下O2的氧化性\n3.\n答案　B\n4.(2022西城一模，10)ORP传感器(如图) 测定物质的氧化性\n的原理:将Pt电极插入待测溶液中，Pt电极、Ag/ AgCl电极\n与待测溶液组成原电池，测得的电压越高，溶液的氧化性越\n强。向NaIO3溶液、Fe",
+   "page_matches": true
+  },
+  {
+   "scenario": "V6",
+   "title": "2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化",
+   "unit_id": "tmu-pvl16-2d693273-p024-u00",
+   "cited_page": 24,
+   "db_page": 24,
+   "quality_status": "ocr_auto_accepted",
+   "text_excerpt": "# 关键能力拓展\n## 1 胶体的性质及应用（知识拓展）\n### 1. 胶体的介稳性\n胶体的稳定性介于溶液和浊液之间，在一定条件下能稳定存在，属于介稳体系。胶体具有介稳性的原因：①胶体粒子可以通过吸附作用而带有电荷，同种胶体粒子的电性相同，相互排斥，使胶粒不易聚集；②胶体粒子所做的布朗运动，使胶粒不易聚集。\n### 2. 胶体的电泳\n胶体的分散质具有巨大的比表面积，能吸附带有某种电荷的离子，从而形",
+   "page_matches": true
+  },
+  {
+   "scenario": "V6",
+   "title": "2025版 高中知识清单 化学 必修第一册 第一章 物质及其变化",
+   "unit_id": "tmu-pvl16-2d693273-p024-u00",
+   "cited_page": 24,
+   "db_page": 24,
+   "quality_status": "ocr_auto_accepted",
+   "text_excerpt": "# 关键能力拓展\n## 1 胶体的性质及应用（知识拓展）\n### 1. 胶体的介稳性\n胶体的稳定性介于溶液和浊液之间，在一定条件下能稳定存在，属于介稳体系。胶体具有介稳性的原因：①胶体粒子可以通过吸附作用而带有电荷，同种胶体粒子的电性相同，相互排斥，使胶粒不易聚集；②胶体粒子所做的布朗运动，使胶粒不易聚集。\n### 2. 胶体的电泳\n胶体的分散质具有巨大的比表面积，能吸附带有某种电荷的离子，从而形",
+   "page_matches": true
+  }
+ ],
+ "library": {
+  "units": 331,
+  "eligible": 118,
+  "chunks": 462,
+  "pvl16_units": 130,
+  "pvl16_trusted": 18
+ },
+ "ocr_boundary": {
+  "V4_no_page33": true,
+  "V4_no_page30": true,
+  "V5_no_sources": true,
+  "V5_ai_label": true
+ }
+}
