@@ -1,0 +1,12 @@
+{
+ "same_run_id": true,
+ "page_text_json_consistent": true,
+ "markers_recomputed_match": true,
+ "footer_has_p054": false,
+ "footer_has_p076": false,
+ "footer_has_S1": false,
+ "runtime_support_zero": true,
+ "ai_disclosure": false,
+ "screenshot_ok": false,
+ "pass": false
+}

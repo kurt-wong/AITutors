@@ -1,0 +1,46 @@
+{
+ "run_id": "20261205T233055-c1-r1",
+ "rep": 1,
+ "query": "我国人民代表大会制度的基本内容是什么？",
+ "url": "http://127.0.0.1:3000/student/chat/unified_1796484667068_5ff3f030?dt_workspace=",
+ "send": "sent",
+ "captured_at": "2026-12-05T23:31:30",
+ "text_sha256": "9b6175058c3e552a089d55c96ef23abdd8beaa877ab5fed02d28d6b6a0708098",
+ "text_len": 33,
+ "markers": {
+  "footer_present": false,
+  "expansion_present": false,
+  "ai_disclosure": false,
+  "footer_has_S1": false,
+  "footer_has_p054": false,
+  "footer_has_p076": false
+ },
+ "screenshot": {
+  "path": "D:\\Project\\AITutors\\Knowledge Intelligence\\Retrieval\\p7_pilot\\c1_runs\\20261205T233055-c1-r1\\screenshot.png",
+  "bytes": 6801,
+  "ok": false,
+  "capture_delay_s": 0.03
+ },
+ "sections": {
+  "footer_len": 0,
+  "expansion_len": 0
+ },
+ "last_messages": [],
+ "runtime": {
+  "support": 0,
+  "expansion": 7,
+  "answer_mode": "ai_generated"
+ },
+ "checks": {
+  "same_run_id": true,
+  "page_text_json_consistent": true,
+  "markers_recomputed_match": true,
+  "footer_has_p054": false,
+  "footer_has_p076": false,
+  "footer_has_S1": false,
+  "runtime_support_zero": true,
+  "ai_disclosure": false,
+  "screenshot_ok": false,
+  "pass": false
+ }
+}

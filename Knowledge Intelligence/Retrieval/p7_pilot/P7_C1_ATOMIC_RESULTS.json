@@ -1,0 +1,21 @@
+{
+ "query": "我国人民代表大会制度的基本内容是什么？",
+ "runs": [
+  {
+   "run_id": "20261205T233500-c1-r1",
+   "pass": true,
+   "footer": false,
+   "expansion": true,
+   "ai": true
+  },
+  {
+   "run_id": "20261205T233526-c1-r2",
+   "pass": true,
+   "footer": false,
+   "expansion": true,
+   "ai": true
+  }
+ ],
+ "passed": 2,
+ "repeat_runs": "2/2 PASS"
+}
