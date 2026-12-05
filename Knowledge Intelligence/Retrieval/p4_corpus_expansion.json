@@ -1,0 +1,321 @@
+{
+ "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-REAL-CORPUS-EXPANSION-AND-COVERAGE-01",
+ "status": "PARTIAL",
+ "documents": [
+  {
+   "kind": "api_kb",
+   "subject": "数学",
+   "file": "2025版《高中知识清单》数学 新教材版全国通用.pdf",
+   "material_id": "lm-b19b005a30fde116",
+   "units": 473,
+   "trusted": null,
+   "run_id": "api-kb-数学",
+   "units_db": 473,
+   "eligible_db": 9
+  },
+  {
+   "kind": "api_kb",
+   "subject": "语文",
+   "file": "2025版《高中知识清单》语文 新教材版全国通用.pdf",
+   "material_id": "lm-ac141f2ed216246d",
+   "units": 521,
+   "trusted": null,
+   "run_id": "api-kb-语文",
+   "units_db": 521,
+   "eligible_db": 128
+  },
+  {
+   "kind": "api_kb",
+   "subject": "英语",
+   "file": "2025版《高中知识清单》英语 新教材版全国通用.pdf",
+   "material_id": "lm-91e554f463e8d5ba",
+   "units": 441,
+   "trusted": null,
+   "run_id": "api-kb-英语",
+   "units_db": 441,
+   "eligible_db": 4
+  },
+  {
+   "kind": "api_kb",
+   "subject": "物理",
+   "file": "2025版《高中知识清单》物理 新教材版全国通用.pdf",
+   "material_id": "lm-db34248967ef26de",
+   "units": 477,
+   "trusted": null,
+   "run_id": "api-kb-物理",
+   "units_db": 477,
+   "eligible_db": 56
+  },
+  {
+   "kind": "api_kb",
+   "subject": "生物",
+   "file": "2025版《高中知识清单》生物 新教材版全国通用.pdf",
+   "material_id": "lm-d2b3e6573c987823",
+   "units": 596,
+   "trusted": null,
+   "run_id": "api-kb-生物",
+   "units_db": 596,
+   "eligible_db": 82
+  },
+  {
+   "kind": "api_kb",
+   "subject": "历史",
+   "file": "2025版《高中知识清单》历史 新教材版全国通用.pdf",
+   "material_id": "lm-39f78dc5003985b1",
+   "units": 459,
+   "trusted": null,
+   "run_id": "api-kb-历史",
+   "units_db": 459,
+   "eligible_db": 93
+  },
+  {
+   "kind": "api_kb",
+   "subject": "地理",
+   "file": "2025版《高中知识清单》地理 新教材版全国通用.pdf",
+   "material_id": "lm-7aad6619bd95f978",
+   "units": 428,
+   "trusted": null,
+   "run_id": "api-kb-地理",
+   "units_db": 428,
+   "eligible_db": 73
+  },
+  {
+   "kind": "api_kb",
+   "subject": "政治",
+   "file": "2025版《高中知识清单》政治 新教材版全国通用.pdf",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "units": 469,
+   "trusted": null,
+   "run_id": "api-kb-政治",
+   "units_db": 469,
+   "eligible_db": 112
+  },
+  {
+   "kind": "chem_variant",
+   "subject": "化学",
+   "file": "2025版《高中知识清单》化学 新教材版全国通用.pdf",
+   "material_id": "lm-425bfc002d693273",
+   "units": 346,
+   "trusted": 22,
+   "run_id": "api-kb-chem-41-100",
+   "units_db": 540,
+   "eligible_db": 40
+  },
+  {
+   "kind": "text",
+   "subject": "数学",
+   "file": "高中数学【58讲大招390例】解析版(1).pdf",
+   "material_id": "lm-ef032ea4397391ab",
+   "units": 416,
+   "trusted": null,
+   "pages": 416,
+   "units_db": 416,
+   "eligible_db": 400
+  },
+  {
+   "kind": "text",
+   "subject": "化学",
+   "file": "2026高考化学复习知识点考点归纳总专题暨知识点总结大全.pdf",
+   "material_id": "lm-94887de67c44ea4a",
+   "units": 800,
+   "trusted": null,
+   "pages": 500,
+   "units_db": 800,
+   "eligible_db": 699
+  },
+  {
+   "kind": "text",
+   "subject": "化学",
+   "file": "备战2025高考《化学知识串讲》 一轮复习专用.pdf",
+   "material_id": "lm-3a21ba8e8ffaf237",
+   "units": 522,
+   "trusted": null,
+   "pages": 347,
+   "units_db": 522,
+   "eligible_db": 480
+  },
+  {
+   "kind": "text",
+   "subject": "数学",
+   "file": "学军中学：高中数学回归教材（深挖教材和对应真题）.pdf",
+   "material_id": "lm-fce5c9d83b213055",
+   "units": 54,
+   "trusted": null,
+   "pages": 109,
+   "units_db": 54,
+   "eligible_db": 0
+  }
+ ],
+ "document_count": 13,
+ "subjects": [
+  "化学",
+  "历史",
+  "地理",
+  "政治",
+  "数学",
+  "物理",
+  "生物",
+  "英语",
+  "语文"
+ ],
+ "library": {
+  "materials": 19,
+  "units": 6333,
+  "eligible": 2276,
+  "chunks": 8851
+ },
+ "ocr_runs": [
+  [
+   "api-kb-chem-41-100",
+   60,
+   346
+  ],
+  [
+   "api-kb-历史",
+   100,
+   459
+  ],
+  [
+   "api-kb-地理",
+   100,
+   428
+  ],
+  [
+   "api-kb-政治",
+   100,
+   469
+  ],
+  [
+   "api-kb-数学",
+   100,
+   473
+  ],
+  [
+   "api-kb-物理",
+   100,
+   477
+  ],
+  [
+   "api-kb-生物",
+   100,
+   596
+  ],
+  [
+   "api-kb-英语",
+   100,
+   441
+  ],
+  [
+   "api-kb-语文",
+   100,
+   521
+  ],
+  [
+   "pvl16-api-425bfc",
+   23,
+   130
+  ]
+ ],
+ "api_token": {
+  "status": "401 Unauthorized",
+  "impact": "The 16 newly supplied scanned 通关宝典 files could not be submitted; only text PDFs and already-existing AIStudio API artifacts were imported."
+ },
+ "retrieval_probes": [
+  {
+   "subject": "数学",
+   "query": "三角函数的诱导公式",
+   "hit": "高中数学58讲 p124",
+   "pass": true
+  },
+  {
+   "subject": "化学",
+   "query": "化学平衡",
+   "hit": "化学知识串讲 p179",
+   "pass": true
+  },
+  {
+   "subject": "历史",
+   "query": "辛亥革命",
+   "hit": "历史知识清单 p96/p97",
+   "pass": true
+  },
+  {
+   "subject": "地理",
+   "query": "等高线",
+   "hit": "地理知识清单 p21 + 5·3B",
+   "pass": true
+  },
+  {
+   "subject": "政治",
+   "query": "新民主主义革命",
+   "hit": "政治知识清单 p30/p32/p35",
+   "pass": true
+  },
+  {
+   "subject": "语文",
+   "query": "常见俗语",
+   "hit": "语文知识清单 p32",
+   "pass": true
+  },
+  {
+   "subject": "物理",
+   "query": "带电粒子在磁场中运动",
+   "hit": "5·3A 物理 p12",
+   "pass": true
+  },
+  {
+   "subject": "生物",
+   "query": "基因分离定律",
+   "hit": "5·3B 生物 p5",
+   "pass": true
+  },
+  {
+   "subject": "英语",
+   "query": "形容词排列顺序",
+   "hit": "none",
+   "pass": false
+  }
+ ],
+ "browser_smoke": [
+  {
+   "id": "history",
+   "footer": true,
+   "seconds": 20,
+   "source": "历史知识清单 p92/96/97"
+  },
+  {
+   "id": "math_fresh",
+   "footer": true,
+   "seconds": 15,
+   "source": "高中数学58讲 p124 等"
+  },
+  {
+   "id": "politics_fresh",
+   "footer": true,
+   "seconds": 16,
+   "source": "历史知识清单 p92"
+  }
+ ],
+ "data_protection": {
+  "qcore_counts": [
+   175,
+   193,
+   175,
+   375,
+   424,
+   193,
+   796,
+   133,
+   585
+  ],
+  "published": [
+   169,
+   6
+  ],
+  "learning_records": "10/10/0",
+  "kfc_manifest": "9cbc31c3d7a8f8ba",
+  "v01_usable_manifest": "56076aee5556b3dc",
+  "minio_materials_consistent": "19/19",
+  "preprocessing": "5c3f4d3 + 8 dirty"
+ }
+}

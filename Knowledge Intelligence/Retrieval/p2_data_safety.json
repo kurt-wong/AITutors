@@ -27,8 +27,8 @@
    "qc_quiz_attempts": 10,
    "qc_learning_evidence": 10,
    "qc_error_records": 0,
-   "sessions": 116,
-   "messages": 245
+   "sessions": 117,
+   "messages": 247
   }
  },
  "hashes": {
@@ -69,6 +69,24 @@
    "consistent": true
   },
   {
+   "material_id": "lm-39f78dc5003985b1",
+   "db_hash": "39f78dc5003985b1b80c7428c53922254320e40080b103bc7853097898b6c56e",
+   "object_key": "materials/lm-39f78dc5003985b1/original.pdf",
+   "object_size": 478662518,
+   "object_sha": "39f78dc5003985b1b80c7428c53922254320e40080b103bc7853097898b6c56e",
+   "page_count": 436,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-3a21ba8e8ffaf237",
+   "db_hash": "3a21ba8e8ffaf2378cd8759d2a157ec497d0e865d12e2d51f534e4c5f9e6ddfd",
+   "object_key": "materials/lm-3a21ba8e8ffaf237/original.pdf",
+   "object_size": 18894992,
+   "object_sha": "3a21ba8e8ffaf2378cd8759d2a157ec497d0e865d12e2d51f534e4c5f9e6ddfd",
+   "page_count": 347,
+   "consistent": true
+  },
+  {
    "material_id": "lm-425bfc002d693273",
    "db_hash": "425bfc002d6932730bde785cc85b82a7f8ef826aa71e0f16aaceb1d002e348c4",
    "object_key": "materials/lm-425bfc002d693273/original.pdf",
@@ -96,6 +114,51 @@
    "consistent": true
   },
   {
+   "material_id": "lm-7aad6619bd95f978",
+   "db_hash": "7aad6619bd95f97866faef17592fac327a2ae9c589983749ef8aa760c3aed20e",
+   "object_key": "materials/lm-7aad6619bd95f978/original.pdf",
+   "object_size": 459778770,
+   "object_sha": "7aad6619bd95f97866faef17592fac327a2ae9c589983749ef8aa760c3aed20e",
+   "page_count": 435,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-86f8bac30cfa60b1",
+   "db_hash": "86f8bac30cfa60b1722684b21f01d65cf8071f12ad5b1058ee80d5d5b1516201",
+   "object_key": "materials/lm-86f8bac30cfa60b1/original.pdf",
+   "object_size": 477123203,
+   "object_sha": "86f8bac30cfa60b1722684b21f01d65cf8071f12ad5b1058ee80d5d5b1516201",
+   "page_count": 430,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-91e554f463e8d5ba",
+   "db_hash": "91e554f463e8d5baba9683e6971aaf3f8acb5872a4edd909dc90058725cb0fcb",
+   "object_key": "materials/lm-91e554f463e8d5ba/original.pdf",
+   "object_size": 618408340,
+   "object_sha": "91e554f463e8d5baba9683e6971aaf3f8acb5872a4edd909dc90058725cb0fcb",
+   "page_count": 415,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-94887de67c44ea4a",
+   "db_hash": "94887de67c44ea4aa500ead37541239e28164473f4f0ff522a543d72dba6f04b",
+   "object_key": "materials/lm-94887de67c44ea4a/original.pdf",
+   "object_size": 6592099,
+   "object_sha": "94887de67c44ea4aa500ead37541239e28164473f4f0ff522a543d72dba6f04b",
+   "page_count": 500,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-ac141f2ed216246d",
+   "db_hash": "ac141f2ed216246d408a62c9288ee65be7ae557b20db91f607e657b2f66f83cd",
+   "object_key": "materials/lm-ac141f2ed216246d/original.pdf",
+   "object_size": 670603798,
+   "object_sha": "ac141f2ed216246d408a62c9288ee65be7ae557b20db91f607e657b2f66f83cd",
+   "page_count": 380,
+   "consistent": true
+  },
+  {
    "material_id": "lm-b08713dfba0842f2",
    "db_hash": "b08713dfba0842f222ef17d594b6e4b7ea5b6f267546590953168daf4db5bc9d",
    "object_key": "materials/lm-b08713dfba0842f2/original.pdf",
@@ -105,12 +168,57 @@
    "consistent": true
   },
   {
+   "material_id": "lm-b19b005a30fde116",
+   "db_hash": "b19b005a30fde116b5f3bdd0ffb571553f4c2050d1e3e9bdb7c7500e57751586",
+   "object_key": "materials/lm-b19b005a30fde116/original.pdf",
+   "object_size": 835488447,
+   "object_sha": "b19b005a30fde116b5f3bdd0ffb571553f4c2050d1e3e9bdb7c7500e57751586",
+   "page_count": 548,
+   "consistent": true
+  },
+  {
    "material_id": "lm-c0cc8bdd7ca5d9ee",
    "db_hash": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
    "object_key": "materials/lm-c0cc8bdd7ca5d9ee/original.pdf",
    "object_size": 159197381,
    "object_sha": "c0cc8bdd7ca5d9ee90fafe76d0ee784cedb7d6809f88599f26c9282113b733da",
    "page_count": 66,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-d2b3e6573c987823",
+   "db_hash": "d2b3e6573c987823bf545a048b22d6e354ff114489c7c1dee9ce1c537ec60d3f",
+   "object_key": "materials/lm-d2b3e6573c987823/original.pdf",
+   "object_size": 715054740,
+   "object_sha": "d2b3e6573c987823bf545a048b22d6e354ff114489c7c1dee9ce1c537ec60d3f",
+   "page_count": 427,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-db34248967ef26de",
+   "db_hash": "db34248967ef26de375bd752a86c13c6cd472d81f95fdd7423e8a0a5db04a31a",
+   "object_key": "materials/lm-db34248967ef26de/original.pdf",
+   "object_size": 653636789,
+   "object_sha": "db34248967ef26de375bd752a86c13c6cd472d81f95fdd7423e8a0a5db04a31a",
+   "page_count": 403,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-ef032ea4397391ab",
+   "db_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+   "object_key": "materials/lm-ef032ea4397391ab/original.pdf",
+   "object_size": 6839387,
+   "object_sha": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+   "page_count": 416,
+   "consistent": true
+  },
+  {
+   "material_id": "lm-fce5c9d83b213055",
+   "db_hash": "fce5c9d83b2130558510a538dfefd6de0baede62e21114995b64a6cb096b8876",
+   "object_key": "materials/lm-fce5c9d83b213055/original.pdf",
+   "object_size": 40852100,
+   "object_sha": "fce5c9d83b2130558510a538dfefd6de0baede62e21114995b64a6cb096b8876",
+   "page_count": 109,
    "consistent": true
   }
  ],
@@ -130,9 +238,9 @@
   "qcore_student_integration_01"
  ],
  "unit_totals": [
-  331,
-  100
+  6333,
+  1679
  ],
- "chunk_total": 462,
+ "chunk_total": 8851,
  "kfc_link_total": 8
 }
