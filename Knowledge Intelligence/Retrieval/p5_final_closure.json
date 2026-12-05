@@ -1,0 +1,24 @@
+{
+ "qcore_questions": 175,
+ "qcore_revisions": 193,
+ "qcore_question_instances": 175,
+ "qcore_answer_rows": 375,
+ "qcore_asset_refs": 424,
+ "qcore_candidates": 193,
+ "qcore_evidence_records": 796,
+ "qcore_material_refs": 133,
+ "qcore_state_history": 585,
+ "published": {
+  "published": 169,
+  "unpublished": 6
+ },
+ "materials": 25,
+ "units": 6975,
+ "eligible": 2395,
+ "chunks": 9578,
+ "old_kl_64_units": 64,
+ "p3033_units": 0,
+ "kfc_manifest": "9cbc31c3d7a8f8ba47d1584e037c94a5124958b65f45311030b309cc5062c213",
+ "v01_manifest": "56076aee5556b3dcdc4dc5d4c3e9e4a3597ce306481333c43d92d4a4df4598ea",
+ "minio": "25/25 matched (sha256 vs material.file_hash)"
+}

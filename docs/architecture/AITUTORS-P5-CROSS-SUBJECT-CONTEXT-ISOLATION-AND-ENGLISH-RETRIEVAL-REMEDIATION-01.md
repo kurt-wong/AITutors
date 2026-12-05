@@ -8,6 +8,7 @@
 - Baseline: Learning Material Library 第一阶段 ACCEPTED（MIMO ACCEPTED / Owner ACCEPTED，2026-12-05）
 - Independent review: MIMO（PENDING）
 - Owner acceptance: PENDING
+- Subject priority: 三层基线（Owner 2026-12-05，见 §2.4）
 - Push: **NOT AUTHORIZED / NOT PUSHED**
 
 ---
@@ -15,12 +16,13 @@
 ## 1. Executive Summary
 
 ```text
-P0 跨学科来源隔离        FIXED（单元测试 C01–C10 PASS；真实浏览器 A/B/C/D PASS）
-P1 英语检索              PARTIAL（路由缺陷已修；20 例失败集已建立；可信覆盖本身不足）
-学生端真实浏览器验证      PASS（A/B/C/D + E1–E5、E6b；E6a INCONCLUSIVE）
+P0 跨学科来源隔离        ACCEPTED（C01–C10 + 真实浏览器 A/B/C/D）
+P1 英语基础路由          ACCEPTED（路由/隔离/AI 披露；覆盖不足为 KNOWN_LIMITATION）
+政治 A3 来源真实性       OPEN（学科正确，但资料正文不支持该回答，见 §3.5）
+学生端真实浏览器验证      PASS（A/B/C/D + E1–E5、E6b；E6a OUT_OF_SCOPE）
 定向回归                 74 passed（P4.1 42 + P5 新增 32），0 skipped
 数据保护                 PASS（QCore DELTA 0；KFC/V0.1 哈希未变；Preprocessing 8 dirty 未动）
-Git 本地固化             PASS（DeepTutor 289b95d88；Root 见 §9），未 push
+Git 本地固化             PASS（Root d7601331e / DeepTutor 289b95d88），未 push
 ```
 
 修复内容：
@@ -48,6 +50,22 @@ Git 本地固化             PASS（DeepTutor 289b95d88；Root 见 §9），未 
 | 英语 | 2 materials / 635 units / **5 eligible** / 963 chunks |
 | material_ocr_run | 16 条，全 `PaddleOCR-VL` v1.6 / `aistudio_api` |
 | 服务 | QCore 8801 已运行；Retrieval 8810 / DeepTutor 18010 / Web 3000 本轮启动 |
+
+### 2.4 学科建设优先级基线（Owner 2026-12-05）
+
+后续所有知识体系与 Learning Material Library 建设按三层执行：
+
+| 层级 | 学科 | 目标 |
+|---|---|---|
+| 深度建设（主要投入） | 语文、数学、物理、化学、生物 | 支撑持续学习、深入理解与较高难度问题解决 |
+| 学业水平达标（适度投入） | 政治、历史、地理 | 同步至高一结束，满足合格性考试基本要求；不追求等级考深度 |
+| 基础维护（最低专项投入） | 英语 | 保留基础问答/路由/披露；不再专项扩充语料 |
+
+共用基础设施（跨学科隔离、来源追踪、OCR 可信门禁、统一检索、AI 内容披露）不因学科分层而降级。
+完整记录见 `AITUTORS-SUBJECT-DEVELOPMENT-PRIORITY-BASELINE-01.md`。
+
+本轮据此调整英语验收口径：英语可信覆盖不足记为 `KNOWN_LIMITATION / NO_FURTHER_DEVELOPMENT`，
+不再作为 P5 待开发任务。
 
 ---
 
@@ -83,6 +101,24 @@ route("它和刚才那个概念有什么区别", math_history)     -> knowledge_
 2. 学科切换（历史→政治、数学→物理、英语→生物）不继承旧学科、不复用旧 sources。
 3. 本轮无可信来源时：不显示旧 footer，改为 `> AI 生成内容，非教材原文。` 披露。
 4. 连续追问：继承必要语义（把上一问并入 query），但证据仍为本轮重检结果。
+
+### 3.5 政治 A3 来源真实性抽查（2026-12-05，只读）
+
+A3 浏览器 footer 指向《2025版 高中知识清单 政治》p31/p84/p54。逐条读取 Unit 正文：
+
+| Unit | PDF 页 | 含“人民代表大会” | 实际主题 |
+|---|---|---|---|
+| tmu-0cfa60b1-p031-u00 | 31 | 否 | 毛泽东思想 / 社会主义制度确立 |
+| tmu-0cfa60b1-p084-u00 | 84 | 否 | 历史和人民的选择 / 社会主义制度 |
+| tmu-0cfa60b1-p054-u05 | 54 | 否 | 公有制经济 / 习近平思想 |
+
+全库统计：政治 eligible units 共 135 个，含“人民代表大会”0 个、“人民代表”0 个、“根本政治制度”0 个、“国家权力机关”0 个。
+
+检索诊断（`p5_a3_retrieval.json`）：同一问题以 `subject=政治` 返回 10 条，score 0.32–0.39，全部是“人民/制度/大会”泛匹配，**无一含“人民代表大会”**。
+
+结论：**学科判断正确、无跨学科残留**；但 footer 来源并不真正支持“人民代表大会制度”回答，属**证据相关性缺陷**（宽泛 FTS 命中 + subject 过滤被当作有效证据），而非跨学科污染。
+
+处置：不改可信门禁、不补政治资料（按 §2.4 三科边界）；记为 OPEN，建议后续在检索层增加“命中词覆盖/相关度下限”并做全学科回归，不在本轮实施。
 
 ---
 
@@ -126,6 +162,9 @@ pytest tests/test_p41_chat_orchestrator.py
 => 74 passed, 0 skipped
 ```
 
+复跑（2026-12-05 16:57，代码版本 DeepTutor `289b95d88`，工作区无测试改动）：
+`74 passed in 0.85s`；测试文件已随 `289b95d88` 提交（`tests/test_p5_cross_subject_isolation.py` 200 行、`tests/test_p5_english_routing.py` 63 行）。
+
 - P4.1 既有 42 例全通过（无回归）；
 - C01–C10：历史追问继承、历史→政治、历史→数学、数学→物理、英语→生物、无来源不继承、旧来源不复用、连续追问、刷新恢复、流式 footer 一致性；
 - 20 例英语路由 + 1 例“我喜欢英语”不被强制检索。
@@ -158,13 +197,13 @@ pytest tests/test_p41_chat_orchestrator.py
 | E2 | 非谓语动词有哪些形式 | 18.7s | 无 | 是 | PASS |
 | E3 | 现在完成时和一般过去时有什么区别 | 21.7s | 无 | 是 | PASS |
 | E4 | 虚拟语气在高中英语中如何使用 | 21.7s | 无 | 是 | PASS |
-| E5 | restrictive vs non-restrictive relative clauses | 21.7s | 英语语法随身记 p4（唯一 eligible 单元） | 是（正文含 AI 字样） | PASS（可信但弱相关） |
-| E6a | 语法知识点总结 | 122.9s | 无 | 否 | INCONCLUSIVE |
+| E5 | restrictive vs non-restrictive relative clauses | 21.7s | 英语语法随身记 p4（唯一 eligible 单元） | 是（正文含 AI 字样） | `WEAKLY_RELEVANT / NOT_VALID_TEACHING_EVIDENCE` |
+| E6a | 语法知识点总结 | 122.9s | 无 | 否 | `OUT_OF_SCOPE / NOT_REQUIRED_FOR_P5_CLOSURE` |
 | E6b | 它和刚才那个概念有什么区别 | 40.4s | 无 | 是 | PASS（追问无来源时披露） |
 
-E5 说明：命中仅有的 5 个英语 eligible 单元之一（p4 名词页），不是“相对从句”讲解；`ai_label=true` 因模型正文含 “AI Generated” 字样，属展示层歧义，记录不改判。
+E5 说明：命中仅有的 5 个英语 eligible 单元之一（p4 名词页），不是“相对从句”讲解；`ai_label=true` 因模型正文含 “AI Generated” 字样。按 Owner 裁决，E5 保留原始记录但**不计入有效英语教学证据**，不作为覆盖成功案例。
 
-E6a 说明：模型在 workspace 工具路径停留 122.9s，未出现系统 footer/AI 披露；按“未验证不写 PASS”记 INCONCLUSIVE，待补跑。
+E6a 说明：模型在 workspace 工具路径停留 122.9s，未出现系统 footer/AI 披露。按 Owner 裁决保留 INCONCLUSIVE 原始记录，标记为 `OUT_OF_SCOPE / NOT_REQUIRED_FOR_P5_CLOSURE`，不改写为 PASS 或 FAIL。
 
 ### 6.3 环境与边界
 
@@ -192,49 +231,55 @@ Published          169 / 6                               未变
 Learning records   10 attempts / 10 evidence / 0 errors  未清理
 KFC manifest       9cbc31c3d7a8f8ba…                     未变
 V0.1-usable        56076aee5556b3dc…                     未变
+Library            25 materials / 6975 units / 2395 eligible / 9578 chunks  未变
+旧扫描 64 units    64 行保持；p30/p33 eligible = 0        撤销状态未变
+MinIO              25/25 对象 SHA-256 == DB file_hash     未覆盖
 Preprocessing      5c3f4d3 + 8 tracked modified          未动
-MinIO / 原始 PDF    本轮未写入、未覆盖
-OCR 工件 / p30/p33  未改；旧扫描 64 units 状态未动
 ```
 
-说明：本轮只新增派生索引读取、测试与会话记录，未写 QCore、KFC、V0.1、MinIO 或 OCR 源工件。
+本轮只读：未新增 Material/Unit/Chunk，未重跑 OCR，未修改 p30/p33 与旧扫描 64 units 状态，未改 accepted/unverified/rejected 门禁，未写 MinIO。
 
 ---
 
 ## 9. Git
 
 ```text
+Root       d7601331e  docs(p5): complete browser rerun B/C/D and English E1-E6
+           branch main；origin/main..HEAD = 0 / 11；工作区仅子模块脏标记 + 6 个既有未跟踪 PBA 文档
+           gitlink: DeepTutor 289b95d88 / Preprocessing 5c3f4d3
 DeepTutor  289b95d88  fix(chat): isolate current-turn subject/sources and route English grammar queries
-Root       869a1919d  feat(p5): isolate cross-subject sources and fix English grammar routing
-           （本行 docs-only 更正提交随后，记录上述两个 SHA）
-Push       NOT PUSHED（本地提交，等待 Owner 单独授权）
+           branch aitutor/deeptutor-integration；fork..HEAD = 0 / 1
+Preproc.   5c3f4d3    branch main；origin/main..HEAD = 0 / 0；8 项 tracked modified 保持
+Push       NOT PUSHED（等待 Owner 单独授权）
 ```
 
-未重写、未 squash、未 reset 既有 ahead 提交；未提交 Preprocessing 8 dirty；未提交 DeepTutor 的既有保护性 dirty（`web/next-env.d.ts`、lock 文件、runs/ 等）。
+本轮未新增代码提交；仅核对，未 push、未 reset/clean/stash。
 
 ---
 
 ## 10. OPEN
 
-1. **英语可信语法覆盖**：635 units 仅 5 eligible 且均为封面页；不得放宽门禁，需后续补 OCR/结构化或导入新资料。
-2. **英语知识清单只导入 1–100 页**（415 页），阅读/完形章节不在库内。
-3. **E6a（语法知识点总结）INCONCLUSIVE**：122.9s 工具路径停留、未捕获 footer/AI 披露，待补跑。
-4. **模型服务不稳定**：DeepSeek 在 15:40 前后出现 TLS 重置，16:20 恢复；重跑期间需按提供商状态分批执行。
-5. **政治学科“人民代表大会制度”**：A3 已命中政治来源；但政治 eligible 内容对本知识点的覆盖仍需抽查。
-6. 剩余 10 份扫描资料、p30/p33 边界：按任务约束不在本轮。
-
-均不阻断 P0 修复的代码与浏览器结论；仅 E6a 待补跑。
+1. **政治 A3 证据相关性（OPEN）**：学科正确、无跨学科残留，但政治库无“人民代表大会制度”内容，检索以 0.32–0.39 分泛匹配并把不相关页面作为来源；建议后续加“命中词覆盖/相关度下限”并全学科回归，本轮不改门禁、不补政治资料。
+2. **英语可信覆盖（KNOWN_LIMITATION / NO_FURTHER_DEVELOPMENT）**：635 units / 5 eligible，均为封面/目录/使用说明页；按 §2.4 停止英语专项扩充，保留现有能力与 20 例失败集基线。
+3. **英语知识清单仅导入 1–100 页**（共 415 页）：记录，不扩。
+4. **模型服务不稳定**：DeepSeek TLS 在 15:40 前后中断、16:20 恢复；属环境因素，已在证据中记录。
+5. 剩余 10 份扫描资料、p30/p33 边界、政治/历史/地理深度建设：按 §2.4 不在本轮，也不作为 P5 阻断项。
 
 ---
 
 ## 11. Final Verdict
 
 ```text
-P0 跨学科来源隔离        PASS（C01–C10 + A/B/C/D 真实浏览器）
-P1 英语可信检索          PARTIAL（路由已修；覆盖不足为数据事实；E1–E5 诚实披露）
-学生端真实验证            PASS（A/B/C/D + E1–E5、E6b；E6a INCONCLUSIVE）
-数据保护                 PASS
-Git 本地固化             PASS（未 push）
+P0 跨学科来源隔离        ACCEPTED（C01–C10 + A/B/C/D 真实浏览器）
+P1 英语基础路由          ACCEPTED（路由/隔离/AI 披露）
+英语可信覆盖             KNOWN_LIMITATION / NO_FURTHER_DEVELOPMENT
+E5                       WEAKLY_RELEVANT / NOT_VALID_TEACHING_EVIDENCE
+E6a                      OUT_OF_SCOPE / NOT_REQUIRED_FOR_P5_CLOSURE
+政治 A3 来源相关性       OPEN（非跨学科污染；资料本身不含该知识点）
+数据保护                 PASS（QCORE DELTA = 0）
+Git                      PASS（Root d7601331e / DeepTutor 289b95d88；NOT PUSHED）
 MIMO 复核                PENDING
-DSH 总体结论             CONDITIONAL（E6a 待补跑；英语可信覆盖为数据缺口）
+P5 FINAL                 CONDITIONAL_ACCEPT（唯一残留：A3 证据相关性）
 ```
+
+说明：P0/P1 的软件能力结论已由代码、74 项测试与真实浏览器相互印证；A3 的残留是“检索把弱相关政治页面当作来源”的证据相关性问题，不影响跨学科隔离与英语基础路由的通过，但按“不得混淆状态”的原则不并入 PASS。
