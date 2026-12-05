@@ -76,6 +76,60 @@ def call_ollama(model: str, messages: list[dict[str, str]],
     return text, meta
 
 
+def _catalog_key(provider: str) -> str:
+    import os
+    path = Path(os.environ.get(
+        "P61_MODEL_CATALOG",
+        r"D:\Project\AITutors\DeepTutor\data\user\settings\model_catalog.json"))
+    cat = json.loads(path.read_text(encoding="utf-8"))
+    for c in cat.get("connections", []):
+        if c.get("provider") == provider:
+            return c.get("api_key") or ""
+    raise RuntimeError(f"provider not configured: {provider}")
+
+
+API_MODELS = {
+    "deepseek": ("https://api.deepseek.com", "deepseek-flash"),
+    "mimo": ("https://api.xiaomimimo.com/v1", "mimo-v2.6-flash"),
+}
+
+
+def call_openai_api(provider: str, messages: list[dict[str, str]],
+                    timeout: int = 180) -> tuple[str, dict[str, Any]]:
+    """OpenAI-compatible call (DeepSeek / Xiaomi MIMO); key read from catalog."""
+    base, model = API_MODELS[provider]
+    key = _catalog_key({"mimo": "xiaomi_mimo"}.get(provider, provider))
+    body = {"model": model, "messages": messages, "temperature": 0,
+            "response_format": {"type": "json_object"}}
+    req = urllib.request.Request(base.rstrip("/") + "/chat/completions",
+                                 data=json.dumps(body, ensure_ascii=False).encode(),
+                                 headers={"Content-Type": "application/json",
+                                          "Authorization": f"Bearer {key}"},
+                                 method="POST")
+    t0 = time.time()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            data = json.loads(r.read().decode())
+    except urllib.error.HTTPError as exc:
+        if exc.code == 400:  # response_format unsupported
+            body.pop("response_format", None)
+            req = urllib.request.Request(base.rstrip("/") + "/chat/completions",
+                                         data=json.dumps(body, ensure_ascii=False).encode(),
+                                         headers={"Content-Type": "application/json",
+                                                  "Authorization": f"Bearer {key}"},
+                                         method="POST")
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = json.loads(r.read().decode())
+        else:
+            raise
+    text = ((data.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+    usage = data.get("usage") or {}
+    return text, {"seconds": round(time.time() - t0, 3),
+                  "eval_count": usage.get("completion_tokens"),
+                  "prompt_eval_count": usage.get("prompt_tokens"),
+                  "provider": provider, "api_model": model}
+
+
 def parse_json(text: str) -> dict[str, Any] | None:
     t = (text or "").strip()
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
@@ -250,11 +304,17 @@ def main() -> int:
     r.add_argument("--output", required=True)
     r.add_argument("--prompt", default=None)
     r.add_argument("--no-cache", action="store_true")
+    r.add_argument("--api", choices=["deepseek", "mimo"], default=None,
+                   help="use a hosted OpenAI-compatible API instead of Ollama")
     args = ap.parse_args()
     if args.cmd == "run":
+        client = None
+        if args.api:
+            provider = args.api
+            client = lambda model, messages: call_openai_api(provider, messages)  # noqa: E731
         out = run(Path(args.input), args.model, Path(args.output),
                   Path(args.prompt) if args.prompt else None,
-                  use_cache=not args.no_cache)
+                  use_cache=not args.no_cache, client=client or call_ollama)
         print(json.dumps(out, ensure_ascii=False))
     return 0
 

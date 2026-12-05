@@ -71,5 +71,81 @@
   "avg_latency_s": 2.926,
   "retried_records": 15,
   "cached_records": 0
+ },
+ "deepseek-flash(api)": {
+  "samples": 20,
+  "statuses": {
+   "VALID": 20
+  },
+  "grade_accuracy": 0.85,
+  "valid_judged": 20,
+  "confusion": {
+   "E0->E0": 2,
+   "E1->E0": 2,
+   "E1->E1": 2,
+   "E2->E2": 4,
+   "E3->E2": 1,
+   "E3->E3": 7,
+   "NO_EVIDENCE->NO_EVIDENCE": 2
+  },
+  "per_grade_recall": {
+   "E3": 0.875,
+   "E2": 1.0,
+   "E1": 0.5,
+   "E0": 1.0,
+   "NO_EVIDENCE": 1.0
+  },
+  "per_grade_precision": {
+   "E3": 1.0,
+   "E2": 0.8,
+   "E1": 1.0,
+   "E0": 0.5,
+   "NO_EVIDENCE": 1.0
+  },
+  "e23_boundary_errors": 1,
+  "no_evidence_accuracy": 1.0,
+  "quotes_total": 49,
+  "invalid_quote_records": 0,
+  "avg_latency_s": 7.111,
+  "retried_records": 1,
+  "cached_records": 0
+ },
+ "mimo-v2.6-flash(api)": {
+  "samples": 20,
+  "statuses": {
+   "VALID": 17,
+   "RETRY_EXHAUSTED": 3
+  },
+  "grade_accuracy": 0.7059,
+  "valid_judged": 17,
+  "confusion": {
+   "E0->E0": 1,
+   "E0->NO_EVIDENCE": 1,
+   "E1->E0": 4,
+   "E2->E2": 3,
+   "E3->E3": 6,
+   "NO_EVIDENCE->NO_EVIDENCE": 2
+  },
+  "per_grade_recall": {
+   "E3": 1.0,
+   "E2": 1.0,
+   "E1": 0.0,
+   "E0": 0.5,
+   "NO_EVIDENCE": 1.0
+  },
+  "per_grade_precision": {
+   "E3": 1.0,
+   "E2": 1.0,
+   "E1": null,
+   "E0": 0.2,
+   "NO_EVIDENCE": 0.6667
+  },
+  "e23_boundary_errors": 0,
+  "no_evidence_accuracy": 1.0,
+  "quotes_total": 34,
+  "invalid_quote_records": 0,
+  "avg_latency_s": 11.752,
+  "retried_records": 3,
+  "cached_records": 0
  }
 }
