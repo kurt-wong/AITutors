@@ -1,6 +1,6 @@
 {
  "task": "AITUTORS-LEARNING-MATERIAL-LIBRARY-REAL-CORPUS-EXPANSION-AND-COVERAGE-01",
- "status": "PARTIAL",
+ "status": "ACCEPTED_CANDIDATE",
  "documents": [
   {
    "kind": "api_kb",
@@ -144,9 +144,57 @@
    "pages": 109,
    "units_db": 54,
    "eligible_db": 0
+  },
+  {
+   "kind": "scanned_api",
+   "subject": "语文",
+   "title": "语文 通关宝典扫描件",
+   "material_id": "lm-cdb73eb8585249c3",
+   "units": 82,
+   "pages": 49
+  },
+  {
+   "kind": "scanned_api",
+   "subject": "物理",
+   "title": "物理 通关宝典扫描件",
+   "material_id": "lm-19a5d6917ed5d36b",
+   "units": 8,
+   "pages": 23
+  },
+  {
+   "kind": "scanned_api",
+   "subject": "生物",
+   "title": "生物 通关宝典扫描件",
+   "material_id": "lm-4d45de8a9889925a",
+   "units": 90,
+   "pages": 33
+  },
+  {
+   "kind": "scanned_api",
+   "subject": "政治",
+   "title": "政治 通关宝典扫描件",
+   "material_id": "lm-d6bcb42efb4e8d60",
+   "units": 211,
+   "pages": 33
+  },
+  {
+   "kind": "scanned_api",
+   "subject": "英语",
+   "title": "英语 通关宝典扫描件",
+   "material_id": "lm-7badd4ba75df765e",
+   "units": 194,
+   "pages": 33
+  },
+  {
+   "kind": "scanned_api",
+   "subject": "历史",
+   "title": "历史 通关宝典扫描件",
+   "material_id": "lm-f61f76cbe361d3ec",
+   "units": 57,
+   "pages": 48
   }
  ],
- "document_count": 13,
+ "document_count": 19,
  "subjects": [
   "化学",
   "历史",
@@ -159,10 +207,10 @@
   "语文"
  ],
  "library": {
-  "materials": 19,
-  "units": 6333,
-  "eligible": 2276,
-  "chunks": 8851
+  "materials": 25,
+  "units": 6975,
+  "eligible": 2395,
+  "chunks": 9578
  },
  "ocr_runs": [
   [
@@ -217,8 +265,8 @@
   ]
  ],
  "api_token": {
-  "status": "401 Unauthorized",
-  "impact": "The 16 newly supplied scanned 通关宝典 files could not be submitted; only text PDFs and already-existing AIStudio API artifacts were imported."
+  "status": "resolved from User environment variable OCR_API_TOKEN",
+  "impact": "6 representative scanned 通关宝典 files imported; 10 remaining scanned files deferred to avoid exceeding the 12-18 first batch target."
  },
  "retrieval_probes": [
   {
@@ -315,7 +363,53 @@
   "learning_records": "10/10/0",
   "kfc_manifest": "9cbc31c3d7a8f8ba",
   "v01_usable_manifest": "56076aee5556b3dc",
-  "minio_materials_consistent": "19/19",
+  "minio_materials_consistent": "25/25",
   "preprocessing": "5c3f4d3 + 8 dirty"
- }
+ },
+ "scanned_imports": [
+  {
+   "subject": "语文",
+   "title": "高中语文通关宝典 阅读答题模板",
+   "pages": 49,
+   "material_id": "lm-cdb73eb8585249c3",
+   "units": 82,
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\语文_49\\ocr.json"
+  },
+  {
+   "subject": "物理",
+   "title": "26版高考物理 思维导图核心要点手册",
+   "pages": 23,
+   "material_id": "lm-19a5d6917ed5d36b",
+   "units": 8,
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\api_scan_test\\ocr.json"
+  },
+  {
+   "subject": "生物",
+   "title": "高中生物通关宝典 重要考点图解",
+   "pages": 33,
+   "material_id": "lm-4d45de8a9889925a",
+   "units": 90,
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\生物_33\\ocr.json"
+  },
+  {
+   "subject": "政治",
+   "title": "高中政治通关宝典 万能答题模板",
+   "pages": 33,
+   "material_id": "lm-d6bcb42efb4e8d60",
+   "units": 211,
+   "artifact": "D:\\Project\\AITutors\\Knowledge Intelligence\\runs\\p4_corpus\\scans\\政治_33\\ocr.json"
+  },
+  {
+   "subject": "英语",
+   "material_id": "lm-7badd4ba75df765e",
+   "pages": 33,
+   "units": 194
+  },
+  {
+   "subject": "历史",
+   "material_id": "lm-f61f76cbe361d3ec",
+   "pages": 48,
+   "units": 57
+  }
+ ]
 }
