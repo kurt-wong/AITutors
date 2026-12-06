@@ -1,256 +1,316 @@
 {
  "subject": "物理",
- "eligible_units": 135,
+ "eligible_units": 379,
  "topics": [
   {
    "topic": "运动学",
    "status": "COVERED_TRUSTED",
-   "hits": 30,
+   "hits": 92,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p032-u02",
-     "page": 32,
+     "unit_id": "tmu-67ef26de-p007-u02",
+     "page": 7,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "匀变速",
+      "加速度"
+     ],
+     "len": 188
+    },
+    {
+     "unit_id": "tmu-67ef26de-p007-u03",
+     "page": 7,
      "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "匀变速"
      ],
-     "len": 153
-    },
-    {
-     "unit_id": "tmu-67ef26de-p035-u02",
-     "page": 35,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
-     "anchors": [
-      "加速度"
-     ],
-     "len": 225
+     "len": 205
     }
    ]
   },
   {
    "topic": "牛顿定律",
    "status": "COVERED_TRUSTED",
-   "hits": 11,
+   "hits": 25,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p044-u05",
-     "page": 44,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
-     "anchors": [
-      "牛顿第二定律"
-     ],
-     "len": 465
-    },
-    {
-     "unit_id": "tmu-67ef26de-p046-u01",
-     "page": 46,
+     "unit_id": "tmu-67ef26de-p007-u06",
+     "page": 7,
      "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "牛顿第三定律"
      ],
-     "len": 186
+     "len": 197
+    },
+    {
+     "unit_id": "tmu-67ef26de-p007-u09",
+     "page": 7,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "牛顿第一定律",
+      "牛顿第二定律"
+     ],
+     "len": 201
     }
    ]
   },
   {
    "topic": "功与能",
    "status": "COVERED_TRUSTED",
-   "hits": 13,
+   "hits": 22,
    "evidence": [
     {
-     "unit_id": "tmu-7b522d00-p002-u02",
-     "page": 2,
-     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p008-u07",
+     "page": 8,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
-      "功"
+      "机械能守恒"
      ],
-     "len": 291
+     "len": 165
     },
     {
-     "unit_id": "tmu-7b522d00-p008-u00",
-     "page": 8,
-     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p009-u00",
+     "page": 9,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
+      "动能定理",
+      "机械能守恒",
       "功"
      ],
-     "len": 858
+     "len": 327
     }
    ]
   },
   {
    "topic": "动量",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 6,
+   "evidence": [
+    {
+     "unit_id": "tmu-67ef26de-p010-u04",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "动量守恒"
+     ],
+     "len": 238
+    },
+    {
+     "unit_id": "tmu-67ef26de-p010-u05",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "冲量"
+     ],
+     "len": 136
+    }
+   ]
   },
   {
    "topic": "静电场",
    "status": "COVERED_TRUSTED",
-   "hits": 12,
+   "hits": 17,
    "evidence": [
     {
-     "unit_id": "tmu-7b522d00-p007-u00",
-     "page": 7,
-     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p009-u02",
+     "page": 9,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "电场强度"
      ],
-     "len": 719
+     "len": 241
     },
     {
-     "unit_id": "tmu-7b522d00-p008-u00",
-     "page": 8,
-     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p009-u03",
+     "page": 9,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "电场强度",
       "电势"
      ],
-     "len": 858
+     "len": 226
     }
    ]
   },
   {
    "topic": "恒定电流",
    "status": "COVERED_TRUSTED",
-   "hits": 3,
+   "hits": 10,
    "evidence": [
     {
-     "unit_id": "tmu-pvl16-254f9c91-p034-u08",
-     "page": 34,
-     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "unit_id": "tmu-67ef26de-p009-u05",
+     "page": 9,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
-      "欧姆定律",
       "电阻"
      ],
-     "len": 151
+     "len": 222
     },
     {
-     "unit_id": "tmu-pvl16-254f9c91-p035-u04",
-     "page": 35,
-     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "unit_id": "tmu-67ef26de-p010-u00",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "电阻"
      ],
-     "len": 139
+     "len": 40
     }
    ]
   },
   {
    "topic": "磁场",
    "status": "COVERED_TRUSTED",
-   "hits": 48,
+   "hits": 59,
    "evidence": [
     {
-     "unit_id": "tmu-7b522d00-p001-u01",
-     "page": 1,
-     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p010-u04",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "磁场"
      ],
-     "len": 247
+     "len": 238
     },
     {
-     "unit_id": "tmu-7b522d00-p001-u02",
-     "page": 1,
-     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p011-u02",
+     "page": 11,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
-      "磁场"
+      "安培力",
+      "洛伦兹力"
      ],
-     "len": 179
+     "len": 226
     }
    ]
   },
   {
    "topic": "电磁感应",
    "status": "COVERED_TRUSTED",
-   "hits": 3,
+   "hits": 9,
    "evidence": [
     {
-     "unit_id": "tmu-7b522d00-p008-u00",
-     "page": 8,
-     "material": "2024版 5·3A 物理（新高考版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p010-u02",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "电磁感应"
      ],
-     "len": 858
+     "len": 70
     },
     {
-     "unit_id": "tmu-pvl16-254f9c91-p044-u06",
-     "page": 44,
-     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "unit_id": "tmu-67ef26de-p010-u04",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
-      "楞次定律"
+      "电磁感应"
      ],
-     "len": 217
+     "len": 238
     }
    ]
   },
   {
    "topic": "振动与波",
    "status": "COVERED_TRUSTED",
-   "hits": 4,
+   "hits": 11,
    "evidence": [
     {
-     "unit_id": "tmu-pvl16-254f9c91-p054-u07",
-     "page": 54,
-     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "unit_id": "tmu-67ef26de-p010-u04",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
-      "简谐运动"
+      "机械波"
      ],
-     "len": 417
+     "len": 238
     },
     {
-     "unit_id": "tmu-pvl16-254f9c91-p055-u01",
-     "page": 55,
-     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "unit_id": "tmu-67ef26de-p010-u06",
+     "page": 10,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
-      "简谐运动"
+      "机械波"
      ],
-     "len": 216
+     "len": 245
     }
    ]
   },
   {
    "topic": "光学",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 6,
+   "evidence": [
+    {
+     "unit_id": "tmu-67ef26de-p011-u00",
+     "page": 11,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "折射",
+      "干涉"
+     ],
+     "len": 286
+    },
+    {
+     "unit_id": "tmu-67ef26de-p011-u01",
+     "page": 11,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "折射"
+     ],
+     "len": 57
+    }
+   ]
   },
   {
    "topic": "热学",
    "status": "COVERED_TRUSTED",
-   "hits": 1,
+   "hits": 8,
    "evidence": [
     {
-     "unit_id": "tmu-pvl16-254f9c91-p051-u01",
-     "page": 51,
-     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "unit_id": "tmu-67ef26de-p012-u06",
+     "page": 12,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
-      "理想气体",
       "内能"
      ],
-     "len": 159
+     "len": 178
+    },
+    {
+     "unit_id": "tmu-67ef26de-p013-u00",
+     "page": 13,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "理想气体"
+     ],
+     "len": 198
     }
    ]
   },
   {
    "topic": "近代物理",
    "status": "COVERED_TRUSTED",
-   "hits": 1,
+   "hits": 6,
    "evidence": [
     {
-     "unit_id": "tmu-ba0842f2-p012-u00",
-     "page": 12,
-     "material": "2024版 5·3A 物理（课标版）专题十 磁场 知识讲解册",
+     "unit_id": "tmu-67ef26de-p013-u04",
+     "page": 13,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "anchors": [
+      "光电效应"
+     ],
+     "len": 203
+    },
+    {
+     "unit_id": "tmu-67ef26de-p013-u05",
+     "page": 13,
+     "material": "2025版 高中知识清单 物理 新教材版全国通用",
      "anchors": [
       "原子核"
      ],
-     "len": 895
+     "len": 272
     }
    ]
   }
  ],
- "covered_trusted": 10,
+ "covered_trusted": 12,
  "covered_partial": 0,
- "not_found": 2
+ "not_found": 0
 }

@@ -1,61 +1,63 @@
 {
  "subject": "政治",
- "eligible_units": 135,
+ "eligible_units": 370,
  "topics": [
   {
    "topic": "基本经济制度",
    "status": "COVERED_TRUSTED",
-   "hits": 16,
+   "hits": 39,
    "evidence": [
     {
-     "unit_id": "tmu-0cfa60b1-p028-u01",
-     "page": 28,
+     "unit_id": "tmu-0cfa60b1-p002-u08",
+     "page": 2,
      "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
-      "公有制"
+      "公有制",
+      "分配制度"
      ],
-     "len": 463
+     "len": 54
     },
     {
-     "unit_id": "tmu-0cfa60b1-p053-u02",
-     "page": 53,
+     "unit_id": "tmu-0cfa60b1-p007-u00",
+     "page": 7,
      "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
       "公有制"
      ],
-     "len": 123
+     "len": 1225
     }
    ]
   },
   {
    "topic": "政治制度",
    "status": "COVERED_TRUSTED",
-   "hits": 23,
+   "hits": 46,
    "evidence": [
     {
-     "unit_id": "tmu-0cfa60b1-p003-u04",
-     "page": 3,
+     "unit_id": "tmu-0cfa60b1-p002-u01",
+     "page": 2,
      "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
       "民主"
      ],
-     "len": 172
+     "len": 85
     },
     {
-     "unit_id": "tmu-0cfa60b1-p020-u02",
-     "page": 20,
+     "unit_id": "tmu-0cfa60b1-p002-u26",
+     "page": 2,
      "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
+      "人民代表大会",
       "民主"
      ],
-     "len": 325
+     "len": 77
     }
    ]
   },
   {
    "topic": "中国共产党",
    "status": "COVERED_TRUSTED",
-   "hits": 31,
+   "hits": 61,
    "evidence": [
     {
      "unit_id": "tmu-0cfa60b1-p002-u24",
@@ -67,47 +69,58 @@
      "len": 143
     },
     {
-     "unit_id": "tmu-0cfa60b1-p020-u02",
-     "page": 20,
+     "unit_id": "tmu-0cfa60b1-p008-u00",
+     "page": 8,
      "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
       "中国共产党",
       "党的领导"
      ],
-     "len": 325
+     "len": 1472
     }
    ]
   },
   {
    "topic": "哲学基础",
    "status": "COVERED_TRUSTED",
-   "hits": 8,
+   "hits": 11,
    "evidence": [
     {
-     "unit_id": "tmu-fb4e8d60-p003-u00",
-     "page": 3,
-     "material": "高中政治通关宝典 万能答题模板",
+     "unit_id": "tmu-0cfa60b1-p010-u00",
+     "page": 10,
+     "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
-      "辩证法"
+      "唯物论",
+      "辩证法",
+      "认识论"
      ],
-     "len": 928
+     "len": 1628
     },
     {
-     "unit_id": "tmu-fb4e8d60-p004-u00",
-     "page": 4,
-     "material": "高中政治通关宝典 万能答题模板",
+     "unit_id": "tmu-0cfa60b1-p017-u00",
+     "page": 17,
+     "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
       "辩证法"
      ],
-     "len": 793
+     "len": 1279
     }
    ]
   },
   {
    "topic": "法律与法治",
    "status": "COVERED_TRUSTED",
-   "hits": 9,
+   "hits": 23,
    "evidence": [
+    {
+     "unit_id": "tmu-0cfa60b1-p002-u12",
+     "page": 2,
+     "material": "2025版 高中知识清单 政治 新教材版全国通用",
+     "anchors": [
+      "法治"
+     ],
+     "len": 56
+    },
     {
      "unit_id": "tmu-0cfa60b1-p003-u04",
      "page": 3,
@@ -116,41 +129,31 @@
       "法治"
      ],
      "len": 172
-    },
-    {
-     "unit_id": "tmu-0cfa60b1-p048-u02",
-     "page": 48,
-     "material": "2025版 高中知识清单 政治 新教材版全国通用",
-     "anchors": [
-      "法治",
-      "依法治国"
-     ],
-     "len": 161
     }
    ]
   },
   {
    "topic": "文化",
    "status": "COVERED_TRUSTED",
-   "hits": 25,
+   "hits": 44,
    "evidence": [
     {
-     "unit_id": "tmu-0cfa60b1-p002-u24",
+     "unit_id": "tmu-0cfa60b1-p002-u04",
      "page": 2,
      "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
       "文化"
      ],
-     "len": 143
+     "len": 52
     },
     {
-     "unit_id": "tmu-0cfa60b1-p003-u04",
-     "page": 3,
+     "unit_id": "tmu-0cfa60b1-p002-u23",
+     "page": 2,
      "material": "2025版 高中知识清单 政治 新教材版全国通用",
      "anchors": [
       "文化"
      ],
-     "len": 172
+     "len": 81
     }
    ]
   }

@@ -23,9 +23,9 @@
  "政治": {
   "materials": 2,
   "units": 680,
-  "eligible": 135,
+  "eligible": 370,
   "chunks": 843,
-  "trusted": 135
+  "trusted": 370
  },
  "数学": {
   "materials": 3,
@@ -37,9 +37,9 @@
  "物理": {
   "materials": 5,
   "units": 941,
-  "eligible": 135,
+  "eligible": 379,
   "chunks": 1171,
-  "trusted": 135
+  "trusted": 379
  },
  "生物": {
   "materials": 4,

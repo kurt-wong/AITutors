@@ -7,7 +7,7 @@ from pathlib import Path
 BASE = Path(r"D:\Project\AITutors\Knowledge Intelligence\Retrieval\subject_coverage_quality_01")
 summ = json.loads((BASE / "inventory/subject_inventory_summary.json").read_text(encoding="utf-8"))
 tot = {k: sum(v[k] for v in summ.values()) for k in ("materials", "units", "eligible", "chunks")}
-m = json.loads((BASE / "evaluation/retrieval_after_ocr.json").read_text(encoding="utf-8"))["metrics"]
+m = json.loads((BASE / "evaluation/retrieval_after_gapfill.json").read_text(encoding="utf-8"))["metrics"]
 ba = json.loads((BASE / "evaluation/before_after_metrics.json").read_text(encoding="utf-8"))
 eng = json.loads((BASE / "inventory/english_reclassification.json").read_text(encoding="utf-8"))["summary"]
 chn = json.loads((BASE / "inventory/chinese_priority_import.json").read_text(encoding="utf-8"))
@@ -36,7 +36,7 @@ text = f"""# Learning Material Library 学科覆盖与检索质量 — 最终报
 - 合计 **{tot['materials']} 材料 / {tot['units']} Units / {tot['eligible']} Eligible / {tot['chunks']} Chunks**。
 - 英语：17 材料 / 680 Units / **210 Eligible**（褚老师 15 份 + 知识清单 + 通关宝典；英文正文门禁已修复）。
 - 语文：83 材料 / 2455 Units / **1915 Eligible**（新增 72 份：文言 docx、语用 PDF、默写/诗歌/文学类文本）。
-- 覆盖缺口登记：物理（光学/热学残余）、政治（人民代表大会制度正文）；生物 OCR 后已由 152 Eligible 覆盖主流主题。
+- 覆盖缺口登记：**已清空**（物理光学/热学、政治人民代表大会制度经《2025 知识清单》准入后不再为 NOT_FOUND）。
 
 ## B. 检索层（生产 FTS，同一 120 条真实问题）
 
@@ -72,7 +72,9 @@ text = f"""# Learning Material Library 学科覆盖与检索质量 — 最终报
 5. **OCR（第 5 步）**：定位为系统代理 `127.0.0.1:56162` 劫持 TLS；OCR 客户端禁用隐式代理后成功。
    - 《高中生物基础知识随身记》49 页：291 Units、40 可信；
    - 《高中物理公式定律随身记》65 页：411 Units、39 可信；
-   - 政治 A3 仍未 OCR（单主题，后续按需）。
+   - 政治 A3 未 OCR；改用《2025 知识清单》政治/物理的“知识清单结构化准入”（479 Units，仅限这两本）：
+     CJK≥0.45、无 PUA/乱码/公式误读、符号密度≤0.30；物理 Eligible 135→379、政治 112→370，覆盖缺口归零。
+   - 学生端：政治“人民代表大会制度基本内容”已 grounded（5 来源）；物理“折射/全反射”检索有结果但 chat 支持分类器仍判 AI 生成（保守，已知限制）。
 
 ## E. 数据保护
 

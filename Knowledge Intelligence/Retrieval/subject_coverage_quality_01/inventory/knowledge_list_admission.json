@@ -1,0 +1,3850 @@
+{
+ "summary": {
+  "materials": [
+   "2025版 高中知识清单 物理 新教材版全国通用",
+   "2025版 高中知识清单 政治 新教材版全国通用"
+  ],
+  "scanned": 778,
+  "would_accept": 479,
+  "skipped": {
+   "low_cjk": 191,
+   "formula_misread": 8,
+   "too_short": 100
+  },
+  "applied": true
+ },
+ "changes": [
+  {
+   "unit_id": "tmu-67ef26de-p050-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p051-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p060-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p001-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p004-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p005-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p006-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p007-u09",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p008-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p009-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p009-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p009-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p009-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p009-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p012-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p009-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p009-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p010-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p010-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p010-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p010-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p010-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p010-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p010-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p011-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p011-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p011-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p011-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p011-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p011-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p011-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p012-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p012-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p012-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p012-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p012-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p012-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p013-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p013-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p013-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p013-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p013-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p017-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p013-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p013-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p015-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p016-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p019-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p019-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p019-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p020-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p020-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p020-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p020-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p021-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p021-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p021-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p022-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p022-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p024-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p024-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p039-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p024-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p024-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p025-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p025-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p026-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p026-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p026-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p026-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p026-u09",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p026-u10",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p028-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p027-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p027-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p028-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p028-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p030-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p030-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p030-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p030-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p031-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p031-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p031-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p031-u12",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p031-u13",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p032-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p032-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p035-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p035-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p035-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p036-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p037-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p037-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p037-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p037-u10",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p037-u11",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p038-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p038-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p041-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p041-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p042-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p042-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p053-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p042-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p043-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p043-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p043-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p043-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p044-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p044-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p046-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p046-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p045-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p047-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p048-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p048-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p048-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p053-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p049-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p051-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p052-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p052-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p052-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p052-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p054-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p054-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p056-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p059-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p056-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p056-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p056-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p056-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p057-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p057-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p057-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p057-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p058-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p058-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p061-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p062-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p062-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p062-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p062-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p062-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p063-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p063-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p063-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p064-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p064-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p064-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p065-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p065-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p066-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p066-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p066-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p066-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p067-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p067-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p068-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p068-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p068-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p069-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p068-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p068-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p068-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p069-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p069-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p069-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p069-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p069-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p069-u09",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p074-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p074-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p074-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p074-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p075-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p077-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p077-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p077-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p077-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p078-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p079-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p079-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p080-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p082-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p083-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p083-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p083-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p083-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p083-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p083-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p084-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p084-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p085-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p085-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p087-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p090-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p091-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p092-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p092-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p092-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p092-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p093-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p093-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p094-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p094-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p094-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p094-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p094-u08",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p094-u09",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p095-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p095-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p095-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p095-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p095-u06",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p098-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p098-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p098-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p099-u04",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p099-u00",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p099-u01",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p099-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p099-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p099-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p100-u02",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p100-u03",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p100-u05",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-67ef26de-p100-u07",
+   "material_id": "lm-db34248967ef26de",
+   "title": "2025版 高中知识清单 物理 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p012-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p013-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p014-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p015-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p016-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p017-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p018-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p019-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p011-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p007-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p008-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p009-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p001-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u11",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u12",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u13",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u14",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u16",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u17",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u19",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u20",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u23",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p002-u26",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p010-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u10",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u11",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u16",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u17",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u18",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u19",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u20",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u21",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p003-u24",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p004-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p006-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p021-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p021-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p021-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p025-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p024-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p024-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p024-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p025-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p025-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p025-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p025-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p025-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p026-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p026-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p026-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p026-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p029-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p033-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p029-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p032-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p033-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p033-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p033-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p033-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p033-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p035-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p036-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p037-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p039-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p040-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p040-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p040-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p040-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p040-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p040-u10",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p041-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p041-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p041-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p041-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p042-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p042-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p043-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p043-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p046-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p044-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p046-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p046-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p046-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p048-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p050-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p050-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p050-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p050-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p050-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u10",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u11",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p051-u12",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u10",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u11",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p053-u12",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p054-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p054-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p054-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p055-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p055-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p055-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p056-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p057-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p057-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p057-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p057-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p057-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p058-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p058-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p058-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p060-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "low_prose_ratio",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p060-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p060-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p060-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p060-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p062-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p062-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p062-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p062-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p062-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p063-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p098-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p063-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p063-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p063-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p063-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p064-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p064-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p064-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p066-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p066-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p066-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p066-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p066-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p066-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p067-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p068-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p068-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p068-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p069-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p069-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p070-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p070-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p071-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p071-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p071-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p071-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p073-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p072-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p072-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p073-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p073-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p073-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p074-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p074-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "numeric_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p075-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p075-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p076-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p076-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p079-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u04",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u10",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p077-u12",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p079-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "formula_dense",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p082-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p081-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p081-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p081-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p082-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p083-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p083-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p083-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p083-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p083-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p084-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p086-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p086-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p086-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p086-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p086-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p086-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p086-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p089-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p089-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p090-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p091-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p091-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p092-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p092-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p092-u03",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p092-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p092-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p092-u09",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p093-u01",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p093-u02",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p098-u05",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p098-u00",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p098-u06",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p098-u07",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  },
+  {
+   "unit_id": "tmu-0cfa60b1-p098-u08",
+   "material_id": "lm-86f8bac30cfa60b1",
+   "title": "2025版 高中知识清单 政治 新教材版全国通用",
+   "old": "ocr_unverified",
+   "old_reason": "insufficient_text",
+   "new_reason": "knowledge_list_prose_ok"
+  }
+ ]
+}
