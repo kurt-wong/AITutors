@@ -3,42 +3,45 @@
   "recall1": 0.7253,
   "recall5": 0.8022,
   "recall10": 0.8022,
-  "mrr": 0.9429,
-  "subject_leak": 0,
-  "untrusted_leak": 0,
-  "no_evidence": 29
+  "mrr": 0.7564,
+  "denom": 91,
+  "english": 0.0,
+  "chinese": 0.4
  },
- "after": {
+ "after_fix": {
   "recall1": 0.8132,
   "recall5": 0.9011,
   "recall10": 0.9011,
-  "mrr": 0.9431,
-  "subject_leak": 0,
-  "untrusted_leak": 0,
-  "no_evidence": 29
+  "mrr": 0.8498,
+  "denom": 91,
+  "english": 0.3333,
+  "chinese": 0.5
  },
- "per_subject_recall5": {
-  "before": {
-   "化学": 1.0,
-   "历史": 1.0,
-   "地理": 0.5556,
-   "政治": 0.8571,
-   "数学": 1.0,
-   "物理": 0.7273,
-   "生物": 0.9091,
-   "英语": 0.0,
-   "语文": 0.4
-  },
-  "after": {
-   "化学": 1.0,
-   "历史": 1.0,
-   "地理": 0.8889,
-   "政治": 1.0,
-   "数学": 1.0,
-   "物理": 0.9091,
-   "生物": 1.0,
-   "英语": 0.3333,
-   "语文": 0.5
-  }
+ "after_content": {
+  "recall1": 0.8085,
+  "recall5": 0.9043,
+  "recall10": 0.9043,
+  "mrr": 0.8493,
+  "denom": 94,
+  "english": 0.3333,
+  "chinese": 0.6154
+ },
+ "after_english": {
+  "recall1": 0.7981,
+  "recall5": 0.8846,
+  "recall10": 0.8846,
+  "mrr": 0.8349,
+  "denom": 104,
+  "english": 0.6154,
+  "chinese": 0.6154
+ },
+ "after_chinese": {
+  "recall1": 0.8598,
+  "recall5": 0.9533,
+  "recall10": 0.972,
+  "mrr": 0.9019,
+  "denom": 107,
+  "english": 1.0,
+  "chinese": 0.7857
  }
 }

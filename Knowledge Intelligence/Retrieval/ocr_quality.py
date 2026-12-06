@@ -74,14 +74,26 @@ def _features(text: str, lines: list[str]) -> dict[str, Any]:
     }
 
 
-def assess(text: str, *, unit_type: str = "explanation") -> OcrAssessment:
+def assess(text: str, *, unit_type: str = "explanation",
+           language: str = "zh") -> OcrAssessment:
     lines = [x for x in (text or "").splitlines() if x.strip()]
     f = _features(text or "", lines)
+    n = max(1, f["chars"])
+    latin = sum(1 for ch in (text or "") if ch.isascii() and ch.isalpha())
+    latin_words = len(re.findall(r"[A-Za-z]{2,}", text or ""))
+    english = language == "en"
     if not text or f["chars"] < 40:
         return OcrAssessment("ocr_rejected", "too_short", f)
     if f["pua"] > 0:
         return OcrAssessment("ocr_rejected", "unexpected_unicode", f)
-    if f["cjk_ratio"] < 0.25:
+    if english:
+        # English grammar material is legitimately low-CJK.  Require enough
+        # Latin letters or a bilingual text instead of the Chinese ratio.
+        if latin < 40 and f["cjk_ratio"] < 0.10:
+            return OcrAssessment("ocr_rejected", "low_text_quality", f)
+        if latin / n < 0.20 and f["cjk_ratio"] < 0.20:
+            return OcrAssessment("ocr_rejected", "low_text_quality", f)
+    elif f["cjk_ratio"] < 0.25:
         return OcrAssessment("ocr_rejected", "low_cjk_ratio", f)
     if f["garble_chars"] >= 1 or f["garble_radicals"] >= 1:
         return OcrAssessment("ocr_rejected", "garbled_glyphs", f)
@@ -100,7 +112,10 @@ def assess(text: str, *, unit_type: str = "explanation") -> OcrAssessment:
     if f["digit_ratio"] > 0.06:
         return OcrAssessment("ocr_unverified", "numeric_dense", f)
     if f["cjk_ratio"] < 0.60:
-        return OcrAssessment("ocr_unverified", "low_prose_ratio", f)
+        if english and latin_words >= 20:
+            pass
+        else:
+            return OcrAssessment("ocr_unverified", "low_prose_ratio", f)
     if f["short_line_ratio"] > 0.25:
         return OcrAssessment("ocr_unverified", "fragmented_layout", f)
     return OcrAssessment("ocr_auto_accepted", "quality_checks_passed", f)

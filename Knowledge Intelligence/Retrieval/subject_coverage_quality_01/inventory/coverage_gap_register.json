@@ -30,31 +30,6 @@
   "status": "NOT_FOUND"
  },
  {
-  "subject": "英语",
-  "topic": "名词性从句",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "状语从句",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "虚拟语气",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "主谓一致",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "英语",
-  "topic": "语法正文可信覆盖",
-  "status": "PRESENT_UNTRUSTED"
- },
- {
   "subject": "政治",
   "topic": "人民代表大会制度具体内容",
   "status": "NOT_FOUND"

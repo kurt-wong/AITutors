@@ -1,11 +1,11 @@
 {
  "subject": "语文",
- "eligible_units": 384,
+ "eligible_units": 1915,
  "topics": [
   {
    "topic": "文言实词",
    "status": "COVERED_TRUSTED",
-   "hits": 19,
+   "hits": 89,
    "evidence": [
     {
      "unit_id": "tmu-21e6fc5c-p001-u01",
@@ -32,95 +32,86 @@
   {
    "topic": "文言虚词",
    "status": "COVERED_TRUSTED",
-   "hits": 370,
+   "hits": 1855,
    "evidence": [
     {
-     "unit_id": "tmu-21e6fc5c-p001-u01",
-     "page": 1,
-     "material": "文言语法：词类活用与特殊句式",
+     "unit_id": "tmu-0075dd95-p002-u00",
+     "page": 2,
+     "material": "02高考常考错别字(1).pdf",
      "anchors": [
       "之",
       "其",
-      "而",
-      "以"
+      "而"
      ],
-     "len": 984
+     "len": 709
     },
     {
-     "unit_id": "tmu-21e6fc5c-p002-u00",
-     "page": 2,
-     "material": "文言语法：词类活用与特殊句式",
+     "unit_id": "tmu-0075dd95-p003-u00",
+     "page": 3,
+     "material": "02高考常考错别字(1).pdf",
      "anchors": [
-      "虚词",
       "之",
-      "其",
       "而",
       "以"
      ],
-     "len": 1165
+     "len": 735
     }
    ]
   },
   {
    "topic": "特殊句式",
    "status": "COVERED_TRUSTED",
-   "hits": 37,
+   "hits": 108,
    "evidence": [
     {
-     "unit_id": "tmu-21e6fc5c-p003-u01",
+     "unit_id": "tmu-07ccb4d5-p003-u00",
      "page": 3,
-     "material": "文言语法：词类活用与特殊句式",
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
-      "特殊句式",
-      "判断句",
-      "被动句",
-      "倒装句"
+      "判断句"
      ],
-     "len": 1081
+     "len": 1471
     },
     {
-     "unit_id": "tmu-21e6fc5c-p004-u00",
-     "page": 4,
-     "material": "文言语法：词类活用与特殊句式",
+     "unit_id": "tmu-156d6496-p003-u00",
+     "page": 3,
+     "material": "鉴赏诗歌语言（包含诗人风格特点）.docx",
      "anchors": [
-      "特殊句式",
-      "被动句"
+      "判断句"
      ],
-     "len": 1575
+     "len": 1471
     }
    ]
   },
   {
    "topic": "词类活用",
    "status": "COVERED_TRUSTED",
-   "hits": 10,
+   "hits": 74,
    "evidence": [
     {
-     "unit_id": "tmu-21e6fc5c-p001-u01",
+     "unit_id": "tmu-07ccb4d5-p001-u00",
      "page": 1,
-     "material": "文言语法：词类活用与特殊句式",
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
-      "词类活用",
       "活用"
      ],
-     "len": 984
+     "len": 1325
     },
     {
-     "unit_id": "tmu-21e6fc5c-p002-u00",
-     "page": 2,
-     "material": "文言语法：词类活用与特殊句式",
+     "unit_id": "tmu-156d6496-p001-u00",
+     "page": 1,
+     "material": "鉴赏诗歌语言（包含诗人风格特点）.docx",
      "anchors": [
-      "词类活用",
       "活用"
      ],
-     "len": 1165
+     "len": 1325
     }
    ]
   },
   {
    "topic": "古今异义",
    "status": "COVERED_TRUSTED",
-   "hits": 3,
+   "hits": 38,
    "evidence": [
     {
      "unit_id": "tmu-21e6fc5c-p002-u00",
@@ -132,145 +123,146 @@
      "len": 1165
     },
     {
-     "unit_id": "tmu-d3849fe9-p001-u01",
-     "page": 1,
-     "material": "文言翻译方法",
+     "unit_id": "tmu-30694cdf-p011-u01",
+     "page": 11,
+     "material": "必修下册文言知识梳理-2.docx",
      "anchors": [
       "古今异义"
      ],
-     "len": 747
+     "len": 93
     }
    ]
   },
   {
    "topic": "文言翻译",
    "status": "COVERED_TRUSTED",
-   "hits": 51,
+   "hits": 93,
    "evidence": [
     {
-     "unit_id": "tmu-21e6fc5c-p001-u01",
-     "page": 1,
-     "material": "文言语法：词类活用与特殊句式",
+     "unit_id": "tmu-07ccb4d5-p002-u00",
+     "page": 2,
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
       "翻译"
      ],
-     "len": 984
+     "len": 1281
     },
     {
-     "unit_id": "tmu-21e6fc5c-p004-u00",
-     "page": 4,
-     "material": "文言语法：词类活用与特殊句式",
+     "unit_id": "tmu-099c2cd7-p002-u00",
+     "page": 2,
+     "material": "第6节 修辞.pdf",
      "anchors": [
       "翻译"
      ],
-     "len": 1575
+     "len": 917
     }
    ]
   },
   {
    "topic": "文言断句",
    "status": "COVERED_TRUSTED",
-   "hits": 37,
+   "hits": 95,
    "evidence": [
     {
-     "unit_id": "tmu-21e6fc5c-p003-u01",
+     "unit_id": "tmu-07ccb4d5-p003-u00",
      "page": 3,
-     "material": "文言语法：词类活用与特殊句式",
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
       "断句"
      ],
-     "len": 1081
+     "len": 1471
     },
     {
-     "unit_id": "tmu-8e4ae208-p001-u00",
-     "page": 1,
-     "material": "文言句式",
+     "unit_id": "tmu-156d6496-p003-u00",
+     "page": 3,
+     "material": "鉴赏诗歌语言（包含诗人风格特点）.docx",
      "anchors": [
       "断句"
      ],
-     "len": 123
+     "len": 1471
     }
    ]
   },
   {
    "topic": "诗词意象",
    "status": "COVERED_TRUSTED",
-   "hits": 4,
+   "hits": 91,
    "evidence": [
     {
-     "unit_id": "tmu-d216246d-p075-u02",
-     "page": 75,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-07ccb4d5-p001-u00",
+     "page": 1,
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
       "意境"
      ],
-     "len": 302
+     "len": 1325
     },
     {
-     "unit_id": "tmu-d216246d-p076-u01",
-     "page": 76,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-07ccb4d5-p002-u00",
+     "page": 2,
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
-      "意象"
+      "意境"
      ],
-     "len": 410
+     "len": 1281
     }
    ]
   },
   {
    "topic": "表现手法",
    "status": "COVERED_TRUSTED",
-   "hits": 18,
+   "hits": 124,
    "evidence": [
     {
-     "unit_id": "tmu-585249c3-p035-u00",
-     "page": 35,
-     "material": "高中语文通关宝典 阅读答题模板",
-     "anchors": [
-      "表现手法"
-     ],
-     "len": 543
-    },
-    {
-     "unit_id": "tmu-d216246d-p023-u01",
-     "page": 23,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-07ccb4d5-p001-u00",
+     "page": 1,
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
       "修辞"
      ],
-     "len": 1106
+     "len": 1325
+    },
+    {
+     "unit_id": "tmu-07ccb4d5-p002-u00",
+     "page": 2,
+     "material": "鉴赏诗歌语言.docx",
+     "anchors": [
+      "表现手法",
+      "修辞"
+     ],
+     "len": 1281
     }
    ]
   },
   {
    "topic": "思想情感",
    "status": "COVERED_TRUSTED",
-   "hits": 9,
+   "hits": 210,
    "evidence": [
     {
-     "unit_id": "tmu-585249c3-p021-u00",
-     "page": 21,
-     "material": "高中语文通关宝典 阅读答题模板",
+     "unit_id": "tmu-07ccb4d5-p001-u00",
+     "page": 1,
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
       "情感"
      ],
-     "len": 671
+     "len": 1325
     },
     {
-     "unit_id": "tmu-585249c3-p022-u00",
-     "page": 22,
-     "material": "高中语文通关宝典 阅读答题模板",
+     "unit_id": "tmu-07ccb4d5-p002-u00",
+     "page": 2,
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
       "情感"
      ],
-     "len": 781
+     "len": 1281
     }
    ]
   },
   {
    "topic": "病句辨析",
    "status": "COVERED_TRUSTED",
-   "hits": 7,
+   "hits": 36,
    "evidence": [
     {
      "unit_id": "tmu-21e6fc5c-p004-u00",
@@ -282,20 +274,20 @@
      "len": 1575
     },
     {
-     "unit_id": "tmu-d216246d-p053-u05",
-     "page": 53,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-33a4841e-p001-u00",
+     "page": 1,
+     "material": "第0节 病句.pdf",
      "anchors": [
       "病句"
      ],
-     "len": 235
+     "len": 150
     }
    ]
   },
   {
    "topic": "语句衔接排序",
    "status": "COVERED_TRUSTED",
-   "hits": 38,
+   "hits": 102,
    "evidence": [
     {
      "unit_id": "tmu-21e6fc5c-p005-u00",
@@ -307,88 +299,89 @@
      "len": 843
     },
     {
-     "unit_id": "tmu-585249c3-p039-u00",
-     "page": 39,
-     "material": "高中语文通关宝典 阅读答题模板",
+     "unit_id": "tmu-2c90b162-p001-u00",
+     "page": 1,
+     "material": "第9节 答案.pdf",
      "anchors": [
-      "衔接"
+      "排序"
      ],
-     "len": 728
+     "len": 902
     }
    ]
   },
   {
    "topic": "压缩扩展仿写",
    "status": "COVERED_TRUSTED",
-   "hits": 3,
+   "hits": 8,
    "evidence": [
     {
-     "unit_id": "tmu-d216246d-p070-u02",
-     "page": 70,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-81ec64f0-p005-u02",
+     "page": 5,
+     "material": "语言文字运用必备知识.docx",
      "anchors": [
-      "压缩语段"
+      "扩展语句"
      ],
-     "len": 336
+     "len": 435
     },
     {
-     "unit_id": "tmu-d216246d-p072-u00",
-     "page": 72,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-81ec64f0-p042-u00",
+     "page": 42,
+     "material": "语言文字运用必备知识.docx",
      "anchors": [
-      "压缩语段"
+      "仿写"
      ],
-     "len": 1101
+     "len": 1406
     }
    ]
   },
   {
    "topic": "语言得体",
    "status": "COVERED_TRUSTED",
-   "hits": 9,
+   "hits": 17,
    "evidence": [
     {
-     "unit_id": "tmu-d216246d-p053-u04",
-     "page": 53,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-65618bb4-p021-u00",
+     "page": 21,
+     "material": "08高考文学常识(1).pdf",
      "anchors": [
       "谦敬"
      ],
-     "len": 295
+     "len": 788
     },
     {
-     "unit_id": "tmu-d216246d-p087-u00",
-     "page": 87,
-     "material": "2025版 高中知识清单 语文 新教材版全国通用",
+     "unit_id": "tmu-6e6073df-p009-u00",
+     "page": 9,
+     "material": "2024年高考语文全国卷六大创新题型及其解析.docx",
      "anchors": [
       "得体"
      ],
-     "len": 167
+     "len": 304
     }
    ]
   },
   {
    "topic": "修辞",
    "status": "COVERED_TRUSTED",
-   "hits": 102,
+   "hits": 315,
    "evidence": [
     {
-     "unit_id": "tmu-21e6fc5c-p001-u01",
-     "page": 1,
-     "material": "文言语法：词类活用与特殊句式",
+     "unit_id": "tmu-07ccb4d5-p002-u00",
+     "page": 2,
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
-      "比喻"
+      "比喻",
+      "拟人"
      ],
-     "len": 984
+     "len": 1281
     },
     {
-     "unit_id": "tmu-585249c3-p006-u00",
+     "unit_id": "tmu-07ccb4d5-p006-u00",
      "page": 6,
-     "material": "高中语文通关宝典 阅读答题模板",
+     "material": "鉴赏诗歌语言.docx",
      "anchors": [
       "比喻"
      ],
-     "len": 684
+     "len": 1359
     }
    ]
   }

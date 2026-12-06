@@ -360,7 +360,8 @@ def run_windows_ocr(png_dir: Path, output: Path) -> dict[int, dict[str, Any]]:
 
 def extract_ocr_pdf(path: Path, pages: tuple[int, int], digest: str,
                     ocr_json: Path | None = None,
-                    allow_windows_ocr: bool = False) -> tuple[list[UnitDraft], dict[str, Any]]:
+                    allow_windows_ocr: bool = False,
+                    language: str = "zh") -> tuple[list[UnitDraft], dict[str, Any]]:
     import pymupdf
 
     origin = "ocr:windows_media_ocr"
@@ -406,7 +407,7 @@ def extract_ocr_pdf(path: Path, pages: tuple[int, int], digest: str,
         for idx, (head, block) in enumerate(_split_page(lines, fine=True)):
             body = "\n".join(block).strip()
             utype = _unit_type(block)
-            assessment = ocr_quality.assess(body, unit_type=utype)
+            assessment = ocr_quality.assess(body, unit_type=utype, language=language)
             uid = f"tmu-{digest[8:16]}-p{pno:03d}-u{idx:02d}"
             units.append(UnitDraft(
                 unit_id=uid, page=pno, unit_type=utype,
@@ -654,7 +655,8 @@ def ingest(pdf: Path, *, title: str, material_type: str, subject: str,
                     f"file_hash already belongs to {row[0]} but id would be {material_id}"
                 )
     units, stats = (
-        extract_ocr_pdf(pdf, pages, digest, ocr_json, allow_windows_ocr=allow_windows_ocr)
+        extract_ocr_pdf(pdf, pages, digest, ocr_json, allow_windows_ocr=allow_windows_ocr,
+                        language="en" if subject == "英语" else "zh")
         if use_ocr
         else extract_text_pdf(pdf, pages, digest)
     )

@@ -1,0 +1,1659 @@
+{
+ "summary": {
+  "scanned": 634,
+  "would_accept": 164,
+  "skipped": {
+   "formula_dense": 134,
+   "too_short": 37,
+   "insufficient_text": 204,
+   "low_prose_ratio": 75,
+   "low_text_quality": 2,
+   "numeric_dense": 16,
+   "formula_risk": 2
+  },
+  "applied": true,
+  "materials": 2
+ },
+ "changes": [
+  {
+   "unit_id": "tmu-75df765e-p015-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p020-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p024-u02",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p028-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p030-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p004-u02",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p010-u02",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p024-u03",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p033-u04",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p076-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p054-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p071-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p072-u07",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p073-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p081-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p003-u09",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p004-u07",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p006-u08",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p006-u09",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p006-u11",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p007-u04",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p007-u07",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p008-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p009-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p009-u04",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p010-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p010-u01",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p011-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p013-u06",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p014-u04",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p016-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p017-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p019-u01",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p019-u06",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p021-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p021-u03",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p022-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p022-u01",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p023-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p024-u01",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p025-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p025-u03",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p026-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p026-u01",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p027-u01",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p027-u07",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p029-u00",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p029-u02",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p029-u07",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p031-u04",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p031-u06",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p031-u11",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p032-u04",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p032-u06",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-75df765e-p033-u02",
+   "material_id": "lm-7badd4ba75df765e",
+   "title": "高中英语通关宝典 语法知识随身记",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p098-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p099-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p018-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p018-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p062-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p019-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p019-u08",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p020-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p021-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p021-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p021-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p023-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p023-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p024-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p024-u09",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p027-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p028-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p029-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p029-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p029-u07",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p029-u08",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p029-u09",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p030-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p030-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p030-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p031-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p031-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p032-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p032-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p033-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p034-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p035-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p035-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p036-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p036-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p036-u08",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p037-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p037-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p037-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p038-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p038-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p038-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p039-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p040-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p040-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p040-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p040-u07",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p041-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p042-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p042-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p043-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p044-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p046-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p049-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p050-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p051-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p052-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p052-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p053-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p053-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p053-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p054-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p054-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p055-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p055-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p057-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p057-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p058-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p058-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p058-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p058-u07",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p060-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p060-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p060-u07",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p061-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p061-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p065-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p066-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p066-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p066-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p066-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p066-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p067-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p067-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p067-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p067-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p068-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p068-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p068-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p069-u06",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p074-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p074-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p074-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p076-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p076-u05",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p079-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p079-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p080-u07",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p080-u10",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p084-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p085-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p087-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p089-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p091-u02",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p096-u03",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p096-u04",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p097-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p098-u01",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  },
+  {
+   "unit_id": "tmu-63e8d5ba-p099-u00",
+   "material_id": "lm-91e554f463e8d5ba",
+   "title": "2025版 高中知识清单 英语 新教材版全国通用",
+   "old": "ocr_auto_accepted",
+   "old_reason": "quality_checks_passed",
+   "new": "ocr_auto_accepted",
+   "new_reason": "quality_checks_passed",
+   "old_eligible": null
+  }
+ ]
+}

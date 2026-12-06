@@ -51,15 +51,15 @@
  "英语": {
   "materials": 17,
   "units": 680,
-  "eligible": 46,
+  "eligible": 210,
   "chunks": 1029,
-  "trusted": 46
+  "trusted": 210
  },
  "语文": {
-  "materials": 11,
-  "units": 817,
-  "eligible": 384,
-  "chunks": 1157,
-  "trusted": 384
+  "materials": 83,
+  "units": 2455,
+  "eligible": 1915,
+  "chunks": 3966,
+  "trusted": 1915
  }
 }

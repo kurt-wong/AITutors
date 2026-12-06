@@ -1,79 +1,87 @@
 {
  "subject": "英语",
- "eligible_units": 46,
+ "eligible_units": 210,
  "topics": [
   {
    "topic": "词类与句子成分",
    "status": "COVERED_TRUSTED",
-   "hits": 13,
+   "hits": 86,
    "evidence": [
     {
-     "unit_id": "tmu-63e8d5ba-p053-u05",
-     "page": 53,
+     "unit_id": "tmu-63e8d5ba-p018-u01",
+     "page": 18,
      "material": "2025版 高中知识清单 英语 新教材版全国通用",
-     "anchors": [
-      "名词",
-      "代词",
-      "冠词"
-     ],
-     "len": 159
-    },
-    {
-     "unit_id": "tmu-75df765e-p004-u09",
-     "page": 4,
-     "material": "高中英语通关宝典 语法知识随身记",
      "anchors": [
       "名词"
      ],
-     "len": 231
+     "len": 305
+    },
+    {
+     "unit_id": "tmu-63e8d5ba-p018-u02",
+     "page": 18,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "名词"
+     ],
+     "len": 381
     }
    ]
   },
   {
    "topic": "形容词副词",
    "status": "COVERED_TRUSTED",
-   "hits": 5,
+   "hits": 45,
    "evidence": [
     {
-     "unit_id": "tmu-63e8d5ba-p053-u05",
-     "page": 53,
+     "unit_id": "tmu-63e8d5ba-p029-u08",
+     "page": 29,
      "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
-      "形容词"
+      "形容词",
+      "副词"
      ],
-     "len": 159
+     "len": 248
     },
     {
-     "unit_id": "tmu-790bfe4a-p001-u00",
-     "page": 1,
-     "material": "褚老师一语道破定语从句",
+     "unit_id": "tmu-63e8d5ba-p036-u06",
+     "page": 36,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
-      "形容词"
+      "比较级"
      ],
-     "len": 195
+     "len": 621
     }
    ]
   },
   {
    "topic": "介词连词",
    "status": "COVERED_TRUSTED",
-   "hits": 1,
+   "hits": 33,
    "evidence": [
     {
-     "unit_id": "tmu-e99192b6-p001-u00",
-     "page": 1,
-     "material": "第20讲褚老师把脉英语不定式和动名词",
+     "unit_id": "tmu-63e8d5ba-p028-u04",
+     "page": 28,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
       "介词"
      ],
-     "len": 966
+     "len": 1049
+    },
+    {
+     "unit_id": "tmu-63e8d5ba-p029-u08",
+     "page": 29,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "介词"
+     ],
+     "len": 248
     }
    ]
   },
   {
    "topic": "时态",
    "status": "COVERED_TRUSTED",
-   "hits": 10,
+   "hits": 21,
    "evidence": [
     {
      "unit_id": "tmu-3e881b36-p001-u00",
@@ -99,116 +107,200 @@
   {
    "topic": "语态",
    "status": "COVERED_TRUSTED",
-   "hits": 5,
+   "hits": 15,
    "evidence": [
     {
-     "unit_id": "tmu-9554f439-p002-u00",
-     "page": 2,
-     "material": "第18讲褚老师把脉英语动词",
+     "unit_id": "tmu-63e8d5ba-p027-u02",
+     "page": 27,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
       "被动"
      ],
-     "len": 123
+     "len": 520
     },
     {
-     "unit_id": "tmu-a8b5976e-p001-u00",
-     "page": 1,
-     "material": "第19讲褚老师把脉英语语态-主动语态和被动语态",
+     "unit_id": "tmu-63e8d5ba-p029-u07",
+     "page": 29,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
-      "被动语态",
       "被动"
      ],
-     "len": 798
+     "len": 324
     }
    ]
   },
   {
    "topic": "非谓语动词",
    "status": "COVERED_TRUSTED",
-   "hits": 4,
+   "hits": 28,
    "evidence": [
     {
-     "unit_id": "tmu-d4e09dbc-p001-u00",
-     "page": 1,
-     "material": "褚老师大话现在进行时",
+     "unit_id": "tmu-63e8d5ba-p027-u02",
+     "page": 27,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
       "分词"
      ],
-     "len": 275
+     "len": 520
     },
     {
-     "unit_id": "tmu-e99192b6-p001-u00",
-     "page": 1,
-     "material": "第20讲褚老师把脉英语不定式和动名词",
+     "unit_id": "tmu-63e8d5ba-p028-u04",
+     "page": 28,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
-      "非谓语",
       "不定式",
       "动名词"
      ],
-     "len": 966
+     "len": 1049
     }
    ]
   },
   {
    "topic": "定语从句",
-   "status": "COVERED_PARTIAL",
-   "hits": 1,
+   "status": "COVERED_TRUSTED",
+   "hits": 10,
    "evidence": [
     {
-     "unit_id": "tmu-790bfe4a-p001-u00",
-     "page": 1,
-     "material": "褚老师一语道破定语从句",
+     "unit_id": "tmu-63e8d5ba-p061-u04",
+     "page": 61,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "关系代词"
+     ],
+     "len": 461
+    },
+    {
+     "unit_id": "tmu-63e8d5ba-p067-u00",
+     "page": 67,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
       "定语从句"
      ],
-     "len": 195
+     "len": 209
     }
    ]
   },
   {
    "topic": "名词性从句",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 10,
+   "evidence": [
+    {
+     "unit_id": "tmu-63e8d5ba-p053-u00",
+     "page": 53,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "主语从句"
+     ],
+     "len": 239
+    },
+    {
+     "unit_id": "tmu-63e8d5ba-p055-u03",
+     "page": 55,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "名词性从句"
+     ],
+     "len": 155
+    }
+   ]
   },
   {
    "topic": "状语从句",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 12,
+   "evidence": [
+    {
+     "unit_id": "tmu-63e8d5ba-p039-u00",
+     "page": 39,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "状语从句",
+      "条件状语"
+     ],
+     "len": 1852
+    },
+    {
+     "unit_id": "tmu-63e8d5ba-p067-u03",
+     "page": 67,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "状语从句"
+     ],
+     "len": 989
+    }
+   ]
   },
   {
    "topic": "虚拟语气",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 5,
+   "evidence": [
+    {
+     "unit_id": "tmu-63e8d5ba-p081-u00",
+     "page": 81,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "虚拟语气"
+     ],
+     "len": 1846
+    },
+    {
+     "unit_id": "tmu-75df765e-p021-u03",
+     "page": 21,
+     "material": "高中英语通关宝典 语法知识随身记",
+     "anchors": [
+      "虚拟语气"
+     ],
+     "len": 382
+    }
+   ]
   },
   {
    "topic": "主谓一致",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
-  },
-  {
-   "topic": "倒装强调省略",
    "status": "COVERED_TRUSTED",
    "hits": 1,
    "evidence": [
     {
-     "unit_id": "tmu-e99192b6-p002-u00",
-     "page": 2,
-     "material": "第20讲褚老师把脉英语不定式和动名词",
+     "unit_id": "tmu-75df765e-p014-u04",
+     "page": 14,
+     "material": "高中英语通关宝典 语法知识随身记",
+     "anchors": [
+      "主谓一致"
+     ],
+     "len": 1250
+    }
+   ]
+  },
+  {
+   "topic": "倒装强调省略",
+   "status": "COVERED_TRUSTED",
+   "hits": 15,
+   "evidence": [
+    {
+     "unit_id": "tmu-63e8d5ba-p034-u05",
+     "page": 34,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
+     "anchors": [
+      "倒装"
+     ],
+     "len": 405
+    },
+    {
+     "unit_id": "tmu-63e8d5ba-p041-u00",
+     "page": 41,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
       "省略"
      ],
-     "len": 873
+     "len": 1996
     }
    ]
   },
   {
    "topic": "语法辨析",
    "status": "COVERED_TRUSTED",
-   "hits": 2,
+   "hits": 23,
    "evidence": [
     {
      "unit_id": "tmu-63e8d5ba-p009-u00",
@@ -220,24 +312,19 @@
      "len": 258
     },
     {
-     "unit_id": "tmu-98f30f74-p002-u00",
-     "page": 2,
-     "material": "听褚老师讲神马是形容词和副词",
+     "unit_id": "tmu-63e8d5ba-p020-u00",
+     "page": 20,
+     "material": "2025版 高中知识清单 英语 新教材版全国通用",
      "anchors": [
+      "辨析",
       "易混"
      ],
-     "len": 628
+     "len": 1440
     }
    ]
   }
  ],
- "covered_trusted": 8,
- "covered_partial": 1,
- "not_found": 4,
- "trusted_content_note": {
-  "eligible_units": 5,
-  "total_units": 635,
-  "status": "PRESENT_UNTRUSTED",
-  "note": "仅 5 个 eligible 单元（封面/目录/说明）；语法正文未通过质量门禁"
- }
+ "covered_trusted": 13,
+ "covered_partial": 0,
+ "not_found": 0
 }
