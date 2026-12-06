@@ -104,6 +104,17 @@ def find_gold(subject: str, anchors: list[str]) -> list[dict]:
     return out
 
 
+def mrr_standard(rows) -> float:
+    ans = [x for x in rows if x["gold_grade"] != "NO_EVIDENCE"]
+    return round(sum((1.0 / x["gold_rank"] if x["gold_rank"] else 0.0)
+                     for x in ans) / max(1, len(ans)), 4)
+
+
+def mrr_hit_only(rows) -> float:
+    hit = [x for x in rows if x["gold_rank"]]
+    return round(sum(1.0 / x["gold_rank"] for x in hit) / max(1, len(hit)), 4)
+
+
 def main() -> int:
     rows = []
     qid = 0
@@ -159,20 +170,33 @@ def main() -> int:
                "no_evidence": sum(1 for x in results if x["gold_grade"] == "NO_EVIDENCE"),
                "recall1": m("recall1"), "recall5": m("recall5"),
                "recall10": m("recall10"),
-               "mrr": round(sum((1 / x["gold_rank"]) for x in results
-                                if x["gold_rank"]) / max(1, sum(1 for x in results if x["gold_rank"])), 4),
+               "mrr": mrr_standard(results),
+               "mrr_hit_only": mrr_hit_only(results),
+               "mrr_denominator": sum(1 for x in results if x["gold_grade"] != "NO_EVIDENCE"),
                "subject_leak": sum(len(x["leak_subject"]) for x in results),
                "untrusted_leak": sum(len(x["leak_untrusted"]) for x in results),
                "per_subject_recall5": {s: m("recall5", s)
                                        for s in sorted({x["subject"] for x in results})}}
     OUT = HERE / "evaluation"
     OUT.mkdir(parents=True, exist_ok=True)
+    import hashlib
+    from datetime import datetime, timezone
+    gold_text = "\n".join(json.dumps(x, ensure_ascii=False) for x in gold_rows) + "\n"
+    import uuid
+    run_meta = {"run_id": "scq-" + uuid.uuid4().hex[:12],
+                "run_at": datetime.now(timezone.utc).isoformat(),
+                "gold_path": str(OUT / "gold_120.jsonl"),
+                "gold_sha256": hashlib.sha256(gold_text.encode("utf-8")).hexdigest(),
+                "gold_version": "gold_120_v2",
+                "queries": len(results),
+                "answerable": sum(1 for x in results if x["gold_grade"] != "NO_EVIDENCE"),
+                "no_evidence": sum(1 for x in results if x["gold_grade"] == "NO_EVIDENCE")}
     (OUT / "gold_120.jsonl").write_text(
         "\n".join(json.dumps(x, ensure_ascii=False) for x in gold_rows) + "\n",
         encoding="utf-8")
     (OUT / "retrieval_baseline.json").write_text(
-        json.dumps({"metrics": metrics, "results": results}, ensure_ascii=False, indent=1),
-        encoding="utf-8")
+        json.dumps({"run": run_meta, "metrics": metrics, "results": results},
+                   ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(metrics, ensure_ascii=True))
     return 0
 

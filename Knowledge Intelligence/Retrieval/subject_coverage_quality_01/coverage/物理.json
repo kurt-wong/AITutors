@@ -1,83 +1,79 @@
 {
  "subject": "物理",
- "eligible_units": 379,
+ "eligible_units": 493,
  "topics": [
   {
    "topic": "运动学",
    "status": "COVERED_TRUSTED",
-   "hits": 92,
+   "hits": 122,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p007-u02",
-     "page": 7,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-1202ec84-p002-u00",
+     "page": 2,
+     "material": "新高考高中物理题型训练（人教版选修三）专题3.1 功、热和内能的改变（解析版）",
      "anchors": [
-      "匀变速",
       "加速度"
      ],
-     "len": 188
+     "len": 1214
     },
     {
-     "unit_id": "tmu-67ef26de-p007-u03",
+     "unit_id": "tmu-16366152-p007-u00",
      "page": 7,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "material": "新高考高中物理题型训练（人教版选修三）专题1.1 分子动理论的基本内容（解析版）",
      "anchors": [
-      "匀变速"
+      "加速度"
      ],
-     "len": 205
+     "len": 1242
     }
    ]
   },
   {
    "topic": "牛顿定律",
    "status": "COVERED_TRUSTED",
-   "hits": 25,
+   "hits": 27,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p007-u06",
-     "page": 7,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-1202ec84-p002-u00",
+     "page": 2,
+     "material": "新高考高中物理题型训练（人教版选修三）专题3.1 功、热和内能的改变（解析版）",
      "anchors": [
-      "牛顿第三定律"
-     ],
-     "len": 197
-    },
-    {
-     "unit_id": "tmu-67ef26de-p007-u09",
-     "page": 7,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
-     "anchors": [
-      "牛顿第一定律",
       "牛顿第二定律"
      ],
-     "len": 201
+     "len": 1214
+    },
+    {
+     "unit_id": "tmu-16366152-p007-u00",
+     "page": 7,
+     "material": "新高考高中物理题型训练（人教版选修三）专题1.1 分子动理论的基本内容（解析版）",
+     "anchors": [
+      "牛顿第二定律"
+     ],
+     "len": 1242
     }
    ]
   },
   {
    "topic": "功与能",
    "status": "COVERED_TRUSTED",
-   "hits": 22,
+   "hits": 58,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p008-u07",
-     "page": 8,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-1202ec84-p001-u00",
+     "page": 1,
+     "material": "新高考高中物理题型训练（人教版选修三）专题3.1 功、热和内能的改变（解析版）",
      "anchors": [
-      "机械能守恒"
-     ],
-     "len": 165
-    },
-    {
-     "unit_id": "tmu-67ef26de-p009-u00",
-     "page": 9,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
-     "anchors": [
-      "动能定理",
-      "机械能守恒",
       "功"
      ],
-     "len": 327
+     "len": 1055
+    },
+    {
+     "unit_id": "tmu-1202ec84-p002-u00",
+     "page": 2,
+     "material": "新高考高中物理题型训练（人教版选修三）专题3.1 功、热和内能的改变（解析版）",
+     "anchors": [
+      "功"
+     ],
+     "len": 1214
     }
    ]
   },
@@ -135,8 +131,17 @@
   {
    "topic": "恒定电流",
    "status": "COVERED_TRUSTED",
-   "hits": 10,
+   "hits": 12,
    "evidence": [
+    {
+     "unit_id": "tmu-2b47e009-p006-u00",
+     "page": 6,
+     "material": "新高考高中物理题型训练（人教版选修一）专题2.2 单摆测重力加速度、受迫振动、共振（教师版）",
+     "anchors": [
+      "电阻"
+     ],
+     "len": 1356
+    },
     {
      "unit_id": "tmu-67ef26de-p009-u05",
      "page": 9,
@@ -145,15 +150,6 @@
       "电阻"
      ],
      "len": 222
-    },
-    {
-     "unit_id": "tmu-67ef26de-p010-u00",
-     "page": 10,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
-     "anchors": [
-      "电阻"
-     ],
-     "len": 40
     }
    ]
   },
@@ -211,76 +207,79 @@
   {
    "topic": "振动与波",
    "status": "COVERED_TRUSTED",
-   "hits": 11,
+   "hits": 59,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p010-u04",
-     "page": 10,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-2b47e009-p007-u00",
+     "page": 7,
+     "material": "新高考高中物理题型训练（人教版选修一）专题2.2 单摆测重力加速度、受迫振动、共振（教师版）",
      "anchors": [
-      "机械波"
+      "简谐运动"
      ],
-     "len": 238
+     "len": 1250
     },
     {
-     "unit_id": "tmu-67ef26de-p010-u06",
-     "page": 10,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-2bbb0c0a-p004-u00",
+     "page": 4,
+     "material": "新高考高中物理题型训练（人教版选修一）专题4.6 光的偏振 激光（教师版）",
      "anchors": [
-      "机械波"
+      "波长"
      ],
-     "len": 245
+     "len": 1200
     }
    ]
   },
   {
    "topic": "光学",
    "status": "COVERED_TRUSTED",
-   "hits": 6,
+   "hits": 53,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p011-u00",
-     "page": 11,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
-     "anchors": [
-      "折射",
-      "干涉"
-     ],
-     "len": 286
-    },
-    {
-     "unit_id": "tmu-67ef26de-p011-u01",
-     "page": 11,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-2bbb0c0a-p001-u00",
+     "page": 1,
+     "material": "新高考高中物理题型训练（人教版选修一）专题4.6 光的偏振 激光（教师版）",
      "anchors": [
       "折射"
      ],
-     "len": 57
+     "len": 1261
+    },
+    {
+     "unit_id": "tmu-2bbb0c0a-p002-u00",
+     "page": 2,
+     "material": "新高考高中物理题型训练（人教版选修一）专题4.6 光的偏振 激光（教师版）",
+     "anchors": [
+      "折射"
+     ],
+     "len": 1285
     }
    ]
   },
   {
    "topic": "热学",
    "status": "COVERED_TRUSTED",
-   "hits": 8,
+   "hits": 40,
    "evidence": [
     {
-     "unit_id": "tmu-67ef26de-p012-u06",
-     "page": 12,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-1202ec84-p001-u00",
+     "page": 1,
+     "material": "新高考高中物理题型训练（人教版选修三）专题3.1 功、热和内能的改变（解析版）",
      "anchors": [
+      "热力学",
+      "理想气体",
       "内能"
      ],
-     "len": 178
+     "len": 1055
     },
     {
-     "unit_id": "tmu-67ef26de-p013-u00",
-     "page": 13,
-     "material": "2025版 高中知识清单 物理 新教材版全国通用",
+     "unit_id": "tmu-1202ec84-p002-u00",
+     "page": 2,
+     "material": "新高考高中物理题型训练（人教版选修三）专题3.1 功、热和内能的改变（解析版）",
      "anchors": [
-      "理想气体"
+      "热力学",
+      "理想气体",
+      "内能"
      ],
-     "len": 198
+     "len": 1214
     }
    ]
   },

@@ -1,11 +1,11 @@
 {
  "subject": "生物",
- "eligible_units": 152,
+ "eligible_units": 186,
  "topics": [
   {
    "topic": "分子组成",
    "status": "COVERED_TRUSTED",
-   "hits": 32,
+   "hits": 43,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p019-u01",
@@ -32,7 +32,7 @@
   {
    "topic": "细胞结构",
    "status": "COVERED_TRUSTED",
-   "hits": 29,
+   "hits": 33,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p019-u05",
@@ -57,7 +57,7 @@
   {
    "topic": "细胞代谢",
    "status": "COVERED_TRUSTED",
-   "hits": 52,
+   "hits": 67,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p023-u03",
@@ -82,7 +82,7 @@
   {
    "topic": "遗传与变异",
    "status": "COVERED_TRUSTED",
-   "hits": 39,
+   "hits": 62,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p018-u00",
@@ -108,7 +108,7 @@
   {
    "topic": "细胞生命历程",
    "status": "COVERED_TRUSTED",
-   "hits": 9,
+   "hits": 17,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p018-u00",
@@ -133,7 +133,7 @@
   {
    "topic": "稳态与调节",
    "status": "COVERED_TRUSTED",
-   "hits": 4,
+   "hits": 6,
    "evidence": [
     {
      "unit_id": "tmu-9889925a-p020-u00",
@@ -145,20 +145,20 @@
      "len": 148
     },
     {
-     "unit_id": "tmu-pvl16-8ae0f28e-p031-u02",
-     "page": 31,
-     "material": "高中生物通关宝典：高中生物基础知识随身记",
+     "unit_id": "tmu-a4ce2f42-p002-u00",
+     "page": 2,
+     "material": "专题10 生物技术工程（解析版）",
      "anchors": [
-      "内环境"
+      "免疫"
      ],
-     "len": 194
+     "len": 1444
     }
    ]
   },
   {
    "topic": "生物与环境",
    "status": "COVERED_TRUSTED",
-   "hits": 10,
+   "hits": 26,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p019-u01",
@@ -185,7 +185,7 @@
   {
    "topic": "生物进化",
    "status": "COVERED_TRUSTED",
-   "hits": 2,
+   "hits": 9,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p056-u02",
@@ -197,34 +197,43 @@
      "len": 523
     },
     {
-     "unit_id": "tmu-pvl16-8ae0f28e-p043-u01",
-     "page": 43,
-     "material": "高中生物通关宝典：高中生物基础知识随身记",
+     "unit_id": "tmu-de5d8e30-p001-u00",
+     "page": 1,
+     "material": "专题06 生物的变异和进化（解析版）",
      "anchors": [
       "进化"
      ],
-     "len": 386
+     "len": 1144
     }
    ]
   },
   {
    "topic": "生物技术",
-   "status": "COVERED_PARTIAL",
-   "hits": 1,
+   "status": "COVERED_TRUSTED",
+   "hits": 8,
    "evidence": [
     {
-     "unit_id": "tmu-pvl16-8ae0f28e-p046-u03",
-     "page": 46,
-     "material": "高中生物通关宝典：高中生物基础知识随身记",
+     "unit_id": "tmu-a4ce2f42-p001-u00",
+     "page": 1,
+     "material": "专题10 生物技术工程（解析版）",
      "anchors": [
       "基因工程"
      ],
-     "len": 124
+     "len": 1423
+    },
+    {
+     "unit_id": "tmu-a4ce2f42-p008-u00",
+     "page": 8,
+     "material": "专题10 生物技术工程（解析版）",
+     "anchors": [
+      "基因工程"
+     ],
+     "len": 1295
     }
    ]
   }
  ],
- "covered_trusted": 8,
- "covered_partial": 1,
+ "covered_trusted": 9,
+ "covered_partial": 0,
  "not_found": 0
 }

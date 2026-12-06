@@ -35,18 +35,18 @@
   "trusted": 409
  },
  "物理": {
-  "materials": 5,
-  "units": 941,
-  "eligible": 379,
-  "chunks": 1171,
-  "trusted": 379
+  "materials": 20,
+  "units": 1056,
+  "eligible": 493,
+  "chunks": 1403,
+  "trusted": 493
  },
  "生物": {
-  "materials": 4,
-  "units": 996,
-  "eligible": 152,
-  "chunks": 1211,
-  "trusted": 152
+  "materials": 7,
+  "units": 1030,
+  "eligible": 186,
+  "chunks": 1289,
+  "trusted": 186
  },
  "英语": {
   "materials": 17,

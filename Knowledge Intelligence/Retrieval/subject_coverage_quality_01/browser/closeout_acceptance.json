@@ -1,0 +1,100 @@
+[
+ {
+  "subject": "数学",
+  "query": "如何判断函数的单调性？",
+  "send": "sent",
+  "ok": true,
+  "completion": "stable",
+  "footer": false,
+  "expansion": false,
+  "ai": false,
+  "source_lines": [],
+  "mode": "unknown"
+ },
+ {
+  "subject": "物理",
+  "query": "光的折射定律是什么？",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": true,
+  "expansion": true,
+  "ai": false,
+  "source_lines": [
+   "来源： [S1] 教辅《新高考高中物理题型训练（人教版选修一）专题4.1 光的折射（教师版）》 章节=专题4.1 光的折射 unit tmu-61dfc6f3-p003-u00 PDF页 3 [S2] 教辅《新高考高中物理题型训练（人教版选修一）专题4.1 光的折射（教师版）》 章节=专题4.1 光",
+   "相关拓展（非答案依据，仅供延伸学习）： [R1] 教辅《新高考高中物理题型训练（人教版选修一）专题4.2 全反射（教师版）》 PDF页 9 — 点，图乙为图甲中ABC面的正视图，三棱镜对该单色光的折射率为，只考虑由DE直接射"
+  ],
+  "mode": "grounded"
+ },
+ {
+  "subject": "化学",
+  "query": "氧化还原反应的本质是什么？",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": true,
+  "expansion": false,
+  "ai": false,
+  "source_lines": [
+   "来源： [S1] 教辅《备战2025高考 化学知识串讲》 章节= unit tmu-8ffaf237-p062-u00 PDF页 62 [S2] 教辅《2026高考化学知识点考点归纳总专题》 章节= unit tmu-7c44ea4a-p095-u00 PDF页 95 [S3] 教辅《2026高考化"
+  ],
+  "mode": "grounded"
+ },
+ {
+  "subject": "生物",
+  "query": "光合作用的光反应和暗反应是什么？",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": true,
+  "expansion": true,
+  "ai": false,
+  "source_lines": [
+   "来源： [S1] 教辅《2025版 高中知识清单 生物 新教材版全国通用》 章节= unit tmu-3c987823-p099-u04 PDF页 99 [S2] 教辅《2025版 高中知识清单 生物 新教材版全国通用》 章节= unit tmu-3c987823-p096-u09 PDF页 96 ",
+   "相关拓展（非答案依据，仅供延伸学习）： [R1] 教辅《2025版 高中知识清单 生物 新教材版全国通用》 PDF页 97 — 1. 遗传特性 [R2] 教辅《2025版 高中知识清单 生物 新教材版全国通用》 PDF页 99 — 4. 缺水影响植物体内光合产物的运输，使光合产物在叶片中积累而抑制光"
+  ],
+  "mode": "grounded"
+ },
+ {
+  "subject": "语文",
+  "query": "病句辨析的常见方法是什么？",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": false,
+  "expansion": true,
+  "ai": true,
+  "source_lines": [],
+  "mode": "ai_generated"
+ },
+ {
+  "subject": "英语",
+  "query": "虚拟语气在if从句中怎么用？",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": true,
+  "expansion": true,
+  "ai": false,
+  "source_lines": [
+   "来源： [S1] 教辅《高中英语通关宝典 语法知识随身记》 章节= unit tmu-75df765e-p024-u03 PDF页 24 [S2] 教辅《2025版 高中知识清单 英语 新教材版全国通用》 章节= unit tmu-63e8d5ba-p081-u00 PDF页 81 [S3] 教辅《",
+   "相关拓展（非答案依据，仅供延伸学习）： [R1] 教辅《高中英语通关宝典 语法知识随身记》 PDF页 22 — 3. may, might [R2] 教辅《2025版 高中知识清单 英语 新教材版全国通用》 PDF页 39 — b. 表示义务、职责，意为“应当，应该”。 [R3] 教辅《2025版 "
+  ],
+  "mode": "grounded"
+ },
+ {
+  "subject": "政治",
+  "query": "人民代表大会制度的基本内容是什么？",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": true,
+  "expansion": true,
+  "ai": false,
+  "source_lines": [
+   "来源： [S1] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p019-u00 PDF页 19 [S2] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 章节= unit tmu-0cfa60b1-p009-u00 PDF页 9 [",
+   "相关拓展（非答案依据，仅供延伸学习）： [R1] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 PDF页 54 — 2. 地位及作用：公有制经济是社会主义经济制度的基础，为国家建设、国防安全、人民 [R2] 教辅《2025版 高中知识清单 政治 新教材版全国通用》 PDF页 84 — 3"
+  ],
+  "mode": "grounded"
+ }
+]

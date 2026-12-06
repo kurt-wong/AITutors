@@ -6,9 +6,21 @@
  "objects": [
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-006a0b4ede5d8e30/original.pdf",
+   "bytes": 203771,
+   "sha256": "006a0b4ede5d8e30d5938c991af0274614a5a5e6222b5a6b08c20198bf990a05"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-036724acca6ee0e8/original.pdf",
    "bytes": 414992,
    "sha256": "036724acca6ee0e86dce3974a7d9af475a23c4b60bcd28392578a13fbcf4611e"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-03aab0cf2bbb0c0a/original.pdf",
+   "bytes": 130917,
+   "sha256": "03aab0cf2bbb0c0ad6e460f9028bca5ad40f15c848f6a0f75d7c7f131e8e00c2"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -84,6 +96,12 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-1c4bebaf2b47e009/original.pdf",
+   "bytes": 163895,
+   "sha256": "1c4bebaf2b47e0095ef3020501eba67cfb8e58be8bc7e71f33230ac3bd2f8f30"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-21193115655b8811/original.pdf",
    "bytes": 3537084,
    "sha256": "21193115655b881128d3bf4da5a45984a89e05d45c14ef9084c26c9b60527215"
@@ -111,6 +129,12 @@
    "key": "materials/lm-25ba1dd77b522d00/original.pdf",
    "bytes": 2075777,
    "sha256": "25ba1dd77b522d00a41a3ecd87c836e9a7a5b53bef30905d7cced5ee4d727bd2"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-26f2664fbe2a5e70/original.pdf",
+   "bytes": 150234,
+   "sha256": "26f2664fbe2a5e7034e9f329d222914851d416173e310c26ba96a6b8eedcf16b"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -204,6 +228,12 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-46fdb0d575b6283d/original.pdf",
+   "bytes": 129514,
+   "sha256": "46fdb0d575b6283d7ddad17d203d307761119bcc901ceb3d80b14953a5e8d9b8"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-49c713c1b83db41d/original.pdf",
    "bytes": 411421,
    "sha256": "49c713c1b83db41d1c030bc9e3e0f8f7a24d3b5c8edb54de5d06b4965146694f"
@@ -267,6 +297,12 @@
    "key": "materials/lm-55c0a5b3ad996c7f/original.pdf",
    "bytes": 141683,
    "sha256": "55c0a5b3ad996c7f818af92c11126f8946c3448a34a0334c9d5a07b81f2694c0"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-5702d7b11202ec84/original.pdf",
+   "bytes": 144448,
+   "sha256": "5702d7b11202ec84289a372b0741122de4d92c6ac3f950695379403bdde0ff03"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -336,6 +372,18 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-69cd47a361dfc6f3/original.pdf",
+   "bytes": 155075,
+   "sha256": "69cd47a361dfc6f3600b66826205b78626c701f8ac63c78adc97ab48f7400c53"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-6b89aed316366152/original.pdf",
+   "bytes": 163053,
+   "sha256": "6b89aed316366152908443ece2a30c110828640ec631d1175f73328ea15e0202"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-6be8ed2cb3f46223/original.pdf",
    "bytes": 148986,
    "sha256": "6be8ed2cb3f462232368124ff021b93740ee141b8fb5d37a35dc2db8a011cbd8"
@@ -360,9 +408,21 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-70f6dee4d40e8ffc/original.pdf",
+   "bytes": 139207,
+   "sha256": "70f6dee4d40e8ffcfa9fc52f263a2b404c624dc0303f568dae3cec88e97b46de"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-73725575ce871555/original.pdf",
    "bytes": 106118,
    "sha256": "73725575ce871555dceacbede4e83cb65ee2062afdf361e3ed6e9757a7494393"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-73b37ffa92a787d2/original.pdf",
+   "bytes": 110882,
+   "sha256": "73b37ffa92a787d20614c5bfd9070492cf56d143b97c4cade750f796e974d24b"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -387,6 +447,12 @@
    "key": "materials/lm-77ea71e1d4e09dbc/original.pdf",
    "bytes": 249068,
    "sha256": "77ea71e1d4e09dbc166f26609b133abeefbfe486661a5201357b469f589be289"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-790f9feca4ce2f42/original.pdf",
+   "bytes": 181941,
+   "sha256": "790f9feca4ce2f42965136ca77e60913d3a1faa653ec8be14cd02087535f8537"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -486,6 +552,12 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-9489fb86c44bb936/original.pdf",
+   "bytes": 151554,
+   "sha256": "9489fb86c44bb93655e193ac06ec9e745ba2616ceb0fdb044838df508ee6b848"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-9510d4b260bb7e9a/original.pdf",
    "bytes": 138724,
    "sha256": "9510d4b260bb7e9a0327bb20e61984f37d3ded1e81b52e2b48ef4e2c4721f03b"
@@ -513,6 +585,12 @@
    "key": "materials/lm-9c7df31d6e6073df/original.pdf",
    "bytes": 371303,
    "sha256": "9c7df31d6e6073df213aeb43188b990c12faf6e485c0105fd633c130cf6eac26"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-9f349b253e094adb/original.pdf",
+   "bytes": 113070,
+   "sha256": "9f349b253e094adbaa6afb65219590282ab550fca701d1c81f93d730e41393a3"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -546,6 +624,12 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-a7db5d869ef3d928/original.pdf",
+   "bytes": 142323,
+   "sha256": "a7db5d869ef3d928b8ef13e5761f830eb9533b90e7f7e2a99e79a9ffcab80633"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-abf7c6c16b2a7e00/original.pdf",
    "bytes": 839225,
    "sha256": "abf7c6c16b2a7e00985e342ef6e7aabc67ad6cabc5eeeba3a73d8859a403ee31"
@@ -570,6 +654,12 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-afcfcb9ff122fd85/original.pdf",
+   "bytes": 148612,
+   "sha256": "afcfcb9ff122fd85238c1f50cf35c028bb9415c5f3e6bf6f6dd3562df610187a"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-b08713dfba0842f2/original.pdf",
    "bytes": 1522311,
    "sha256": "b08713dfba0842f222ef17d594b6e4b7ea5b6f267546590953168daf4db5bc9d"
@@ -585,6 +675,12 @@
    "key": "materials/lm-b10260ccf84173a1/original.pdf",
    "bytes": 436842,
    "sha256": "b10260ccf84173a133fab637af1f90aeba3c6b309079efc464d56530b272672f"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-b11cad27f01d30fe/original.pdf",
+   "bytes": 143164,
+   "sha256": "b11cad27f01d30feeb746940715cb8d0db237445ccbd88fd30fce4b3efd9fcc3"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -633,6 +729,12 @@
    "key": "materials/lm-c3ffec92f61e742c/original.pdf",
    "bytes": 705643,
    "sha256": "c3ffec92f61e742c241a963ef740b714ab05eb2751ca86ab4c1bb1b830136241"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-c41e0ee9e37b4fec/original.pdf",
+   "bytes": 208619,
+   "sha256": "c41e0ee9e37b4fec4b31eede509a80f7fb658db1060b07a1ec101b3f1a37bb7c"
   },
   {
    "bucket": "aitutors-learning-materials",
@@ -702,6 +804,12 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-f40763a12feec48d/original.pdf",
+   "bytes": 104097,
+   "sha256": "f40763a12feec48d9ddfe0f24d7d3463e0e14f549e5353180250d5cffbba8f23"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-f43e38b8099c2cd7/original.pdf",
    "bytes": 376353,
    "sha256": "f43e38b8099c2cd74b52f579eb11e62efd603c2cf7aa5dbecaa88b830ede02f9"
@@ -761,7 +869,7 @@
    "sha256": "cb268f51b54ac817593cb19c794a876f5a0ce783e7e3d9acec74a0a57fd46a8b"
   }
  ],
- "learning_materials_objects": 124,
- "matched_db_hash": 123,
- "match_ratio": "123/124"
+ "learning_materials_objects": 142,
+ "matched_db_hash": 141,
+ "match_ratio": "141/142"
 }
