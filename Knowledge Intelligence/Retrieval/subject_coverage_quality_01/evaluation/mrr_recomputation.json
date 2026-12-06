@@ -1,0 +1,38 @@
+{
+ "retrieval_before_fix.json": {
+  "recall1": 0.7253,
+  "recall5": 0.8022,
+  "mrr_std": 0.7564,
+  "mrr_hit_only": 0.9429,
+  "denom": 91,
+  "english_r5": 0.0,
+  "chinese_r5": 0.4
+ },
+ "retrieval_after_fix.json": {
+  "recall1": 0.8132,
+  "recall5": 0.9011,
+  "mrr_std": 0.8498,
+  "mrr_hit_only": 0.9431,
+  "denom": 91,
+  "english_r5": 0.3333,
+  "chinese_r5": 0.5
+ },
+ "retrieval_after_content.json": {
+  "recall1": 0.8085,
+  "recall5": 0.9043,
+  "mrr_std": 0.8493,
+  "mrr_hit_only": 0.9392,
+  "denom": 94,
+  "english_r5": 0.3333,
+  "chinese_r5": 0.6154
+ },
+ "retrieval_after_english.json": {
+  "recall1": 0.7981,
+  "recall5": 0.8846,
+  "mrr_std": 0.8349,
+  "mrr_hit_only": 0.9438,
+  "denom": 104,
+  "english_r5": 0.6154,
+  "chinese_r5": 0.6154
+ }
+}

@@ -16,7 +16,7 @@
   "recall1": 0.7981,
   "recall5": 0.8846,
   "recall10": 0.8846,
-  "mrr": 0.9438,
+  "mrr": 0.8349,
   "subject_leak": 0,
   "untrusted_leak": 0,
   "per_subject_recall5": {
@@ -29,7 +29,9 @@
    "生物": 1.0,
    "英语": 0.6154,
    "语文": 0.6154
-  }
+  },
+  "mrr_hit_only": 0.9438,
+  "mrr_denominator": 104
  },
  "results": [
   {
