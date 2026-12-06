@@ -6,32 +6,7 @@
  },
  {
   "subject": "物理",
-  "topic": "恒定电流",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "物理",
-  "topic": "振动与波",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "物理",
   "topic": "光学",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "物理",
-  "topic": "热学",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "生物",
-  "topic": "生物技术",
-  "status": "NOT_FOUND"
- },
- {
-  "subject": "政治",
-  "topic": "人民代表大会制度具体内容",
   "status": "NOT_FOUND"
  }
 ]

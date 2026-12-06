@@ -421,7 +421,8 @@ def extract_ocr_pdf(path: Path, pages: tuple[int, int], digest: str,
     doc = pymupdf.open(path)
     total_pages = doc.page_count
     doc.close()
-    return units, {"page_count": total_pages, "processed_pages": list(pages),
+    return units, {"page_count": total_pages,
+                   "processed_pages": list(pages) if pages else [1, total_pages],
                    "ocr_chars": total_chars, "pages_ocr": len(ocr)}
 
 

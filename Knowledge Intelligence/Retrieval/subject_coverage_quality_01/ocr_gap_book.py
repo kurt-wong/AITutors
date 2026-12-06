@@ -56,6 +56,33 @@ def main() -> int:
     pages = pymupdf.open(pdf).page_count
     ocr_json = outdir / f"{raw.stem}-ocr.json"
     meta = api.raw_to_ocr_json(raw, ocr_json, expected_pages=pages)
+    # OCR-first import: create the base material row + MinIO object first.
+    import hashlib
+    from ki import material_library
+    digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
+    mid = f"lm-{digest[:16]}"
+    with material_library.connect() as c:
+        cur = c.cursor()
+        cur.execute("select 1 from learning_materials.material where material_id=%s", (mid,))
+        exists = bool(cur.fetchone()); cur.close()
+    if not exists:
+        s3 = material_library._minio()
+        key = f"materials/{mid}/original.pdf"
+        with pdf.open("rb") as f:
+            s3.upload_fileobj(f, "aitutors-learning-materials", key,
+                              ExtraArgs={"ContentType": "application/pdf"})
+        import psycopg2
+        with material_library.connect() as c:
+            cur = c.cursor()
+            cur.execute("""insert into learning_materials.material
+              (material_id,title,material_type,subject,grade,edition,source_file_id,file_hash,
+               visibility,processing_status,bucket,object_key,page_count,pdf_page_start,pdf_page_end,
+               chapter,version_group,version_label)
+              values (%s,%s,'knowledge_notes',%s,'高中','通关宝典',%s,%s,'private','processed',
+                      'aitutors-learning-materials',%s,%s,1,%s,%s,%s,'')""",
+              (mid, title, subject, f"p2-src-{digest[:16]}", digest, key, pages, pages,
+               subject, digest[:16]))
+            c.commit(); cur.close()
     r = mi.ingest(pdf, title=title, material_type="knowledge_notes", subject=subject,
                   grade="高中", edition="通关宝典", chapter=subject, use_ocr=True,
                   ocr_json=ocr_json, ocr_run_id=res["job_id"],

@@ -7,7 +7,7 @@ from pathlib import Path
 BASE = Path(r"D:\Project\AITutors\Knowledge Intelligence\Retrieval\subject_coverage_quality_01")
 summ = json.loads((BASE / "inventory/subject_inventory_summary.json").read_text(encoding="utf-8"))
 tot = {k: sum(v[k] for v in summ.values()) for k in ("materials", "units", "eligible", "chunks")}
-m = json.loads((BASE / "evaluation/retrieval_after_chinese.json").read_text(encoding="utf-8"))["metrics"]
+m = json.loads((BASE / "evaluation/retrieval_after_ocr.json").read_text(encoding="utf-8"))["metrics"]
 ba = json.loads((BASE / "evaluation/before_after_metrics.json").read_text(encoding="utf-8"))
 eng = json.loads((BASE / "inventory/english_reclassification.json").read_text(encoding="utf-8"))["summary"]
 chn = json.loads((BASE / "inventory/chinese_priority_import.json").read_text(encoding="utf-8"))
@@ -36,7 +36,7 @@ text = f"""# Learning Material Library 学科覆盖与检索质量 — 最终报
 - 合计 **{tot['materials']} 材料 / {tot['units']} Units / {tot['eligible']} Eligible / {tot['chunks']} Chunks**。
 - 英语：17 材料 / 680 Units / **210 Eligible**（褚老师 15 份 + 知识清单 + 通关宝典；英文正文门禁已修复）。
 - 语文：83 材料 / 2455 Units / **1915 Eligible**（新增 72 份：文言 docx、语用 PDF、默写/诗歌/文学类文本）。
-- 覆盖缺口登记：物理（振动与波、光学、热学）、生物（进化、生物技术）、政治（人民代表大会制度正文）。
+- 覆盖缺口登记：物理（光学/热学残余）、政治（人民代表大会制度正文）；生物 OCR 后已由 152 Eligible 覆盖主流主题。
 
 ## B. 检索层（生产 FTS，同一 120 条真实问题）
 
@@ -69,7 +69,10 @@ text = f"""# Learning Material Library 学科覆盖与检索质量 — 最终报
 2. **语文优先包导入**：`{imported_chn}` 份材料（docx 转换 + TEXT PDF），新增 Units {tot['units'] - 7234}。
 3. **学科路由**：生物术语补全 + 术语长度加权，修复“光合作用”误判化学。
 4. **MRR 口径**：标准分母，修复报告虚高。
-5. **OCR（第 5 步）**：PaddleOCR-VL 提交两次均返回 `SSL: UNEXPECTED_EOF_WHILE_READING`（aistudio-app.com），外部依赖不可达，未执行导入；脚本 `ocr_gap_book.py` 已就绪，网络恢复后可直接重试。
+5. **OCR（第 5 步）**：定位为系统代理 `127.0.0.1:56162` 劫持 TLS；OCR 客户端禁用隐式代理后成功。
+   - 《高中生物基础知识随身记》49 页：291 Units、40 可信；
+   - 《高中物理公式定律随身记》65 页：411 Units、39 可信；
+   - 政治 A3 仍未 OCR（单主题，后续按需）。
 
 ## E. 数据保护
 

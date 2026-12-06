@@ -1,11 +1,11 @@
 {
  "subject": "生物",
- "eligible_units": 112,
+ "eligible_units": 152,
  "topics": [
   {
    "topic": "分子组成",
    "status": "COVERED_TRUSTED",
-   "hits": 26,
+   "hits": 32,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p019-u01",
@@ -32,7 +32,7 @@
   {
    "topic": "细胞结构",
    "status": "COVERED_TRUSTED",
-   "hits": 25,
+   "hits": 29,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p019-u05",
@@ -57,7 +57,7 @@
   {
    "topic": "细胞代谢",
    "status": "COVERED_TRUSTED",
-   "hits": 43,
+   "hits": 52,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p023-u03",
@@ -82,7 +82,7 @@
   {
    "topic": "遗传与变异",
    "status": "COVERED_TRUSTED",
-   "hits": 30,
+   "hits": 39,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p018-u00",
@@ -108,7 +108,7 @@
   {
    "topic": "细胞生命历程",
    "status": "COVERED_TRUSTED",
-   "hits": 7,
+   "hits": 9,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p018-u00",
@@ -132,8 +132,8 @@
   },
   {
    "topic": "稳态与调节",
-   "status": "COVERED_PARTIAL",
-   "hits": 1,
+   "status": "COVERED_TRUSTED",
+   "hits": 4,
    "evidence": [
     {
      "unit_id": "tmu-9889925a-p020-u00",
@@ -143,13 +143,22 @@
       "内环境"
      ],
      "len": 148
+    },
+    {
+     "unit_id": "tmu-pvl16-8ae0f28e-p031-u02",
+     "page": 31,
+     "material": "高中生物通关宝典：高中生物基础知识随身记",
+     "anchors": [
+      "内环境"
+     ],
+     "len": 194
     }
    ]
   },
   {
    "topic": "生物与环境",
    "status": "COVERED_TRUSTED",
-   "hits": 5,
+   "hits": 10,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p019-u01",
@@ -176,7 +185,7 @@
   {
    "topic": "生物进化",
    "status": "COVERED_TRUSTED",
-   "hits": 1,
+   "hits": 2,
    "evidence": [
     {
      "unit_id": "tmu-3c987823-p056-u02",
@@ -186,17 +195,36 @@
       "进化"
      ],
      "len": 523
+    },
+    {
+     "unit_id": "tmu-pvl16-8ae0f28e-p043-u01",
+     "page": 43,
+     "material": "高中生物通关宝典：高中生物基础知识随身记",
+     "anchors": [
+      "进化"
+     ],
+     "len": 386
     }
    ]
   },
   {
    "topic": "生物技术",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_PARTIAL",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-pvl16-8ae0f28e-p046-u03",
+     "page": 46,
+     "material": "高中生物通关宝典：高中生物基础知识随身记",
+     "anchors": [
+      "基因工程"
+     ],
+     "len": 124
+    }
+   ]
   }
  ],
- "covered_trusted": 7,
+ "covered_trusted": 8,
  "covered_partial": 1,
- "not_found": 1
+ "not_found": 0
 }

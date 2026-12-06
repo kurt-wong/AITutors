@@ -36,6 +36,18 @@
   },
   {
    "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-0c17f141254f9c91/original.pdf",
+   "bytes": 48565818,
+   "sha256": "0c17f141254f9c913f57b47eec33afad445fa0b98aaa30d671c52f22b90a5bda"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
+   "key": "materials/lm-0ebff47e8ae0f28e/original.pdf",
+   "bytes": 38438490,
+   "sha256": "0ebff47e8ae0f28e183a8ec0398413a78a87cd6060ef849fd6d4cfdacfac0faf"
+  },
+  {
+   "bucket": "aitutors-learning-materials",
    "key": "materials/lm-1046ff599d23c7f0/original.pdf",
    "bytes": 591925,
    "sha256": "1046ff599d23c7f03cce23d4de2026f7be7bbdcdc597daa5964e2e01208f330b"
@@ -749,7 +761,7 @@
    "sha256": "cb268f51b54ac817593cb19c794a876f5a0ce783e7e3d9acec74a0a57fd46a8b"
   }
  ],
- "learning_materials_objects": 122,
- "matched_db_hash": 121,
- "match_ratio": "121/122"
+ "learning_materials_objects": 124,
+ "matched_db_hash": 123,
+ "match_ratio": "123/124"
 }

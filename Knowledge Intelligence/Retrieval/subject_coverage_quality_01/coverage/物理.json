@@ -1,11 +1,11 @@
 {
  "subject": "物理",
- "eligible_units": 96,
+ "eligible_units": 135,
  "topics": [
   {
    "topic": "运动学",
    "status": "COVERED_TRUSTED",
-   "hits": 24,
+   "hits": 30,
    "evidence": [
     {
      "unit_id": "tmu-67ef26de-p032-u02",
@@ -30,7 +30,7 @@
   {
    "topic": "牛顿定律",
    "status": "COVERED_TRUSTED",
-   "hits": 10,
+   "hits": 11,
    "evidence": [
     {
      "unit_id": "tmu-67ef26de-p044-u05",
@@ -55,7 +55,7 @@
   {
    "topic": "功与能",
    "status": "COVERED_TRUSTED",
-   "hits": 7,
+   "hits": 13,
    "evidence": [
     {
      "unit_id": "tmu-7b522d00-p002-u02",
@@ -86,7 +86,7 @@
   {
    "topic": "静电场",
    "status": "COVERED_TRUSTED",
-   "hits": 7,
+   "hits": 12,
    "evidence": [
     {
      "unit_id": "tmu-7b522d00-p007-u00",
@@ -111,14 +111,34 @@
   },
   {
    "topic": "恒定电流",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 3,
+   "evidence": [
+    {
+     "unit_id": "tmu-pvl16-254f9c91-p034-u08",
+     "page": 34,
+     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "anchors": [
+      "欧姆定律",
+      "电阻"
+     ],
+     "len": 151
+    },
+    {
+     "unit_id": "tmu-pvl16-254f9c91-p035-u04",
+     "page": 35,
+     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "anchors": [
+      "电阻"
+     ],
+     "len": 139
+    }
+   ]
   },
   {
    "topic": "磁场",
    "status": "COVERED_TRUSTED",
-   "hits": 40,
+   "hits": 48,
    "evidence": [
     {
      "unit_id": "tmu-7b522d00-p001-u01",
@@ -143,7 +163,7 @@
   {
    "topic": "电磁感应",
    "status": "COVERED_TRUSTED",
-   "hits": 1,
+   "hits": 3,
    "evidence": [
     {
      "unit_id": "tmu-7b522d00-p008-u00",
@@ -153,14 +173,42 @@
       "电磁感应"
      ],
      "len": 858
+    },
+    {
+     "unit_id": "tmu-pvl16-254f9c91-p044-u06",
+     "page": 44,
+     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "anchors": [
+      "楞次定律"
+     ],
+     "len": 217
     }
    ]
   },
   {
    "topic": "振动与波",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 4,
+   "evidence": [
+    {
+     "unit_id": "tmu-pvl16-254f9c91-p054-u07",
+     "page": 54,
+     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "anchors": [
+      "简谐运动"
+     ],
+     "len": 417
+    },
+    {
+     "unit_id": "tmu-pvl16-254f9c91-p055-u01",
+     "page": 55,
+     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "anchors": [
+      "简谐运动"
+     ],
+     "len": 216
+    }
+   ]
   },
   {
    "topic": "光学",
@@ -170,9 +218,20 @@
   },
   {
    "topic": "热学",
-   "status": "NOT_FOUND",
-   "hits": 0,
-   "evidence": []
+   "status": "COVERED_TRUSTED",
+   "hits": 1,
+   "evidence": [
+    {
+     "unit_id": "tmu-pvl16-254f9c91-p051-u01",
+     "page": 51,
+     "material": "高中物理通关宝典：高中物理公式定律随身记",
+     "anchors": [
+      "理想气体",
+      "内能"
+     ],
+     "len": 159
+    }
+   ]
   },
   {
    "topic": "近代物理",
@@ -191,7 +250,7 @@
    ]
   }
  ],
- "covered_trusted": 7,
+ "covered_trusted": 10,
  "covered_partial": 0,
- "not_found": 5
+ "not_found": 2
 }

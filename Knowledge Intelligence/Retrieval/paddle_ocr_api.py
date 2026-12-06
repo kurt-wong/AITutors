@@ -93,6 +93,10 @@ def submit_pdf(pdf: Path, out_dir: Path, *, token: str | None = None,
     token = token or load_token()
     headers = {"Authorization": f"bearer {token}"}
     session = requests.Session()
+    # Never inherit the Windows/desktop HTTP proxy implicitly: the local
+    # proxy at 127.0.0.1 breaks the TLS handshake to the OCR API.  An explicit
+    # OCR_HTTP_PROXY still wins.
+    session.trust_env = False
     session.verify = os.environ.get("OCR_CA_BUNDLE", True)
     proxy = os.environ.get("OCR_HTTP_PROXY", "").strip()
     if proxy:
