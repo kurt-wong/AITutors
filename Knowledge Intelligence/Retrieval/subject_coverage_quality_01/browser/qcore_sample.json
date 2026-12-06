@@ -1,0 +1,568 @@
+{
+ "question_id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+ "revision_id": "060793aa-89a4-41e5-b820-acd8d047bcd5",
+ "revision_number": 1,
+ "source_document_id": "2023山东高考真题化学（教师版）(1)",
+ "subject": "化学",
+ "question_type": "short_answer",
+ "content": {
+  "bodies": [
+   {
+    "local_id": "u18",
+    "question_type": "short_answer",
+    "printed_number": "18",
+    "stem_blocks": [
+     {
+      "kind": "text",
+      "text": "",
+      "line_start": 260,
+      "line_end": 260
+     }
+    ],
+    "options": [],
+    "parent_question_ref": null,
+    "sub_question_ids": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "material_ids": [
+     "M01"
+    ],
+    "line_start": 260
+   },
+   {
+    "local_id": "S1",
+    "question_type": "short_answer",
+    "printed_number": "(1)",
+    "stem_blocks": [
+     {
+      "kind": "text",
+      "text": "（1）制备 SiHCl₃ 时进行操作：(i)……；(ii)将盛有硅粉的瓷舟置于管式炉中；(iii)通入 HCl，一段时间后接通冷凝装置，加热开始反应。操作(i)为___；判断制备反应结束的实验现象是___。图示装置存在的两处缺陷是___。",
+      "line_start": 267,
+      "line_end": 267
+     }
+    ],
+    "options": [],
+    "parent_question_ref": "u18",
+    "sub_question_ids": [],
+    "material_ids": [
+     "M01"
+    ],
+    "line_start": 267
+   },
+   {
+    "local_id": "S2",
+    "question_type": "short_answer",
+    "printed_number": "(2)",
+    "stem_blocks": [
+     {
+      "kind": "text",
+      "text": "（2）已知电负性 Cl > H > Si, SiHCl_{3} 在浓 NaOH 溶液中发生反应的化学方程式为 ___。",
+      "line_start": 269,
+      "line_end": 269
+     }
+    ],
+    "options": [],
+    "parent_question_ref": "u18",
+    "sub_question_ids": [],
+    "material_ids": [
+     "M01"
+    ],
+    "line_start": 269
+   },
+   {
+    "local_id": "S3",
+    "question_type": "short_answer",
+    "printed_number": "(3)",
+    "stem_blocks": [
+     {
+      "kind": "text",
+      "text": "（3）采用如下方法测定溶有少量 HCl 的 SiHCl_{3} 纯度。",
+      "line_start": 271,
+      "line_end": 271
+     },
+     {
+      "kind": "text",
+      "text": "$ m_1g $ 样品经水解、干燥等预处理过程得硅酸水合物后，进行如下实验操作：①___，②___(填操作名称)，③称量等操作，测得所得固体氧化物质量为  $ m_2g $，从下列仪器中选出①、②中需使用的仪器，依次为___(填标号)。测得样品纯度为___(用含  $ m_1 $、 $ m_2 $ 的代数式表示)。",
+      "line_start": 273,
+      "line_end": 273
+     },
+     {
+      "kind": "text",
+      "text": "---",
+      "line_start": 275,
+      "line_end": 275
+     },
+     {
+      "kind": "image",
+      "asset_id": "img_in_image_box_102_89_645_274",
+      "alt_text": "Image",
+      "line_start": 277,
+      "line_end": 277
+     }
+    ],
+    "options": [],
+    "parent_question_ref": "u18",
+    "sub_question_ids": [],
+    "material_ids": [
+     "M01"
+    ],
+    "line_start": 271
+   }
+  ],
+  "materials": [
+   {
+    "material_id": "M01",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "18. 三氯甲硅烷 $ \\mathrm{(SiHCl_{3})} $是制取高纯硅的重要原料，常温下为无色液体，沸点为 $ 31.8^{\\circ}\\mathrm{C} $，熔点为",
+      "line_start": 260,
+      "line_end": 260
+     },
+     {
+      "kind": "text",
+      "text": "-126.5℃，易水解。实验室根据反应 $  \\text{Si} + 3\\text{HCl} \\xrightarrow{\\Delta} \\text{SiHCl}_3 + \\text{H}_2  $，利用如下装置制备 $  \\text{SiHCl}_3  $粗品(加热及夹持装置略)。回答下列问题：",
+      "line_start": 262,
+      "line_end": 262
+     },
+     {
+      "kind": "image",
+      "asset_id": "img_in_image_box_106_637_661_1032",
+      "alt_text": "Image",
+      "line_start": 264,
+      "line_end": 264
+     }
+    ],
+    "line_start": 260,
+    "line_end": 264
+   }
+  ],
+  "assets": [
+   {
+    "asset_id": "img_in_image_box_106_637_661_1032",
+    "storage_path": "_imgs/img_in_image_box_106_637_661_1032.jpg",
+    "mime_type": "image/jpeg"
+   },
+   {
+    "asset_id": "img_in_image_box_102_89_645_274",
+    "storage_path": "_imgs/img_in_image_box_102_89_645_274.jpg",
+    "mime_type": "image/jpeg"
+   }
+  ]
+ },
+ "answer_visible": true,
+ "explanation_visible": true,
+ "teaching_content": true,
+ "answers": [
+  {
+   "answer_type": "composite",
+   "answer_value": [
+    {
+     "answer_display": null,
+     "accepted_alternatives": [],
+     "grading_rule": "exact",
+     "evidence_kind": "answer_lines",
+     "completeness": "full",
+     "visibility": "review_only",
+     "note": null,
+     "attribution": "partially_attributed",
+     "answer_conflict": "none",
+     "missing_reason": null,
+     "statements": [],
+     "slot_bindings": [],
+     "answer_type": "composite_sub",
+     "sub_label": "(1)",
+     "sub_body_local_id": "S1",
+     "answer_value": {
+      "answer_display": null,
+      "accepted_alternatives": [],
+      "grading_rule": "manual",
+      "evidence_kind": "answer_lines",
+      "completeness": "full",
+      "visibility": "review_only",
+      "note": null,
+      "attribution": "partially_attributed",
+      "answer_conflict": "none",
+      "missing_reason": null,
+      "statements": [
+       {
+        "statement_id": "u18-st1",
+        "value_text": "检查装置气密性",
+        "form": "verbatim",
+        "source_region": "answer_area",
+        "sub_label": "(1)",
+        "slot_index": 0,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 596,
+          "line_end": 596,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       },
+       {
+        "statement_id": "u18-st2",
+        "value_text": "当管式炉中没有固体剩余时",
+        "form": "verbatim",
+        "source_region": "answer_area",
+        "sub_label": "(1)",
+        "slot_index": 1,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 596,
+          "line_end": 596,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       },
+       {
+        "statement_id": "u18-st3",
+        "value_text": "C、D之间没有干燥装置，没有处理氢气的装置",
+        "form": "verbatim",
+        "source_region": "answer_area",
+        "sub_label": "(1)",
+        "slot_index": 2,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 596,
+          "line_end": 596,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       }
+      ],
+      "slot_bindings": [
+       {
+        "slot_index": 0,
+        "slot_id": "(1)#1",
+        "sub_label": "(1)",
+        "sub_body_local_id": "S1"
+       },
+       {
+        "slot_index": 1,
+        "slot_id": "(1)#2",
+        "sub_label": "(1)",
+        "sub_body_local_id": "S1"
+       },
+       {
+        "slot_index": 2,
+        "slot_id": "(1)#3",
+        "sub_label": "(1)",
+        "sub_body_local_id": "S1"
+       }
+      ],
+      "answer_type": "fill_blank",
+      "answer_value": [
+       "检查装置气密性",
+       "当管式炉中没有固体剩余时",
+       "C、D之间没有干燥装置，没有处理氢气的装置"
+      ]
+     }
+    },
+    {
+     "answer_display": null,
+     "accepted_alternatives": [],
+     "grading_rule": "exact",
+     "evidence_kind": "answer_lines",
+     "completeness": "full",
+     "visibility": "review_only",
+     "note": null,
+     "attribution": "partially_attributed",
+     "answer_conflict": "none",
+     "missing_reason": null,
+     "statements": [],
+     "slot_bindings": [],
+     "answer_type": "composite_sub",
+     "sub_label": "(2)",
+     "sub_body_local_id": "S2",
+     "answer_value": {
+      "answer_display": null,
+      "accepted_alternatives": [],
+      "grading_rule": "manual",
+      "evidence_kind": "answer_lines",
+      "completeness": "full",
+      "visibility": "review_only",
+      "note": null,
+      "attribution": "partially_attributed",
+      "answer_conflict": "none",
+      "missing_reason": null,
+      "statements": [
+       {
+        "statement_id": "u18-st4",
+        "value_text": "SiHCl₃+5NaOH = Na₂SiO₃ + 3NaCl + H₂↑ + 2H₂O",
+        "form": "compressed",
+        "source_region": "answer_area",
+        "sub_label": "(2)",
+        "slot_index": 0,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 598,
+          "line_end": 598,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       }
+      ],
+      "slot_bindings": [
+       {
+        "slot_index": 0,
+        "slot_id": "(2)#1",
+        "sub_label": "(2)",
+        "sub_body_local_id": "S2"
+       }
+      ],
+      "answer_type": "fill_blank",
+      "answer_value": [
+       "SiHCl₃+5NaOH = Na₂SiO₃ + 3NaCl + H₂↑ + 2H₂O"
+      ]
+     }
+    },
+    {
+     "answer_display": null,
+     "accepted_alternatives": [],
+     "grading_rule": "exact",
+     "evidence_kind": "answer_lines",
+     "completeness": "full",
+     "visibility": "review_only",
+     "note": null,
+     "attribution": "partially_attributed",
+     "answer_conflict": "none",
+     "missing_reason": null,
+     "statements": [],
+     "slot_bindings": [],
+     "answer_type": "composite_sub",
+     "sub_label": "(3)",
+     "sub_body_local_id": "S3",
+     "answer_value": {
+      "answer_display": null,
+      "accepted_alternatives": [],
+      "grading_rule": "manual",
+      "evidence_kind": "answer_lines",
+      "completeness": "full",
+      "visibility": "review_only",
+      "note": null,
+      "attribution": "partially_attributed",
+      "answer_conflict": "none",
+      "missing_reason": null,
+      "statements": [
+       {
+        "statement_id": "u18-st5",
+        "value_text": "高温灼烧",
+        "form": "verbatim",
+        "source_region": "answer_area",
+        "sub_label": "(3)",
+        "slot_index": 0,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 600,
+          "line_end": 600,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       },
+       {
+        "statement_id": "u18-st6",
+        "value_text": "冷却",
+        "form": "verbatim",
+        "source_region": "answer_area",
+        "sub_label": "(3)",
+        "slot_index": 1,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 600,
+          "line_end": 600,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       },
+       {
+        "statement_id": "u18-st7",
+        "value_text": "AC",
+        "form": "verbatim",
+        "source_region": "answer_area",
+        "sub_label": "(3)",
+        "slot_index": 2,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 600,
+          "line_end": 600,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       },
+       {
+        "statement_id": "u18-st8",
+        "value_text": "$ \\frac{135.5m_2}{60m_1} \\times 100\\% $",
+        "form": "compressed",
+        "source_region": "answer_area",
+        "sub_label": "(3)",
+        "slot_index": 3,
+        "evidence_ref": null,
+        "locators": [
+         {
+          "kind": "line_range",
+          "line_start": 600,
+          "line_end": 600,
+          "page": null,
+          "bbox": null,
+          "pointer": null,
+          "note": null
+         }
+        ],
+        "note": null
+       }
+      ],
+      "slot_bindings": [
+       {
+        "slot_index": 0,
+        "slot_id": "(3)#1",
+        "sub_label": "(3)",
+        "sub_body_local_id": "S3"
+       },
+       {
+        "slot_index": 1,
+        "slot_id": "(3)#2",
+        "sub_label": "(3)",
+        "sub_body_local_id": "S3"
+       },
+       {
+        "slot_index": 2,
+        "slot_id": "(3)#3",
+        "sub_label": "(3)",
+        "sub_body_local_id": "S3"
+       },
+       {
+        "slot_index": 3,
+        "slot_id": "(3)#4",
+        "sub_label": "(3)",
+        "sub_body_local_id": "S3"
+       }
+      ],
+      "answer_type": "fill_blank",
+      "answer_value": [
+       "高温灼烧",
+       "冷却",
+       "AC",
+       "$ \\frac{135.5m_2}{60m_1} \\times 100\\% $"
+      ]
+     }
+    }
+   ],
+   "answer_display": null,
+   "grading_rule": "exact",
+   "completeness": "full",
+   "answer_conflict": "none",
+   "statements": []
+  }
+ ],
+ "explanation_blocks": [
+  {
+   "kind": "text",
+   "text": "【分析】氯化氢气体通入浓硫酸干燥后，在管式炉中和硅在高温下反应，生成三氯甲硅烷和氢气，由于三氯甲硅烷沸点为  $ 31.8^{\\circ} $C，熔点为  $ -126.5^{\\circ} $C，在球形冷凝管中可冷却成液态，在装置 C 中收集起来，氢气则通过 D 装置排出同时 D 可处理多余吸收的氯化氢气体，据此解答。"
+  },
+  {
+   "kind": "text",
+   "text": "## 【小问 1 详解】"
+  },
+  {
+   "kind": "text",
+   "text": "制备 SiHCl_{3} 时，由于氯化氢、SiHCl_{3} 和氢气都是气体，所以组装好装置后，要先检查装置气密性，然后将盛有硅粉的瓷舟置于管式炉中，通入氯化氢气体，排出装置中的空气，一段时间后，接通冷凝装置，加热开始反应，当管式炉中没有固体剩余时，即硅粉完全反应，SiHCl_{3} 易水解，所以需要在 C、D 之间加一个"
+  },
+  {
+   "kind": "text",
+   "text": "---"
+  },
+  {
+   "kind": "text",
+   "text": "干燥装置，防止 D 中的水蒸气进入装置 C 中，另外氢氧化钠溶液不能吸收氢气，需要在 D 后面加处理氢气的装置，故答案为：检查装置气密性；当管式炉中没有固体剩余时；C、D 之间没有干燥装置，没有处理氢气的装置；"
+  },
+  {
+   "kind": "text",
+   "text": "【小问2详解】"
+  },
+  {
+   "kind": "text",
+   "text": "已知电负性 Cl>H>Si，则 SiHCl₃ 中氯元素的化合价为-1，H 元素的化合价为-1，硅元素化合价为+4，所以氢氧化钠溶液和 SiHCl₃ 反应时，要发生氧化还原反应，得到氯化钠、硅酸钠和氢气，化学方程式为： $ SiHCl_3 + 5NaOH = Na_2SiO_3 + 3NaCl + H_2 \\uparrow + 2H_2O $，故答案为： $ SiHCl_3 + 5NaOH = Na_2SiO_3 + 3NaCl + H_2 \\uparrow + 2H_2O $；"
+  },
+  {
+   "kind": "text",
+   "text": "m_1g 样品经水解，干燥等预处理过程得到硅酸水合物后，高温灼烧，在干燥器中冷却后，称量，所用仪器包括坩埚和干燥器，所得固体氧化物为二氧化硅，质量为 m_2g，则二氧化硅的物质的量为 n(SiO_2)=  $ \\frac{m_2}{60} $ mol，样品纯度为  $ \\frac{\\frac{m_2}{60} \\times (28 + 1 + 35.5 \\times 3)}{m_1} \\times 100\\% = \\frac{135.5m_2}{60m_1} \\times 100\\% $，故答案为：高温灼烧；冷却；AC； $ \\frac{135.5m_2}{60m_1} \\times 100\\% $。"
+  }
+ ],
+ "knowledge_mappings": [
+  {
+   "node_id": "kfch2:化学:3a74542918c0b4d8",
+   "structure_id": "cs01:化学:cb36b5ef5c0f",
+   "canonical_name": "氧化还原反应",
+   "role": "primary",
+   "confidence": 0.7,
+   "evidence_quote": "合价为-1，硅元素化合价为+4，所以氢氧化钠溶液和 SiHCl₃ 反应时，要发生氧化还原反应，得到氯化钠、硅酸钠和氢气，化学方程式为： $ SiHCl_3 + 5NaOH = Na_2SiO_3 + 3NaCl ",
+   "mapping_version": "km-v1-lexical-20261130",
+   "mapping_method": "lexical_name_or_alias"
+  },
+  {
+   "node_id": "kfch:化学:f91b33b9574364e0",
+   "structure_id": "cs01:化学:ebf88401ac1e",
+   "canonical_name": "二氧化硅",
+   "role": "secondary",
+   "confidence": 0.68,
+   "evidence_quote": "后，高温灼烧，在干燥器中冷却后，称量，所用仪器包括坩埚和干燥器，所得固体氧化物为二氧化硅，质量为 m_2g，则二氧化硅的物质的量为 n(SiO_2)=  $ \\frac{m_2}{60} $ mol，样品纯度",
+   "mapping_version": "km-v1-lexical-20261130",
+   "mapping_method": "lexical_name_or_alias"
+  },
+  {
+   "node_id": "kfch:化学:b7d097f6de75a9d2",
+   "structure_id": "cs01:化学:a09df4a657b4",
+   "canonical_name": "物质的量",
+   "role": "supporting",
+   "confidence": 0.68,
+   "evidence_quote": "用仪器包括坩埚和干燥器，所得固体氧化物为二氧化硅，质量为 m_2g，则二氧化硅的物质的量为 n(SiO_2)=  $ \\frac{m_2}{60} $ mol，样品纯度为  $ \\frac{\\frac{m_2",
+   "mapping_version": "km-v1-lexical-20261130",
+   "mapping_method": "lexical_name_or_alias"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9",
+  "subject": "化学",
+  "text": "题目 0354e2c6-fbf9-4a60-8e5b-056dcd7b8fe9\n题号 18 short_answer local=u18 parent=None\n\n题号 (1) short_answer local=S1 parent=u18\n（1）制备 SiHCl₃ 时进行操作：(i)……；(ii)将盛有硅粉的瓷舟置于管式炉中；(iii)通入 HCl，一段时间后接通冷凝装置，加热开始反应。操作(i)为___；判断制备反应结束的实验现象是___。图示装置存在的两处缺陷是___。\n题号 (2) short_answer local=S2 parent=u18\n（2）已知电负性 Cl > H > "
+ },
+ {
+  "id": "101a5013-5eb1-4ec6-8014-2fe62a7b65a7",
+  "subject": "化学",
+  "text": "题目 101a5013-5eb1-4ec6-8014-2fe62a7b65a7\n题号 1 single_choice local=u1 parent=None\n1. 生活中处处有化学，下列叙述正确的是\nA. A. HB 铅笔芯的成分为二氧化铅\nB. B. 碳酸氢钠可做食品膨松剂\nC. C. 青铜和黄铜是不同结构的单质铜\nD. D. 焰火中红色来源于钠盐灼烧\n答案：\n{\"answer_type\": \"single_choice\", \"answer_value\": \"B\", \"answer_display\": \"B\", \"grading_rule\": \"exact\", \"completeness\""
+ },
+ {
+  "id": "18d56688-1e93-417f-aaa1-95ece9a8531a",
+  "subject": "化学",
+  "text": "题目 18d56688-1e93-417f-aaa1-95ece9a8531a\n题号 14 multi_choice local=u14 parent=None\n14. 一定条件下，化合物 E 和 TFAA 合成 H 的反应路径如下：\n[图片 img_in_image_box_107_130_932_267]\n已知反应初始 E 的浓度为  $ 0.10\\,\\text{mol}\\cdot\\text{L}^{-1} $，TFAA 的浓度为  $ 0.08\\,\\text{mol}\\cdot\\text{L}^{-1} $，部分物种的浓度随时间的变化关系如图所示，忽略反应过程中的体积变化。下列说法正确的"
+ },
+ {
+  "id": "27e781e1-9ec7-478f-acf3-9baa0db72be4",
+  "subject": "化学",
+  "text": "题目 27e781e1-9ec7-478f-acf3-9baa0db72be4\n题号 4 single_choice local=u4 parent=None\n4. 实验室安全至关重要，下列实验室事故处理方法错误的是\nA. A. 眼睛溅进酸液，先用大量水冲洗，再用饱和碳酸钠溶液冲洗\nB. B. 皮肤溅上碱液，先用大量水冲洗，再用2% 的硼酸溶液冲洗\nC. C. 电器起火，先切断电源，再用二氧化碳灭火器灭火\nD. D. 活泼金属燃烧起火，用灭火毛(石棉布)灭火\n答案：\n{\"answer_type\": \"single_choice\", \"answer_value\": \"A\", \"answer_di"
+ },
+ {
+  "id": "3321f9a6-049b-45e3-9f28-c5a739eed391",
+  "subject": "化学",
+  "text": "题目 3321f9a6-049b-45e3-9f28-c5a739eed391\n题号 8 short_answer local=u8 parent=None\n回答下列问题：\n题号 （1） short_answer local=S1 parent=u8\n（1）在“脱硫”中 PbSO₄ 转化反应的离子方程式为___，用沉淀溶解平衡原理解释选择 Na₂CO₃ 的原因___。\n题号 （2） short_answer local=S2 parent=u8\n（2）在“脱硫”中，加入  $ Na_{2}CO_{3} $ 不能使铅膏中  $ BaSO_{4} $ 完全转化，原因 ___。\n题号 （3） sho"
+ }
+]

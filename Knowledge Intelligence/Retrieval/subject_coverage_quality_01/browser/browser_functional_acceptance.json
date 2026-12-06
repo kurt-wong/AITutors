@@ -1,0 +1,59 @@
+[
+ {
+  "query": "1. 生活中处处有化学，下列叙述正确的是 A. HB 铅笔芯的成分为二氧化铅 B. 碳酸氢钠可做食品膨松剂 C. 青铜和黄铜是不同结构的单质铜 D. 焰火中红色来源于钠盐灼烧",
+  "send": "sent",
+  "ok": true,
+  "completion": "stable",
+  "footer": true,
+  "expansion": true,
+  "ai_label": true,
+  "qcore_label": true,
+  "source_lines": [
+   "来源： [S1] QCore 题目 101a5013-5eb1-4ec6-8014-2fe62a7b65a7 revision=6df025ab-ee5b-4c4a-9898-fcb7f20b88c8",
+   "相关拓展（非答案依据，仅供延伸学习）： [R1] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 370 — 第370 页共500 页 [R2] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 342 — 第342 页共500 页 [R3] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 346"
+  ],
+  "tail": "\nFootnotes\n\n题目与官方解析见 [S1]；焰色对应元素、合金成分的展开说明为 AI Generated 的教学补充。 ↩ ↩2 ↩3 ↩4\n\n来源： [S1] QCore 题目 101a5013-5eb1-4ec6-8014-2fe62a7b65a7 revision=6df025ab-ee5b-4c4a-9898-fcb7f20b88c8\n\n相关拓展（非答案依据，仅供延伸学习）： [R1] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 370 — 第370 页共500 页 [R2] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 342 — 第342 页共500 页 [R3] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 346 — 第346 页共500 页 [R4] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 458 — 第458 页共500 页 [R5] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 371 — 第371 页共500 页 [R6] 教辅《2026高考化学知识点考点归纳总专题》 PDF页 268 — 第268 页共500 页\n\n以上为相关拓展材料，不作为当前问题的答案依据。\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.1万\ntokens\n缓存命中率\n93.3%\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认",
+  "tag": "qcore_chem"
+ },
+ {
+  "query": "已知函数 f(x)=x^2-2x+3，求 f(x) 在区间 [0,3] 上的最小值。",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": true,
+  "expansion": false,
+  "ai_label": false,
+  "qcore_label": true,
+  "source_lines": [
+   "来源： [S1] QCore 题目 eefc2830-d5f0-4289-9107-55fa20accc1f revision=313493e7-9d19-4f0b-a780-d72ec8c5c600 [S2] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p037-u00 "
+  ],
+  "tail": "13493e7-9d19-4f0b-a780-d72ec8c5c600 [S2] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p037-u00 PDF页 37 [S3] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p110-u00 PDF页 110 [S4] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p034-u00 PDF页 34 [S5] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p090-u00 PDF页 90 [S6] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p041-u00 PDF页 41 [S7] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p065-u00 PDF页 65 [S8] 教辅《高中数学【58讲大招390例】解析版》 章节= unit tmu-397391ab-p149-u00 PDF页 149\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.7万\ntokens\n缓存命中率\n57.7%\n那如果对称轴在区间外，最小值怎么取？\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n2%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认",
+  "tag": "math"
+ },
+ {
+  "query": "请解释量子纠缠的基本原理，以及它在量子通信中的作用。",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": false,
+  "expansion": false,
+  "ai_label": true,
+  "qcore_label": false,
+  "source_lines": [],
+  "tail": "基于纠缠的分布式传感、量子互联网的纠缠路由。\n\n四、现实中的难点\n\n纠缠在实验室里容易做，在野外很难。工程瓶颈集中在：退相干与寿命（量子存储器的相干时间）、保真度（纠缠纯化 distillation 要消耗多个低保真对换一个高保真的）、速率（中继链路的吞吐）、接口与频率转换（把存储器的可见/微波波段与光纤通信波段对接）。因此当前 QKD 的主流部署仍以制备-测量型为主，纠缠型与量子中继更多处在演示向工程化过渡的阶段。\n\n五、三个常见误解\n“纠缠能实现瞬时通信”——不能。只产生关联，不传信息，无通信定理。\n“纠缠是粒子间的神秘作用力”——不是力，不传递能量，是一种状态层面的非分离性。\n“测量 A 会让 B 瞬间改变”——B 的局域状态在测量前后都是最大混合态，什么都没变；变的只是二者的联合描述，而验证联合描述必须靠经典通信。\n\n一句话总结：纠缠是“整体有确定性质、部分没有确定状态”的量子关联，它强到无法用任何局域经典模型解释，却又弱到不能传递一个比特的信息；正因为它同时具备“不可伪造的关联”和“必须配经典信道”这两个特性，才成为量子密钥分发、隐形传态和量子网络不可替代的资源。\n\nAI 生成内容，非教材原文。\n\n复制\n朗读\n0.75×\n1×\n1.25×\n1.5×\n2×\n重试\n删除\n1.2万\ntokens\n缓存命中率\n98.1%\n后面的内容好像断了，继续讲吧\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n1%\n录制语音\n发送\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认",
+  "tag": "unknown"
+ },
+ {
+  "query": "请再解释一下这道题中碳酸氢钠的作用原理。",
+  "send": "sent",
+  "ok": true,
+  "completion": "tab",
+  "footer": false,
+  "expansion": false,
+  "ai_label": true,
+  "qcore_label": false,
+  "source_lines": [],
+  "tail": ") processing:脱硫 with Na₂CO₃,酸浸 with HAc + H₂O₂, then pH4.9... Then possibly沉铅 with NaHCO₃? Actually the standard2022全国乙卷题 (铅膏回收) — let me recall:第8题 about废铅膏回收: \"脱硫\"用Na₂CO₃, \"酸浸\"用醋酸和H₂O₂,滤液... Actually the full problem:铅膏主要成分 PbSO₄, PbO₂, Pb, BaSO₄... Then (5) maybe加入 NaHCO₃调节pH使... Hmm.\n\nActually let me recall the real2022全国乙卷化学第8题? The2022乙卷 had铅膏 (Pb)回收题. Sub-questions: (1) PbSO₄转化离子方程式,选择Na₂CO₃的原因 (Ksp: PbCO₃ < PbSO₄); (2) BaSO₄不能完全转化因为 Ksp(BaSO₄) < Ksp(BaCO₃); (3) H₂O₂氧化 Fe²⁺? no — (i)能被H₂O₂氧化的离子是 Pb... Actually \"能被H₂O₂氧化的离子\" —可能是 Fe²⁺ (铅膏中含Fe?). Hmm, in铅膏\n\n后面的内容好像断了，继续讲吧\n→ Tab 补全\n资源\ndeepseek-flash\ndeepseek-flash\n1%\n录制语音\n停止生成\n收起\n模式\n模式\n技能\n自动\n技能. 自动\n连接器\n自动\n连接器. 自动\n创建\n创建\n伙伴\n伙伴\n偏好\n默认\n偏好. 默认",
+  "tag": "followup"
+ }
+]

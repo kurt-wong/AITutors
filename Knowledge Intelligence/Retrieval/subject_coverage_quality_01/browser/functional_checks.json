@@ -1,0 +1,265 @@
+[
+ {
+  "tag": "qcore",
+  "query": "1. 生活中处处有化学，下列叙述正确的是 A. HB 铅笔芯的成分为二氧化铅 B. 碳酸氢钠可做食品膨松剂 C. 青铜和黄铜是不同结构的单质铜 D. 焰火中红色来源于钠盐灼烧",
+  "route": {
+   "intent": "question_solve",
+   "subject": "化学",
+   "modules": [
+    "qcore_question",
+    "unified_retrieval"
+   ]
+  },
+  "answer_mode": "grounded",
+  "sources": [
+   {
+    "id": "101a5013-5eb1-4ec6-8014-2fe62a7b65a7",
+    "type": "qcore_question",
+    "label": "S1",
+    "has_answer": true,
+    "meta": {
+     "subject": "化学"
+    }
+   }
+  ],
+  "expansion": 6,
+  "ctx_head": "[S1] source_type=qcore_question id=101a5013-5eb1-4ec6-8014-2fe62a7b65a7 revision=6df025ab-ee5b-4c4a-9898-fcb7f20b88c8\n题目 101a5013-5eb1-4ec6-8014-2fe62a7b65a7\n题号 1 single_choice local=u1 parent=None\n1. 生活中处处有化学，下列叙述正确的是\nA. A. HB 铅笔芯的成分为二氧化铅\nB. B. 碳酸氢钠可做食品膨松剂\nC. C. 青铜和黄铜是不同结构的单质铜\nD. D. 焰火中红色来源于钠盐灼烧\n答案：\n{\"answer_type\": \"single_choice\", \"answer_value\": \"B\", \"answer_display\": \"B\", \"grading_rule\": \"exact\", \"completeness\": \"full\", \"answer_conflict\": \"none\", \"statements\": [{\"statement_id\": \"u1-st1\", \"va"
+ },
+ {
+  "tag": "unknown",
+  "query": "请解释量子纠缠的基本原理，以及它在量子通信中的作用。",
+  "route": {
+   "intent": "general_chat",
+   "subject": null,
+   "modules": [
+    "general_llm"
+   ]
+  },
+  "answer_mode": "ai_generated",
+  "sources": [],
+  "expansion": 0,
+  "ctx_head": ""
+ },
+ {
+  "tag": "math",
+  "query": "已知函数 f(x)=x^2-2x+3，求 f(x) 在区间 [0,3] 上的最小值。",
+  "route": {
+   "intent": "question_solve",
+   "subject": "数学",
+   "modules": [
+    "qcore_question",
+    "unified_retrieval"
+   ]
+  },
+  "answer_mode": "grounded",
+  "sources": [
+   {
+    "id": "eefc2830-d5f0-4289-9107-55fa20accc1f",
+    "type": "qcore_question",
+    "label": "S1",
+    "has_answer": true,
+    "meta": {
+     "subject": "数学"
+    }
+   },
+   {
+    "id": "tmu-397391ab-p037-u00",
+    "type": "teaching_material",
+    "label": "S2",
+    "has_answer": true,
+    "meta": {
+     "material_id": "lm-ef032ea4397391ab",
+     "material_title": "高中数学【58讲大招390例】解析版",
+     "material_type": "solution_book",
+     "pdf_page_start": 37,
+     "pdf_page_end": 37,
+     "printed_page_start": 2,
+     "printed_page_end": 2,
+     "chapter": "",
+     "section": "",
+     "line_refs": [],
+     "source_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+     "title": "已知函数f(x) = 2x+ ax3+ bsinx(a > 0,b > 0), 若x ∈[0,1] 时,f(x) 的最大值为3",
+     "binding_status": "not_bound",
+     "quality_status": "accepted",
+     "quality_reason": "extraction_ok",
+     "text_origin": "pdf_text",
+     "quality_evidence": {},
+     "verification_method": null,
+     "verification_scope": null,
+     "related_units": []
+    }
+   },
+   {
+    "id": "tmu-397391ab-p110-u00",
+    "type": "teaching_material",
+    "label": "S3",
+    "has_answer": true,
+    "meta": {
+     "material_id": "lm-ef032ea4397391ab",
+     "material_title": "高中数学【58讲大招390例】解析版",
+     "material_type": "solution_book",
+     "pdf_page_start": 110,
+     "pdf_page_end": 110,
+     "printed_page_start": 105,
+     "printed_page_end": 105,
+     "chapter": "",
+     "section": "",
+     "line_refs": [],
+     "source_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+     "title": "1，4.",
+     "binding_status": "not_bound",
+     "quality_status": "accepted",
+     "quality_reason": "extraction_ok",
+     "text_origin": "pdf_text",
+     "quality_evidence": {},
+     "verification_method": null,
+     "verification_scope": null,
+     "related_units": []
+    }
+   },
+   {
+    "id": "tmu-397391ab-p034-u00",
+    "type": "teaching_material",
+    "label": "S4",
+    "has_answer": true,
+    "meta": {
+     "material_id": "lm-ef032ea4397391ab",
+     "material_title": "高中数学【58讲大招390例】解析版",
+     "material_type": "solution_book",
+     "pdf_page_start": 34,
+     "pdf_page_end": 34,
+     "printed_page_start": 25,
+     "printed_page_end": 25,
+     "chapter": "",
+     "section": "",
+     "line_refs": [],
+     "source_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+     "title": "通关二、函数的最值",
+     "binding_status": "not_bound",
+     "quality_status": "accepted",
+     "quality_reason": "extraction_ok",
+     "text_origin": "pdf_text",
+     "quality_evidence": {},
+     "verification_method": null,
+     "verification_scope": null,
+     "related_units": []
+    }
+   },
+   {
+    "id": "tmu-397391ab-p090-u00",
+    "type": "teaching_material",
+    "label": "S5",
+    "has_answer": true,
+    "meta": {
+     "material_id": "lm-ef032ea4397391ab",
+     "material_title": "高中数学【58讲大招390例】解析版",
+     "material_type": "solution_book",
+     "pdf_page_start": 90,
+     "pdf_page_end": 90,
+     "printed_page_start": 87,
+     "printed_page_end": 87,
+     "chapter": "",
+     "section": "",
+     "line_refs": [],
+     "source_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+     "title": "2. 若0 < a < 1，函数f(x) 的单调减(增) 区间即函数y = logaf(x) 的单调减(增) 区间.",
+     "binding_status": "not_bound",
+     "quality_status": "accepted",
+     "quality_reason": "extraction_ok",
+     "text_origin": "pdf_text",
+     "quality_evidence": {},
+     "verification_method": null,
+     "verification_scope": null,
+     "related_units": []
+    }
+   },
+   {
+    "id": "tmu-397391ab-p041-u00",
+    "type": "teaching_material",
+    "label": "S6",
+    "has_answer": true,
+    "meta": {
+     "material_id": "lm-ef032ea4397391ab",
+     "material_title": "高中数学【58讲大招390例】解析版",
+     "material_type": "solution_book",
+     "pdf_page_start": 41,
+     "pdf_page_end": 41,
+     "printed_page_start": 33,
+     "printed_page_end": 33,
+     "chapter": "",
+     "section": "",
+     "line_refs": [],
+     "source_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+     "title": "3. 如果偶函数f(x) 在y 轴左侧区间是递减的, 右侧区间是递增的, 则自变量x1,x2，谁距",
+     "binding_status": "not_bound",
+     "quality_status": "accepted",
+     "quality_reason": "extraction_ok",
+     "text_origin": "pdf_text",
+     "quality_evidence": {},
+     "verification_method": null,
+     "verification_scope": null,
+     "related_units": []
+    }
+   },
+   {
+    "id": "tmu-397391ab-p065-u00",
+    "type": "teaching_material",
+    "label": "S7",
+    "has_answer": true,
+    "meta": {
+     "material_id": "lm-ef032ea4397391ab",
+     "material_title": "高中数学【58讲大招390例】解析版",
+     "material_type": "solution_book",
+     "pdf_page_start": 65,
+     "pdf_page_end": 65,
+     "printed_page_start": 2,
+     "printed_page_end": 2,
+     "chapter": "",
+     "section": "",
+     "line_refs": [],
+     "source_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+     "title": "结论四、给定区间上的值域",
+     "binding_status": "not_bound",
+     "quality_status": "accepted",
+     "quality_reason": "extraction_ok",
+     "text_origin": "pdf_text",
+     "quality_evidence": {},
+     "verification_method": null,
+     "verification_scope": null,
+     "related_units": []
+    }
+   },
+   {
+    "id": "tmu-397391ab-p149-u00",
+    "type": "teaching_material",
+    "label": "S8",
+    "has_answer": true,
+    "meta": {
+     "material_id": "lm-ef032ea4397391ab",
+     "material_title": "高中数学【58讲大招390例】解析版",
+     "material_type": "solution_book",
+     "pdf_page_start": 149,
+     "pdf_page_end": 149,
+     "printed_page_start": 142,
+     "printed_page_end": 142,
+     "chapter": "",
+     "section": "",
+     "line_refs": [],
+     "source_hash": "ef032ea4397391ab1c15aebb67b27edb53af73906731867f7e8d439a06262604",
+     "title": "φ tanφ= B",
+     "binding_status": "not_bound",
+     "quality_status": "accepted",
+     "quality_reason": "extraction_ok",
+     "text_origin": "pdf_text",
+     "quality_evidence": {},
+     "verification_method": null,
+     "verification_scope": null,
+     "related_units": []
+    }
+   }
+  ],
+  "expansion": 0,
+  "ctx_head": "[S1] source_type=qcore_question id=eefc2830-d5f0-4289-9107-55fa20accc1f revision=313493e7-9d19-4f0b-a780-d72ec8c5c600\n{\"question_id\": \"eefc2830-d5f0-4289-9107-55fa20accc1f\", \"revision_id\": \"313493e7-9d19-4f0b-a780-d72ec8c5c600\", \"revision_number\": 1, \"source_document_id\": \"2023全国Ⅰ卷新高考真题数学（教师版）(1)\", \"subject\": \"数学\", \"question_type\": \"short_answer\", \"content\": {\"bodies\": [{\"local_id\": \"u22\", \"question_type\": \"short_answer\", \"printed_number\": \"22\", \"stem_blocks\": [{\"kind\": \"text\", \"text\": \"\", \"line"
+ }
+]
