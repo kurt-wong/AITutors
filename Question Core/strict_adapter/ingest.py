@@ -179,6 +179,8 @@ def persist_mapping(repo, mapping, admission, *, paper_id: str) -> dict[str, Any
         evidence=new_revision.evidence,
         answer_visibility=new_revision.answer_visibility,
         explanation_visibility=new_revision.explanation_visibility,
+        answer_status=new_revision.answer_status,
+        explanation_status=new_revision.explanation_status,
         created_by=new_revision.created_by,
         change_note=(
             "D9 re-import: same source anchor, different content. "

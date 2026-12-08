@@ -23,8 +23,11 @@ from question_core.contracts.v1.manifest import build_json_schema, compute_schem
 # 指令授权后重生成基线。旧值 b688da07…。
 # 2026-11-23 S02 R1 Stage 3：OptionItem 增加可选 source_label（完形题号保真，
 # Owner A2；加性、可空、无 DDL），schema 形状变化，经任务指令授权后重生成基线。
+# 2026-12-08 NINE-SUBJECT-HISTORICAL-VALIDATION：CandidateCore / Revision 增加
+# 可选 answer_status / explanation_status（缺答案/缺详解不阻断本体入库与发布；
+# 加性、可空、无 DDL），schema 形状变化，经任务书授权后重生成基线。
 SCHEMA_HASH_FROZEN = (
-    "8a07480ebc191484621a5c29582203374d10613855ff052f3e68599ce0f9b309"
+    "7aca3646f811f278bec133cbcf0dc21a569462714892ba5ba933697f61e69306"
 )
 
 

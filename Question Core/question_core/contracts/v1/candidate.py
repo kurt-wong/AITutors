@@ -28,9 +28,11 @@ from .answer import AssetSlot, TypedAnswer
 from .common import (
     ActorId,
     AnswerCompleteness,
+    AnswerStatus,
     Completeness,
     ContractModel,
     DistributionPolicy,
+    ExplanationStatus,
     NoteText,
     OwnerScope,
     PiiStatus,
@@ -254,6 +256,12 @@ class CandidateCore(ContractModel):
     answers: tuple[TypedAnswer, ...] = Field(default_factory=tuple)
     evidence: EvidenceBundle = Field(default_factory=EvidenceBundle)
     completeness: Completeness = Completeness.INCOMPLETE
+    #: Owner rule 2026-12-08: answer/explanation availability is a *business*
+    #: status, orthogonal to question-body validity.  A complete body with
+    #: ``answer_status=pending`` is admitted and may be published; the old
+    #: "complete requires declared answer" coupling must not block it.
+    answer_status: AnswerStatus = AnswerStatus.AVAILABLE
+    explanation_status: ExplanationStatus = ExplanationStatus.AVAILABLE
     identity_fingerprint: Annotated[str, Field(min_length=8, max_length=200)] | None = None
     ingestion: IngestionIdentity
     #: Defaults to review-only: unpublished is not unreadable, but only for
@@ -307,7 +315,15 @@ class PreprocessingCandidate(ContractModel):
             # Incomplete is always allowed.
             return self
 
-        # ---- from here on, core.completeness == COMPLETE ----
+        # ---- from here on: core.completeness == COMPLETE ----
+
+        # Owner rule 2026-12-08: a body-complete question whose answer is
+        # pending (or not applicable for open-ended types) must not be forced
+        # incomplete merely because the answer is missing.  The answer
+        # status carries that fact; the five answer-representation checks
+        # below only apply when an answer is actually claimed available.
+        if self.core.answer_status != AnswerStatus.AVAILABLE:
+            return self
 
         # 1. Declaration must exist.
         if dec is None:

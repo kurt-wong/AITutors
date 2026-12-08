@@ -78,7 +78,7 @@ FORBIDDEN_DB_PREFIXES = (
     "qcore_preimport",
 )
 
-_REQUIRED_FIELDS = ("paper_id", "subject", "manifest_path", "source_md_path", "source_pdf_path")
+_REQUIRED_FIELDS = ("paper_id", "subject", "manifest_path", "source_md_path")
 
 
 def now() -> str:
@@ -112,7 +112,10 @@ class PaperInput:
     subject: str
     manifest_path: Path
     source_md_path: Path
-    source_pdf_path: Path
+    #: Optional since 2026-12-08: DOCX can be processed without a paired PDF
+    #: (format-independent input).  When absent the manifest must not declare
+    #: ``original_sha256`` and the md hash becomes the source identity.
+    source_pdf_path: Path | None
     annotated_md_path: Path | None
     #: D9 C2: optional logical paper segment. Empty means "single-segment
     #: default" — the mapping context then uses ``paper_id``. This is a
@@ -139,6 +142,10 @@ class PaperInput:
             p = Path(raw)
             paths[k] = (base_dir / p).resolve() if not p.is_absolute() else p.resolve()
         for k in ("manifest_path", "source_md_path", "source_pdf_path"):
+            if paths[k] is None:
+                if k == "source_pdf_path":
+                    continue  # DOCX-only path (format-independent input)
+                raise InputContractError(f"{k} not found: {paths[k]}")
             if not paths[k].is_file():
                 raise InputContractError(f"{k} not found: {paths[k]}")
         if paths["annotated_md_path"] is not None and not paths["annotated_md_path"].is_file():
@@ -285,7 +292,7 @@ def build_context(p: PaperInput, run_id: str) -> tuple[MappingContext, dict]:
     image_by_line = {a["line_no"]: a for a in manifest.get("image_assets", [])}
 
     md_sha = sha256_file(p.source_md_path)
-    pdf_sha = sha256_file(p.source_pdf_path)
+    pdf_sha = sha256_file(p.source_pdf_path) if p.source_pdf_path else md_sha
     binding = {}
     declared_md_sha = manifest.get("source_content_sha256")
     if declared_md_sha:
@@ -311,6 +318,11 @@ def build_context(p: PaperInput, run_id: str) -> tuple[MappingContext, dict]:
         binding["source_file_basename_match"] = "field_absent_skipped"
     declared_pdf_sha = manifest.get("original_sha256")
     if declared_pdf_sha:
+        if p.source_pdf_path is None:
+            raise InputContractError(
+                "manifest declares original_sha256 but descriptor has no "
+                "source_pdf_path (DOCX-only inputs must not declare a PDF hash)"
+            )
         binding["original_sha256_match"] = declared_pdf_sha == pdf_sha
         if not binding["original_sha256_match"]:
             raise InputContractError(
@@ -318,7 +330,10 @@ def build_context(p: PaperInput, run_id: str) -> tuple[MappingContext, dict]:
                 f"manifest={declared_pdf_sha} actual={pdf_sha}"
             )
     else:
-        binding["original_sha256_match"] = "field_absent_skipped"
+        binding["original_sha256_match"] = (
+            "docx_only_md_identity" if p.source_pdf_path is None
+            else "field_absent_skipped"
+        )
 
     ann = p.annotated_md_path
     ann_note = "explicit"
@@ -339,7 +354,7 @@ def build_context(p: PaperInput, run_id: str) -> tuple[MappingContext, dict]:
         manifest_name=p.manifest_path.name,
         source_md_path=str(p.source_md_path),
         source_md_name=p.source_md_path.name,
-        source_pdf_name=p.source_pdf_path.name,
+        source_pdf_name=(p.source_pdf_path.name if p.source_pdf_path else "(docx-only)"),
         annotated_md_name=ann.name,
         manifest_sha=sha256_file(p.manifest_path),
         source_md_sha=md_sha,
@@ -347,7 +362,7 @@ def build_context(p: PaperInput, run_id: str) -> tuple[MappingContext, dict]:
         annotated_md_sha=sha256_file(ann),
         manifest_bytes=p.manifest_path.stat().st_size,
         source_md_bytes=p.source_md_path.stat().st_size,
-        source_pdf_bytes=p.source_pdf_path.stat().st_size,
+        source_pdf_bytes=(p.source_pdf_path.stat().st_size if p.source_pdf_path else 0),
         annotated_md_bytes=ann.stat().st_size,
         image_by_line=image_by_line,
         paper_id=p.paper_id,
@@ -356,7 +371,7 @@ def build_context(p: PaperInput, run_id: str) -> tuple[MappingContext, dict]:
         # D9 C2: pass the logical paper segment through (empty -> paper_id).
         paper_segment_id=p.paper_segment_id,
         # Layer 2：布局证据/跨单元归属需要原始 PDF 文本层坐标（只读）。
-        source_pdf_path=str(p.source_pdf_path),
+        source_pdf_path=(str(p.source_pdf_path) if p.source_pdf_path else ""),
     )
     meta = {
         "annotated_md_resolution": ann_note,
@@ -608,7 +623,7 @@ def run_papers(
             summary["papers"].append(prec)
             continue
         # --- OCR↔PDF 截断门（新导入专用；已发布数据不回溯）---
-        if ocr_source_check:
+        if ocr_source_check and p.source_pdf_path is not None:
             try:
                 chk = check_ocr_truncation(list(ctx.lines), p.source_pdf_path)
             except OcrSourceCheckUnavailable as exc:

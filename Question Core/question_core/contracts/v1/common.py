@@ -252,6 +252,25 @@ class AnswerCompleteness(str, Enum):
     ABSENT = "absent"
 
 
+class AnswerStatus(str, Enum):
+    """Business answer availability, decoupled from question-body validity.
+
+    ``PENDING`` / ``NOT_APPLICABLE`` must never block the question body from
+    entering QCore or being published (Owner rule 2026-12-08).
+    """
+
+    AVAILABLE = "available"
+    PENDING = "pending"
+    NOT_APPLICABLE = "not_applicable"
+
+
+class ExplanationStatus(str, Enum):
+    """Business explanation availability, decoupled from body validity."""
+
+    AVAILABLE = "available"
+    PENDING = "pending"
+
+
 # ---------------------------------------------------------------------------
 # Base model
 # ---------------------------------------------------------------------------

@@ -124,8 +124,18 @@ def _section_instruction_present(rec: dict[str, Any], blocks: list[dict]) -> boo
     return any(_dup_key(k) in blob for k in keys)
 
 
+_KNOWN_TAG = re.compile(
+    r"</?(?:sub|sup|br|div|table|thead|tbody|tr|td|th|p|span|img|em|strong|ul|ol|li|hr)\b[^>]*>",
+    re.I,
+)
+
+
 def _strip_tags(s: str) -> str:
-    """剥标签用于溯源比对；`<sub>/<sup>` 先转 `_x`/`^x`，与抽取层保持一致。"""
+    """剥标签用于溯源比对；`<sub>/<sup>` 先转 `_x`/`^x`，与抽取层保持一致。
+
+    只剥**已知 HTML 标签**。数学/化学文本里的比较符号（``a<b``、``a<b>c``）
+    不是标签，不能被无上下文的 ``<[^>]+>`` 吞掉（2026-12-06 材料/内容修复）。
+    """
     s = re.sub(
         r"<\s*sub\b[^>]*>(.*?)<\s*/\s*sub\s*>",
         lambda m: "_" + (m.group(1) or ""),
@@ -138,18 +148,31 @@ def _strip_tags(s: str) -> str:
         s,
         flags=re.I | re.S,
     )
-    return re.sub(r"<[^>]+>", "", s)
+    return _KNOWN_TAG.sub("", s)
 
 
 def _traceable(block: dict, source_lines: list[str]) -> bool | None:
-    """块文本是否可溯源到声明行域：true / false / None（无定位=未验证）。"""
+    """块文本是否可溯源到声明行域：true / false / None（无定位=未验证）。
+
+    2026-12-07：Mapper 按 AF2-E 在生成内容块时剔除页脚装饰行
+    （``第N页/共M页``、``更多资料`` 等，见 ``extract._FOOTER_RE``），
+    但溯源比较仍拿原始源行（含页脚）拼接，导致「页脚夹在正文中间」的
+    block 被误判 traceable=false（非选择题探测中 99/116 例）。这里与抽取
+    层保持同一口径：先剔页脚行再比对，不改变任何正文内容。
+    """
+    from .extract import _FOOTER_RE
+
     txt = _norm(block.get("text") or "")
     if not txt:
         return None
     ls, le = block.get("line_start"), block.get("line_end")
     if ls is None or le is None:
         return None
-    src = _norm(_strip_tags("\n".join(source_lines[ls - 1:le])))
+    kept = [
+        ln for ln in source_lines[ls - 1:le]
+        if not _FOOTER_RE.match(ln.strip())
+    ]
+    src = _norm(_strip_tags("\n".join(kept)))
     return txt in src or _norm(_strip_tags(txt)) in src
 
 

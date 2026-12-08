@@ -30,8 +30,12 @@ _ATTR_RE = re.compile(r"(rowspan|colspan)\s*=\s*[\"']?(\d+)", re.I)
 _TAG_RE = re.compile(r"<[^>]+>")
 # AF2-A：可见文本恢复只剥已知版式标签（div/span/br 等）——数学不等式里的裸
 # `<`（如 $K_{sp}(A)<K_{sp}(B)$）绝不能按标签吞掉；实体（&gt; 等）保持原样。
+# 2026-12-07 P0：标签名后必须是空白、`/` 或 `>` 才算标签。旧正则允许
+# `<b<0，a2>`、`<S，得电子能力：Cl>` 这类“单字母名 + 任意内容到 >”被当成
+# <b>/<s> 标签整段剥掉，导致 `a<b<0` → `aab`、`Cl<S` → `ClS` 的正文丢字。
 _VISIBLE_TAG_RE = re.compile(
-    r"<\s*/?\s*(?:div|span|br|p|center|b|i|em|strong|font|hr|sup|sub|u|s)\b[^>]*>",
+    r"<\s*/?\s*(?:div|span|br|p|center|b|i|em|strong|font|hr|sup|sub|u|s)"
+    r"(?=[\s/>])[^>]*>",
     re.I,
 )
 _IMG_RE = re.compile(r"<img\b[^>]*?src\s*=\s*[\"']([^\"']+)[\"'][^>]*?>", re.I)

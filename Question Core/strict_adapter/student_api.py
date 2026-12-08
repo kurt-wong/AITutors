@@ -226,6 +226,10 @@ def _answers_public(answers) -> list[dict]:
     return out
 
 
+def _status_value(v) -> str:
+    return v.value if hasattr(v, "value") else str(v)
+
+
 def build_student_detail(aggregate, submitted: bool, include_teaching_content: bool = True) -> dict | None:
     """已发布 revision 的学生视图；未发布返回 None。
 
@@ -238,43 +242,70 @@ def build_student_detail(aggregate, submitted: bool, include_teaching_content: b
     if rev is None:
         return None
     inst = _primary_instance(aggregate)
+    answer_status = _status_value(getattr(rev, "answer_status", "available"))
+    explanation_status = _status_value(
+        getattr(rev, "explanation_status", "available")
+    )
+    qtype_value = rev.question_type.value if hasattr(rev.question_type, "value") else rev.question_type
+    auto_gradable = answer_status == "available" and qtype_value != "essay"
     detail = {
         "question_id": str(aggregate.identity.question_id),
         "revision_id": str(rev.revision_id),
         "revision_number": rev.revision_number,
         "source_document_id": inst.source_document_id if inst else None,
         "subject": _subject_from_document(inst.source_document_id if inst else None),
-        "question_type": rev.question_type.value
-        if hasattr(rev.question_type, "value")
-        else rev.question_type,
+        "question_type": qtype_value,
         # C-AF2-1（Owner 授权 2026 AF3）：下发行序元数据（block line_start/line_end、
         # body material_ids、material 行区）——可选字段，学生可见内容零变化；
         # DT 渲染器据以按源行序合并 materials/bodies（修复 Q19/语文材料顺序错位）。
         "content": _content_public(rev.content, with_order_meta=True),
-        "answer_visible": True,
-        "explanation_visible": True,
+        "answer_visible": answer_status == "available",
+        "explanation_visible": explanation_status == "available",
         "teaching_content": True,
+        # Owner rule 2026-12-08: body validity is independent of answer /
+        # explanation availability.  Students must see the pending state and
+        # no answer may be used for auto-grading when it is missing.
+        "answer_status": answer_status,
+        "explanation_status": explanation_status,
+        "answer_pending": answer_status == "pending",
+        "explanation_pending": explanation_status == "pending",
+        "auto_gradable": auto_gradable,
     }
     if detail["answer_visible"]:
         detail["answers"] = _answers_public(rev.answers)
     else:
         detail["answers"] = []
-        detail["answers_note"] = "answers hidden by visibility policy"
+        if answer_status == "pending":
+            detail["answers_note"] = "answer pending: no reliable answer available yet"
+        elif answer_status == "not_applicable":
+            detail["answers_note"] = "answer not applicable for this question type"
+        else:
+            detail["answers_note"] = "answers hidden by visibility policy"
     if detail["explanation_visible"]:
         detail["explanation_blocks"] = [
             _block_public(b) for b in rev.explanation_blocks
         ]
     else:
         detail["explanation_blocks"] = []
-        detail["explanation_note"] = "explanation hidden by visibility policy"
+        if explanation_status == "pending":
+            detail["explanation_note"] = "explanation pending: no teacher explanation available yet"
+        else:
+            detail["explanation_note"] = "explanation hidden by visibility policy"
     return detail
 
 
 _SUBJECTS = ("化学", "历史", "地理", "政治", "数学", "物理", "生物", "英语", "语文")
+#: Source documents whose exam id carries a textbook volume instead of a
+#: subject (学探诊 math volumes).  Display mapping only; QCore candidates
+#: keep their stored source facts.
+_BOOK_SUBJECT = {"必修第2册": "数学", "选择性必修第3册": "数学"}
 
 
 def _subject_from_document(source_document_id: str | None) -> str | None:
     text = str(source_document_id or "")
+    for token, subject in _BOOK_SUBJECT.items():
+        if token in text:
+            return subject
     for subject in _SUBJECTS:
         if subject in text:
             return subject
@@ -315,6 +346,12 @@ def build_student_list(aggregates) -> list[dict]:
                 "question_type": rev.question_type.value
                 if hasattr(rev.question_type, "value")
                 else rev.question_type,
+                "answer_status": _status_value(
+                    getattr(rev, "answer_status", "available")
+                ),
+                "explanation_status": _status_value(
+                    getattr(rev, "explanation_status", "available")
+                ),
             }
         )
     return out
@@ -344,6 +381,10 @@ def build_published_bundle(aggregate) -> dict | None:
         # 服务端教学/练习需要标准答案与解析（不是学生视图）：显式全量下发。
         "answers": _answers_public(rev.answers),
         "explanation_blocks": [_block_public(b) for b in rev.explanation_blocks],
+        "answer_status": _status_value(getattr(rev, "answer_status", "available")),
+        "explanation_status": _status_value(
+            getattr(rev, "explanation_status", "available")
+        ),
         "answer_visibility": rev.answer_visibility.value
         if hasattr(rev.answer_visibility, "value")
         else rev.answer_visibility,

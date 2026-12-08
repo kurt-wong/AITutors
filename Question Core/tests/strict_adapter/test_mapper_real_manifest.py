@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from question_core.contracts.v1 import (  # noqa: E402
     AnswerCompleteness,
+    AnswerStatus,
     AssetSlot,
     Completeness,
     candidate_adapter,
@@ -181,7 +182,10 @@ class TestOwnerRulings:
     def test_q8_composite_sub_and_slot_attribution(self, mappings):
         """G-04/G-06：Q8 6 小问 8 空位逐归属（旧口径单串 '；' 切分）。"""
         m = mappings["Q8"]
-        assert m.candidate.core.completeness == Completeness.INCOMPLETE
+        # Owner rule 2026-12-08：题目本体完整 → complete；答案存在缺槽时
+        # 标记 answer_pending，但不阻断本体（答案缺失不再是本体阻断条件）。
+        assert m.candidate.core.completeness == Completeness.COMPLETE
+        assert m.candidate.core.answer_status == AnswerStatus.PENDING
         assert len(m.candidate.core.answers) == 1
         comp = m.candidate.core.answers[0]
         assert comp.answer_type == "composite"
@@ -236,7 +240,10 @@ class TestOwnerRulings:
         m = mappings["Q10"]
         dec = m.candidate.source.answer_declaration
         assert dec.attribution == "not_attributable"  # P-1 归属口径冻结
-        assert m.candidate.core.completeness == Completeness.INCOMPLETE
+        # Owner rule 2026-12-08：题目本体完整 → complete；争议答案保留但
+        # 标记 answer_pending，不阻断题目本体，也不用于自动判分。
+        assert m.candidate.core.completeness == Completeness.COMPLETE
+        assert m.candidate.core.answer_status == AnswerStatus.PENDING
         assert len(m.candidate.core.answers) == 1
         comp = m.candidate.core.answers[0]
         assert comp.answer_type == "composite"

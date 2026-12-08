@@ -26,7 +26,9 @@ from pydantic import Field, ValidationInfo, model_validator
 from .answer import TypedAnswer
 from .common import (
     ActorId,
+    AnswerStatus,
     ContractModel,
+    ExplanationStatus,
     NoteText,
     PublicationState,
     QuestionType,
@@ -72,6 +74,11 @@ class Revision(ContractModel):
     #: Visibility of the answer/explanation *content* for this revision.
     answer_visibility: Visibility = Visibility.REVIEW_ONLY
     explanation_visibility: Visibility = Visibility.REVIEW_ONLY
+    #: Business availability, decoupled from content validity (Owner rule
+    #: 2026-12-08).  Persisted inside the revision payload JSON; no column
+    #: migration required.
+    answer_status: AnswerStatus = AnswerStatus.AVAILABLE
+    explanation_status: ExplanationStatus = ExplanationStatus.AVAILABLE
     state: StateSnapshot | None = None
     created_at: datetime = Field(default_factory=utc_now)
     created_by: ActorId | None = None

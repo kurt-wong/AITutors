@@ -175,6 +175,8 @@ def admit(
         evidence=m.core.evidence,
         answer_visibility=m.core.answer_visibility,
         explanation_visibility=m.core.explanation_visibility,
+        answer_status=m.core.answer_status,
+        explanation_status=m.core.explanation_status,
         created_by=ctx.run_id or "strict-adapter-admission",
         change_note="initial revision mapped by strict-adapter from sealed manifest",
         state=snapshot,

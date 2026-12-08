@@ -16,6 +16,7 @@ from uuid import UUID
 from question_core.contracts.v1 import (
     AnswerCompleteness,
     AnswerEvidenceKind,
+    AnswerStatus,
     AnswerAssetRef,
     AnswerStatement,
     Asset,
@@ -30,6 +31,7 @@ from question_core.contracts.v1 import (
     EvidenceRecord,
     EvidenceRole,
     EvidenceStatus,
+    ExplanationStatus,
     FillBlankAnswer,
     ImageBlock,
     IngestionIdentity,
@@ -84,6 +86,70 @@ from .rules import (
     question_type,
     resolve_attribution,
 )
+
+# ---------------------------------------------------------------------------
+# Manifest 行区间契约（单区间，fail-closed）
+# ---------------------------------------------------------------------------
+#
+# 正式 Manifest 契约中所有 *lines 字段都是一个连续行区间：
+#   tuple[int, int] | None
+# 多区间（例如 ``explanation_lines = [[576, 579], [581, 588]]``）不是契约
+# 的一部分。历史上为绕过“解析区中间夹一张图”临时扩展过多区间，导致部分
+# 消费点接受、部分消费点 ``TypeError``、``PreprocessingUnitRef`` 静默只取
+# 首区间。2026-12-07 Owner 裁决：不扩契约；遇到多区间输入在 Mapper 入口
+# 显式拒绝并保留为待修复对象，而不是让半支持的数据进入发布流程。
+
+_LINE_RANGE_FIELDS = (
+    "stem_lines",
+    "options_lines",
+    "material_lines",
+    "questions_lines",
+    "extra_lines",
+    "answer_lines",
+    "explanation_lines",
+)
+
+
+class ManifestContractError(ValueError):
+    """Manifest unit 不符合正式契约（fail-closed，不猜测、不截断）。"""
+
+
+def validate_unit_line_ranges(unit: dict) -> None:
+    """校验 unit 的 *lines 字段均为单个 [start, end] 整数区间。
+
+    缺省/空值表示未声明，允许；多区间、字符串、非二元组、反向区间一律
+    拒绝。错误信息带 unit_id 与字段名，供 executor 记录到 map_failed。
+    """
+    unit_id = (unit or {}).get("unit_id")
+    for field_name in _LINE_RANGE_FIELDS:
+        value = unit.get(field_name)
+        if value is None or value == []:
+            continue
+        ok = (
+            isinstance(value, (list, tuple))
+            and len(value) == 2
+            and all(isinstance(x, int) and not isinstance(x, bool) for x in value)
+        )
+        if not ok:
+            nested = (
+                isinstance(value, (list, tuple))
+                and bool(value)
+                and isinstance(value[0], (list, tuple))
+            )
+            why = (
+                "multi-interval is not part of the official Manifest contract "
+                "(single [start,end] required)"
+                if nested
+                else "must be a single [start,end] integer range"
+            )
+            raise ManifestContractError(
+                f"{unit_id}: {field_name}={value!r} violates Manifest contract: {why}"
+            )
+        if value[0] > value[1]:
+            raise ManifestContractError(
+                f"{unit_id}: {field_name}={value!r} has start > end"
+            )
+
 
 # ---------------------------------------------------------------------------
 # 上下文
@@ -1105,6 +1171,25 @@ def _place_unreferenced_assets(bodies, materials, assets, log: dict):
         ln = _line_of(asset)
         if ln is None:
             continue
+        placed_in_option = False
+        for idx, body in enumerate(new_bodies):
+            for oi, opt in enumerate(body.options):
+                os_, oe = getattr(opt, "line_start", None), getattr(opt, "line_end", None)
+                if os_ is not None and oe is not None and os_ <= ln <= oe:
+                    blocks = tuple(list(opt.blocks) + [ImageBlock(asset_id=asset.asset_id,
+                                                                  alt_text=None)])
+                    opts = list(body.options)
+                    opts[oi] = _rebuild(opt, blocks=blocks)
+                    new_bodies[idx] = _rebuild(body, options=tuple(opts))
+                    inserted.append({"asset": asset.asset_id,
+                                     "where": f"option:{body.local_id}:{opt.label}",
+                                     "line": ln})
+                    placed_in_option = True
+                    break
+            if placed_in_option:
+                break
+        if placed_in_option:
+            continue
         for idx, body in enumerate(new_bodies):
             rng = _range(list(body.stem_blocks) + [b for o in body.options for b in o.blocks])
             if rng and rng[0] <= ln <= rng[1]:
@@ -1194,6 +1279,29 @@ def _dedupe_identical_blocks(bodies, materials, log: dict):
     if dropped:
         log["identical_source_blocks_deduped"] = dropped[:20]
     return tuple(new_bodies), tuple(new_materials)
+
+
+def _content_has_body(content) -> bool:
+    """True when the mapped question body has substantive content.
+
+    Owner rule 2026-12-08: body validity is decoupled from answer validity.
+    This only checks that the question itself is present (text/image/table
+    block or options); it makes no claim about answers or explanations.
+    """
+    try:
+        for body in getattr(content, "bodies", ()) or ():
+            for blk in getattr(body, "stem_blocks", ()) or ():
+                kind = getattr(blk, "kind", "text")
+                if kind == "text":
+                    if (getattr(blk, "text", "") or "").strip():
+                        return True
+                else:
+                    return True
+            if getattr(body, "options", ()) or ():
+                return True
+    except Exception:  # noqa: BLE001 - never let a body check break mapping
+        return False
+    return False
 
 
 def _essay_content_complete(unit: dict, log: dict) -> bool:
@@ -4073,6 +4181,9 @@ def _explanation_blocks(unit: dict, ctx: MappingContext, asset_sink: list, log: 
 
 
 def map_unit(unit: dict, ctx: MappingContext) -> UnitMapping:
+    # 正式 Manifest 契约校验（2026-12-07 Owner 裁决）：*lines 字段只接受
+    # 单区间；多区间等不符合契约的输入在入口 fail-closed，绝不静默截断。
+    validate_unit_line_ranges(unit)
     # R1 B2：学科必须由导入上下文显式提供（不猜测、不默认）
     if not (ctx.subject or "").strip():
         raise ValueError(
@@ -4139,6 +4250,31 @@ def map_unit(unit: dict, ctx: MappingContext) -> UnitMapping:
     )
     answers, conflict_specs = _annotate_conflicts(answers, unit, unit_id, log)
 
+    # Option-bound image assets: manifest assets that fall inside an option's
+    # line range but were not referenced by a text/image block.  Register them
+    # so _place_unreferenced_assets can attach ImageBlock to the option.
+    for meta in ctx.manifest.get("image_assets") or []:
+        if not meta.get("line_no") or not meta.get("sha256"):
+            continue
+        aid = (meta.get("src") or "").rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        if not aid or any(a["asset_id"] == aid for a in asset_sink):
+            continue
+        ln = int(meta["line_no"])
+        if not any(
+            opt.line_start is not None and opt.line_end is not None
+            and opt.line_start <= ln <= opt.line_end
+            for body in bodies for opt in body.options
+        ):
+            continue
+        asset_sink.append({
+            "asset_id": aid, "asset_role": "figure",
+            "storage_path": meta.get("artifact_path") or meta.get("src"),
+            "content_hash": meta["sha256"], "mime_type": "image/jpeg",
+            "source_id": ctx.source_md_name, "page": None, "bbox": None,
+            "width": None, "height": None,
+            "note": f"src={meta.get('src')}; line_no={ln}; bytes={meta.get('bytes')}",
+        })
+
     assets = tuple(
         Asset(
             asset_id=a["asset_id"],
@@ -4202,22 +4338,43 @@ def map_unit(unit: dict, ctx: MappingContext) -> UnitMapping:
     )
     log["declaration"] = declaration.model_dump(mode="json")
 
-    # core.completeness：内容轴（G-07）——全部 TypedAnswer FULL 才 complete；
-    # essay（Owner D-1）以解析区范文覆盖判 complete，不因无 TypedAnswer 判缺。
+    # Owner rule 2026-12-08: question-body completeness no longer depends on
+    # answer availability.  Answer/explanation availability is carried as
+    # separate business status so a complete body with a pending answer can
+    # be admitted and published.
     all_full = bool(answers) and all(
         a.completeness == AnswerCompleteness.FULL for a in answers
     )
+    body_ok = _content_has_body(content)
     if qtype == "essay":
         # Owner 2026-11-22：作文题不要求标准答案/范文；只看题目本身是否完整。
         covered = _essay_content_complete(unit, log)
+        answer_status = AnswerStatus.NOT_APPLICABLE
         core_completeness = (
-            Completeness.COMPLETE if covered else Completeness.INCOMPLETE
+            Completeness.COMPLETE
+            if (covered and body_ok)
+            else Completeness.INCOMPLETE
         )
         log["essay_model_text_present"] = _essay_model_text_covered(unit, {})
     else:
-        core_completeness = (
-            Completeness.COMPLETE if all_full else Completeness.INCOMPLETE
+        answer_status = (
+            AnswerStatus.AVAILABLE if all_full else AnswerStatus.PENDING
         )
+        core_completeness = (
+            Completeness.COMPLETE if body_ok else Completeness.INCOMPLETE
+        )
+    if answer_status == AnswerStatus.AVAILABLE and attribution == "not_attributable":
+        # Disputed/unattributable answers stay in QCore as evidence but are
+        # not usable for grading until a human resolves attribution.
+        answer_status = AnswerStatus.PENDING
+        log["answer_status_downgraded"] = "not_attributable_answers"
+    explanation_status = (
+        ExplanationStatus.AVAILABLE
+        if explanation_blocks
+        else ExplanationStatus.PENDING
+    )
+    log["answer_status"] = answer_status.value
+    log["explanation_status"] = explanation_status.value
     if table_missing and core_completeness == Completeness.COMPLETE:
         # R1-03：题面表格内容静默丢失时不得判 complete（fail-closed）
         core_completeness = Completeness.INCOMPLETE
@@ -4341,6 +4498,8 @@ def map_unit(unit: dict, ctx: MappingContext) -> UnitMapping:
         answers=tuple(answers),
         evidence=evidence,
         completeness=core_completeness,
+        answer_status=answer_status,
+        explanation_status=explanation_status,
         identity_fingerprint=fingerprint,
         ingestion=ingestion,
         content_visibility=Visibility.REVIEW_ONLY,
@@ -4361,15 +4520,18 @@ def map_unit(unit: dict, ctx: MappingContext) -> UnitMapping:
         if "requires the declared answer" in _msg:
             # Manifest declared completeness=complete, but the mapped
             # TypedAnswer does not fully represent the declared answer.
-            # Fail closed to incomplete; never claim complete by force.
+            # Owner rule 2026-12-08: the body is still valid; mark the answer
+            # pending instead of forcing the whole question incomplete.
             _core_data = core_import.model_dump()
-            _core_data["completeness"] = Completeness.INCOMPLETE
+            _core_data["answer_status"] = AnswerStatus.PENDING.value
             core_import = CandidateCore.model_validate(_core_data)
             _src_data = source.model_dump()
-            _src_data["answer_declaration"]["completeness"] = Completeness.INCOMPLETE
+            if _src_data.get("answer_declaration"):
+                _src_data["answer_declaration"]["completeness"] = core_completeness
             source = type(source).model_validate(_src_data)
             candidate = PreprocessingCandidate(core=core_import, source=source)
-            log["candidate_completeness_downgraded"] = "declared_answer_not_fully_represented"
+            log["candidate_completeness_downgraded"] = None
+            log["answer_status_downgraded"] = "declared_answer_not_fully_represented"
         else:
             raise
 

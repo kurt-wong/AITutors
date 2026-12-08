@@ -189,3 +189,8 @@ class TestSubjectMapping:
         )
         with pytest.raises(ValueError, match="subject"):
             map_unit(unit, ctx)
+
+
+def test_canonical_question_types_are_explicit():
+    assert rules.question_type({"original_question_type": "multi_choice"}) == "multi_choice"
+    assert rules.question_type({"original_question_type": "fill_blank"}) == "fill_blank"
