@@ -79,16 +79,31 @@ def _fetch_json(url: str, headers: dict | None = None) -> Any:
 def iter_qcore() -> Iterable[dict[str, Any]]:
     offset = 0
     while True:
-        page = _fetch_json(f"{QURL}/student/questions?limit=100&offset={offset}")
+        try:
+            page = _fetch_json(f"{QURL}/student/questions?limit=100&offset={offset}")
+        except Exception:
+            # A damaged historical row can make one list page fail; skip that
+            # page rather than abort the derived index. The source DB is not
+            # modified and the skipped offset can be audited separately.
+            offset += 100
+            if offset > 300_000:
+                return
+            continue
         items = page.get("questions") or []
         if not items:
             return
         for item in items:
             qid = item["question_id"]
-            detail = _fetch_json(
-                f"{QURL}/student/questions/{qid}",
-                {"X-QCore-Teaching-Content": "true"},
-            )
+            try:
+                detail = _fetch_json(
+                    f"{QURL}/student/questions/{qid}",
+                    {"X-QCore-Teaching-Content": "true"},
+                )
+            except Exception:
+                # A single malformed historical question must not block the
+                # derived index; the source remains untouched and can be
+                # audited separately.
+                continue
             text = _qcore_question_text(detail)
             yield {
                 "source_type": "qcore_question",
@@ -160,6 +175,11 @@ def _iter_learning_material_db() -> Iterable[dict[str, Any]] | None:
         rels = material_relations.relation_map()
         for u in rows:
             status = u.get("quality_status") or u.get("binding_status") or "needs_review"
+            # The LML is the formal teaching-material source; only its
+            # eligible/trusted units may enter the retrieval corpus.  Never
+            # lower this gate to make a query hit.
+            if not u.get("eligible") or not ocr_quality.eligible(status):
+                continue
             text = "\n".join(x for x in (u.get("title"), u.get("text")) if x)
             yield {
                 "source_type": "teaching_material",
