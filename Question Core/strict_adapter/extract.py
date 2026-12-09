@@ -15,9 +15,15 @@ from dataclasses import dataclass, field
 # ---------------------------------------------------------------------------
 
 
+def _strip_nul_text(text: str) -> str:
+    return text.replace("\x00", "")
+
+
 def load_source_lines(md_path: str) -> list[str]:
     with open(md_path, "r", encoding="utf-8") as f:
-        return f.read().splitlines()
+        # PostgreSQL JSONB cannot store NUL; strip it from source text before
+        # it can enter Candidate/Revision payloads.
+        return [_strip_nul_text(ln) for ln in f.read().splitlines()]
 
 
 # ---------------------------------------------------------------------------
