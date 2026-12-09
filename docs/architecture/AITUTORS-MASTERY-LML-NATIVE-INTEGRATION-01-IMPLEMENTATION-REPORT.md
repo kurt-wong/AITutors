@@ -1,8 +1,8 @@
 # AITUTORS — MASTERY PATH × LML NATIVE INTEGRATION
 
 - 日期：2026-12-09
-- 状态：**OWNER ACCEPTED WITH DOCUMENTED LIMITATIONS**（代码已实施；Git 固化待执行）
-- Git：**未 commit / 未 push**（按任务书 #35）
+- 状态：**OWNER ACCEPTED WITH DOCUMENTED LIMITATIONS**
+- Git：DeepTutor **`7dab9a07a`**；Root 收口提交见最终答复；**未 push**
 
 ## 1. 已实现
 
@@ -258,12 +258,13 @@ unpublished_qcore = 0
 
 ### 3.3 剩余工作
 
-- 现有 topic 的 sources 编辑 API 已有，但前端入口尚未接入；
-- 未提交 Git（按任务书 #35）。
+- 现有 topic 的 sources 编辑 API 已有，但前端入口尚未接入。
 
-### 3.4 未提交
+### 3.4 Git
 
-按任务书 #35，未 commit/push。
+- DeepTutor：`7dab9a07a`（本地 commit）
+- Root：收口 commit 见最终答复（本地 commit）
+- **未 push**；按 Owner 授权仅完成本地 Git 固化。
 
 ## 4. ID 对照
 
