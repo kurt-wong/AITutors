@@ -40,6 +40,8 @@
   - 附加标签：`DOCX_TABLE_QUESTION_ASSOCIATION_LIMITATION`；
   - 再开条件（写死）：真实使用中 **≥3 个不同源文件且覆盖 ≥2 个学科**出现同类失败，或 Owner 点名具体教辅批次；否则不重开。
 - 42 个源缺陷候选：`source_defect_candidates.csv`，MIMO 有限抽样后逐个裁决；未确认前维持 `SOURCE_DEFECT_CONFIRMED=0`。
+  - 抽样 10 条结果：4 条 `CONFIRM_RECOMMENDED`、6 条 `KEEP_SYSTEM`、0 `KEEP_PENDING`；
+  - 4 条仍待 MIMO 复核，未改四态；其余 32 条 pending。
 - 10 个 DOC、28 个 CONTENT、1 个 NEW 保留证据，等待真实使用中的共性需求再处理。
 
 ## 4. 阶段 B 事件
