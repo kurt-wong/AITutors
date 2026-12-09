@@ -1,4 +1,4 @@
-﻿# Start AITutors LAN entry in dependency order.
+# Start AITutors LAN entry in dependency order.
 # 1) Docker Desktop + aitutor-infra (PostgreSQL / MinIO / Redis / nginx)
 # 2) DeepTutor backend (127.0.0.1:18010) + frontend (0.0.0.0:3782)
 # 3) Verify the LAN entry (0.0.0.0:8668)
@@ -45,6 +45,24 @@ if ($docker) {
 
 # DeepTutor launcher (backend + frontend). --detach keeps it outside this console.
 $python = Join-Path $deep '.venv\Scripts\python.exe'
+# The mastery teaching-material tool reads the isolated LML schema. Build the
+# URL from the local Infrastructure .env only into this process environment;
+# never print or commit the password.
+if (-not $env:LEARNING_MATERIAL_DB_URL) {
+    $envFile = Join-Path $infra '.env'
+    if (Test-Path $envFile) {
+        $pwLine = Get-Content -LiteralPath $envFile |
+            Where-Object { $_ -match '^QCORE_APP_PASSWORD=' } |
+            Select-Object -First 1
+        if ($pwLine) {
+            $pw = $pwLine.Substring($pwLine.IndexOf('=') + 1)
+            $env:LEARNING_MATERIAL_DB_URL = (
+                'postgresql://qcore_app:' + [uri]::EscapeDataString($pw) +
+                '@127.0.0.1:55432/qcore_dev_test'
+            )
+        }
+    }
+}
 if (-not (Test-Url 'http://127.0.0.1:3782/') -or -not (Test-Url 'http://127.0.0.1:18010/')) {
     Write-Log 'starting DeepTutor'
     Push-Location $deep
