@@ -31,22 +31,26 @@
 | 9 | g10-地理-5e621e8720051c | Q15 | ABCD | 0 | 无图 |
 | 10 | g10-地理-a13a21f9e4d0c0 | Q22 | ABCD | 0 | 无图 |
 
-## 抽样结果（10 条）
+## 抽样结果（10 条 + MIMO 终裁）
 
 | 结果 | 数量 | 说明 |
 |---|---:|---|
-| `CONFIRM_RECOMMENDED` | 4 | 单一 ABCD 结构，缺失标签既无文本也无图片 |
-| `KEEP_SYSTEM` | 6 | 多结构/标签不完整，需继续关联或提取 |
-| `KEEP_PENDING` | 0 | — |
+| `CONFIRMED_SOURCE_DEFECT` | **2** | Q7、Q25：D 后无任何内容，单一 ABCD 结构 |
+| `KEEP_SYSTEM` | **7** | 含 Q16（标签后有 4 行正文+1 图，源内容存在），其余多结构/标签不完整 |
+| `KEEP_PENDING` | **1** | Q38：电子式与空标签关联未排除 |
+| 未抽样 | 32 | 保持 pending |
 
-4 条建议确认（仍待 MIMO 复核，未改四态）：
+已升格（`SOURCE_DEFECT_CONFIRMED`）：
 
 - `g10-化学-10164436191843 / Q7`：缺 D
-- `g10-化学-122d9e5cf14639 / Q16`：缺 A/B/C
 - `g10-化学-356883c5cf52fc / Q25`：缺 D
-- `g10-化学-356883c5cf52fc / Q38`：缺 A/B/C/D
 
-未抽中的 32 条保持 pending；`SOURCE_DEFECT_CONFIRMED` 仍为 0。
+未升格：
+
+- Q16 → `KEEP_SYSTEM`（源里有正文+图）
+- Q38 → `KEEP_PENDING`（公式/标签关联未排除）
+
+最终四态：SOURCE=**2** / SYSTEM=**483**；QCore 不变。
 
 ## MIMO 抽样判定标准
 
