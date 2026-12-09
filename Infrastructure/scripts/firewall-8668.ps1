@@ -1,14 +1,22 @@
 # AITutors LAN entry firewall rule (requires Administrator).
-# Only TCP 6668 from the trusted LAN subnet; internal service ports stay closed.
+# Only TCP 8668 from the trusted LAN subnet; internal service ports stay closed.
 $ErrorActionPreference = 'Stop'
-$name = 'AITutors LAN 6668'
+$name = 'AITutors LAN 8668'
+
+# Remove the obsolete 6668 rule (Chrome blocks 6668 as ERR_UNSAFE_PORT).
+$old = Get-NetFirewallRule -DisplayName 'AITutors LAN 6668' -ErrorAction SilentlyContinue
+if ($old) {
+    Remove-NetFirewallRule -DisplayName 'AITutors LAN 6668'
+    Write-Output 'removed: AITutors LAN 6668'
+}
+
 $existing = Get-NetFirewallRule -DisplayName $name -ErrorAction SilentlyContinue
 if ($existing) {
     Write-Output "exists: $name"
 } else {
     New-NetFirewallRule -DisplayName $name `
         -Description 'AITutors LAN unified entry; LAN subnet only' `
-        -Direction Inbound -Action Allow -Protocol TCP -LocalPort 6668 `
+        -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8668 `
         -RemoteAddress '192.168.0.0/24' -Profile Private,Public | Out-Null
     Write-Output "created: $name"
 }

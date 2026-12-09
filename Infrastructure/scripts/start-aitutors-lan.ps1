@@ -1,7 +1,7 @@
-# Start AITutors LAN entry in dependency order.
+﻿# Start AITutors LAN entry in dependency order.
 # 1) Docker Desktop + aitutor-infra (PostgreSQL / MinIO / Redis / nginx)
 # 2) DeepTutor backend (127.0.0.1:18010) + frontend (0.0.0.0:3782)
-# 3) Verify the LAN entry (0.0.0.0:6668)
+# 3) Verify the LAN entry (0.0.0.0:8668)
 # Intended for Windows logon (DeepTutor is a host process, not a container).
 
 $ErrorActionPreference = 'Continue'
@@ -61,8 +61,9 @@ for ($i = 0; $i -lt 180; $i++) {
     Start-Sleep -Seconds 2
 }
 
-if (Test-Url 'http://127.0.0.1:6668/chat') {
-    Write-Log 'LAN entry ready: http://192.168.0.88:6668'
+if (Test-Url 'http://127.0.0.1:8668/chat') {
+    Write-Log 'LAN entry ready: http://192.168.0.88:8668'
 } else {
     Write-Log 'LAN entry not ready; check Docker nginx and DeepTutor'
 }
+

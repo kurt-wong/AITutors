@@ -89,7 +89,7 @@ services:
     container_name: Aitutor-nginx
     restart: unless-stopped
     ports:
-      - "0.0.0.0:${AITUTOR_LAN_PORT:-6668}:80"
+      - "0.0.0.0:${AITUTOR_LAN_PORT:-8668}:80"
     volumes:
       - ./nginx/conf.d:/etc/nginx/conf.d:ro
     extra_hosts:

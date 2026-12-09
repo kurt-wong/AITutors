@@ -11,14 +11,14 @@
 | PostgreSQL | `Aitutor-postgresql` | `postgres:16.15` | `127.0.0.1:55432:5432` | `aitutor_postgresql_data` |
 | MinIO | `Aitutor-minio` | `quay.io/minio/minio:RELEASE.2025-09-07T16-13-09Z` | `127.0.0.1:59000:9000`（API）、`127.0.0.1:59001:9001`（Console） | `aitutor_minio_data` |
 | Redis | `Aitutor-redis` | `redis:8.10.1-alpine` | `127.0.0.1:56379:6379` | `aitutor_redis_data` |
-| nginx | `Aitutor-nginx` | `nginx:1.27-alpine` | `0.0.0.0:6668:80`（LAN 统一入口） | 配置只读挂载 `./nginx/conf.d` |
+| nginx | `Aitutor-nginx` | `nginx:1.27-alpine` | `0.0.0.0:8668:80`（LAN 统一入口） | 配置只读挂载 `./nginx/conf.d` |
 
 - Volume 名在 `docker-compose.yml` 中以 `name:` 固定，不会被加 compose 项目前缀。
 - 所有服务同属 Docker 网络 `aitutor_net`。
 - 容器重启策略：`unless-stopped`。
 - 数据库/对象存储/缓存均配置 Docker HEALTHCHECK（PG `pg_isready`、MinIO `/minio/health/live`、Redis `PING`）。
 - nginx 只把浏览器请求转到 DeepTutor Next.js（`host.docker.internal:3782`）；`/api` 与 `/ws` 由 Next.js 再转发到后端 `127.0.0.1:18010`。
-- 8666 已被 `daily-stock-analysis` 的 `stock-server` 占用，AITutors 使用 **6668**；不要停止/迁移无关 stack。
+- 8666 已被 `daily-stock-analysis` 的 `stock-server` 占用，AITutors 使用 **8668**；不要停止/迁移无关 stack。
 
 ### 镜像版本说明
 
@@ -43,7 +43,7 @@
 | `QCORE_APP_PASSWORD` | 应用角色 `qcore_app` 的密码 |
 | `MINIO_ROOT_USER` / `MINIO_ROOT_PASSWORD` | MinIO 根凭据 |
 | `REDIS_PASSWORD` | Redis `requirepass` |
-| `AITUTOR_LAN_PORT` | nginx LAN 入口端口，默认 `6668` |
+| `AITUTOR_LAN_PORT` | nginx LAN 入口端口，默认 `8668` |
 
 ## PostgreSQL 数据库与权限
 
