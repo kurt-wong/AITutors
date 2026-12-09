@@ -52,11 +52,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File D:\Project\AITutors\Infrastr
 已创建：
 
 | 规则 | 方向 | 动作 | 端口 | 远程地址 | Profile |
-|---|---|---|---|---|---|
-| `AITutors LAN 6668` | Inbound | Allow | TCP 6668 | `192.168.0.0/24` | Private |
-| `AITutors Block Internal 3782` | Inbound | Block | TCP 3782 | `192.168.0.0/24` | Private |
-| `AITutors Block Internal 18010` | Inbound | Block | TCP 18010 | `192.168.0.0/24` | Private |
+|---|---|---|---|---|---|---|
+| `AITutors LAN 6668` | Inbound | Allow | TCP 6668 | `192.168.0.0/24` | Private, Public |
+| `AITutors Block Internal 3782` | Inbound | Block | TCP 3782 | `192.168.0.0/24` | Private, Public |
+| `AITutors Block Internal 18010` | Inbound | Block | TCP 18010 | `192.168.0.0/24` | Private, Public |
 
+- 本机以太网当前网络类别是 **Public**（`Get-NetConnectionProfile`），所以规则必须同时覆盖 Public，否则 LAN 访问会被 Windows 默认策略挡住；RemoteAddress 仍严格限制在 `192.168.0.0/24`。
 - 未关闭防火墙。
 - 未开放 5432/6379/9000/9001。
 - 如果平板/手机使用其他子网，需要把该子网加入 6668 允许规则（不要放开到 Any）。

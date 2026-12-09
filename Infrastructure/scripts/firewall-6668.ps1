@@ -9,9 +9,12 @@ if ($existing) {
     New-NetFirewallRule -DisplayName $name `
         -Description 'AITutors LAN unified entry; LAN subnet only' `
         -Direction Inbound -Action Allow -Protocol TCP -LocalPort 6668 `
-        -RemoteAddress '192.168.0.0/24' -Profile Private | Out-Null
+        -RemoteAddress '192.168.0.0/24' -Profile Private,Public | Out-Null
     Write-Output "created: $name"
 }
+# The active Ethernet profile is Public on this host; keep the rule effective
+# there while still limiting RemoteAddress to the LAN subnet.
+Set-NetFirewallRule -DisplayName $name -Profile Private,Public | Out-Null
 Get-NetFirewallRule -DisplayName $name | Get-NetFirewallPortFilter | Select-Object Protocol, LocalPort
 Get-NetFirewallRule -DisplayName $name | Get-NetFirewallAddressFilter | Select-Object RemoteAddress
 Get-NetFirewallRule -DisplayName $name | Select-Object Enabled, Direction, Action, Profile
@@ -26,9 +29,10 @@ foreach ($port in 3782, 18010) {
         New-NetFirewallRule -DisplayName $blockName `
             -Description 'Keep DeepTutor internal ports off the LAN; loopback unaffected' `
             -Direction Inbound -Action Block -Protocol TCP -LocalPort $port `
-            -RemoteAddress '192.168.0.0/24' -Profile Private | Out-Null
+            -RemoteAddress '192.168.0.0/24' -Profile Private,Public | Out-Null
         Write-Output "created: $blockName"
     } else {
+        Set-NetFirewallRule -DisplayName $blockName -Profile Private,Public | Out-Null
         Write-Output "exists: $blockName"
     }
 }
