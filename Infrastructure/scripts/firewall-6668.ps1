@@ -1,0 +1,34 @@
+# AITutors LAN entry firewall rule (requires Administrator).
+# Only TCP 6668 from the trusted LAN subnet; internal service ports stay closed.
+$ErrorActionPreference = 'Stop'
+$name = 'AITutors LAN 6668'
+$existing = Get-NetFirewallRule -DisplayName $name -ErrorAction SilentlyContinue
+if ($existing) {
+    Write-Output "exists: $name"
+} else {
+    New-NetFirewallRule -DisplayName $name `
+        -Description 'AITutors LAN unified entry; LAN subnet only' `
+        -Direction Inbound -Action Allow -Protocol TCP -LocalPort 6668 `
+        -RemoteAddress '192.168.0.0/24' -Profile Private | Out-Null
+    Write-Output "created: $name"
+}
+Get-NetFirewallRule -DisplayName $name | Get-NetFirewallPortFilter | Select-Object Protocol, LocalPort
+Get-NetFirewallRule -DisplayName $name | Get-NetFirewallAddressFilter | Select-Object RemoteAddress
+Get-NetFirewallRule -DisplayName $name | Select-Object Enabled, Direction, Action, Profile
+
+# Defense in depth: DeepTutor's host processes bind 0.0.0.0:3782/18010.
+# They must stay reachable from localhost (nginx -> frontend; frontend ->
+# backend) but not from LAN clients. Loopback traffic bypasses Windows
+# Firewall, so block only the LAN subnet.
+foreach ($port in 3782, 18010) {
+    $blockName = "AITutors Block Internal $port"
+    if (-not (Get-NetFirewallRule -DisplayName $blockName -ErrorAction SilentlyContinue)) {
+        New-NetFirewallRule -DisplayName $blockName `
+            -Description 'Keep DeepTutor internal ports off the LAN; loopback unaffected' `
+            -Direction Inbound -Action Block -Protocol TCP -LocalPort $port `
+            -RemoteAddress '192.168.0.0/24' -Profile Private | Out-Null
+        Write-Output "created: $blockName"
+    } else {
+        Write-Output "exists: $blockName"
+    }
+}

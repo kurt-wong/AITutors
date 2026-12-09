@@ -80,6 +80,23 @@ services:
     networks:
       - aitutor_net
 
+  # LAN unified entry. Only this port is published on all interfaces.
+  # DeepTutor frontend/backend themselves remain on host loopback:
+  #   frontend 127.0.0.1:3782, backend 127.0.0.1:18010.
+  # The frontend proxies /api and /ws to the backend.
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: Aitutor-nginx
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:${AITUTOR_LAN_PORT:-6668}:80"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      - aitutor_net
+
 volumes:
   aitutor_postgresql_data:
     name: aitutor_postgresql_data
