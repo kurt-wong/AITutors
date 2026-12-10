@@ -420,6 +420,152 @@ class MaterialRefRow(Base):
 
 
 # ---------------------------------------------------------------------------
+# Formal logical identity groups and cross-question relations
+# ---------------------------------------------------------------------------
+
+class QuestionIdentityGroupRow(Base):
+    __tablename__ = "qcore_question_identity_groups"
+    __table_args__ = (
+        UniqueConstraint("group_key", name="uq_identity_group_key"),
+        Index("ix_identity_group_canonical", "canonical_question_id"),
+    )
+
+    identity_group_id: Mapped[UUID] = mapped_column(primary_key=True)
+    group_key: Mapped[str] = mapped_column(Text, nullable=False)
+    canonical_question_id: Mapped[UUID] = mapped_column(
+        ForeignKey("qcore_questions.question_id", ondelete="RESTRICT"),
+        nullable=False,
+    )
+    canonical_fingerprint: Mapped[str | None] = mapped_column(Text)
+    normalization_version: Mapped[str] = mapped_column(Text, nullable=False)
+    status: Mapped[str] = mapped_column(Text, nullable=False)
+    row_created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, server_default=func.now()
+    )
+
+
+class QuestionIdentityGroupMemberRow(Base):
+    __tablename__ = "qcore_question_identity_group_members"
+    __table_args__ = (
+        UniqueConstraint(
+            "normalization_version",
+            "question_id",
+            name="uq_identity_member_question_version",
+        ),
+        UniqueConstraint(
+            "identity_group_id",
+            "question_id",
+            name="uq_identity_member_group_question",
+        ),
+        Index("ix_identity_member_question", "question_id"),
+    )
+
+    member_id: Mapped[UUID] = mapped_column(primary_key=True)
+    identity_group_id: Mapped[UUID] = mapped_column(
+        ForeignKey(
+            "qcore_question_identity_groups.identity_group_id",
+            ondelete="CASCADE",
+        ),
+        nullable=False,
+    )
+    question_id: Mapped[UUID] = mapped_column(
+        ForeignKey("qcore_questions.question_id", ondelete="RESTRICT"),
+        nullable=False,
+    )
+    is_canonical: Mapped[bool] = mapped_column(nullable=False, default=False)
+    membership_source: Mapped[str] = mapped_column(Text, nullable=False)
+    evidence_ref: Mapped[str | None] = mapped_column(Text)
+    normalization_version: Mapped[str] = mapped_column(Text, nullable=False)
+    status: Mapped[str] = mapped_column(Text, nullable=False)
+    row_created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, server_default=func.now()
+    )
+
+
+class QuestionIdentitySameEvidenceRow(Base):
+    __tablename__ = "qcore_question_identity_same_evidence"
+    __table_args__ = (
+        CheckConstraint(
+            "question_a_id < question_b_id",
+            name="ck_same_evidence_canonical_order",
+        ),
+        UniqueConstraint(
+            "question_a_id",
+            "question_b_id",
+            "normalization_version",
+            name="uq_same_evidence_pair_version",
+        ),
+        Index("ix_same_evidence_group", "identity_group_id"),
+    )
+
+    evidence_id: Mapped[UUID] = mapped_column(primary_key=True)
+    identity_group_id: Mapped[UUID] = mapped_column(
+        ForeignKey(
+            "qcore_question_identity_groups.identity_group_id",
+            ondelete="CASCADE",
+        ),
+        nullable=False,
+    )
+    question_a_id: Mapped[UUID] = mapped_column(
+        ForeignKey("qcore_questions.question_id", ondelete="RESTRICT"),
+        nullable=False,
+    )
+    question_b_id: Mapped[UUID] = mapped_column(
+        ForeignKey("qcore_questions.question_id", ondelete="RESTRICT"),
+        nullable=False,
+    )
+    evidence_refs: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    evidence_status: Mapped[str] = mapped_column(Text, nullable=False)
+    normalization_version: Mapped[str] = mapped_column(Text, nullable=False)
+    row_created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, server_default=func.now()
+    )
+
+
+class QuestionRelationRow(Base):
+    __tablename__ = "qcore_question_relations"
+    __table_args__ = (
+        CheckConstraint(
+            "question_a_id < question_b_id",
+            name="ck_question_relation_canonical_order",
+        ),
+        UniqueConstraint(
+            "question_a_id",
+            "question_b_id",
+            "relation_type",
+            "normalization_version",
+            name="uq_question_relation_pair_version",
+        ),
+        Index("ix_question_relation_a", "question_a_id"),
+        Index("ix_question_relation_b", "question_b_id"),
+    )
+
+    relation_id: Mapped[UUID] = mapped_column(primary_key=True)
+    question_a_id: Mapped[UUID] = mapped_column(
+        ForeignKey("qcore_questions.question_id", ondelete="RESTRICT"),
+        nullable=False,
+    )
+    question_b_id: Mapped[UUID] = mapped_column(
+        ForeignKey("qcore_questions.question_id", ondelete="RESTRICT"),
+        nullable=False,
+    )
+    relation_type: Mapped[str] = mapped_column(Text, nullable=False)
+    relation_dimensions: Mapped[list] = mapped_column(JSONB, nullable=False)
+    evidence_refs: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    confidence: Mapped[str | None] = mapped_column(Text)
+    source: Mapped[str] = mapped_column(Text, nullable=False)
+    created_by: Mapped[str] = mapped_column(Text, nullable=False)
+    status: Mapped[str] = mapped_column(Text, nullable=False)
+    normalization_version: Mapped[str] = mapped_column(Text, nullable=False)
+    row_created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, server_default=func.now()
+    )
+    row_updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, server_default=func.now()
+    )
+
+
+# ---------------------------------------------------------------------------
 # Immutability trigger for stored revision content
 # ---------------------------------------------------------------------------
 

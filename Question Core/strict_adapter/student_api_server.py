@@ -91,6 +91,20 @@ def make_readers(engine):
     return reader, one_reader
 
 
+def make_identity_reader(engine):
+    from question_core.persistence import session_scope
+    from strict_adapter.question_identity_query import identity_view
+
+    def identity_reader(question_id: str):
+        try:
+            with session_scope(engine) as session:
+                return identity_view(session, question_id)
+        except Exception:  # noqa: BLE001
+            return None
+
+    return identity_reader
+
+
 def main() -> int:
     from question_core.persistence import (
         DatabaseSettings,
@@ -102,8 +116,9 @@ def main() -> int:
     engine = create_db_engine(settings)
     reader, one_reader = make_readers(engine)
     knowledge_reader = make_knowledge_reader()
+    identity_reader = make_identity_reader(engine)
 
-    app = create_student_app(reader, one_reader, knowledge_reader)
+    app = create_student_app(reader, one_reader, knowledge_reader, identity_reader)
 
     # 部署层跨源配置（供 DeepTutor web 本地开发源消费）；不触碰路由/响应契约。
     from fastapi.middleware.cors import CORSMiddleware

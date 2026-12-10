@@ -413,6 +413,7 @@ def create_student_app(
     reader: Callable[..., list],
     one_reader: Callable[[str], object] | None = None,
     knowledge_reader: Callable[[str], list] | None = None,
+    identity_reader: Callable[[str], dict | None] | None = None,
 ) -> FastAPI:
     """reader(limit, offset) → page of aggregates; one_reader(id) → one aggregate."""
     app = FastAPI(title="qcore-student-api", version="0.1.0")
@@ -473,6 +474,18 @@ def create_student_app(
                     detail["knowledge_mappings"] = knowledge_reader(question_id)
                 return detail
         raise HTTPException(status_code=404, detail="question not available")
+
+    @app.get("/student/questions/{question_id}/identity")
+    def get_question_identity(question_id: str) -> dict:
+        if identity_reader is None:
+            raise HTTPException(status_code=503, detail="identity query disabled")
+        try:
+            view = identity_reader(question_id)
+        except Exception:  # noqa: BLE001
+            view = None
+        if view is None:
+            raise HTTPException(status_code=404, detail="identity not found")
+        return view
 
     @app.get("/internal/published/{question_id}")
     def get_published_bundle(
