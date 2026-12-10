@@ -96,6 +96,13 @@ from .question import (
     QuestionInstance,
     Revision,
 )
+from .question_identity import (
+    QUESTION_FINGERPRINT_VERSION,
+    OCCURRENCE_FINGERPRINT_VERSION,
+    QuestionIdentityUnavailable,
+    canonical_question_fingerprint,
+    occurrence_fingerprint,
+)
 from .state import (
     ApprovalRecord,
     PublicationRecord,
@@ -184,7 +191,12 @@ __all__ = [
     "QuestionBody",
     "QuestionContent",
     "QuestionIdentity",
+    "QuestionIdentityUnavailable",
     "QuestionInstance",
+    "QUESTION_FINGERPRINT_VERSION",
+    "OCCURRENCE_FINGERPRINT_VERSION",
+    "canonical_question_fingerprint",
+    "occurrence_fingerprint",
     "QuestionType",
     "ReviewState",
     "Revision",

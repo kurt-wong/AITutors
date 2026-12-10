@@ -90,9 +90,18 @@ class CandidateRow(Base):
 
 class QuestionRow(Base):
     __tablename__ = "qcore_questions"
+    __table_args__ = (
+        Index(
+            "uq_question_content_fingerprint",
+            "content_fingerprint",
+            unique=True,
+            postgresql_where=text("content_fingerprint IS NOT NULL"),
+        ),
+    )
 
     question_id: Mapped[UUID] = mapped_column(primary_key=True)
     identity_fingerprint: Mapped[str | None] = mapped_column(Text)
+    content_fingerprint: Mapped[str | None] = mapped_column(Text)
     embedding_ref: Mapped[str | None] = mapped_column(Text)
     contract_created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False
@@ -113,6 +122,7 @@ class RevisionRow(Base):
         UniqueConstraint(
             "question_id", "revision_id", name="uq_revision_question_ref"
         ),
+        Index("ix_revisions_content_hash", "content_hash", unique=False),
     )
 
     revision_id: Mapped[UUID] = mapped_column(primary_key=True)
@@ -161,6 +171,12 @@ class InstanceRow(Base):
             ["qcore_revisions.question_id", "qcore_revisions.revision_id"],
             name="fk_instance_revision_pair",
         ),
+        Index(
+            "uq_instance_occurrence_fingerprint",
+            "occurrence_fingerprint",
+            unique=True,
+            postgresql_where=text("occurrence_fingerprint IS NOT NULL"),
+        ),
     )
 
     instance_id: Mapped[UUID] = mapped_column(primary_key=True)
@@ -181,6 +197,7 @@ class InstanceRow(Base):
     line_start: Mapped[int | None] = mapped_column(Integer)
     line_end: Mapped[int | None] = mapped_column(Integer)
     ordinal: Mapped[int] = mapped_column(Integer, nullable=False)
+    occurrence_fingerprint: Mapped[str | None] = mapped_column(Text)
     note: Mapped[str | None] = mapped_column(Text)
     payload: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
     contract_created_at: Mapped[datetime] = mapped_column(

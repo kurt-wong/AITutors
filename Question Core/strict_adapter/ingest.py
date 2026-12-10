@@ -25,14 +25,22 @@ import json
 from typing import Any
 from uuid import UUID, uuid4
 
+from sqlalchemy.exc import IntegrityError
+
 from question_core.contracts.v1 import (
     Completeness,
     IdentityAnchor,
+    QuestionInstance,
     Revision,
     StateSnapshot,
+    canonical_question_fingerprint,
+    occurrence_fingerprint,
     withdraw_publication,
 )
-from question_core.persistence.exceptions import NotFoundError
+from question_core.persistence.exceptions import (
+    DuplicateQuestionError,
+    NotFoundError,
+)
 from question_core.persistence.identity_resolve import resolve_identity
 
 from . import ADAPTER_VERSION
@@ -118,6 +126,9 @@ def persist_mapping(repo, mapping, admission, *, paper_id: str) -> dict[str, Any
 
     aggregate = admission.aggregate
     new_revision = aggregate.revisions[0]
+    provisional_instance = aggregate.instances[0]
+    question_fingerprint = canonical_question_fingerprint(new_revision.content)
+    record["question_fingerprint"] = question_fingerprint
 
     slots = repo.list_instance_slots(paper_id, anchor.paper_segment_id)
     resolved = resolve_identity(
@@ -129,106 +140,228 @@ def persist_mapping(repo, mapping, admission, *, paper_id: str) -> dict[str, Any
     record["matched_by"] = resolved.matched_by
     record["section_drift"] = resolved.section_drift
 
-    if resolved.question_id is None:
-        repo.save_candidate_with_question(candidate, aggregate)
-        record.update(
-            persist="committed_new",
-            question_id=str(admission.question_id),
-            revision_id=str(new_revision.revision_id),
+    # ---- Stage 1: Question Identity (source-independent) -----------------
+    # The source anchor remains a compatibility fallback for historical qk2
+    # Questions, but it is no longer the primary identity across sources.
+    question_id: UUID | None = None
+    identity_source = "created"
+    if question_fingerprint:
+        question_id = repo.find_question_id_by_content_fingerprint(
+            question_fingerprint
         )
-        return record
+        if question_id is not None:
+            identity_source = "content_fingerprint"
+    if question_id is None and resolved.question_id is not None:
+        question_id = resolved.question_id
+        identity_source = "legacy_source_anchor"
+    if question_id is None:
+        # Historical qk2 rows predate content fingerprints. Exact revision
+        # content is the only safe compatibility fallback, and it is limited
+        # to a different Source Document: a same-document segment boundary
+        # must still fail closed (D9 C2).
+        candidate_qid = repo.find_question_id_by_content_hash(
+            new_revision.content_hash
+        )
+        if candidate_qid is not None:
+            candidate_instances = repo.list_instances(candidate_qid)
+            if all(
+                instance.source_document_id != paper_id
+                for instance in candidate_instances
+            ):
+                question_id = candidate_qid
+                identity_source = "legacy_content_hash"
+    record["question_identity"] = identity_source
 
-    question_id: UUID = resolved.question_id
+    if question_id is None:
+        # First logical occurrence of this Question. The savepoint makes a
+        # concurrent winner recoverable: on a fingerprint conflict we roll
+        # back only this insert, re-read the winning Question, and continue
+        # with the occurrence path under the same outer transaction.
+        created = False
+        for attempt in range(2):
+            try:
+                with repo.session.begin_nested():
+                    repo.save_candidate_with_question(candidate, aggregate)
+                created = True
+                break
+            except (DuplicateQuestionError, IntegrityError):
+                winner = (
+                    repo.find_question_id_by_content_fingerprint(question_fingerprint)
+                    if question_fingerprint
+                    else None
+                )
+                if winner is not None:
+                    question_id = winner
+                    identity_source = "concurrent_winner"
+                    record["question_identity"] = identity_source
+                    break
+                if attempt == 1:
+                    raise
+        if created:
+            record.update(
+                persist="committed_new",
+                question_id=str(admission.question_id),
+                instance_id=str(provisional_instance.instance_id),
+                revision_id=str(new_revision.revision_id),
+                question_identity="created",
+                occurrence_identity="created",
+            )
+            return record
+
+    if question_id is None:
+        raise RuntimeError("Question identity resolution failed without a winner")
+
+    question_id = question_id
     existing = repo.get_question_aggregate(question_id)
     latest = max(existing.revisions, key=lambda r: r.revision_number)
     record["question_id"] = str(question_id)
 
-    if latest.content_hash == new_revision.content_hash or _content_equivalent_ignoring_asset_provenance(
-        latest, new_revision
+    chosen_revision = latest
+    revision_created = False
+    if not (
+        latest.content_hash == new_revision.content_hash
+        or _content_equivalent_ignoring_asset_provenance(latest, new_revision)
     ):
-        if not _candidate_exists(repo, key):
-            repo.save_candidate(candidate)
-        record.update(
-            persist="skipped_duplicate",
-            revision_id=str(latest.revision_id),
-            revision_number=latest.revision_number,
-            content_equivalent_ignoring_asset_provenance=(
-                latest.content_hash != new_revision.content_hash
+        revision_id = uuid4()
+        new_state = new_revision.state
+        complete = (
+            new_state is not None
+            and new_state.completeness == Completeness.COMPLETE
+        )
+        snapshot = StateSnapshot(
+            revision_id=revision_id,
+            content_hash=new_revision.content_hash,
+            completeness=Completeness.COMPLETE if complete else Completeness.INCOMPLETE,
+            review="pending_review" if complete else "not_ready",
+            publication="unpublished",
+        )
+        appended = Revision.create(
+            question_id=question_id,
+            revision_id=revision_id,
+            revision_number=latest.revision_number + 1,
+            question_type=new_revision.question_type,
+            content=new_revision.content,
+            answers=new_revision.answers,
+            explanation_blocks=new_revision.explanation_blocks,
+            evidence=new_revision.evidence,
+            answer_visibility=new_revision.answer_visibility,
+            explanation_visibility=new_revision.explanation_visibility,
+            answer_status=new_revision.answer_status,
+            explanation_status=new_revision.explanation_status,
+            created_by=new_revision.created_by,
+            change_note=(
+                "D9 re-import: same question identity, different content. "
+                f"previous_revision={latest.revision_id}; "
+                f"ingestion={_ingestion_note(candidate)}"
             ),
+            state=snapshot,
         )
-        return record
 
-    revision_id = uuid4()
-    new_state = new_revision.state
-    complete = new_state is not None and new_state.completeness == Completeness.COMPLETE
-    snapshot = StateSnapshot(
-        revision_id=revision_id,
-        content_hash=new_revision.content_hash,
-        completeness=Completeness.COMPLETE if complete else Completeness.INCOMPLETE,
-        review="pending_review" if complete else "not_ready",
-        publication="unpublished",
-    )
-    appended = Revision.create(
-        question_id=question_id,
-        revision_id=revision_id,
-        revision_number=latest.revision_number + 1,
-        question_type=new_revision.question_type,
-        content=new_revision.content,
-        answers=new_revision.answers,
-        explanation_blocks=new_revision.explanation_blocks,
-        evidence=new_revision.evidence,
-        answer_visibility=new_revision.answer_visibility,
-        explanation_visibility=new_revision.explanation_visibility,
-        answer_status=new_revision.answer_status,
-        explanation_status=new_revision.explanation_status,
-        created_by=new_revision.created_by,
-        change_note=(
-            "D9 re-import: same source anchor, different content. "
-            f"previous_revision={latest.revision_id}; "
-            f"ingestion={_ingestion_note(candidate)}"
-        ),
-        state=snapshot,
-    )
-
-    # ---- D9 C1: the superseded revision must lose its published status -----
-    # Revisions are immutable (DB trigger), so the current lifecycle lives in
-    # the append-only state history. Publishing state moves published ->
-    # withdrawn with a PublicationRecord bound to revision + content hash; the
-    # withdrawn revision is *not* rejected, it is simply no longer current.
-    retired_revision_id = None
-    published = existing.published_revision()
-    if published is not None:
-        latest_snapshots = {}
-        for snap in existing.state_history:
-            latest_snapshots[snap.revision_id] = snap
-        published_snapshot = latest_snapshots.get(
-            published.revision_id, published.state
-        )
-        if published_snapshot is not None:
-            withdrawn = withdraw_publication(
-                published_snapshot,
-                acted_by="qcore-d9-reimport",
-                content_hash=published_snapshot.content_hash,
-                note=(
-                    "superseded by revision "
-                    f"{appended.revision_number} ({appended.revision_id}); "
-                    "content replaced by a newer revision"
-                ),
+        # ---- D9 C1: the superseded revision must lose its published status --
+        # Revisions are immutable (DB trigger), so the current lifecycle lives
+        # in the append-only state history. Publishing state moves published ->
+        # withdrawn with a PublicationRecord bound to revision + content hash;
+        # the withdrawn revision is *not* rejected, it is simply no longer
+        # current.
+        retired_revision_id = None
+        published = existing.published_revision()
+        if published is not None:
+            latest_snapshots = {}
+            for snap in existing.state_history:
+                latest_snapshots[snap.revision_id] = snap
+            published_snapshot = latest_snapshots.get(
+                published.revision_id, published.state
             )
-            repo.append_state_snapshot(question_id, withdrawn)
-            retired_revision_id = str(published.revision_id)
-            record["retired_revision_id"] = retired_revision_id
+            if published_snapshot is not None:
+                withdrawn = withdraw_publication(
+                    published_snapshot,
+                    acted_by="qcore-d9-reimport",
+                    content_hash=published_snapshot.content_hash,
+                    note=(
+                        "superseded by revision "
+                        f"{appended.revision_number} ({appended.revision_id}); "
+                        "content replaced by a newer revision"
+                    ),
+                )
+                repo.append_state_snapshot(question_id, withdrawn)
+                retired_revision_id = str(published.revision_id)
+                record["retired_revision_id"] = retired_revision_id
+
+        # Candidate persistence happens once, after occurrence resolution.
+        repo.add_revision(appended)
+        repo.append_state_snapshot(question_id, snapshot)
+        chosen_revision = appended
+        revision_created = True
+        record["previous_revision_id"] = str(latest.revision_id)
+
+    # ---- Stage 2: Occurrence Identity (source-dependent) -----------------
+    occurrence_key = occurrence_fingerprint(
+        question_id=question_id,
+        source_document_id=paper_id,
+        paper_segment_id=anchor.paper_segment_id,
+        section=provisional_instance.section,
+        question_numbers=provisional_instance.question_numbers or anchor.question_numbers,
+        ordinal=provisional_instance.ordinal,
+    )
+    existing_instance = repo.find_instance_by_occurrence_fingerprint(
+        occurrence_key
+    )
+    if existing_instance is None:
+        existing_instance = repo.find_instance_by_slot(
+            question_id, paper_id, provisional_instance.ordinal
+        )
+    occurrence_reused = existing_instance is not None
+    occurrence_instance_id = (
+        existing_instance.instance_id if existing_instance is not None else None
+    )
+    if not occurrence_reused and resolved.question_id == question_id:
+        # Compatibility for instances created before occurrence fingerprints
+        # existed; the source resolver is already scoped to this document.
+        occurrence_reused = True
+    if not occurrence_reused:
+        candidate_instance = QuestionInstance(
+            question_id=question_id,
+            revision_id=chosen_revision.revision_id,
+            source_document_id=paper_id,
+            paper_segment_id=anchor.paper_segment_id,
+            printed_number=provisional_instance.printed_number,
+            question_numbers=(
+                provisional_instance.question_numbers or anchor.question_numbers
+            ),
+            section=provisional_instance.section,
+            line_start=provisional_instance.line_start,
+            line_end=provisional_instance.line_end,
+            ordinal=provisional_instance.ordinal,
+            occurrence_fingerprint=occurrence_key,
+            note=provisional_instance.note,
+        )
+        occurrence_instance_id = repo.ensure_instance_id(candidate_instance)
+        if occurrence_instance_id is None:
+            # A conflict that cannot be resolved must not be recorded as a
+            # successful occurrence.
+            raise RuntimeError(
+                "occurrence conflict could not be resolved to an existing Instance"
+            )
+        occurrence_reused = occurrence_instance_id != candidate_instance.instance_id
 
     if not _candidate_exists(repo, key):
         repo.save_candidate(candidate)
-    repo.add_revision(appended)
-    repo.append_state_snapshot(question_id, snapshot)
+
     record.update(
-        persist="revision_added",
-        revision_id=str(revision_id),
-        revision_number=appended.revision_number,
-        previous_revision_id=str(latest.revision_id),
+        instance_id=str(occurrence_instance_id) if occurrence_instance_id else "",
+        revision_id=str(chosen_revision.revision_id),
+        revision_number=chosen_revision.revision_number,
+        occurrence_identity="created" if not occurrence_reused else "reused",
+        content_equivalent_ignoring_asset_provenance=(
+            not revision_created and latest.content_hash != new_revision.content_hash
+        ),
     )
+    if revision_created:
+        record["persist"] = "revision_added"
+    elif not occurrence_reused:
+        record["persist"] = "reused_question_instance_added"
+    else:
+        record["persist"] = "skipped_duplicate"
     return record
 
 

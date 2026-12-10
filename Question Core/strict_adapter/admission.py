@@ -22,7 +22,9 @@ from question_core.contracts.v1 import (
     QuestionInstance,
     Revision,
     StateSnapshot,
+    canonical_question_fingerprint,
     new_id,
+    occurrence_fingerprint,
 )
 from question_core.contracts.v1 import candidate_adapter
 
@@ -130,6 +132,22 @@ def admit(
     iid = new_id()
     m = mapping.candidate
     content = m.core.content
+    content_fingerprint = canonical_question_fingerprint(content)
+    paper_segment_id = (
+        (mapping.identity_anchor or {}).get("paper_segment_id")
+        or ctx.paper_segment_id
+        or ctx.paper_id
+    )
+    section = mapping.instance_fields.get("section")
+    question_numbers = tuple(mapping.instance_fields.get("question_numbers") or ())
+    occurrence = occurrence_fingerprint(
+        question_id=qid,
+        source_document_id=ctx.paper_id,
+        paper_segment_id=paper_segment_id,
+        section=section,
+        question_numbers=question_numbers,
+        ordinal=ordinal,
+    )
 
     # 按真实 completeness 绑定初始态（QCORE-ADMISSION-01）：
     # complete 也只进 pending_review——批准/发布是人审动作，Admission 不代行；
@@ -189,17 +207,14 @@ def admit(
         source_document_id=ctx.paper_id,
         # D9 C2: the occurrence must remember its logical paper segment so a
         # later re-import can only reuse it inside the same segment.
-        paper_segment_id=(
-            (mapping.identity_anchor or {}).get("paper_segment_id")
-            or ctx.paper_segment_id
-            or ctx.paper_id
-        ),
+        paper_segment_id=paper_segment_id,
         printed_number=mapping.instance_fields.get("printed_number"),
-        question_numbers=mapping.instance_fields.get("question_numbers") or (),
-        section=mapping.instance_fields.get("section"),
+        question_numbers=question_numbers,
+        section=section,
         line_start=mapping.instance_fields.get("line_start"),
         line_end=mapping.instance_fields.get("line_end"),
         ordinal=ordinal,
+        occurrence_fingerprint=occurrence,
         note=f"occurrence in {ctx.source_pdf_name}",
     )
 
@@ -207,6 +222,7 @@ def admit(
         identity=QuestionIdentity(
             question_id=qid,
             identity_fingerprint=m.core.identity_fingerprint,
+            content_fingerprint=content_fingerprint,
         ),
         revisions=(revision,),
         instances=(instance,),

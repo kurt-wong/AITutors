@@ -298,6 +298,7 @@ class QuestionCoreRepository:
                 line_start=instance.line_start,
                 line_end=instance.line_end,
                 ordinal=instance.ordinal,
+                occurrence_fingerprint=instance.occurrence_fingerprint,
                 note=instance.note,
                 payload=dump_contract(instance),
                 contract_created_at=instance.created_at,
@@ -309,6 +310,7 @@ class QuestionCoreRepository:
             QuestionRow(
                 question_id=identity.question_id,
                 identity_fingerprint=identity.identity_fingerprint,
+                content_fingerprint=identity.content_fingerprint,
                 embedding_ref=identity.embedding_ref,
                 contract_created_at=identity.created_at,
             )
@@ -396,6 +398,34 @@ class QuestionCoreRepository:
         except IntegrityError as exc:
             raise _integrity_error(exc) from exc
 
+    def ensure_instance_id(self, instance: QuestionInstance) -> UUID | None:
+        """Insert an occurrence and return the actual winning Instance ID.
+
+        A duplicate-slot conflict means another transaction won; the existing
+        row is re-read by occurrence fingerprint or natural slot. None means
+        the conflict could not be resolved safely and must fail the caller.
+        """
+        try:
+            with self.session.begin_nested():
+                self._insert_instance(instance)
+                self.session.flush()
+            return instance.instance_id
+        except IntegrityError:
+            existing = self.find_instance_by_occurrence_fingerprint(
+                instance.occurrence_fingerprint or ""
+            )
+            if existing is None:
+                existing = self.find_instance_by_slot(
+                    instance.question_id,
+                    instance.source_document_id,
+                    instance.ordinal,
+                )
+            return None if existing is None else existing.instance_id
+
+    def ensure_instance(self, instance: QuestionInstance) -> bool:
+        """Compatibility boolean wrapper around :meth:`ensure_instance_id`."""
+        return self.ensure_instance_id(instance) is not None
+
     # ------------------------------------------------------------------
     # reads (payload restore + full contract revalidation)
     # ------------------------------------------------------------------
@@ -435,10 +465,55 @@ class QuestionCoreRepository:
             {
                 "question_id": row.question_id,
                 "identity_fingerprint": row.identity_fingerprint,
+                "content_fingerprint": row.content_fingerprint,
                 "embedding_ref": row.embedding_ref,
                 "created_at": row.contract_created_at,
             }
         )
+
+    def find_question_id_by_content_hash(self, content_hash: str) -> UUID | None:
+        """Compatibility lookup for historical qk2 questions without a fingerprint."""
+        rows = self.session.execute(
+            select(QuestionRow.question_id)
+            .join(RevisionRow, RevisionRow.question_id == QuestionRow.question_id)
+            .where(RevisionRow.content_hash == content_hash)
+            .distinct()
+        ).scalars().all()
+        return rows[0] if len(rows) == 1 else None
+
+    def find_question_id_by_content_fingerprint(
+        self, fingerprint: str
+    ) -> UUID | None:
+        """Find a logical Question by its source-independent content fingerprint."""
+        return self.session.execute(
+            select(QuestionRow.question_id).where(
+                QuestionRow.content_fingerprint == fingerprint
+            )
+        ).scalar_one_or_none()
+
+    def find_instance_by_occurrence_fingerprint(
+        self, fingerprint: str
+    ) -> QuestionInstance | None:
+        """Find an already-recorded source appearance by its occurrence key."""
+        row = self.session.execute(
+            select(InstanceRow).where(
+                InstanceRow.occurrence_fingerprint == fingerprint
+            )
+        ).scalar_one_or_none()
+        return None if row is None else restore_instance(row.payload)
+
+    def find_instance_by_slot(
+        self, question_id: UUID, source_document_id: str, ordinal: int
+    ) -> QuestionInstance | None:
+        """Compatibility lookup for the pre-fingerprint instance slot."""
+        row = self.session.execute(
+            select(InstanceRow).where(
+                InstanceRow.question_id == question_id,
+                InstanceRow.source_document_id == source_document_id,
+                InstanceRow.ordinal == ordinal,
+            )
+        ).scalar_one_or_none()
+        return None if row is None else restore_instance(row.payload)
 
     def get_revision(self, revision_id: UUID) -> Revision:
         row = self.session.get(RevisionRow, revision_id)

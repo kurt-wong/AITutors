@@ -53,6 +53,13 @@ class QuestionIdentity(ContractModel):
     #: **never** used as the primary key. Two questions with equal
     #: fingerprints are only merge *candidates*.
     identity_fingerprint: Annotated[str, Field(min_length=8, max_length=200)] | None = None
+    #: Source-independent logical-question fingerprint. None on historical
+    #: qk2 rows that predate the two-stage identity remediation. It is stored
+    #: in a dedicated column and deliberately excluded from contract dumps so
+    #: historical aggregate digests do not change.
+    content_fingerprint: Annotated[str, Field(min_length=8, max_length=200)] | None = Field(
+        default=None, exclude=True
+    )
     #: Optional similarity hint (e.g. an embedding id). Advisory only.
     embedding_ref: Annotated[str, Field(max_length=200)] | None = None
     created_at: datetime = Field(default_factory=utc_now)
@@ -184,6 +191,12 @@ class QuestionInstance(ContractModel):
     line_start: int | None = Field(default=None, ge=1)
     line_end: int | None = Field(default=None, ge=1)
     ordinal: int = Field(default=1, ge=1)
+    #: Source-position fingerprint. None on historical qk2 instances; the
+    #: importer falls back to (source, segment, section, numbers, ordinal).
+    #: Stored in a dedicated column, excluded from the payload dump.
+    occurrence_fingerprint: Annotated[str, Field(min_length=8, max_length=200)] | None = Field(
+        default=None, exclude=True
+    )
     note: NoteText | None = None
     created_at: datetime = Field(default_factory=utc_now)
 
