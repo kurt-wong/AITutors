@@ -27,6 +27,18 @@ function Test-Url([string]$url) {
     }
 }
 
+function Test-TcpPort([int]$port) {
+    $client = New-Object System.Net.Sockets.TcpClient
+    try {
+        $client.Connect('127.0.0.1', $port)
+        return $true
+    } catch {
+        return $false
+    } finally {
+        $client.Dispose()
+    }
+}
+
 Write-Log 'start requested'
 $docker = Get-Command docker -ErrorAction SilentlyContinue
 if ($docker) {
@@ -43,7 +55,7 @@ if ($docker) {
     Write-Log 'docker CLI not found; skipping infra'
 }
 
-# DeepTutor launcher (backend + frontend). --detach keeps it outside this console.
+# Shared host Python for QCore, retrieval, TSC and the DeepTutor launcher.
 $python = Join-Path $deep '.venv\Scripts\python.exe'
 # The mastery teaching-material tool reads the isolated LML schema. Build the
 # URL from the local Infrastructure .env only into this process environment;
@@ -63,8 +75,106 @@ if (-not $env:LEARNING_MATERIAL_DB_URL) {
         }
     }
 }
-if (-not (Test-Url 'http://127.0.0.1:3782/') -or -not (Test-Url 'http://127.0.0.1:18010/')) {
-    Write-Log 'starting DeepTutor'
+# QCore Student API (8811) is the read-only source for the Question Core panel.
+# It is a host process because it reuses the QCore repository and DB config.
+$qcoreRoot = Join-Path $root 'Question Core'
+$qcoreScript = Join-Path $qcoreRoot 'strict_adapter\student_api_server.py'
+$qcoreDb = [Environment]::GetEnvironmentVariable('QCORE_DATABASE_URL', 'User')
+if (-not $qcoreDb) { $qcoreDb = $env:QCORE_DATABASE_URL }
+if ($qcoreDb -and (Test-Path -LiteralPath $qcoreScript)) {
+    if (-not (Test-Url 'http://127.0.0.1:8811/student/questions?limit=1&offset=0')) {
+        Write-Log 'starting QCore Student API on 8811'
+        $env:QCORE_DATABASE_URL = $qcoreDb
+        $env:QCORE_STUDENT_API_PORT = '8811'
+        Start-Process -FilePath $python `
+            -ArgumentList @('-X', 'utf8', 'strict_adapter\student_api_server.py') `
+            -WorkingDirectory $qcoreRoot `
+            -RedirectStandardOutput (Join-Path $logDir 'qcore-student-8811.log') `
+            -RedirectStandardError (Join-Path $logDir 'qcore-student-8811.log.err') `
+            -WindowStyle Hidden | Out-Null
+        for ($i = 0; $i -lt 90; $i++) {
+            if (Test-Url 'http://127.0.0.1:8811/student/questions?limit=1&offset=0') { break }
+            Start-Sleep -Seconds 1
+        }
+    } else {
+        Write-Log 'QCore Student API already reachable'
+    }
+} else {
+    Write-Log 'QCore Student API skipped: QCORE_DATABASE_URL or server script missing'
+}
+
+# Unified retrieval (8810) serves the FTS index used by ordinary Chat and LML.
+$retrievalScript = Join-Path $root 'Knowledge Intelligence\Retrieval\server.py'
+if (Test-Path -LiteralPath $retrievalScript) {
+    if (-not (Test-Url 'http://127.0.0.1:8810/health')) {
+        Write-Log 'starting unified retrieval on 8810'
+        Start-Process -FilePath $python `
+            -ArgumentList @('-X', 'utf8', ('"' + $retrievalScript + '"')) `
+            -WorkingDirectory $root `
+            -RedirectStandardOutput (Join-Path $logDir 'retrieval-8810.log') `
+            -RedirectStandardError (Join-Path $logDir 'retrieval-8810.log.err') `
+            -WindowStyle Hidden | Out-Null
+        for ($i = 0; $i -lt 60; $i++) {
+            if (Test-Url 'http://127.0.0.1:8810/health') { break }
+            Start-Sleep -Seconds 1
+        }
+    } else {
+        Write-Log 'unified retrieval already reachable'
+    }
+} else {
+    Write-Log 'unified retrieval skipped: server script missing'
+}
+
+# Teaching Script Compiler (8820) powers photo-to-QCore lesson matching.
+$tscRoot = Join-Path $root 'Teaching Script Compiler'
+$tscScript = Join-Path $tscRoot 'run_tsc_server.py'
+if (Test-Path -LiteralPath $tscScript) {
+    if (-not (Test-Url 'http://127.0.0.1:8820/health')) {
+        Write-Log 'starting Teaching Script Compiler on 8820'
+        Start-Process -FilePath $python `
+            -ArgumentList @('-X', 'utf8', 'run_tsc_server.py', '--host', '127.0.0.1', '--port', '8820') `
+            -WorkingDirectory $tscRoot `
+            -RedirectStandardOutput (Join-Path $logDir 'tsc-8820.log') `
+            -RedirectStandardError (Join-Path $logDir 'tsc-8820.log.err') `
+            -WindowStyle Hidden | Out-Null
+        for ($i = 0; $i -lt 60; $i++) {
+            if (Test-Url 'http://127.0.0.1:8820/health') { break }
+            Start-Sleep -Seconds 1
+        }
+    } else {
+        Write-Log 'Teaching Script Compiler already reachable'
+    }
+} else {
+    Write-Log 'Teaching Script Compiler skipped: run_tsc_server.py missing'
+}
+
+# QCore image asset service (8812) serves only allowlisted published assets.
+$assetRoot = Join-Path $root 'runs\qcore_six_subject_accept_01\production\ocr'
+$assetAllow = Join-Path $root 'runs\qcore_six_subject_accept_01\execution\asset_allowlist_175.json'
+if ($env:QCORE_ASSET_ROOT) { $assetRoot = $env:QCORE_ASSET_ROOT }
+if ($env:QCORE_ASSET_ALLOWLIST) { $assetAllow = $env:QCORE_ASSET_ALLOWLIST }
+$assetScript = Join-Path $qcoreRoot 'strict_adapter\asset_whitelist_server.py'
+if ((Test-Path -LiteralPath $assetRoot) -and (Test-Path -LiteralPath $assetAllow) -and (Test-Path -LiteralPath $assetScript)) {
+    if (-not (Test-TcpPort 8812)) {
+        Write-Log 'starting QCore image assets on 8812'
+        Start-Process -FilePath $python `
+            -ArgumentList @('-X', 'utf8', 'strict_adapter\asset_whitelist_server.py', '--allowlist', $assetAllow, '--root', $assetRoot, '--port', '8812') `
+            -WorkingDirectory $qcoreRoot `
+            -RedirectStandardOutput (Join-Path $logDir 'qcore-assets-8812.log') `
+            -RedirectStandardError (Join-Path $logDir 'qcore-assets-8812.log.err') `
+            -WindowStyle Hidden | Out-Null
+        for ($i = 0; $i -lt 30; $i++) {
+            if (Test-TcpPort 8812) { break }
+            Start-Sleep -Seconds 1
+        }
+    } else {
+        Write-Log 'QCore image assets already reachable'
+    }
+} else {
+    Write-Log 'QCore image assets skipped: active allowlist/root missing'
+}
+
+if (-not (Test-Url 'http://127.0.0.1:3782/') -or -not (Test-Url 'http://127.0.0.1:18010/')) {    Write-Log 'starting DeepTutor'
     Push-Location $deep
     try {
         & $python -m deeptutor_cli.main start --home $deep --detach --no-browser 2>&1 |

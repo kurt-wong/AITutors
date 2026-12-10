@@ -331,7 +331,13 @@ def _primary_instance(agg):
 def build_student_list(aggregates) -> list[dict]:
     out = []
     for agg in aggregates:
-        rev = agg.published_revision()
+        try:
+            rev = agg.published_revision()
+        except ValueError:
+            # A malformed row with two current-published revisions must not
+            # abort the whole student list. Keep the read API available; the
+            # bad question is omitted until its QCore state is corrected.
+            continue
         if rev is None:
             continue
         inst = _primary_instance(agg)
