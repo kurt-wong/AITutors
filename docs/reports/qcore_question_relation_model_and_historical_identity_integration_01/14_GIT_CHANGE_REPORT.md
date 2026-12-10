@@ -4,7 +4,8 @@
 
 ```text
 Root HEAD before task   b03382b51
-Root HEAD after code    4ad3d5b27
+Root HEAD code commit   4ad3d5b27
+Root HEAD final docs    b264118ec
 DeepTutor               unchanged (7dab9a07a)
 Preprocessing           unchanged; 8 tracked dirty preserved
 ```
@@ -13,6 +14,7 @@ Preprocessing           unchanged; 8 tracked dirty preserved
 
 ```text
 4ad3d5b27 feat(qcore): add logical question identity groups and similarity relations
+b264118ec docs: record QCore identity relation activation
 ```
 
 Contains:
