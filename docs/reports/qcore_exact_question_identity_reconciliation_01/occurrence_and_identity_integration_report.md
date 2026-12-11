@@ -4,7 +4,7 @@
 - Production exact identity integration: **completed**
 - Occurrence query: **active**
 - Production backup: created before integration
-- Git commit/push: **none**
+- Git commit: **9878c961b**; push: **none**
 
 ## 1. Integration result
 
@@ -199,7 +199,8 @@ OCCURRENCE QUERY             = ACTIVE
 DYNAMIC EXACT MATCH          = IMPLEMENTED
 PRODUCTION BACKUP            = PRESENT
 QUESTION/INSTANCE CHANGES    = 0
-GIT COMMIT/PUSH              = NONE
+GIT COMMIT                   = 9878c961b\nGIT PUSH                     = NONE
 MIMO FINAL REVIEW            = PENDING
 ```
+
 
