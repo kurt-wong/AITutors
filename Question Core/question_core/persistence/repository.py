@@ -15,7 +15,7 @@ from __future__ import annotations
 from typing import Any
 from uuid import UUID
 
-from sqlalchemy import func, select
+from sqlalchemy import func, select, text
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
@@ -490,6 +490,22 @@ class QuestionCoreRepository:
                 QuestionRow.content_fingerprint == fingerprint
             )
         ).scalar_one_or_none()
+
+    def find_identity_group_by_fingerprint(
+        self, fingerprint: str
+    ) -> tuple[UUID, UUID] | None:
+        """Return (identity_group_id, canonical_question_id) for an exact fingerprint."""
+        row = self.session.execute(
+            text(
+                """select identity_group_id, canonical_question_id
+                   from qcore_question_identity_groups
+                   where canonical_fingerprint = :fp
+                   order by row_created_at, identity_group_id
+                   limit 1"""
+            ),
+            {"fp": fingerprint},
+        ).first()
+        return None if row is None else (row[0], row[1])
 
     def find_instance_by_occurrence_fingerprint(
         self, fingerprint: str

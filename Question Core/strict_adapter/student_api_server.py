@@ -105,6 +105,17 @@ def make_identity_reader(engine):
     return identity_reader
 
 
+def make_frequency_reader(engine):
+    from question_core.persistence import session_scope
+    from strict_adapter.question_identity_query import frequency_top
+
+    def frequency_reader(limit: int = 20):
+        with session_scope(engine) as session:
+            return frequency_top(session, limit)
+
+    return frequency_reader
+
+
 def main() -> int:
     from question_core.persistence import (
         DatabaseSettings,
@@ -117,8 +128,9 @@ def main() -> int:
     reader, one_reader = make_readers(engine)
     knowledge_reader = make_knowledge_reader()
     identity_reader = make_identity_reader(engine)
+    frequency_reader = make_frequency_reader(engine)
 
-    app = create_student_app(reader, one_reader, knowledge_reader, identity_reader)
+    app = create_student_app(reader, one_reader, knowledge_reader, identity_reader, frequency_reader)
 
     # 部署层跨源配置（供 DeepTutor web 本地开发源消费）；不触碰路由/响应契约。
     from fastapi.middleware.cors import CORSMiddleware

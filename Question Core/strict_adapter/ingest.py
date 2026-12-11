@@ -151,6 +151,11 @@ def persist_mapping(repo, mapping, admission, *, paper_id: str) -> dict[str, Any
         )
         if question_id is not None:
             identity_source = "content_fingerprint"
+        else:
+            group = repo.find_identity_group_by_fingerprint(question_fingerprint)
+            if group is not None:
+                _, question_id = group
+                identity_source = "identity_group_canonical"
     if question_id is None and resolved.question_id is not None:
         question_id = resolved.question_id
         identity_source = "legacy_source_anchor"

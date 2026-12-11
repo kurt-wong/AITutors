@@ -1,0 +1,23 @@
+{
+  "total_questions": 228506,
+  "exact_same_questions": 21462,
+  "exact_identity_groups": 10128,
+  "existing_formal_groups": 3956,
+  "target_exact_groups": 6172,
+  "exact_group_members": 21462,
+  "exact_stem_variants": 3554,
+  "no_exact_match": 203432,
+  "source_evidence_pending": 175,
+  "identity_conflicts": 58,
+  "total_partition": 228506,
+  "closed": true,
+  "mimo_conflict_components": 5,
+  "mimo_conflict_decisions": {
+    "IDENTITY_UNRESOLVED": 2,
+    "SIMILAR_VARIANT": 3
+  },
+  "conflict_questions": 58,
+  "historical_complex_results": "HISTORICAL_INTERMEDIATE_RESULT_NOT_FOR_FORMAL_MERGE",
+  "production_writes": 0,
+  "git_commit_push": 0
+}

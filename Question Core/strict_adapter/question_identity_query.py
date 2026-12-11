@@ -16,6 +16,28 @@ def _uuid(value: str | UUID) -> UUID:
     return value if isinstance(value, UUID) else UUID(str(value))
 
 
+def frequency_top(session: Session, limit: int = 50) -> list[dict[str, Any]]:
+    """Highest-occurrence identity groups (read-only)."""
+    rows = session.execute(
+        text(
+            """select g.identity_group_id::text, g.canonical_question_id::text,
+                      count(i.instance_id)::int as occurrence_count,
+                      count(distinct i.source_document_id)::int as source_document_count
+               from qcore_question_identity_groups g
+               join qcore_question_identity_group_members m
+                 on m.identity_group_id = g.identity_group_id
+               left join qcore_question_instances i
+                 on i.question_id = m.question_id
+               group by g.identity_group_id, g.canonical_question_id
+               order by occurrence_count desc, source_document_count desc,
+                        g.canonical_question_id
+               limit :limit"""
+        ),
+        {"limit": limit},
+    ).mappings().all()
+    return [dict(r) for r in rows]
+
+
 def identity_view(session: Session, question_id: str | UUID) -> dict[str, Any] | None:
     qid = _uuid(question_id)
     group = session.execute(
@@ -25,24 +47,44 @@ def identity_view(session: Session, question_id: str | UUID) -> dict[str, Any] |
                from qcore_question_identity_groups g
                join qcore_question_identity_group_members m
                  on m.identity_group_id = g.identity_group_id
-               where m.question_id = :qid and g.normalization_version = :version
+               where m.question_id = :qid
                limit 1"""
         ),
-        {"qid": qid, "version": VERSION},
+        {"qid": qid},
     ).mappings().first()
     if group is None:
-        return None
-    members = session.execute(
-        text(
-            """select m.question_id::text, m.is_canonical, m.membership_source,
-                      m.evidence_ref, m.status
-               from qcore_question_identity_group_members m
-               where m.identity_group_id = :gid and m.normalization_version = :version
-               order by m.is_canonical desc, m.question_id"""
-        ),
-        {"gid": group["identity_group_id"], "version": VERSION},
-    ).mappings().all()
-    member_ids = [m["question_id"] for m in members]
+        exists = session.execute(
+            text("select 1 from qcore_questions where question_id = :qid"),
+            {"qid": qid},
+        ).first()
+        if exists is None:
+            return None
+        members = [{
+            "question_id": str(qid),
+            "is_canonical": True,
+            "membership_source": "independent",
+            "evidence_ref": "no exact identity group membership",
+            "status": "INDEPENDENT",
+        }]
+        member_ids = [str(qid)]
+        group = {
+            "identity_group_id": "",
+            "canonical_question_id": str(qid),
+            "normalization_version": "",
+            "status": "INDEPENDENT",
+        }
+    else:
+        members = session.execute(
+            text(
+                """select m.question_id::text, m.is_canonical, m.membership_source,
+                          m.evidence_ref, m.status
+                   from qcore_question_identity_group_members m
+                   where m.identity_group_id = :gid
+                   order by m.is_canonical desc, m.question_id"""
+            ),
+            {"gid": group["identity_group_id"]},
+        ).mappings().all()
+        member_ids = [m["question_id"] for m in members]
     instances = session.execute(
         text(
             """select i.question_id::text, i.instance_id::text, i.source_document_id,
@@ -62,10 +104,9 @@ def identity_view(session: Session, question_id: str | UUID) -> dict[str, Any] |
                from qcore_question_relations r
                where (r.question_a_id = ANY(CAST(:qids AS uuid[]))
                       or r.question_b_id = ANY(CAST(:qids AS uuid[])))
-                 and r.normalization_version = :version
                order by r.question_a_id, r.question_b_id"""
         ),
-        {"qids": member_ids, "version": VERSION},
+        {"qids": member_ids},
     ).mappings().all()
     years: dict[str, int] = {}
     exam_types: dict[str, int] = {}
