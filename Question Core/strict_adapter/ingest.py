@@ -223,10 +223,17 @@ def persist_mapping(repo, mapping, admission, *, paper_id: str) -> dict[str, Any
 
     chosen_revision = latest
     revision_created = False
-    if not (
-        latest.content_hash == new_revision.content_hash
-        or _content_equivalent_ignoring_asset_provenance(latest, new_revision)
-    ):
+    existing_match = None
+    for _rev in existing.revisions:
+        if (
+            _rev.content_hash == new_revision.content_hash
+            or _content_equivalent_ignoring_asset_provenance(_rev, new_revision)
+        ):
+            existing_match = _rev
+            break
+    if existing_match is not None:
+        chosen_revision = existing_match
+    else:
         revision_id = uuid4()
         new_state = new_revision.state
         complete = (

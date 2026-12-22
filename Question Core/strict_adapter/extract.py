@@ -329,11 +329,15 @@ def _split_inline_shared_options(
     marks: list[tuple[str, int, int]] = []
     pos = 0
     for opt in options:
-        pat = re.compile(r"(?:^|\s)(" + re.escape(opt.label) + r")[.．、]\s*")
+        pat = re.compile(
+            r"(?:^|\s)(?:[（(](" + re.escape(opt.label) + r")[)）]\s*|("
+            + re.escape(opt.label) + r")[.．、]\s*)"
+        )
         m = pat.search(joined, pos)
         if m is None:
             return None
-        marks.append((opt.label, m.start(1), m.end()))
+        label_start = m.start(1) if m.start(1) >= 0 else m.start(2)
+        marks.append((opt.label, label_start, m.end()))
         pos = m.end()
     out: dict[str, dict] = {}
     for i, (label, _ls_off, start_off) in enumerate(marks):

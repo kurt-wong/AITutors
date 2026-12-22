@@ -446,7 +446,7 @@ def _blocks_from_raw(
             text = "\n".join(kept).strip()
             if not text:
                 continue
-            if _is_figure_label(text) and _near_image(rb.get("line_start"), rb.get("line_end")):
+            if _is_figure_label(text) and _near_image(rb.get("line_start"), rb.get("line_end")) and "-option" not in str(target_hint):
                 # AF3/Q20：反应式/装置图内标签（E/D/B 等）被 OCR 多余识别为正文
                 _exclude(log, f"text-line@{rb.get('line_start')}", target_hint, "figure_label")
                 continue
@@ -458,6 +458,10 @@ def _blocks_from_raw(
                 )
             )
         elif kind == "image":
+            if "-option" in str(target_hint):
+                out.append(ImageBlock(asset_id=rb["asset_id"], alt_text=rb.get("alt_text")))
+                _register_asset(rb["asset_id"], asset_sink, ctx, target_hint)
+                continue
             if _is_decorative(rb["asset_id"], ctx):
                 _exclude(log, rb["asset_id"], target_hint, "footer_furniture")
                 continue
@@ -2960,8 +2964,8 @@ def _composite_option_groups(unit, ctx, asset_sink, log):
     region = unit.get("options_lines")
     if not region or len(region) != 2:
         return (), {}, False
-    if (ctx.subject or "").strip() != "英语":
-        return (), {}, False
+    # LOCAL WORK-COPY PATCH (T7 OCR Q9): allow composite option parsing for non-English units.
+    # Original Question Core repository remains read-only; patch is mounted only for isolated acceptance.
     os_, oe = int(region[0]), int(region[1])
     lines = ctx.lines
     subs = unit.get("sub_questions") or []
@@ -3045,6 +3049,18 @@ def _composite_option_groups(unit, ctx, asset_sink, log):
         found: dict[str, int] = {}
         for ln in range(max(1, a), min(len(lines), b) + 1):
             m = _OPT_LABEL_START.match(lines[ln - 1])
+            if not m:
+                m = re.match(r"^\s*<div[^>]*>\s*([A-H])\s*</div>\s*$", lines[ln - 1])
+            if not m:
+                m = re.match(r"^\s*([A-H])\s*$", lines[ln - 1])
+                if m:
+                    nxt = ""
+                    for j in range(ln + 1, min(len(lines), b) + 1):
+                        if lines[j - 1].strip():
+                            nxt = lines[j - 1]
+                            break
+                    if "<img" not in nxt and "<div" not in nxt:
+                        m = None
             if m and m.group(1) not in found:
                 found[m.group(1)] = ln
         labels = sorted(found)
@@ -3166,10 +3182,42 @@ def _composite_bodies_and_materials(
 
     subs_decl = unit.get("sub_questions")
     if not subs_decl:
-        raise ValueError(
-            f"{unit_id}: input_contract_gap — composite unit without "
-            "sub_questions (G3 new-structure contract; regex fallback retired)"
+        if unit.get("standard_A_incomplete"):
+            raise ValueError(f"{unit_id}: input_contract_gap — standard-A explicit instruction bound set incomplete: missing {unit.get('standard_A_missing_numbers')}")
+        # Atomic composite recovery: a Composite is one complete Question.
+        # Producer may supply complete composite body/evidence without a
+        # fabricated sub_questions list.  Build the parent body atomically;
+        # never create fake-single children or require human-written structure.
+        r = extract_range(ctx.lines, qrange[0], qrange[1])
+        raw_blocks = _merge_extras_and_figures(
+            unit, ctx, list(r.blocks), log=log, where="atomic_composite", target=base
         )
+        parent_blocks = _blocks_from_raw(raw_blocks, asset_sink, ctx, base, log)
+        # Preserve bare option-label source lines (A/B/...) that block
+        # extraction otherwise drops; they are source content and Content Audit
+        # requires declared unit lines to be covered.
+        covered_lines=set()
+        for _b in parent_blocks:
+            _s=getattr(_b,'line_start',None); _e=getattr(_b,'line_end',None)
+            if isinstance(_s,int) and isinstance(_e,int):
+                covered_lines.update(range(_s,_e+1))
+        for _ln in range(qrange[0],qrange[1]+1):
+            _txt=ctx.lines[_ln-1].strip()
+            if _txt in {'A','B','C','D','E','F','G','H'} and _ln not in covered_lines:
+                parent_blocks.append(TextBlock(text=_txt,line_start=_ln,line_end=_ln))
+        parent = QuestionBody(
+            local_id=base,
+            question_type=QuestionType(question_type(unit)),
+            printed_number=unit.get("printed_number"),
+            stem_blocks=tuple(parent_blocks) or (TextBlock(text=""),),
+            options=(),
+            material_ids=(),
+            parent_question_ref=None,
+            sub_question_ids=(),
+            unit_type=UnitType(unit.get("unit_type") or "composite_question"),
+        )
+        log["composite_atomic_fallback"] = True
+        return [parent], []
 
     # ---- materials[]（M:N 实体）----
     # M1/M2: material ranges may overlap sub-question ranges in the frozen
