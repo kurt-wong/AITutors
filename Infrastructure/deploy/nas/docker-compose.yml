@@ -1,0 +1,284 @@
+# AITutor NAS stack (P1 asset). Images are built/pulled on the PC and loaded
+# offline on the NAS; this file intentionally has no `build:` sections.
+name: aitutor
+
+x-aitutor-labels: &aitutor-labels
+  aitutor.stack: aitutor
+  aitutor.managed-by: compose
+
+x-aitutor-defaults: &aitutor-defaults
+  restart: unless-stopped
+  networks:
+    - aitutor-net
+  labels:
+    <<: *aitutor-labels
+
+x-runner-security: &runner-security
+  read_only: true
+  cap_drop:
+    - ALL
+  security_opt:
+    - no-new-privileges:true
+  mem_limit: 1g
+  tmpfs:
+    - /tmp:mode=1777
+    - /home/runner:mode=1777
+  environment:
+    TZ: Asia/Shanghai
+    HOME: /tmp
+    RUNNER_PORT: "8900"
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8900/health',timeout=3).status == 200 else 1)"]
+    interval: 10s
+    timeout: 5s
+    retries: 3
+    start_period: 5s
+  networks:
+    - aitutor-internal
+
+services:
+  gateway:
+    <<: *aitutor-defaults
+    image: nginx:1.27-alpine
+    container_name: Aitutor-gateway
+    pull_policy: never
+    ports:
+      - "8686:8686"
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ${LESSON_DIST_HOST:-./lesson-dist}:/usr/share/nginx/html/lesson:ro
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: gateway
+    depends_on:
+      deeptutor:
+        condition: service_started
+      core:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://127.0.0.1:8686/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  core:
+    <<: *aitutor-defaults
+    image: aitutor-core:${AITUTOR_VERSION:-p1}
+    container_name: Aitutor-core
+    pull_policy: never
+    user: "${AITUTOR_UID:-1026}:${AITUTOR_GID:-100}"
+    expose:
+      - "8811"
+      - "8810"
+      - "8820"
+      - "8812"
+    volumes:
+      - ${DATA_ROOT:-/volume1/AITutor/data}/tsc:/app/data/tsc
+      - ${DATA_ROOT:-/volume1/AITutor/data}/retrieval-index:/app/retrieval-index:ro
+      - ${DATA_ROOT:-/volume1/AITutor/data}/qcore-assets:/app/qcore-assets:ro
+    environment:
+      TZ: Asia/Shanghai
+      QCORE_DATABASE_URL: ${QCORE_DATABASE_URL}
+      AITUTORS_INTERNAL_TOKEN: ${AITUTORS_INTERNAL_TOKEN}
+      TSC_DATA_DIR: /app/data/tsc
+      TSC_QCORE_ROOT: /app/Question Core
+      TSC_ASSET_BASE: /qcore-assets
+      TSC_SERVICE_TOKEN: ${TSC_SERVICE_TOKEN}
+      TSC_SIGNING_SECRET: ${TSC_SIGNING_SECRET}
+      TSC_LLM_BASE_URL: ${TSC_LLM_BASE_URL}
+      TSC_LLM_MODEL: ${TSC_LLM_MODEL}
+      TSC_LLM_API_KEY: ${TSC_LLM_API_KEY}
+      OCR_API_TOKEN: ${OCR_API_TOKEN}
+      TSC_OCR_TIMEOUT: ${TSC_OCR_TIMEOUT:-120}
+      TSC_OCR_ATTEMPTS: ${TSC_OCR_ATTEMPTS:-2}
+      TSC_OCR_PROXY: ${TSC_OCR_PROXY:-}
+      PYTHONPATH: /app/DeepTutor:/app/Question Core:/app/Teaching Script Compiler:/app
+      QCORE_STUDENT_API_HOST: 0.0.0.0
+      QCORE_STUDENT_API_PORT: "8811"
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: core
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8811/student/questions?limit=1&offset=0"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 45s
+
+  deeptutor:
+    <<: *aitutor-defaults
+    image: aitutor-deeptutor:${AITUTOR_VERSION:-p1}
+    container_name: Aitutor-deeptutor
+    pull_policy: never
+    user: "${AITUTOR_UID:-1026}:${AITUTOR_GID:-100}"
+    expose:
+      - "3782"
+    volumes:
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor:/app/DeepTutor/data
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor/data/cli-apps:/app/data/cli-apps
+    environment:
+      TZ: Asia/Shanghai
+      PYTHONPATH: /app/DeepTutor
+      DEEPTUTOR_HOME: /app/DeepTutor
+      DEEPTUTOR_API_BASE_URL: http://127.0.0.1:18010
+      QCORE_STUDENT_API_BASE: http://core:8811
+      QCORE_STUDENT_API_URL: http://core:8811
+      AITUTORS_RETRIEVAL_URL: http://core:8810/retrieve
+      TSC_BASE_URL: http://core:8820
+      TSC_SERVICE_TOKEN: ${TSC_SERVICE_TOKEN}
+      TSC_SIGNING_SECRET: ${TSC_SIGNING_SECRET}
+      AITUTORS_INTERNAL_TOKEN: ${AITUTORS_INTERNAL_TOKEN}
+      QCORE_ASSET_BASE: /qcore-assets
+      NEXT_PUBLIC_QCORE_ASSET_BASE: /qcore-assets
+      NEXT_PUBLIC_TSC_BASE: /tsc
+      LESSON_BASE_URL: /lesson
+      MINIO_ENDPOINT: http://minio:9000
+      MINIO_ACCESS_KEY: ${MINIO_ROOT_USER}
+      MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD}
+      MINIO_PAPER_BUCKET: ${MINIO_PAPER_BUCKET:-aitutors-papers}
+      LEARNING_MATERIAL_DB_URL: ${LEARNING_MATERIAL_DB_URL}
+      DEEPTUTOR_SANDBOX_RUNNER_URLS: '{"${ADMIN_USER_ID}":"http://runner-admin:8900","${JOJO_USER_ID}":"http://runner-jojo:8900"}'
+      DEEPTUTOR_SANDBOX_ALLOW_SUBPROCESS: "0"
+      DEEPTUTOR_SANDBOX_MAX_CONCURRENT: ${DEEPTUTOR_SANDBOX_MAX_CONCURRENT:-2}
+      DEEPTUTOR_SANDBOX_MAX_PER_MINUTE: ${DEEPTUTOR_SANDBOX_MAX_PER_MINUTE:-20}
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: deeptutor
+    networks:
+      - aitutor-net
+      - aitutor-internal
+    depends_on:
+      core:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+      runner-admin:
+        condition: service_healthy
+      runner-jojo:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:3782/"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  runner-admin:
+    <<: [*aitutor-defaults, *runner-security]
+    image: aitutor-runner:${AITUTOR_VERSION:-p1}
+    container_name: Aitutor-runner-admin
+    pull_policy: never
+    user: "${AITUTOR_UID:-1026}:${AITUTOR_GID:-100}"
+    volumes:
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor/data/user/workspace:/app/DeepTutor/data/user/workspace:ro
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor/data/user/workspace/outputs:/app/DeepTutor/data/user/workspace/outputs
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor/data/cli-apps:/app/data/cli-apps:ro
+    environment:
+      TZ: Asia/Shanghai
+      HOME: /tmp
+      RUNNER_PORT: "8900"
+      DEEPTUTOR_RUNNER_ALLOWED_WORKDIRS: /app/DeepTutor/data/user/workspace/outputs
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: runner
+      aitutor.runner.user: ${ADMIN_USER_ID}
+
+  runner-jojo:
+    <<: [*aitutor-defaults, *runner-security]
+    image: aitutor-runner:${AITUTOR_VERSION:-p1}
+    container_name: Aitutor-runner-jojo
+    pull_policy: never
+    user: "${AITUTOR_UID:-1026}:${AITUTOR_GID:-100}"
+    volumes:
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor/data/users/${JOJO_USER_ID}/user/workspace:/app/DeepTutor/data/users/${JOJO_USER_ID}/user/workspace:ro
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor/data/users/${JOJO_USER_ID}/user/workspace/outputs:/app/DeepTutor/data/users/${JOJO_USER_ID}/user/workspace/outputs
+      - ${DATA_ROOT:-/volume1/AITutor/data}/deep-tutor/data/cli-apps:/app/data/cli-apps:ro
+    environment:
+      TZ: Asia/Shanghai
+      HOME: /tmp
+      RUNNER_PORT: "8900"
+      DEEPTUTOR_RUNNER_ALLOWED_WORKDIRS: /app/DeepTutor/data/users/${JOJO_USER_ID}/user/workspace/outputs
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: runner
+      aitutor.runner.user: ${JOJO_USER_ID}
+
+  postgres:
+    <<: *aitutor-defaults
+    image: postgres:16.15
+    container_name: Aitutor-postgres
+    pull_policy: never
+    environment:
+      TZ: Asia/Shanghai
+      POSTGRES_USER: ${POSTGRES_ADMIN_USER:-qcore_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_ADMIN_PASSWORD}
+      QCORE_APP_PASSWORD: ${QCORE_APP_PASSWORD}
+      POSTGRES_DB: postgres
+    volumes:
+      - ${DATA_ROOT:-/volume1/AITutor/data}/postgres:/var/lib/postgresql/data
+      - ./postgres-init:/docker-entrypoint-initdb.d:ro
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: postgres
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_ADMIN_USER:-qcore_admin}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  minio:
+    <<: *aitutor-defaults
+    image: quay.io/minio/minio:RELEASE.2025-09-07T16-13-09Z
+    container_name: Aitutor-minio
+    pull_policy: never
+    command: server /data --console-address ":9001"
+    environment:
+      TZ: Asia/Shanghai
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - ${DATA_ROOT:-/volume1/AITutor/data}/minio:/data
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: minio
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:9000/minio/health/live || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  redis:
+    <<: *aitutor-defaults
+    image: redis:8.10.1-alpine
+    container_name: Aitutor-redis
+    pull_policy: never
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    environment:
+      TZ: Asia/Shanghai
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+    volumes:
+      - ${DATA_ROOT:-/volume1/AITutor/data}/redis:/data
+    labels:
+      <<: *aitutor-labels
+      aitutor.component: redis
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" ping | grep -q PONG"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+networks:
+  aitutor-net:
+    name: aitutor-net
+    driver: bridge
+  aitutor-internal:
+    name: aitutor-internal
+    driver: bridge
+    internal: true
