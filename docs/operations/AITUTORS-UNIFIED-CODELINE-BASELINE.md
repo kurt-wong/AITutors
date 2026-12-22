@@ -29,3 +29,13 @@ Task: AITUTORS-ACCEPTED-WORKSPACE-INTEGRATION-WINDOWS-BASELINE-AND-NAS-P3-CANDID
 
 ## Limitations
 - 16 map_failed, 2 excluded-duplicate audit UNRESOLVED, 008-b002 L1501 unresolved; 8 semantic metrics NOT EXECUTED; historical prompt/monetary cost NOT_MEASURABLE; DB9 idempotency accepted for 189-package set; no production/NAS deployment performed yet.
+
+## Deployment assets versioning (2026-12-22)
+- Formal NAS deployment assets commit: `29bdb8cb220847490b1221a0a6fafeff112778a2` (18 files under `Infrastructure/deploy/nas/`; `.build/` excluded).
+- Three code SHAs remain:
+  - AITutors/QCore `b744c6ba011ed1c82dd0f43cb546fb976450f2a2`
+  - Preprocessing `8c77e6ca10f1ef04df3433662d049f8c4ac3aa75`
+  - DeepTutor `7dab9a07ad3b9ccea5ecc39a4c6848944f9d8654`
+- DeepTutor build context is assembled from the fixed `7dab9a07...` clean source worktree by `Infrastructure/deploy/nas/scripts/prepare_build_context.py`; no second DeepTutor source copy is stored in root repo.
+- Historical P1 build definition relationship: **HISTORICAL BUILD DEFINITION — PROVENANCE PARTIALLY VERIFIED** (asset files exist and correspond to the NAS compose/Dockerfile layout; no stronger historical build receipt found in the searched evidence).
+- New deployment asset commit is separate from the code implementation commits; current root baseline docs commit follows it.
