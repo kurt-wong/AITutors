@@ -180,7 +180,7 @@ NAS (`/volume1/AITutor/production/`):
 - `acceptance/p3-candidate-e502/acceptance-189/out/run1/run_summary.json`, `run2/run_summary.json`
 - PostgreSQL test DB `qcore_p3_candidate_accept_01`
 
-Git: AITutors `main` HEAD `17521765ce42d5f29da3bf7f1440511bcb8f194f` (origin/main verified) contains the two deployment-asset fixes above; three implementation SHAs unchanged.
+Git: AITutors `main` contains the two deployment-asset fixes above (`16a683a7`, `17521765c`); a subsequent documentation commit carries this report, the baseline update and the MIMO review package. Three implementation code SHAs unchanged.
 
 ## 11. Open items for MIMO / Owner
 
