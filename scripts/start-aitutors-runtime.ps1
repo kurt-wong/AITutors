@@ -1,14 +1,27 @@
 #requires -Version 5.1
 <#
-Canonical AITutors runtime launcher.
+AITutors AUTOMATED-VERIFICATION launcher — not the daily one.
 
-This is the ONLY supported way to start the local stack. It pins the runtime
-home, ports, Next dist directory, writable SQLite temp directory and API base
-so a stale `.next` build or an old `backend_port` cannot leak into the current
-process.
+Role split (Owner decision, 2026-12-13):
+
+  daily use              Infrastructure\scripts\start-aitutors-lan.ps1
+                         home D:\Project\AITutors\DeepTutor, auth enabled,
+                         ports 18010 / 3782
+  automated verification this script
+                         home D:\Project\AITutors\DeepTutor\data_e2e, auth off,
+                         ports 18010 / 3782
+
+The two stacks share ports, so they are mutually exclusive by construction: this
+script refuses to start when a port is already in use. Stop the daily stack
+before a test run, and stop the test stack (`-Stop`) before daily use; never run
+both over the same machine.
+
+It pins the runtime home, ports, Next dist directory, writable SQLite temp
+directory and API base so a stale `.next` build or an old `backend_port` cannot
+leak into the current process.
 
 Usage:
-  powershell -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1
+  powershell -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1 [-Preflight]
   powershell -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1 -Stop
 
 Requirements:
@@ -17,7 +30,10 @@ Requirements:
 [CmdletBinding()]
 param(
     [string]$RuntimeHome = 'D:\Project\AITutors\DeepTutor\data_e2e',
-    [switch]$Stop
+    [switch]$Stop,
+    # Verify paths, ports and SQLite temp storage, then exit without starting
+    # anything. Useful before a scheduled start and for change verification.
+    [switch]$Preflight
 )
 
 $ErrorActionPreference = 'Stop'
@@ -27,7 +43,20 @@ $TscDir = Join-Path $Root 'Teaching Script Compiler'
 $DtDir = Join-Path $Root 'DeepTutor'
 $WebDir = Join-Path $DtDir 'web'
 $LogDir = Join-Path $DtDir 'runs'
-$TempDir = Join-Path $LogDir 'tmp'
+# SQLite temp storage is separate from the database: a query that needs a temp
+# B-tree fails with "unable to open database file" when the process cannot
+# create a temp file. Primary lives in the project, fallback outside it, so a
+# broken project tree cannot disable both. Availability is proven by
+# deeptutor.services.sqlite_runtime (create/write/read/delete + a forced SQLite
+# temp sort), not inferred from these variables being set. This launcher is the
+# canonical entry point, so it must gate on the same check as the backend.
+#
+# An explicit pre-set override wins, so the temp tree can be moved (or a test can
+# exercise the fallback / fail-closed paths) without editing this file. The
+# pinned project paths remain the default.
+$SqliteTempPrimary = if ($env:DEEPTUTOR_SQLITE_TEMP_PRIMARY) { $env:DEEPTUTOR_SQLITE_TEMP_PRIMARY } else { Join-Path $LogDir 'sqlite-temp' }
+$SqliteTempFallback = if ($env:DEEPTUTOR_SQLITE_TEMP_FALLBACK) { $env:DEEPTUTOR_SQLITE_TEMP_FALLBACK } else { 'D:\AITutors-runtime\sqlite-temp' }
+$TempDir = $SqliteTempPrimary
 $Ports = [ordered]@{
     qcore  = 8811
     tsc    = 8820
@@ -76,16 +105,7 @@ if ($Stop) {
 foreach ($path in @($Python, $TscDir, $DtDir, $WebDir)) {
     if (-not (Test-Path -LiteralPath $path)) { throw "Missing runtime path: $path" }
 }
-if (-not $env:QCORE_DATABASE_URL) {
-    throw 'QCORE_DATABASE_URL is not set. Set it in this shell before starting.'
-}
-
-$busy = @($Ports.Values | Where-Object { Test-Port $_ })
-if ($busy.Count -gt 0) {
-    throw "Runtime ports already in use ($($busy -join ', ')). Run with -Stop first."
-}
-
-New-Item -ItemType Directory -Force -Path $LogDir, $TempDir | Out-Null
+New-Item -ItemType Directory -Force -Path $LogDir | Out-Null
 
 # Local-only infrastructure credentials (gitignored). No secrets in this file.
 $paperEnv = Join-Path $DtDir '.env.paper'
@@ -110,9 +130,46 @@ $tscToken = $tokenLine.Substring('TSC_SERVICE_TOKEN='.Length).Trim()
 # One runtime environment: backend, frontend and SQLite all read the same
 # home and the same writable temp directory.
 $env:DEEPTUTOR_HOME = $RuntimeHome
+$env:DEEPTUTOR_SQLITE_TEMP_PRIMARY = $SqliteTempPrimary
+$env:DEEPTUTOR_SQLITE_TEMP_FALLBACK = $SqliteTempFallback
+# Native command stderr must not abort the launcher: capture the probe's JSON
+# and decide from its exit code instead.
+$previousEap = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+$tempProbeOutput = & $Python -m deeptutor.services.sqlite_runtime ensure 2>&1
+$tempProbeExit = $LASTEXITCODE
+$ErrorActionPreference = $previousEap
+$tempProbeOutput | ForEach-Object { Write-Host "  sqlite-temp  $_" }
+if ($tempProbeExit -ne 0) {
+    throw "SQLite temp storage is unavailable on both primary ($SqliteTempPrimary) and fallback ($SqliteTempFallback). Refusing to start."
+}
+$TempDir = $SqliteTempPrimary
+try {
+    $tempReport = ($tempProbeOutput -join "`n") | ConvertFrom-Json
+    if ($tempReport -and $tempReport.active) { $TempDir = [string]$tempReport.active }
+} catch {
+    Write-Host '  sqlite-temp  could not parse probe JSON; using primary path'
+}
 $env:TEMP = $TempDir
 $env:TMP = $TempDir
 $env:SQLITE_TMPDIR = $TempDir
+
+if ($Preflight) {
+    Write-Host 'AITutors runtime preflight OK'
+    Write-Host '  Role        automated verification (test data; stop the daily LAN stack first)'
+    Write-Host "  Home        $RuntimeHome"
+    Write-Host "  Temp        $TempDir"
+    exit 0
+}
+
+if (-not $env:QCORE_DATABASE_URL) {
+    throw 'QCORE_DATABASE_URL is not set. Set it in this shell before starting.'
+}
+
+$busy = @($Ports.Values | Where-Object { Test-Port $_ })
+if ($busy.Count -gt 0) {
+    throw "Runtime ports already in use ($($busy -join ', ')). Run with -Stop first."
+}
 $env:AUTH_ENABLED = 'false'
 $env:QCORE_STUDENT_API_HOST = '127.0.0.1'
 $env:QCORE_STUDENT_API_PORT = '8811'

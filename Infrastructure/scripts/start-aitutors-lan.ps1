@@ -3,6 +3,18 @@
 # 2) DeepTutor backend (127.0.0.1:18010) + frontend (0.0.0.0:3782)
 # 3) Verify the LAN entry (0.0.0.0:8668)
 # Intended for Windows logon (DeepTutor is a host process, not a container).
+#
+# Role split (Owner decision, 2026-12-13):
+#   daily use              this script
+#                          home D:\Project\AITutors\DeepTutor (formal accounts),
+#                          auth enabled, ports 18010 / 3782
+#   automated verification scripts\start-aitutors-runtime.ps1
+#                          home ...\DeepTutor\data_e2e (test data), auth off,
+#                          ports 18010 / 3782
+# The two stacks share ports and must never run at the same time. This script
+# cannot tell which home is already serving 18010, so if it reports "DeepTutor
+# already reachable" you must confirm the test stack is stopped; otherwise the
+# LAN would proxy a test-data backend.
 
 $ErrorActionPreference = 'Continue'
 $root = 'D:\Project\AITutors'
@@ -57,6 +69,41 @@ if ($docker) {
 
 # Shared host Python for QCore, retrieval, TSC and the DeepTutor launcher.
 $python = Join-Path $deep '.venv\Scripts\python.exe'
+
+# SQLite temp storage is not the database. A statement whose plan contains
+# "USE TEMP B-TREE" needs a temp file; if the process cannot create one, the
+# read fails with "unable to open database file" even though the database is
+# healthy. That is what broke GET /api/sessions/<id> on 2026-12-12: the service
+# inherited a %TEMP% its child processes were denied.
+#
+# Primary lives inside the project, fallback outside it, so a broken project
+# tree cannot disable both. Availability is proven (create/write/read/delete +
+# a forced SQLite temp sort), not inferred from the variable being set. The
+# same check runs again inside the backend at startup; this preflight is what
+# makes a bad environment stop the launch instead of surfacing later to a user.
+$sqliteTempPrimary = if ($env:DEEPTUTOR_SQLITE_TEMP_PRIMARY) { $env:DEEPTUTOR_SQLITE_TEMP_PRIMARY } else { Join-Path $deep 'runs\sqlite-temp' }
+$sqliteTempFallback = if ($env:DEEPTUTOR_SQLITE_TEMP_FALLBACK) { $env:DEEPTUTOR_SQLITE_TEMP_FALLBACK } else { 'D:\AITutors-runtime\sqlite-temp' }
+$env:DEEPTUTOR_SQLITE_TEMP_PRIMARY = $sqliteTempPrimary
+$env:DEEPTUTOR_SQLITE_TEMP_FALLBACK = $sqliteTempFallback
+Write-Log ("sqlite temp candidates: primary=$sqliteTempPrimary fallback=$sqliteTempFallback")
+$tempProbeOutput = & $python -m deeptutor.services.sqlite_runtime ensure 2>&1
+$tempProbeExit = $LASTEXITCODE
+foreach ($line in $tempProbeOutput) { Write-Log ("sqlite-temp: " + $line) }
+if ($tempProbeExit -ne 0) {
+    Write-Log 'sqlite temp storage unavailable on both primary and fallback; aborting startup'
+    exit 1
+}
+$sqliteTempActive = $sqliteTempPrimary
+try {
+    $tempReport = ($tempProbeOutput -join "`n") | ConvertFrom-Json
+    if ($tempReport -and $tempReport.active) { $sqliteTempActive = [string]$tempReport.active }
+} catch {
+    Write-Log 'sqlite-temp: could not parse probe JSON; using primary path'
+}
+$env:TMP = $sqliteTempActive
+$env:TEMP = $sqliteTempActive
+$env:SQLITE_TMPDIR = $sqliteTempActive
+Write-Log ("sqlite temp active: " + $sqliteTempActive)
 # The mastery teaching-material tool reads the isolated LML schema. Build the
 # URL from the local Infrastructure .env only into this process environment;
 # never print or commit the password.
@@ -181,7 +228,7 @@ if (-not (Test-Url 'http://127.0.0.1:3782/') -or -not (Test-Url 'http://127.0.0.
             ForEach-Object { Write-Log ("deeptutor: " + $_) }
     } finally { Pop-Location }
 } else {
-    Write-Log 'DeepTutor already reachable'
+    Write-Log 'DeepTutor already reachable; which home serves it is NOT verified. The automated-verification stack uses the same ports (18010/3782) - stop it first with: powershell -File scripts\start-aitutors-runtime.ps1 -Stop'
 }
 
 for ($i = 0; $i -lt 180; $i++) {

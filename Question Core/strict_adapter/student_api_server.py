@@ -132,6 +132,13 @@ def main() -> int:
 
     app = create_student_app(reader, one_reader, knowledge_reader, identity_reader, frequency_reader)
 
+    # Internal Paper Library metadata API for DeepTutor (server-to-server; the
+    # gateway never exposes /internal routes). Keeps QCore DB ownership in
+    # QCore while DeepTutor keeps only MinIO object access.
+    from strict_adapter.paper_library_api import router as paper_library_router
+
+    app.include_router(paper_library_router)
+
     # 部署层跨源配置（供 DeepTutor web 本地开发源消费）；不触碰路由/响应契约。
     from fastapi.middleware.cors import CORSMiddleware
 
