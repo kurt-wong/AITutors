@@ -17,7 +17,7 @@ WORKDIR /app
 COPY ["Question Core/requirements-persistence.txt", "/tmp/req/qcore-persistence.txt"]
 COPY ["Question Core/requirements-strict-adapter.txt", "/tmp/req/qcore-strict.txt"]
 COPY ["Teaching Script Compiler/requirements.txt", "/tmp/req/tsc.txt"]
-RUN pip install --upgrade pip supervisor \
+RUN pip install --upgrade pip supervisor python-multipart \
     && pip install -r /tmp/req/qcore-persistence.txt \
        -r /tmp/req/qcore-strict.txt \
        -r /tmp/req/tsc.txt
@@ -27,8 +27,12 @@ COPY ["Question Core/strict_adapter", "/app/Question Core/strict_adapter"]
 COPY ["Question Core/data/knowledge_map", "/app/Question Core/data/knowledge_map"]
 COPY ["Teaching Script Compiler/tsc_compiler", "/app/Teaching Script Compiler/tsc_compiler"]
 COPY ["Teaching Script Compiler/run_tsc_server.py", "/app/Teaching Script Compiler/run_tsc_server.py"]
+COPY ["Teaching Script Compiler/schema", "/app/Teaching Script Compiler/schema"]
 COPY ["Knowledge Intelligence/Retrieval", "/app/Knowledge Intelligence/Retrieval"]
 COPY ["core/supervisord.conf", "/etc/supervisord.conf"]
+RUN mkdir -p "/app/Knowledge Intelligence/Retrieval" \
+    && ln -s /app/retrieval-index "/app/Knowledge Intelligence/Retrieval/.index" \
+    && sed -i 's/\r$//' /etc/supervisord.conf
 
 ENV PYTHONPATH="/app/DeepTutor:/app/Question Core:/app/Teaching Script Compiler:/app"
 ENV QCORE_STUDENT_API_HOST=0.0.0.0 \

@@ -43,6 +43,7 @@ def prepare_core(output: Path) -> None:
     copy_tree("Teaching Script Compiler/tsc_compiler", str(output / "Teaching Script Compiler" / "tsc_compiler"))
     copy_file("Teaching Script Compiler/run_tsc_server.py", str(output / "Teaching Script Compiler" / "run_tsc_server.py"))
     copy_file("Teaching Script Compiler/requirements.txt", str(output / "Teaching Script Compiler" / "requirements.txt"))
+    copy_tree("Teaching Script Compiler/schema", str(output / "Teaching Script Compiler" / "schema"))
     (output / "Knowledge Intelligence" / "Retrieval").mkdir(parents=True, exist_ok=True)
     for name in ("server.py", "service.py", "contracts.py", "indexer.py", "__init__.py"):
         copy_file(
