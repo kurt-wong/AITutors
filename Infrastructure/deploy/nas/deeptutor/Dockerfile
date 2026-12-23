@@ -49,6 +49,7 @@ COPY --from=python-builder /wheels /wheels
 COPY requirements/ /tmp/req/requirements/
 COPY requirements.txt /tmp/req/requirements.txt
 RUN pip install --no-index --find-links=/wheels -r /tmp/req/requirements.txt \
+    && pip install --no-cache-dir psycopg2-binary==2.9.12 \
     && rm -rf /wheels /tmp/req
 
 COPY --from=frontend-builder /app/web/.next/standalone/ /app/DeepTutor/web/
@@ -60,7 +61,8 @@ COPY scripts/ /app/DeepTutor/scripts/
 COPY pyproject.toml build_metadata.py requirements.txt /app/DeepTutor/
 COPY runtime/entrypoint.sh /app/DeepTutor/entrypoint.sh
 COPY runtime/supervisord.conf /etc/supervisor/conf.d/aitutor.conf
-RUN chmod +x /app/DeepTutor/entrypoint.sh \
+RUN sed -i 's/\r$//' /app/DeepTutor/entrypoint.sh /etc/supervisor/conf.d/aitutor.conf \
+    && chmod +x /app/DeepTutor/entrypoint.sh \
     && mkdir -p /app/DeepTutor/data/user/settings /app/DeepTutor/data/user/workspace
 RUN (groupadd --gid 100 users 2>/dev/null || true) \
     && useradd --uid 1026 --gid 100 --no-create-home --shell /usr/sbin/nologin deeptutor \
