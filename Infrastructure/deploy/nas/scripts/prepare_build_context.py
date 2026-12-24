@@ -44,6 +44,9 @@ def prepare_core(output: Path) -> None:
     copy_file("Teaching Script Compiler/run_tsc_server.py", str(output / "Teaching Script Compiler" / "run_tsc_server.py"))
     copy_file("Teaching Script Compiler/requirements.txt", str(output / "Teaching Script Compiler" / "requirements.txt"))
     copy_tree("Teaching Script Compiler/schema", str(output / "Teaching Script Compiler" / "schema"))
+    # The candidate core image carries the accepted Preprocessing source for
+    # provenance and regression inspection; C-02 has no Preprocessing service.
+    copy_tree("Preprocessing/exam_import", str(output / "Preprocessing" / "exam_import"))
     (output / "Knowledge Intelligence" / "Retrieval").mkdir(parents=True, exist_ok=True)
     for name in ("server.py", "service.py", "contracts.py", "indexer.py", "__init__.py"):
         copy_file(

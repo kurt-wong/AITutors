@@ -28,6 +28,7 @@ COPY ["Question Core/data/knowledge_map", "/app/Question Core/data/knowledge_map
 COPY ["Teaching Script Compiler/tsc_compiler", "/app/Teaching Script Compiler/tsc_compiler"]
 COPY ["Teaching Script Compiler/run_tsc_server.py", "/app/Teaching Script Compiler/run_tsc_server.py"]
 COPY ["Teaching Script Compiler/schema", "/app/Teaching Script Compiler/schema"]
+COPY ["Preprocessing/exam_import", "/app/Preprocessing/exam_import"]
 COPY ["Knowledge Intelligence/Retrieval", "/app/Knowledge Intelligence/Retrieval"]
 COPY ["core/supervisord.conf", "/etc/supervisord.conf"]
 RUN mkdir -p "/app/Knowledge Intelligence/Retrieval" \
