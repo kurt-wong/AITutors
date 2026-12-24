@@ -112,3 +112,14 @@ This register was formally confirmed by Owner on 2026-12-23 (OD-24) as part of t
 | P1 dirty-snapshot image / fixed-SHA claim as final baseline | Not accepted as final reproducible baseline (OD-20/OD-21); P1 image retained for rollback/history only | OD-O-01/02; `OI-008`/`OI-011`. |
 
 This table records relationships; it does not mark any historical evidence as deleted or irrelevant.
+
+## 8. Owner acceptance — C-01 and Phase C (2026-12-24)
+
+The Owner formally accepted the C-01 fixed-baseline environment validation and the Phase C Deployment Readiness Remediation on 2026-12-24, with documented limitations. OD-25 (P1 formal closure) remains recorded on the main line and is not renumbered here; these candidate-branch entries use the next non-colliding identifiers.
+
+| ID | Decision | Owner decision | Provenance and date | State | Notes / related |
+|---|---|---|---|---|---|
+| OD-26 | C-01 fixed-baseline environment validation | **`C01 ACCEPTED WITH DOCUMENTED LIMITATIONS`** | Owner direct message, 2026-12-24; DSH C-01 final report; MIMO C-01 review | ACTIVE | Formal record: `docs/authority/OWNER_FINAL_ACCEPTANCE_C01_2026-12-24.md`. Candidate source, fixed images and running environment remain distinct. Does not authorize production deployment, image replacement, production DB migration, OCR/LLM full-chain validation or Domain live-client validation. |
+| OD-27 | Phase C Deployment Readiness Remediation | **`PHASE C DEPLOYMENT READINESS REMEDIATION — ACCEPTED WITH DOCUMENTED LIMITATIONS`** | Owner direct message, 2026-12-24; DSH final/integrated reports; MIMO review and WP-2 re-review addendum | ACTIVE | Formal record: `docs/authority/OWNER_FINAL_ACCEPTANCE_PHASE_C_DEPLOYMENT_READINESS_2026-12-24.md`. Accepts WP-1/WP-2/WP-3 only within documented limitations. L-01 through L-10 remain in force. Does not authorize C-02, production image build/replacement, production DB migration, production Compose change or cutover. |
+
+Limitations retained by the Owner include: WP-2 Domain live-client validation not performed; WP-3 R01/R10/R11 unverified; Runner/Preprocessing not included in the B04 harness; WP-1 production DB migration not executed; WP-1 Alembic production dependency installation not verified; Windows Redis host port 56379 remains a legacy/unused mapping; OCR/LLM full production chain not validated; NAS production not switched; production cutover not executed.

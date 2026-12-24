@@ -11,28 +11,59 @@ from __future__ import annotations
 import json
 import os
 import hmac
+import re
 import uuid
 from typing import Any
 
 import psycopg2
 from fastapi import APIRouter, Depends, Header, HTTPException
 from psycopg2.extras import RealDictCursor
-from pydantic import BaseModel
+from pydantic import BaseModel, Field, field_validator
 
-SCHEMA = "aitutors_library"
+from strict_adapter.paper_library_schema import (
+    PaperLibrarySchemaNotProvisioned,
+    PaperLibrarySchemaVersionMismatch,
+    SCHEMA,
+    assert_schema_ready,
+)
+_UUID_RE = re.compile(r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$")
+_SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
+
+
+def _bad_request(name: str, value: object) -> HTTPException:
+    """Return a validation error without echoing caller-controlled values."""
+    return HTTPException(422, f"invalid {name}")
+
+
+def _require_uuid(value: str, name: str = "paper id") -> str:
+    if not isinstance(value, str) or not _UUID_RE.fullmatch(value):
+        raise _bad_request(name, value)
+    try:
+        return str(uuid.UUID(value))
+    except (ValueError, AttributeError, TypeError):
+        raise _bad_request(name, value) from None
+
+
+def _require_sha256(value: str) -> str:
+    if not isinstance(value, str) or not _SHA256_RE.fullmatch(value):
+        raise _bad_request("sha256", value)
+    return value.lower()
 
 def _require_internal_token(
     x_aitutors_internal_token: str | None = Header(
         default=None, alias="X-Aitutors-Internal-Token"
     ),
 ) -> None:
-    """Validate the internal service token when configured.
+    """Fail closed unless the internal service token is configured and valid.
 
     The gateway never exposes /internal; this is defence in depth for a
     mis-published core port.
     """
     expected = os.environ.get("AITUTORS_INTERNAL_TOKEN", "").strip()
-    if expected and not hmac.compare_digest(expected, x_aitutors_internal_token or ""):
+    if not expected:
+        raise HTTPException(503, "internal API token is not configured")
+    provided = (x_aitutors_internal_token or "").strip()
+    if not provided or not hmac.compare_digest(expected, provided):
         raise HTTPException(403, "invalid internal token")
 
 
@@ -55,43 +86,12 @@ def _connect():
 
 
 def _ensure_schema() -> None:
-    with _connect() as conn:
-        with conn.cursor() as cur:
-            cur.execute(f"CREATE SCHEMA IF NOT EXISTS {SCHEMA}")
-            cur.execute(
-                f"""
-                CREATE TABLE IF NOT EXISTS {SCHEMA}.paper (
-                    id UUID PRIMARY KEY,
-                    title TEXT NOT NULL,
-                    subject TEXT NOT NULL DEFAULT '',
-                    exam_type TEXT NOT NULL DEFAULT '',
-                    year INTEGER,
-                    region TEXT NOT NULL DEFAULT '',
-                    paper_variant TEXT NOT NULL DEFAULT '',
-                    source TEXT NOT NULL DEFAULT '',
-                    visibility TEXT NOT NULL DEFAULT 'private',
-                    sha256 TEXT NOT NULL UNIQUE,
-                    object_key TEXT NOT NULL,
-                    page_count INTEGER,
-                    version INTEGER NOT NULL DEFAULT 1,
-                    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-                )
-                """
-            )
-            cur.execute(
-                f"""
-                CREATE TABLE IF NOT EXISTS {SCHEMA}.paper_question_link (
-                    id UUID PRIMARY KEY,
-                    paper_id UUID NOT NULL REFERENCES {SCHEMA}.paper(id) ON DELETE CASCADE,
-                    question_id TEXT NOT NULL,
-                    revision_id TEXT NOT NULL DEFAULT '',
-                    page INTEGER,
-                    region JSONB,
-                    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-                )
-                """
-            )
-        conn.commit()
+    """Compatibility name for the read-only readiness check.
+
+    Schema DDL is now owned by the explicit Alembic provisioning command.
+    This function never creates or alters database objects.
+    """
+    assert_schema_ready(_connect)
 
 
 def _row(row: dict[str, Any]) -> dict[str, Any]:
@@ -104,6 +104,7 @@ def _row(row: dict[str, Any]) -> dict[str, Any]:
 
 
 def _select_paper(paper_id: str) -> dict[str, Any] | None:
+    paper_id = _require_uuid(paper_id)
     _ensure_schema()
     with _connect() as conn:
         with conn.cursor(cursor_factory=RealDictCursor) as cur:
@@ -114,23 +115,40 @@ def _select_paper(paper_id: str) -> dict[str, Any] | None:
 
 class PaperCreateRequest(BaseModel):
     id: str
-    title: str
+    title: str = Field(min_length=1, max_length=500)
     subject: str = ""
     exam_type: str = ""
-    year: int | None = None
+    year: int | None = Field(default=None, ge=0)
     region: str = ""
     paper_variant: str = ""
     source: str = ""
     visibility: str = "private"
     sha256: str
-    object_key: str
-    page_count: int | None = None
+    object_key: str = Field(min_length=1, max_length=1024)
+    page_count: int | None = Field(default=None, ge=0)
+
+    @field_validator("id")
+    @classmethod
+    def _validate_id(cls, value: str) -> str:
+        if not isinstance(value, str) or not _UUID_RE.fullmatch(value):
+            raise ValueError("invalid paper id")
+        try:
+            return str(uuid.UUID(value))
+        except (ValueError, AttributeError, TypeError):
+            raise ValueError("invalid paper id") from None
+
+    @field_validator("sha256")
+    @classmethod
+    def _validate_sha256(cls, value: str) -> str:
+        if not isinstance(value, str) or not _SHA256_RE.fullmatch(value):
+            raise ValueError("invalid sha256")
+        return value.lower()
 
 
 class QuestionLinkRequest(BaseModel):
-    question_id: str
+    question_id: str = Field(min_length=1, max_length=200)
     revision_id: str = ""
-    page: int | None = None
+    page: int | None = Field(default=None, ge=0)
     region: dict[str, Any] | None = None
 
 
@@ -162,11 +180,16 @@ def list_papers(
                 )
                 return {"papers": [_row(row) for row in cur.fetchall()]}
     except Exception as exc:  # noqa: BLE001 - map storage failures to 503
-        raise HTTPException(503, str(exc)) from exc
+        if isinstance(exc, PaperLibrarySchemaNotProvisioned):
+            raise HTTPException(503, "Paper Library schema is not provisioned") from exc
+        if isinstance(exc, PaperLibrarySchemaVersionMismatch):
+            raise HTTPException(503, "Paper Library schema version is not compatible") from exc
+        raise HTTPException(503, "Paper Library storage is unavailable") from exc
 
 
 @router.get("/by-sha/{sha256}")
 def get_paper_by_sha(sha256: str) -> dict[str, Any]:
+    sha256 = _require_sha256(sha256)
     try:
         _ensure_schema()
         with _connect() as conn:
@@ -179,15 +202,26 @@ def get_paper_by_sha(sha256: str) -> dict[str, Any]:
     except HTTPException:
         raise
     except Exception as exc:  # noqa: BLE001
-        raise HTTPException(503, str(exc)) from exc
+        if isinstance(exc, PaperLibrarySchemaNotProvisioned):
+            raise HTTPException(503, "Paper Library schema is not provisioned") from exc
+        if isinstance(exc, PaperLibrarySchemaVersionMismatch):
+            raise HTTPException(503, "Paper Library schema version is not compatible") from exc
+        raise HTTPException(503, "Paper Library storage is unavailable") from exc
 
 
 @router.get("/{paper_id}")
 def get_paper(paper_id: str) -> dict[str, Any]:
+    paper_id = _require_uuid(paper_id)
     try:
         paper = _select_paper(paper_id)
+    except HTTPException:
+        raise
     except Exception as exc:  # noqa: BLE001
-        raise HTTPException(503, str(exc)) from exc
+        if isinstance(exc, PaperLibrarySchemaNotProvisioned):
+            raise HTTPException(503, "Paper Library schema is not provisioned") from exc
+        if isinstance(exc, PaperLibrarySchemaVersionMismatch):
+            raise HTTPException(503, "Paper Library schema version is not compatible") from exc
+        raise HTTPException(503, "Paper Library storage is unavailable") from exc
     if not paper:
         raise HTTPException(404, "paper not found")
     return {"paper": paper}
@@ -196,6 +230,7 @@ def get_paper(paper_id: str) -> dict[str, Any]:
 @router.post("")
 def create_paper(payload: PaperCreateRequest) -> dict[str, Any]:
     try:
+        paper_id = str(uuid.UUID(payload.id))
         _ensure_schema()
         with _connect() as conn:
             with conn.cursor(cursor_factory=RealDictCursor) as cur:
@@ -203,7 +238,6 @@ def create_paper(payload: PaperCreateRequest) -> dict[str, Any]:
                 existing = cur.fetchone()
                 if existing:
                     return {"paper": _row(existing)}
-                paper_id = str(uuid.UUID(payload.id))
                 cur.execute(
                     f"""
                     INSERT INTO {SCHEMA}.paper
@@ -233,11 +267,16 @@ def create_paper(payload: PaperCreateRequest) -> dict[str, Any]:
     except HTTPException:
         raise
     except Exception as exc:  # noqa: BLE001
-        raise HTTPException(503, str(exc)) from exc
+        if isinstance(exc, PaperLibrarySchemaNotProvisioned):
+            raise HTTPException(503, "Paper Library schema is not provisioned") from exc
+        if isinstance(exc, PaperLibrarySchemaVersionMismatch):
+            raise HTTPException(503, "Paper Library schema version is not compatible") from exc
+        raise HTTPException(503, "Paper Library storage is unavailable") from exc
 
 
 @router.post("/{paper_id}/question-links")
 def link_question(paper_id: str, payload: QuestionLinkRequest) -> dict[str, Any]:
+    paper_id = _require_uuid(paper_id)
     try:
         _ensure_schema()
         if not _select_paper(paper_id):
@@ -274,7 +313,11 @@ def link_question(paper_id: str, payload: QuestionLinkRequest) -> dict[str, Any]
     except HTTPException:
         raise
     except Exception as exc:  # noqa: BLE001
-        raise HTTPException(503, str(exc)) from exc
+        if isinstance(exc, PaperLibrarySchemaNotProvisioned):
+            raise HTTPException(503, "Paper Library schema is not provisioned") from exc
+        if isinstance(exc, PaperLibrarySchemaVersionMismatch):
+            raise HTTPException(503, "Paper Library schema version is not compatible") from exc
+        raise HTTPException(503, "Paper Library storage is unavailable") from exc
 
 
 __all__ = ["router"]

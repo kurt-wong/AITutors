@@ -339,6 +339,12 @@ def app():  # pragma: no cover - integration entry
 
 
 if __name__ == "__main__":  # pragma: no cover
+    import os
+
     import uvicorn
 
-    uvicorn.run(app(), host="127.0.0.1", port=8810)
+    uvicorn.run(
+        app(),
+        host=os.environ.get("AITUTORS_RETRIEVAL_HOST", "127.0.0.1"),
+        port=int(os.environ.get("AITUTORS_RETRIEVAL_PORT", "8810")),
+    )

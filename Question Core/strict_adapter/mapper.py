@@ -4447,7 +4447,7 @@ def map_unit(unit: dict, ctx: MappingContext) -> UnitMapping:
     input_hashes = InputHashes(
         manifest_hash=ctx.manifest_sha,
         source_md_hash=ctx.source_md_sha,
-        source_pdf_hash=ctx.source_pdf_sha,
+        source_pdf_hash=ctx.source_pdf_sha or None,
     )
     source_document_id = f"{ctx.paper_id}/{unit_id}"
     # D9: identity is anchored on (paper_segment, section, question_numbers) +
@@ -4491,17 +4491,23 @@ def map_unit(unit: dict, ctx: MappingContext) -> UnitMapping:
             locator_uri=ctx.source_md_path,
             byte_size=ctx.source_md_bytes,
         ),
-        source_pdf_ref=SourceDocumentRef(
-            doc_role="source_pdf",
-            content_hash=ctx.source_pdf_sha,
-            locator_uri=ctx.source_pdf_name,
-            byte_size=ctx.source_pdf_bytes,
+        source_pdf_ref=(
+            SourceDocumentRef(
+                doc_role="source_pdf",
+                content_hash=ctx.source_pdf_sha,
+                locator_uri=ctx.source_pdf_name,
+                byte_size=ctx.source_pdf_bytes,
+            )
+            if ctx.source_pdf_sha and ctx.source_pdf_name else None
         ),
-        annotated_md_ref=SourceDocumentRef(
-            doc_role="annotated_markdown",
-            content_hash=ctx.annotated_md_sha,
-            locator_uri=ctx.annotated_md_name,
-            byte_size=ctx.annotated_md_bytes,
+        annotated_md_ref=(
+            SourceDocumentRef(
+                doc_role="annotated_markdown",
+                content_hash=ctx.annotated_md_sha,
+                locator_uri=ctx.annotated_md_name,
+                byte_size=ctx.annotated_md_bytes,
+            )
+            if ctx.annotated_md_sha and ctx.annotated_md_name else None
         ),
         unit=PreprocessingUnitRef(
             unit_id=unit["unit_id"],
@@ -4701,6 +4707,6 @@ def identity_anchor_for(unit: dict, ctx: MappingContext) -> IdentityAnchor:
         paper_segment_id=segment,
         section_id=section_id,
         question_numbers=_unit_question_numbers(unit),
-        source_hash=ctx.source_pdf_sha or "",
+        source_hash=ctx.source_pdf_sha or ctx.source_md_sha or "",
     ).validate()
     return anchor

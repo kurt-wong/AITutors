@@ -96,6 +96,8 @@ services:
       PYTHONPATH: /app/DeepTutor:/app/Question Core:/app/Teaching Script Compiler:/app
       QCORE_STUDENT_API_HOST: 0.0.0.0
       QCORE_STUDENT_API_PORT: "8811"
+      AITUTORS_RETRIEVAL_HOST: 0.0.0.0
+      AITUTORS_RETRIEVAL_PORT: "8810"
     labels:
       <<: *aitutor-labels
       aitutor.component: core

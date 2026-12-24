@@ -96,6 +96,11 @@ services:
       PYTHONPATH: /app/DeepTutor:/app/Question Core:/app/Teaching Script Compiler:/app
       QCORE_STUDENT_API_HOST: 0.0.0.0
       QCORE_STUDENT_API_PORT: "8811"
+      # B-02: Retrieval runs inside the core container and must accept
+      # connections from the deeptutor container over aitutor-net, never only
+      # from the core container's loopback interface.
+      AITUTORS_RETRIEVAL_HOST: 0.0.0.0
+      AITUTORS_RETRIEVAL_PORT: "8810"
     labels:
       <<: *aitutor-labels
       aitutor.component: core
