@@ -68,6 +68,9 @@ The P0 hash manifest of current `docs/` and `.agents/memory/` is `.workspaces/pr
 - 2026-12-17→22 — Composite semantic correction (983 classification), three-layer separation, automation Admission policy, fixed-SHA repository integration, NAS identity/location confirmation.
 - 2026-12-22/23 — P3 deployment/acceptance with documented limitations (P3 remains BLOCKED); Windows 8668 incident/restoration; Phase-1 consolidation audits; MIMO independent phase-1 history/verification; 498 operational location.
 - 2026-12-23 — Owner consolidated baseline-unification/runtime-restoration task; P0 freeze and P1 authority drafts; MIMO P0/P1 stage review (`PASS WITH MINOR NOTES` for its checked scope; no gate authorization); Owner P1 review accepted P0 as baseline evidence and the 11-document structure, accepted P1 content for revision, and directed a focused revision round (v2); MIMO P1 revision review and line-by-line confirmation; Owner final P1 authority confirmation (OD-24) was recorded; 11 documents set to `ACTIVE — OWNER-APPROVED`; limited AGENTS.md source-format wording amended; MIMO final P1 verification received (PASS WITH MINOR NOTES); formal P1 closure still pending Owner decision. P2 remains NOT AUTHORIZED.
+- 2026-12-24 — C-02 candidate acceptance and C-03–C-07 execution: C-02 accepted with documented limitations; C-03 false-Composite fix proposed; C-04 real OCR/LLM partial; C-05 R10/R11 verified via authorized DSM reboot, R01 retained NOT VERIFIED; C-06 inventory only; C-07 NOT READY at that time. Evidence: `.workspaces/c02/`, `.workspaces/c03-c07-execution/`.
+- 2026-12-24/25 — C-08 remediation and baseline consolidation: C-03 committed `dca741f8...`; C-04 TSC direct-OCR fix and build changes committed `ee1c2cc3...`; Root Gitlinks updated; Fresh Clone verified; new core image `c02-ee1c2cc3` built and existing `aitutor-c02` updated in place; C-07 reassessed `READY WITH DOCUMENTED LIMITATIONS`; MIMO pre-commit and final reviews `PASS WITH DOCUMENTED LIMITATIONS`; Production Cutover NOT AUTHORIZED. Evidence: `.workspaces/c08-remediation/evidence/`.
+- 2026-12-25 — Real-learning/history continuity review: current Mastery/LML/QCore/error/learning states and historical evidence index recovered; QCore knowledge mapping remains partial (169 historical/162 mapped), Mastery TopicSources are live in 3 topic paths, image import/learning records retain historical 834/86/1,870/1,821 data; authority docs and memory updated; no code commit authorized. Evidence: `docs/architecture/AITUTORS-REAL-LEARNING-CONTINUATION-AND-HISTORICAL-STATE-RECOVERY-01-REPORT.md`.
 
 ## 3. Decision and conflict tracing
 
@@ -111,6 +114,7 @@ The P0 hash manifest of current `docs/` and `.agents/memory/` is `.workspaces/pr
 ## 6. Related current baselines
 
 - P0 freeze report and evidence: `.workspaces/project-authoritative-baseline-unification/P0-FREEZE-REPORT.md`, `audit/`.
+- C-08 candidate baseline and evidence: `.workspaces/c08-remediation/evidence/`; current candidate Root `ee1c2cc3...`, DeepTutor `0f40be39...`, Preprocessing `dca741f8...`; existing C-02 candidate Stack image `c02-ee1c2cc3`; Production Cutover NOT AUTHORIZED.
 - Source snapshot (untracked source-like files): `.workspaces/project-authoritative-baseline-unification/snapshots/untracked-source-snapshot-2026-12-23.zip`.
 - P0 historical docs/memory manifest, original corpus manifest, MinIO S3 inventories, DB counts: P0 `audit/` files.
 - `docs/operations/ENVIRONMENT_BASELINE.md`: P0 seed for P2.

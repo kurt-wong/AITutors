@@ -67,4 +67,12 @@
 - `docs/history/OPEN_ISSUES_REGISTER.md`
 - `.workspaces/project-authoritative-baseline-unification/P0-FREEZE-REPORT.md`
 - `docs/operations/NAS-P3-CANDIDATE-DEPLOYMENT-AND-ACCEPTANCE-REPORT.md`
+
+## 7. 2026-12-25 C-08 candidate update (current candidate state; production switch not authorized)
+
+- `aitutor-c02` is the only updated candidate Stack; it now runs image version `c02-ee1c2cc3` (core `sha256:c39d491c...`, unchanged DeepTutor/Runner digests reused with new tags). Eight containers healthy; candidate data persisted.
+- Candidate baseline: Root `ee1c2cc3...`, DeepTutor `0f40be39...`, Preprocessing `dca741f8...`; branch `candidate/deployment-readiness-2026-12`.
+- C-03 False Composite remediation and C-04 TSC direct-OCR fix are committed and included in the candidate core image; C-08 final review: `PASS WITH DOCUMENTED LIMITATIONS`; C-07 candidate readiness: `READY WITH DOCUMENTED LIMITATIONS`.
+- Windows 8668 remains the sole production entry and was not changed; historical `aitutor-production` remains protected on `baseline-e502` and is not a production target.
+- Production cutover, production data migration, C-02 promotion to production and cleanup remain unauthorized. C-08 evidence is under `.workspaces/c08-remediation/evidence/`.
 - `docs/operations/WINDOWS-8668-502-INCIDENT-RECOVERY-REPORT-2026-12-23.md`
