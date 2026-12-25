@@ -61,6 +61,30 @@ def make_knowledge_reader(path: str | None = None):
     return knowledge_reader
 
 
+def make_knowledge_question_finder(path: str | None = None):
+    """Return a node -> question-id finder for the derived mapping artifact."""
+    default = _QC_ROOT / "data" / "knowledge_map" / "question_knowledge_v1.jsonl"
+    target = Path(path or os.environ.get("QCORE_KNOWLEDGE_MAP", str(default)))
+    reverse: dict[str, list[str]] = {}
+    if target.is_file():
+        for line in target.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            qid = str(row.get("question_id") or "")
+            if not qid:
+                continue
+            for mapping in row.get("mappings") or []:
+                node_id = str(mapping.get("node_id") or "")
+                if node_id:
+                    reverse.setdefault(node_id, []).append(qid)
+
+    def finder(node_id: str) -> list[str]:
+        return list(reverse.get(str(node_id), []))
+
+    return finder
+
+
 def make_readers(engine):
     """Build the list/detail readers for one engine (importable for tests)."""
     from question_core.persistence import (
@@ -127,10 +151,18 @@ def main() -> int:
     engine = create_db_engine(settings)
     reader, one_reader = make_readers(engine)
     knowledge_reader = make_knowledge_reader()
+    knowledge_question_finder = make_knowledge_question_finder()
     identity_reader = make_identity_reader(engine)
     frequency_reader = make_frequency_reader(engine)
 
-    app = create_student_app(reader, one_reader, knowledge_reader, identity_reader, frequency_reader)
+    app = create_student_app(
+        reader,
+        one_reader,
+        knowledge_reader,
+        identity_reader,
+        frequency_reader,
+        knowledge_question_finder=knowledge_question_finder,
+    )
 
     # Internal Paper Library metadata API for DeepTutor (server-to-server; the
     # gateway never exposes /internal routes). Keeps QCore DB ownership in

@@ -415,6 +415,7 @@ def create_student_app(
     knowledge_reader: Callable[[str], list] | None = None,
     identity_reader: Callable[[str], dict | None] | None = None,
     frequency_reader: Callable[[int], list] | None = None,
+    knowledge_question_finder: Callable[[str], list[str]] | None = None,
 ) -> FastAPI:
     """reader(limit, offset) → page of aggregates; one_reader(id) → one aggregate."""
     app = FastAPI(title="qcore-student-api", version="0.1.0")
@@ -475,6 +476,31 @@ def create_student_app(
                     detail["knowledge_mappings"] = knowledge_reader(question_id)
                 return detail
         raise HTTPException(status_code=404, detail="question not available")
+
+    @app.get("/student/knowledge/{node_id}/questions")
+    def questions_by_knowledge_node(
+        node_id: str,
+        limit: int = Query(default=20, ge=1, le=100),
+        offset: int = Query(default=0, ge=0),
+    ) -> dict:
+        if knowledge_question_finder is None:
+            raise HTTPException(
+                status_code=503,
+                detail="knowledge question finder is not configured",
+            )
+        qids = knowledge_question_finder(node_id)
+        page = qids[offset:offset + limit]
+        aggregates = []
+        for qid in page:
+            aggregate = one_reader(qid) if one_reader is not None else None
+            if aggregate is not None:
+                aggregates.append(aggregate)
+        return {
+            "node_id": node_id,
+            "count": len(aggregates),
+            "total": len(qids),
+            "questions": build_student_list(aggregates),
+        }
 
     @app.get("/student/identity/high-frequency")
     def high_frequency(limit: int = Query(default=20, ge=1, le=100)) -> dict:
