@@ -123,3 +123,13 @@ The Owner formally accepted the C-01 fixed-baseline environment validation and t
 | OD-27 | Phase C Deployment Readiness Remediation | **`PHASE C DEPLOYMENT READINESS REMEDIATION — ACCEPTED WITH DOCUMENTED LIMITATIONS`** | Owner direct message, 2026-12-24; DSH final/integrated reports; MIMO review and WP-2 re-review addendum | ACTIVE | Formal record: `docs/authority/OWNER_FINAL_ACCEPTANCE_PHASE_C_DEPLOYMENT_READINESS_2026-12-24.md`. Accepts WP-1/WP-2/WP-3 only within documented limitations. L-01 through L-10 remain in force. Does not authorize C-02, production image build/replacement, production DB migration, production Compose change or cutover. |
 
 Limitations retained by the Owner include: WP-2 Domain live-client validation not performed; WP-3 R01/R10/R11 unverified; Runner/Preprocessing not included in the B04 harness; WP-1 production DB migration not executed; WP-1 Alembic production dependency installation not verified; Windows Redis host port 56379 remains a legacy/unused mapping; OCR/LLM full production chain not validated; NAS production not switched; production cutover not executed.
+
+## 9. Owner acceptance — C-09 (2026-12-25)
+
+The Owner accepted C-09 on 2026-12-25 with the exact status:
+
+**`C-09 ACCEPTED WITH DOCUMENTED LIMITATIONS`**
+
+| ID | Decision | Owner decision | Provenance and date | State | Notes / related |
+|---|---|---|---|---|---|
+| OD-28 | C-09 learning continuity, OI-029/OI-030 and baseline synchronization | **`C-09 ACCEPTED WITH DOCUMENTED LIMITATIONS`** | Owner direct message, 2026-12-25; DSH C-09 final report; MIMO first review FAIL → fixes → code re-review PASS WITH DOCUMENTED LIMITATIONS; MIMO final sync review PASS WITH DOCUMENTED LIMITATIONS | ACTIVE | Formal record: `docs/authority/OWNER_FINAL_ACCEPTANCE_C09_2026-12-25.md`. Accepts the C-09 candidate baseline and documented limitations only. OI-029 remains OPEN/PARTIALLY_VERIFIED; OI-030 remains OPEN; Production Cutover remains NOT AUTHORIZED. Does not authorize production data migration/backfill, production switch, Windows 8668 replacement, or NAS historical production modification. |

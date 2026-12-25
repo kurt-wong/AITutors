@@ -103,3 +103,4 @@
 - OI-030：`b443efc`→`f86edaf`→`a87f38e` 修复 deterministic admin 前缀边界（首行 `准考证`、弱词 prelude、完整句 `本试卷/考生须` prelude）；27 passed, 1 skipped；2023 目标 19/19/0；LLM 仍完整 line-plane；**OI-030 仍 OPEN pending final MIMO/Owner**，不能声称普遍 A/B 保证。
 - C-02 candidate：最终 Root SHA 后重建/更新，镜像 tag 含最终 Root 短 SHA；Tag/Digest/Compose SHA/8 容器健康与验证在 C-09 最终报告与 `.workspaces/c09/evidence/`。Windows 8668 与 NAS 历史 `aitutor-production` 未更新；Production Cutover NOT AUTHORIZED。
 - 最终报告：`docs/architecture/AITUTORS-LEARNING-CONTINUITY-OI029-OI030-AND-BASELINE-SYNCHRONIZATION-01-REPORT.md`。本轮未做生产数据迁移/Backfill/Admission/Publication，未删除卷/证据。
+- **Owner 验收（2026-12-25，OD-28）：`C-09 ACCEPTED WITH DOCUMENTED LIMITATIONS`。** OI-029 仍 OPEN/PARTIALLY_VERIFIED；OI-030 仍 OPEN；Production Cutover NOT AUTHORIZED。正式记录：`docs/authority/OWNER_FINAL_ACCEPTANCE_C09_2026-12-25.md`。

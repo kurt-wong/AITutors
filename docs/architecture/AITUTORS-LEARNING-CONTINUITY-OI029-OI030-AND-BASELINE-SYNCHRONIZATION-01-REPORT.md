@@ -3,7 +3,7 @@
 - Task: `AITUTORS-LEARNING-CONTINUITY-OI029-OI030-AND-BASELINE-SYNCHRONIZATION-01`
 - Date: 2026-12-25
 - Branch: `candidate/deployment-readiness-2026-12`
-- DSH final recommendation: **ACCEPTED WITH DOCUMENTED LIMITATIONS** (OI-029 and OI-030 remain OPEN; not closed on this evidence)
+- Owner decision (2026-12-25): **C-09 ACCEPTED WITH DOCUMENTED LIMITATIONS** (OD-28); OI-029 and OI-030 remain OPEN; not closed on this evidence.
 - MIMO code re-review: **PASS WITH DOCUMENTED LIMITATIONS** (H1/H2 and M2/M4 closed; M3/M6 and residuals documented)
 - Production Cutover: **NOT AUTHORIZED**
 
@@ -141,4 +141,4 @@ Exact C-02 tag, image digest, Compose SHA, container health and validation outpu
 
 ## 13. Final status
 
-**ACCEPTED WITH DOCUMENTED LIMITATIONS.** Historical consolidation, inventory fix, bounded OI-029 bridge and hardened OI-030 are committed and locally verified; MIMO code re-review passed with limitations; C-02 candidate sync from the final Root SHA is executed after this commit. **OI-029 and OI-030 remain OPEN; Production Cutover NOT AUTHORIZED.**
+**C-09 ACCEPTED WITH DOCUMENTED LIMITATIONS (Owner, 2026-12-25; OD-28).** Historical consolidation, inventory fix, bounded OI-029 bridge and hardened OI-030 are committed and locally verified; MIMO code re-review passed with limitations; C-02 candidate sync from Root `d83e9863` is complete. **OI-029 and OI-030 remain OPEN; Production Cutover NOT AUTHORIZED.**
