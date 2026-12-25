@@ -94,3 +94,12 @@
 - 本轮文档：`docs/operations/ENVIRONMENT_BASELINE.md`、`docs/operations/RUNTIME_AND_DEPLOYMENT_OVERVIEW.md`、`docs/history/OPEN_ISSUES_REGISTER.md`（新增 OI-029/030/031）、`docs/history/HISTORICAL_RECORD_INDEX.md`、本文件及 `docs/architecture/AITUTORS-REAL-LEARNING-CONTINUATION-AND-HISTORICAL-STATE-RECOVERY-01-REPORT.md`。
 
 - 2026-12-25 文档/记忆更新为**主工作树未提交状态**，未进入 C-08 候选基线；候选基线的 docs 仍为 2026-12-23 状态；大量历史 Jojo/qcore 报告仍是 untracked。不要把这些文档当作已固化的候选基线。
+
+## 9. 2026-12-25 C-09 成果固化 / OI-029 / OI-030 / 基线同步
+
+- 候选分支 `candidate/deployment-readiness-2026-12`：DeepTutor `7b550074ec6d2035588ed222ed0d358a1b058b68`；Preprocessing `a87f38e57199334ea9b6b9141f1c26d7126e76a5`（inventory `fd26663` + OI-030 `b443efc`/`f86edaf`/`a87f38e`）；Root C-09 最终 SHA 见最终报告（Gitlinks 指向以上两 SHA）。C-08 的 `ee1c2cc3`/`0f40be39`/`dca741f8` 仍是历史基线。
+- Phase-1 历史成果固化：Root docs `9b7714459`/`78a5f5b`，提交了历史 Jojo/qcore Markdown 报告、2026-12-25 报告/MIMO、项目记忆/checkpoint、环境基线/索引/Open Issues；未迁入大体积非文本证据。
+- OI-029：机制已实现并做有界真实样本验证（显式 `KnowledgePoint.qcore_node_ids`、QCore knowledge-node API、DeepTutor bridge/API、可选 Mastery-target evidence）；首次 MIMO review FAIL，H1/H2 与 M2/M4 已修复，复评 PASS WITH DOCUMENTED LIMITATIONS。**OI-029 仍 OPEN/PARTIALLY_VERIFIED**：当前 228,506 题未映射、169 题旧图、96 KPs 中 0 exact / 44 substring 候选；0 生产链接/backfill；M3 默认 QCore reader 不读 linked Mastery book、M6 request_id 按 book 隔离仍是限制。
+- OI-030：`b443efc`→`f86edaf`→`a87f38e` 修复 deterministic admin 前缀边界（首行 `准考证`、弱词 prelude、完整句 `本试卷/考生须` prelude）；27 passed, 1 skipped；2023 目标 19/19/0；LLM 仍完整 line-plane；**OI-030 仍 OPEN pending final MIMO/Owner**，不能声称普遍 A/B 保证。
+- C-02 candidate：最终 Root SHA 后重建/更新，镜像 tag 含最终 Root 短 SHA；Tag/Digest/Compose SHA/8 容器健康与验证在 C-09 最终报告与 `.workspaces/c09/evidence/`。Windows 8668 与 NAS 历史 `aitutor-production` 未更新；Production Cutover NOT AUTHORIZED。
+- 最终报告：`docs/architecture/AITUTORS-LEARNING-CONTINUITY-OI029-OI030-AND-BASELINE-SYNCHRONIZATION-01-REPORT.md`。本轮未做生产数据迁移/Backfill/Admission/Publication，未删除卷/证据。

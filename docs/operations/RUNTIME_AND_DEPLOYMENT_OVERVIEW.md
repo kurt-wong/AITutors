@@ -76,3 +76,10 @@
 - Windows 8668 remains the sole production entry and was not changed; historical `aitutor-production` remains protected on `baseline-e502` and is not a production target.
 - Production cutover, production data migration, C-02 promotion to production and cleanup remain unauthorized. C-08 evidence is under `.workspaces/c08-remediation/evidence/`.
 - `docs/operations/WINDOWS-8668-502-INCIDENT-RECOVERY-REPORT-2026-12-23.md`
+
+## 8. 2026-12-25 C-09 candidate update (production switch not authorized)
+
+- C-09 code baseline: DeepTutor `7b550074...`, Preprocessing `a87f38e5...`, Root C-09 docs/QCore commit; branch `candidate/deployment-readiness-2026-12`.
+- C-02 candidate is rebuilt/updated from the final C-09 Root SHA after MIMO review; image tag contains the Root short SHA. Exact tag/digest/Compose hash are in the C-09 final report and `.workspaces/c09/evidence/`.
+- Windows 8668 remains historical production and was not changed. NAS historical `aitutor-production` remains protected and was not switched. Production Cutover NOT AUTHORIZED.
+- OI-029 remains OPEN/PARTIALLY_VERIFIED (mapping/backfill policy pending); OI-030 remains OPEN pending final MIMO/Owner closure. Candidate validation uses synthetic/candidate data only.

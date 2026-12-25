@@ -100,3 +100,14 @@ This addendum supplements the P0 seed; it does not replace the P0 snapshot or es
 - NAS historical `aitutor-production` remains 8/8 healthy on `baseline-e502`, 18687; QCore 229,004 / 246,662; LML 193 / 13,817 / 20,440; protected, not updated.
 - C-08 evidence: `.workspaces/c08-remediation/evidence/`; C-08 completion report: `C08_FINAL_COMPLETION_REPORT.md`.
 - Remaining production-relevant limitations: C-04 full same-sample chain partial, TSC HTTP TIFF/BMP unsupported, R01 unverified, C-06 cleanup inventory-only, C-03 heuristic residual, T8 498 sign-off/RW items open.
+
+## 9. 2026-12-25 C-09 continuity/OI-029/OI-030 candidate addendum (C-08 section preserved)
+
+- C-09 candidate code, branch `candidate/deployment-readiness-2026-12`:
+  - DeepTutor `7b550074ec6d2035588ed222ed0d358a1b058b68` (OI-029 bridge + MIMO hardening);
+  - Preprocessing `a87f38e57199334ea9b6b9141f1c26d7126e76a5` (inventory `fd26663` + OI-030 fixes `b443efc`/`f86edaf`/`a87f38e`);
+  - Root: C-09 docs/QCore/commit containing this addendum; Gitlinks point to the two SHAs above.
+- OI-029 remains **OPEN / PARTIALLY_VERIFIED**: explicit Mastery `qcore_node_ids` link, QCore-owned knowledge-node question endpoint, DeepTutor bridge/API, and optional target-Mastery evidence are implemented; bounded real-data E2E passed; 0 production links/backfill. Current 169-question map/228,506 current questions and 96 KPs dry-run (0 exact-name, 44 substring, 52 no-name) still require Owner mapping policy.
+- OI-030 remains **OPEN pending final MIMO/Owner closure**; local evidence 27 passed, 1 skipped; 2023 target 19/19/0. Deterministic fallback is bounded, not a universal A/B proof.
+- Inventory `fd26663` is verified by 2 tests plus synthetic inventory→batch image listing→parse/Manifest; OCR-provider failures were not fabricated.
+- Windows 8668 and NAS historical `aitutor-production` remain untouched; no production data/backfill/Admission/Publication was performed. C-02 candidate update is recorded in the C-09 final report after build; Production Cutover remains **NOT AUTHORIZED**.

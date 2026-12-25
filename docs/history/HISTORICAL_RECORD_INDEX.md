@@ -118,3 +118,10 @@ The P0 hash manifest of current `docs/` and `.agents/memory/` is `.workspaces/pr
 - Source snapshot (untracked source-like files): `.workspaces/project-authoritative-baseline-unification/snapshots/untracked-source-snapshot-2026-12-23.zip`.
 - P0 historical docs/memory manifest, original corpus manifest, MinIO S3 inventories, DB counts: P0 `audit/` files.
 - `docs/operations/ENVIRONMENT_BASELINE.md`: P0 seed for P2.
+
+## 7. 2026-12-25 C-09 continuity milestone
+
+- Phase-1 historical consolidation: Root `9b7714459` → docs cleanup `78a5f5b`; Preprocessing inventory `fd26663`; historical Jojo/qcore reports (Markdown) and 2026-12-25 memory/checkpoint committed.
+- OI-029 code: DeepTutor `a9e3854` then MIMO-hardening `7b550074e`; QCore knowledge-node API in Root `12a90132b`; reports `docs/architecture/AITUTORS-OI029-KNOWLEDGE-IDENTITY-AND-MASTERY-QCORE-BRIDGE-01.md`.
+- OI-030 code: Preprocessing `b443efc` → `f86edaf` → `a87f38e5`; report `docs/architecture/AITUTORS-OI030-ADMIN-ANCHOR-BOUNDARY-FIX-01.md`; OI-030 remains OPEN pending final MIMO/Owner closure.
+- C-09 final Root SHA, C-02 image tag/digest, Compose SHA and sync matrix are recorded in the C-09 final report; Windows 8668 and NAS historical production are unchanged; Production Cutover NOT AUTHORIZED.
