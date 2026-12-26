@@ -61,6 +61,72 @@ def make_knowledge_reader(path: str | None = None):
     return knowledge_reader
 
 
+def make_knowledge_question_finder(path: str | None = None):
+    """Return a node -> question-id finder for the derived mapping artifact."""
+    default = _QC_ROOT / "data" / "knowledge_map" / "question_knowledge_v1.jsonl"
+    target = Path(path or os.environ.get("QCORE_KNOWLEDGE_MAP", str(default)))
+    reverse: dict[str, list[str]] = {}
+    if target.is_file():
+        for line in target.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            qid = str(row.get("question_id") or "")
+            if not qid:
+                continue
+            for mapping in row.get("mappings") or []:
+                node_id = str(mapping.get("node_id") or "")
+                if node_id:
+                    reverse.setdefault(node_id, []).append(qid)
+
+    def finder(node_id: str) -> list[str]:
+        return list(reverse.get(str(node_id), []))
+
+    return finder
+
+
+def make_formal_mapping_reader(path: str | None = None):
+    """Read the QCore-owned pilot formal mapping store (accepted by default)."""
+    from strict_adapter.knowledge_mapping_store import KnowledgeMappingStore
+
+    target = path or os.environ.get("QCORE_FORMAL_MAPPING_STORE")
+    if not target:
+        return None
+    if str(target).lower().startswith(("postgresql", "postgres")):
+        from strict_adapter.postgres_knowledge_mapping_store import PostgresKnowledgeMappingStore
+        store = PostgresKnowledgeMappingStore(target)
+    else:
+        store = KnowledgeMappingStore(target)
+
+    def reader(question_id: str, *, revision_id=None, include_candidates=False, mapping_version=None):
+        return store.get(
+            question_id,
+            revision_id=revision_id,
+            mapping_version=mapping_version,
+            include_candidates=include_candidates,
+        )
+
+    return reader
+
+
+def make_formal_knowledge_question_finder(path: str | None = None):
+    from strict_adapter.knowledge_mapping_store import KnowledgeMappingStore
+
+    target = path or os.environ.get("QCORE_FORMAL_MAPPING_STORE")
+    if not target:
+        return lambda node_id: []
+    if str(target).lower().startswith(("postgresql", "postgres")):
+        from strict_adapter.postgres_knowledge_mapping_store import PostgresKnowledgeMappingStore
+        store = PostgresKnowledgeMappingStore(target)
+    else:
+        store = KnowledgeMappingStore(target)
+
+    def finder(node_id: str) -> list[str]:
+        return store.accepted_question_ids_for_node(node_id)
+
+    return finder
+
+
 def make_readers(engine):
     """Build the list/detail readers for one engine (importable for tests)."""
     from question_core.persistence import (
@@ -127,10 +193,36 @@ def main() -> int:
     engine = create_db_engine(settings)
     reader, one_reader = make_readers(engine)
     knowledge_reader = make_knowledge_reader()
+    legacy_finder = make_knowledge_question_finder()
+    formal_finder = make_formal_knowledge_question_finder()
+
+    def knowledge_question_finder(node_id: str) -> list[str]:
+        merged = list(legacy_finder(node_id))
+        for qid in formal_finder(node_id):
+            if qid not in merged:
+                merged.append(qid)
+        return merged
+
+    formal_mapping_reader = make_formal_mapping_reader()
     identity_reader = make_identity_reader(engine)
     frequency_reader = make_frequency_reader(engine)
 
-    app = create_student_app(reader, one_reader, knowledge_reader, identity_reader, frequency_reader)
+    app = create_student_app(
+        reader,
+        one_reader,
+        knowledge_reader,
+        identity_reader,
+        frequency_reader,
+        knowledge_question_finder=knowledge_question_finder,
+        formal_mapping_reader=formal_mapping_reader,
+    )
+
+    # Internal Paper Library metadata API for DeepTutor (server-to-server; the
+    # gateway never exposes /internal routes). Keeps QCore DB ownership in
+    # QCore while DeepTutor keeps only MinIO object access.
+    from strict_adapter.paper_library_api import router as paper_library_router
+
+    app.include_router(paper_library_router)
 
     # 部署层跨源配置（供 DeepTutor web 本地开发源消费）；不触碰路由/响应契约。
     from fastapi.middleware.cors import CORSMiddleware

@@ -415,6 +415,8 @@ def create_student_app(
     knowledge_reader: Callable[[str], list] | None = None,
     identity_reader: Callable[[str], dict | None] | None = None,
     frequency_reader: Callable[[int], list] | None = None,
+    knowledge_question_finder: Callable[[str], list[str]] | None = None,
+    formal_mapping_reader: Callable[..., dict] | None = None,
 ) -> FastAPI:
     """reader(limit, offset) → page of aggregates; one_reader(id) → one aggregate."""
     app = FastAPI(title="qcore-student-api", version="0.1.0")
@@ -473,8 +475,88 @@ def create_student_app(
                     )
                 if knowledge_reader is not None:
                     detail["knowledge_mappings"] = knowledge_reader(question_id)
+                if formal_mapping_reader is not None:
+                    try:
+                        formal = formal_mapping_reader(
+                            question_id,
+                            revision_id=str(published.revision_id),
+                            include_candidates=False,
+                        )
+                    except Exception:  # noqa: BLE001
+                        formal = None
+                    if formal and formal.get("available"):
+                        from strict_adapter.knowledge_mapping_store import KnowledgeMappingStore
+                        projection = KnowledgeMappingStore.student_projection(formal)
+                        detail["knowledge_mappings"] = projection.get("nodes") or []
+                        detail["knowledge_mapping_version"] = projection.get("mapping_version")
+                        detail["knowledge_mapping_status"] = projection.get("status")
                 return detail
         raise HTTPException(status_code=404, detail="question not available")
+
+    @app.get("/student/questions/{question_id}/knowledge-mappings")
+    def get_formal_knowledge_mappings(
+        question_id: str,
+        revision_id: str | None = None,
+        mapping_version: str | None = None,
+    ) -> dict:
+        """QCore-owned formal mapping read path (pilot implementation).
+
+        Returns accepted results only for the current published revision.
+        Candidate/review results are not exposed through this learner route.
+        """
+        if formal_mapping_reader is None:
+            raise HTTPException(status_code=503, detail="formal mapping reader is not configured")
+        if one_reader is None:
+            raise HTTPException(status_code=503, detail="publication reader is not configured")
+        try:
+            aggregate = one_reader(question_id)
+        except Exception:  # noqa: BLE001
+            aggregate = None
+        if aggregate is None:
+            raise HTTPException(status_code=404, detail="question not available")
+        published = aggregate.published_revision() if hasattr(aggregate, "published_revision") else None
+        if published is None:
+            raise HTTPException(status_code=404, detail="question not published")
+        published_revision_id = str(published.revision_id)
+        if revision_id and str(revision_id) != published_revision_id:
+            raise HTTPException(status_code=404, detail="revision is not the current published revision")
+        revision_id = published_revision_id
+        result = formal_mapping_reader(
+            question_id,
+            revision_id=revision_id,
+            include_candidates=False,
+            mapping_version=mapping_version,
+        )
+        if not result.get("available"):
+            raise HTTPException(status_code=404, detail="formal knowledge mapping not available")
+        from strict_adapter.knowledge_mapping_store import KnowledgeMappingStore
+        return KnowledgeMappingStore.student_projection(result)
+
+    @app.get("/student/knowledge/{node_id}/questions")
+    def questions_by_knowledge_node(
+        node_id: str,
+        limit: int = Query(default=20, ge=1, le=100),
+        offset: int = Query(default=0, ge=0),
+    ) -> dict:
+        if knowledge_question_finder is None:
+            raise HTTPException(
+                status_code=503,
+                detail="knowledge question finder is not configured",
+            )
+        qids = knowledge_question_finder(node_id)
+        aggregates = []
+        for qid in qids:
+            aggregate = one_reader(qid) if one_reader is not None else None
+            if aggregate is not None:
+                aggregates.append(aggregate)
+        all_items = build_student_list(aggregates)
+        page_items = all_items[offset:offset + limit]
+        return {
+            "node_id": node_id,
+            "count": len(page_items),
+            "total": len(all_items),
+            "questions": page_items,
+        }
 
     @app.get("/student/identity/high-frequency")
     def high_frequency(limit: int = Query(default=20, ge=1, le=100)) -> dict:
