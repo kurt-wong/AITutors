@@ -9,6 +9,11 @@ knowledge to confirmed.
 from .builder import LAYER_VERSION, build, check  # noqa: F401
 from .query import CanonicalStore, CanonicalLayerError  # noqa: F401
 from .evolution import KnowledgeEvolutionStore, KnowledgeEvolutionError  # noqa: F401
+from .sources import TeachingMaterialSource, MaterialSourceError  # noqa: F401
+from .accumulation import (  # noqa: F401
+    KnowledgeAccumulationService,
+    AccumulationAuthorizationError,
+)
 
 __all__ = [
     "LAYER_VERSION",
@@ -18,4 +23,8 @@ __all__ = [
     "CanonicalLayerError",
     "KnowledgeEvolutionStore",
     "KnowledgeEvolutionError",
+    "TeachingMaterialSource",
+    "MaterialSourceError",
+    "KnowledgeAccumulationService",
+    "AccumulationAuthorizationError",
 ]

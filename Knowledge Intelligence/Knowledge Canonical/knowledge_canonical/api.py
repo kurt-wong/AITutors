@@ -5,6 +5,8 @@ operations); this API exposes only read access and never exposes internal DBs.
 """
 from __future__ import annotations
 
+from pathlib import Path
+
 from fastapi import FastAPI, HTTPException
 
 from .evolution import KnowledgeEvolutionStore
@@ -14,9 +16,12 @@ from .query import CanonicalStore
 def create_app(
     canonical: CanonicalStore | None = None,
     evolution: KnowledgeEvolutionStore | None = None,
+    evolution_root: Path | str | None = None,
 ) -> FastAPI:
     canonical = canonical or CanonicalStore()
-    evolution = evolution or KnowledgeEvolutionStore(canonical=canonical)
+    evolution = evolution or KnowledgeEvolutionStore(
+        canonical=canonical, root=evolution_root
+    )
     app = FastAPI(title="aitutors-knowledge-canonical", version="0.1.0")
 
     @app.get("/health")

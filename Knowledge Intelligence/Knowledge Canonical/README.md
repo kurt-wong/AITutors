@@ -96,8 +96,11 @@ CLI 同功能：`python -m knowledge_canonical.cli node <id>`、`children`、`pa
 ```python
 from knowledge_canonical import KnowledgeEvolutionStore, KnowledgeEvolutionError
 
-evo = KnowledgeEvolutionStore()   # 默认根目录：AITUTORS_KNOWLEDGE_EVOLUTION_DIR 或本目录/evolution
+evo = KnowledgeEvolutionStore(root=r"D:\Project\AitutorsData\knowledge-evolution")
+# 必须显式配置数据目录：传入 root 或设置 AITUTORS_KNOWLEDGE_EVOLUTION_DIR。
 ```
+
+**数据目录是显式配置**：不再存在源码模块目录内的隐式默认目录；把 journal 根目录设为 `Knowledge Canonical/` 或其旧隐式 `evolution/` 子目录会被拒绝。基线位置保持只读，不因演进配置而改变。
 
 支持的操作（均要求 `actor` 与证据/来源）：
 
@@ -105,16 +108,29 @@ evo = KnowledgeEvolutionStore()   # 默认根目录：AITUTORS_KNOWLEDGE_EVOLUTI
 - `add_content(...)`：向基线/演进节点追加内容（不覆盖原内容；同 key 幂等）；
 - `add_relation(...)`：追加带 evidence_level 的类型化关系；`prerequisite` 必须 `source_evidence`；
 - `set_status(...)`：显式状态变更（`candidate/uncertain/confirmed/rejected/unresolved`）；转 `confirmed` 必须带**来源证据**（source/material 标识或 source_record/source_refs），`unresolved`/`rejected` 不能直接确认；`rejected` 保留拒绝原因证据；
+- `set_relation_status(...)`：关系生命周期（`candidate → confirmed | rejected`）；确认需要显式 actor + 来源证据（挂接 source resolver 时须可解析）；指向未确认演进候选节点的关系不能确认；`get_relation(...)` / `list_relations(node_id=..., status=...)` 读回；
 - `merge_nodes(...)` / `split_node(...)`：显式合并/拆分；被合并节点保留原身份（`merged_into`），不删除历史；
 - `add_question_mapping_candidate(...)`：按 `(question_id, revision_id)` 记录 Candidate 映射，新 Revision 不继承旧映射；
 - `rollback(target_event_id, actor=..., reason=...)`：追加式回滚（有活跃依赖时拒绝；不擦除历史证据）；
 - `get_node(...)` / `contents(...)` / `list_events(after_seq=...)` / `question_mapping_candidates(...)` / `stats()` / `version()`：读取与版本。
 
+### 可验证来源与可信确认边界
+
+- `knowledge_canonical.sources.TeachingMaterialSource`：只读接入真实教辅材料样本 TM-0.1（`Knowledge Intelligence/Teaching Materials/v0.1`，manifest 锁定各文件 sha256；源真相为原始 PDF，unit/page 为 OCR 派生）。`reference(unit_id)` 生成规范来源引用（source_type、material_id=`lm-<pdf_sha[:16]>`、source_document_id、source_version、pdf_sha256、原生 locator{unit_id,pdf_page,printed_page,line_ids,bbox}、segment_sha256）；`resolve(reference)` 校验材料身份、版本/指纹、位置与 segment 指纹，未知材料/位置/错误指纹/纯模型描述一律拒绝。
+- `knowledge_canonical.accumulation.KnowledgeAccumulationService`：应用侧可信内部边界。构造时绑定可信 `actor_id` 与权限范围（`propose` / `confirm` / `reject`）；候选生成（`propose_*_from_unit`）只需 `propose`；正式确认/拒绝（`confirm_node`、`reject_node`、`confirm_relation`、`reject_relation`、`rollback`）需要相应权限，记录 actor 来自可信上下文，而不是模型输出或请求字段。仅有 `propose` 的导入/模型上下文无法确认；未授权尝试在写入前被拒绝且不产生事件。
+- 挂接 `source_resolver=TeachingMaterialSource(...)` 的 `KnowledgeEvolutionStore` 在确认时强制要求**结构化且可解析**的来源引用（模型生成的自然语言不再能满足），并把解析摘要（`source_validation`）随决定事件保留在 journal 中。
+
+### 持久化安全
+
+- 写操作（校验 + 追加）按 evolution root 串行化（进程级根锁 + journal 文件锁）；在锁内重新加载后再校验，两个写入者不会基于同一过期状态静默写入冲突结果。
+- 事件以 `flush + fsync` 追加，带连续 `seq`；读取遇到无换行的不完整尾部记录、非法 JSON、非连续序号时 **fail closed** 抛出 `KnowledgeEvolutionError`，不会把半条记录当作完整事件；修复时应先保留有效前缀（已接受历史不丢弃）。rollback 永远只追加，不擦除原始事件。
+- 回滚依赖检查只统计活跃（未被回滚）的后续事件；撤销节点确认时，若存在仍活跃的确认关系会阻止回滚；需按“关系确认 → 关系 → 节点确认”的顺序安全恢复。
+
 只读运行时接口：`knowledge_canonical.api.create_app()` 暴露 `GET /health`、`/knowledge/v1/evolution/stats`、`/knowledge/v1/evolution/events`、`/knowledge/v1/nodes/{id}`、`/knowledge/v1/nodes/{id}/contents`、`/knowledge/v1/question-mappings/{qid}/{rev}`。写入操作仅限服务层（导入/审核作业），HTTP 面不提供写入；该 API 尚未部署或接入 DeepTutor。
 
-测试：`DeepTutor\.venv\Scripts\python.exe -m pytest tests/test_knowledge_evolution.py tests/test_knowledge_evolution_api.py -q`。
+测试：`DeepTutor\.venv\Scripts\python.exe -m pytest tests -q`。
 
-已知限制（当前未实现、未声称）：单写者串行作业假设（校验与写入锁非同一临界区，读者不持锁）；关系的状态转换（仅追加关系，关系初始状态 candidate）；合并后 loser 内容/关系不自动迁移到 winner 视图；无自动材料抽取器；无部署/DeepTutor 消费；不触碰基线目录、QCore 数据或 Mastery 数据。
+已知限制（当前未实现、未声称）：写串行化是单进程/单 journal 主机范围（未做多主机/分布式并发保证）；读者不持锁，遇到写入中的不完整尾部记录会 fail closed（需重试或修复）；关系状态仅 `candidate → confirmed | rejected`（无 resolved/uncertain 等中间态，已确认关系需回滚后重新提出）；合并后 loser 内容/关系不自动迁移到 winner 视图；无自动材料抽取/LLM 候选生成器（候选由调用方提出，来源引用由 TM-0.1 resolver 校验）；HTTP API 只读且未部署/未接入 DeepTutor；不触碰基线目录、QCore 数据或 Mastery 数据。
 
 ## 明确边界
 
