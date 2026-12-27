@@ -1,11 +1,21 @@
 """AITutors knowledge-canonical layer.
 
-Read-only, versioned overlay over the accepted ``V0.1-usable`` knowledge
-baseline. It does not replace the baseline and never promotes candidate
+The V0.1-usable baseline stays immutable and version-locked. The canonical
+query layer is read-only; controlled candidate evolution is an append-only
+overlay (see ``evolution.py``) that never silently promotes candidate
 knowledge to confirmed.
 """
 
 from .builder import LAYER_VERSION, build, check  # noqa: F401
 from .query import CanonicalStore, CanonicalLayerError  # noqa: F401
+from .evolution import KnowledgeEvolutionStore, KnowledgeEvolutionError  # noqa: F401
 
-__all__ = ["LAYER_VERSION", "build", "check", "CanonicalStore", "CanonicalLayerError"]
+__all__ = [
+    "LAYER_VERSION",
+    "build",
+    "check",
+    "CanonicalStore",
+    "CanonicalLayerError",
+    "KnowledgeEvolutionStore",
+    "KnowledgeEvolutionError",
+]
