@@ -110,7 +110,12 @@ def load_settings() -> Settings:
             "TSC_OCR_JOB_URL", "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
         ),
         ocr_model=_env("TSC_OCR_MODEL", "PaddleOCR-VL-1.6"),
-        ocr_proxy=_env("TSC_OCR_PROXY", "http://127.0.0.1:58182"),
+        ocr_proxy=(
+            ""
+            if _env("TSC_OCR_PROXY", "http://127.0.0.1:58182").strip().lower()
+            in {"direct", "none", "off"}
+            else _env("TSC_OCR_PROXY", "http://127.0.0.1:58182")
+        ),
         ocr_timeout_s=float(_env("TSC_OCR_TIMEOUT", "120") or 120),
         ocr_max_attempts=int(_env("TSC_OCR_ATTEMPTS", "3") or 3),
         ocr_ca_bundle=_env("TSC_OCR_CA_BUNDLE"),
