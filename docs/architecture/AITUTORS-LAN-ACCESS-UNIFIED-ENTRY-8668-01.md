@@ -66,7 +66,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File D:\Project\AITutors\Infrastr
 ## 5. 冷启动
 
 1. Docker Desktop 启动，`aitutor-infra` 的容器 `restart: unless-stopped` 自动起来。
-2. 用户登录时 `AITutors-LAN.cmd` 执行 `start-aitutors-lan.ps1`：
+2. 运行 `Infrastructure\scripts\start-aitutors-lan.ps1`（本文写于 2026-12-02，当时由一个登录时执行的 `AITutors-LAN.cmd` 包装；当前仓库内没有该 `.cmd`，本机也没有对应的登录计划任务或启动项，所以需要手工运行该脚本；2026-12-13 起它被固定为**日常唯一入口**，自动化测试改用 `scripts\start-aitutors-runtime.ps1`）：
    - 等 Docker 可用；
    - `docker compose up -d`（基础设施 + nginx）；
    - 若 3782/18010 不可达，`deeptutor start --detach --no-browser`；

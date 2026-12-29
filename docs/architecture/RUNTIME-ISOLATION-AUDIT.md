@@ -4,15 +4,27 @@
 - Scope: AITutors active runtime, DeepTutor frontend/backend, TSC, asset server, lesson player
 - Goal: keep the active flow on one runtime home, one Next build, one port set, and one temp directory; isolate legacy caches/pipelines without deleting source or user data
 
+> **Superseded in part, 2026-12-13 (Owner decision).** The single-entry policy
+> below was replaced by a two-entry one: **LAN is the daily entry over the formal
+> home (`DeepTutor`, auth on)** and `scripts/start-aitutors-runtime.ps1` is the
+> **automated-verification entry over `data_e2e`** (auth off). Operating rules
+> 1, 3 and 5 at the end of this document are marked accordingly. Current layout:
+> [AITUTORS-DEEPTUTOR-RUNTIME-LAYOUT-01.md](<AITUTORS-DEEPTUTOR-RUNTIME-LAYOUT-01.md>).
+
 ## 1. Active runtime
 
-The only supported start entry is now:
+As audited on 2026-12-01, the only supported start entry was:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1
 ```
 
-Stop:
+*(2026-12-13: that launcher is now the automated-verification entry over
+`data_e2e`; daily use starts through
+`Infrastructure\scripts\start-aitutors-lan.ps1` over `DeepTutor`. Both are
+supported, for different jobs — see the layout document.)*
+
+Stop (for the launcher above):
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1 -Stop
@@ -161,10 +173,15 @@ The current Next process uses `.next_run`; the archived builds are not in the pa
 
 ## 5. Operating rules
 
-1. Start only through `scripts/start-aitutors-runtime.ps1`.
+1. ~~Start only through `scripts/start-aitutors-runtime.ps1`.~~ *(superseded 2026-12-13:
+   daily use starts through `Infrastructure\scripts\start-aitutors-lan.ps1`; that
+   script is the automated-verification entry and uses `data_e2e`.)*
 2. Do not run `next dev` from `web/` without `DEEPTUTOR_NEXT_DIST_DIR=.next_run` and the API base/temp environment.
-3. Do not point the frontend at `DeepTutor/data` while the backend uses `data_e2e`.
+3. ~~Do not point the frontend at `DeepTutor/data` while the backend uses `data_e2e`.~~ *(superseded 2026-12-13:
+   the daily stack deliberately serves `DeepTutor/data`; the test stack deliberately serves
+   `data_e2e`. What still holds: never mix them in one stack, and never run both at once.)*
 4. Do not use `C:\Users\...\Temp` for SQLite until its ACL is repaired.
-5. Treat `data_e2e` as the current isolated runtime home; do not treat `DeepTutor/data` as active.
+5. ~~Treat `data_e2e` as the current isolated runtime home; do not treat `DeepTutor/data` as active.~~ *(superseded 2026-12-13:
+   `DeepTutor/data` is the daily/formal home again; `data_e2e` is the test home.)*
 6. Keep legacy caches/archives as evidence until the Owner explicitly authorizes removal.
 7. Do not mix Preprocessing's pre-existing dirty worktree into runtime isolation commits.

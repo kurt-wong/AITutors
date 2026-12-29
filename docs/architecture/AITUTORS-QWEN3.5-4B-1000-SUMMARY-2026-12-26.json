@@ -1,0 +1,1720 @@
+{
+  "provider": "locmodel_qwen35_4b",
+  "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf",
+  "base_url": "http://127.0.0.1:8686/v1",
+  "same_question_set_as_mimo": true,
+  "questions": 1000,
+  "mapped_questions": 683,
+  "failed_or_unmapped_questions": 317,
+  "records": 1683,
+  "requests": 867,
+  "retries": 0,
+  "usage": {
+    "prompt_tokens": 684914,
+    "completion_tokens": 273816,
+    "total_tokens": 958730
+  },
+  "elapsed_seconds": 3843.8,
+  "chunks": [
+    {
+      "index": 0,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 189.78,
+      "usage": {
+        "prompt_tokens": 7141,
+        "completion_tokens": 3203,
+        "total_tokens": 10344
+      },
+      "mapped_questions": 6,
+      "records": 14,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 1,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 162.73,
+      "usage": {
+        "prompt_tokens": 7379,
+        "completion_tokens": 3622,
+        "total_tokens": 11001
+      },
+      "mapped_questions": 5,
+      "records": 13,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 2,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 142.47,
+      "usage": {
+        "prompt_tokens": 5680,
+        "completion_tokens": 2910,
+        "total_tokens": 8590
+      },
+      "mapped_questions": 7,
+      "records": 21,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 3,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 168.3,
+      "usage": {
+        "prompt_tokens": 6369,
+        "completion_tokens": 2351,
+        "total_tokens": 8720
+      },
+      "mapped_questions": 7,
+      "records": 17,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 4,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 148.6,
+      "usage": {
+        "prompt_tokens": 7257,
+        "completion_tokens": 3243,
+        "total_tokens": 10500
+      },
+      "mapped_questions": 6,
+      "records": 16,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 5,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 133.63,
+      "usage": {
+        "prompt_tokens": 7199,
+        "completion_tokens": 2462,
+        "total_tokens": 9661
+      },
+      "mapped_questions": 8,
+      "records": 19,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 6,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 137.84,
+      "usage": {
+        "prompt_tokens": 5443,
+        "completion_tokens": 1961,
+        "total_tokens": 7404
+      },
+      "mapped_questions": 6,
+      "records": 14,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 7,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 181.91,
+      "usage": {
+        "prompt_tokens": 7026,
+        "completion_tokens": 3174,
+        "total_tokens": 10200
+      },
+      "mapped_questions": 5,
+      "records": 9,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 8,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 173.06,
+      "usage": {
+        "prompt_tokens": 7266,
+        "completion_tokens": 2591,
+        "total_tokens": 9857
+      },
+      "mapped_questions": 8,
+      "records": 14,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 9,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 154.16,
+      "usage": {
+        "prompt_tokens": 8125,
+        "completion_tokens": 2879,
+        "total_tokens": 11004
+      },
+      "mapped_questions": 8,
+      "records": 20,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 10,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 156.49,
+      "usage": {
+        "prompt_tokens": 6948,
+        "completion_tokens": 2891,
+        "total_tokens": 9839
+      },
+      "mapped_questions": 6,
+      "records": 15,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 11,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 135.23,
+      "usage": {
+        "prompt_tokens": 6238,
+        "completion_tokens": 2429,
+        "total_tokens": 8667
+      },
+      "mapped_questions": 6,
+      "records": 13,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 12,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 141.55,
+      "usage": {
+        "prompt_tokens": 6227,
+        "completion_tokens": 2514,
+        "total_tokens": 8741
+      },
+      "mapped_questions": 6,
+      "records": 15,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 13,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 176.28,
+      "usage": {
+        "prompt_tokens": 8435,
+        "completion_tokens": 3427,
+        "total_tokens": 11862
+      },
+      "mapped_questions": 9,
+      "records": 24,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 14,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 164.36,
+      "usage": {
+        "prompt_tokens": 6710,
+        "completion_tokens": 2475,
+        "total_tokens": 9185
+      },
+      "mapped_questions": 6,
+      "records": 11,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 15,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 164.2,
+      "usage": {
+        "prompt_tokens": 6417,
+        "completion_tokens": 2851,
+        "total_tokens": 9268
+      },
+      "mapped_questions": 7,
+      "records": 18,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 16,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 124.5,
+      "usage": {
+        "prompt_tokens": 6433,
+        "completion_tokens": 2665,
+        "total_tokens": 9098
+      },
+      "mapped_questions": 7,
+      "records": 20,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 17,
+      "questions": 10,
+      "requests": 6,
+      "retries": 0,
+      "latency_seconds": 104.0,
+      "usage": {
+        "prompt_tokens": 4561,
+        "completion_tokens": 1639,
+        "total_tokens": 6200
+      },
+      "mapped_questions": 4,
+      "records": 11,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 18,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 141.79,
+      "usage": {
+        "prompt_tokens": 6672,
+        "completion_tokens": 2976,
+        "total_tokens": 9648
+      },
+      "mapped_questions": 7,
+      "records": 17,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 19,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 156.94,
+      "usage": {
+        "prompt_tokens": 7437,
+        "completion_tokens": 2229,
+        "total_tokens": 9666
+      },
+      "mapped_questions": 5,
+      "records": 7,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 20,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 158.68,
+      "usage": {
+        "prompt_tokens": 6300,
+        "completion_tokens": 2565,
+        "total_tokens": 8865
+      },
+      "mapped_questions": 8,
+      "records": 19,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 21,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 174.0,
+      "usage": {
+        "prompt_tokens": 7527,
+        "completion_tokens": 2645,
+        "total_tokens": 10172
+      },
+      "mapped_questions": 6,
+      "records": 13,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 22,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 178.59,
+      "usage": {
+        "prompt_tokens": 5556,
+        "completion_tokens": 4349,
+        "total_tokens": 9905
+      },
+      "mapped_questions": 4,
+      "records": 8,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 23,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 205.31,
+      "usage": {
+        "prompt_tokens": 6841,
+        "completion_tokens": 2756,
+        "total_tokens": 9597
+      },
+      "mapped_questions": 7,
+      "records": 18,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 24,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 154.49,
+      "usage": {
+        "prompt_tokens": 8733,
+        "completion_tokens": 3365,
+        "total_tokens": 12098
+      },
+      "mapped_questions": 7,
+      "records": 24,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 25,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 181.82,
+      "usage": {
+        "prompt_tokens": 7373,
+        "completion_tokens": 2841,
+        "total_tokens": 10214
+      },
+      "mapped_questions": 9,
+      "records": 20,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 26,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 123.09,
+      "usage": {
+        "prompt_tokens": 5480,
+        "completion_tokens": 2475,
+        "total_tokens": 7955
+      },
+      "mapped_questions": 5,
+      "records": 15,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 27,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 172.07,
+      "usage": {
+        "prompt_tokens": 7508,
+        "completion_tokens": 3154,
+        "total_tokens": 10662
+      },
+      "mapped_questions": 8,
+      "records": 15,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 28,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 155.94,
+      "usage": {
+        "prompt_tokens": 5984,
+        "completion_tokens": 2591,
+        "total_tokens": 8575
+      },
+      "mapped_questions": 4,
+      "records": 7,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 29,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 159.68,
+      "usage": {
+        "prompt_tokens": 7129,
+        "completion_tokens": 2643,
+        "total_tokens": 9772
+      },
+      "mapped_questions": 7,
+      "records": 18,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 30,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 138.38,
+      "usage": {
+        "prompt_tokens": 5516,
+        "completion_tokens": 2668,
+        "total_tokens": 8184
+      },
+      "mapped_questions": 5,
+      "records": 10,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 31,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 154.93,
+      "usage": {
+        "prompt_tokens": 6387,
+        "completion_tokens": 2281,
+        "total_tokens": 8668
+      },
+      "mapped_questions": 8,
+      "records": 14,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 32,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 121.38,
+      "usage": {
+        "prompt_tokens": 5692,
+        "completion_tokens": 2389,
+        "total_tokens": 8081
+      },
+      "mapped_questions": 7,
+      "records": 16,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 33,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 167.94,
+      "usage": {
+        "prompt_tokens": 7127,
+        "completion_tokens": 3256,
+        "total_tokens": 10383
+      },
+      "mapped_questions": 9,
+      "records": 22,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 34,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 110.9,
+      "usage": {
+        "prompt_tokens": 6027,
+        "completion_tokens": 2246,
+        "total_tokens": 8273
+      },
+      "mapped_questions": 6,
+      "records": 17,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 35,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 180.93,
+      "usage": {
+        "prompt_tokens": 8244,
+        "completion_tokens": 3861,
+        "total_tokens": 12105
+      },
+      "mapped_questions": 9,
+      "records": 26,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 36,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 148.3,
+      "usage": {
+        "prompt_tokens": 5872,
+        "completion_tokens": 2104,
+        "total_tokens": 7976
+      },
+      "mapped_questions": 5,
+      "records": 15,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 37,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 125.48,
+      "usage": {
+        "prompt_tokens": 5213,
+        "completion_tokens": 1739,
+        "total_tokens": 6952
+      },
+      "mapped_questions": 6,
+      "records": 13,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 38,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 171.71,
+      "usage": {
+        "prompt_tokens": 7033,
+        "completion_tokens": 2863,
+        "total_tokens": 9896
+      },
+      "mapped_questions": 9,
+      "records": 19,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 39,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 147.18,
+      "usage": {
+        "prompt_tokens": 6356,
+        "completion_tokens": 2227,
+        "total_tokens": 8583
+      },
+      "mapped_questions": 8,
+      "records": 19,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 40,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 149.34,
+      "usage": {
+        "prompt_tokens": 6788,
+        "completion_tokens": 3301,
+        "total_tokens": 10089
+      },
+      "mapped_questions": 8,
+      "records": 21,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 41,
+      "questions": 10,
+      "requests": 6,
+      "retries": 0,
+      "latency_seconds": 100.13,
+      "usage": {
+        "prompt_tokens": 4637,
+        "completion_tokens": 1675,
+        "total_tokens": 6312
+      },
+      "mapped_questions": 5,
+      "records": 12,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 42,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 151.63,
+      "usage": {
+        "prompt_tokens": 5995,
+        "completion_tokens": 2579,
+        "total_tokens": 8574
+      },
+      "mapped_questions": 8,
+      "records": 21,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 43,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 117.53,
+      "usage": {
+        "prompt_tokens": 5656,
+        "completion_tokens": 2207,
+        "total_tokens": 7863
+      },
+      "mapped_questions": 4,
+      "records": 10,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 44,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 187.02,
+      "usage": {
+        "prompt_tokens": 9591,
+        "completion_tokens": 3728,
+        "total_tokens": 13319
+      },
+      "mapped_questions": 9,
+      "records": 31,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 45,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 189.9,
+      "usage": {
+        "prompt_tokens": 7802,
+        "completion_tokens": 2780,
+        "total_tokens": 10582
+      },
+      "mapped_questions": 7,
+      "records": 19,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 46,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 200.07,
+      "usage": {
+        "prompt_tokens": 9457,
+        "completion_tokens": 3678,
+        "total_tokens": 13135
+      },
+      "mapped_questions": 9,
+      "records": 29,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 47,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 209.28,
+      "usage": {
+        "prompt_tokens": 7573,
+        "completion_tokens": 2983,
+        "total_tokens": 10556
+      },
+      "mapped_questions": 7,
+      "records": 23,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 48,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 194.98,
+      "usage": {
+        "prompt_tokens": 11674,
+        "completion_tokens": 4033,
+        "total_tokens": 15707
+      },
+      "mapped_questions": 6,
+      "records": 19,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 49,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 197.38,
+      "usage": {
+        "prompt_tokens": 8751,
+        "completion_tokens": 3848,
+        "total_tokens": 12599
+      },
+      "mapped_questions": 8,
+      "records": 25,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 50,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 158.26,
+      "usage": {
+        "prompt_tokens": 7655,
+        "completion_tokens": 2965,
+        "total_tokens": 10620
+      },
+      "mapped_questions": 6,
+      "records": 17,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 51,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 173.03,
+      "usage": {
+        "prompt_tokens": 6180,
+        "completion_tokens": 3032,
+        "total_tokens": 9212
+      },
+      "mapped_questions": 4,
+      "records": 10,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 52,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 185.61,
+      "usage": {
+        "prompt_tokens": 7365,
+        "completion_tokens": 3398,
+        "total_tokens": 10763
+      },
+      "mapped_questions": 7,
+      "records": 18,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 53,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 175.81,
+      "usage": {
+        "prompt_tokens": 7152,
+        "completion_tokens": 2569,
+        "total_tokens": 9721
+      },
+      "mapped_questions": 9,
+      "records": 19,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 54,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 151.87,
+      "usage": {
+        "prompt_tokens": 6180,
+        "completion_tokens": 2143,
+        "total_tokens": 8323
+      },
+      "mapped_questions": 7,
+      "records": 14,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 55,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 125.16,
+      "usage": {
+        "prompt_tokens": 6668,
+        "completion_tokens": 2540,
+        "total_tokens": 9208
+      },
+      "mapped_questions": 4,
+      "records": 10,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 56,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 143.23,
+      "usage": {
+        "prompt_tokens": 6724,
+        "completion_tokens": 2820,
+        "total_tokens": 9544
+      },
+      "mapped_questions": 6,
+      "records": 9,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 57,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 129.36,
+      "usage": {
+        "prompt_tokens": 5716,
+        "completion_tokens": 2188,
+        "total_tokens": 7904
+      },
+      "mapped_questions": 7,
+      "records": 16,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 58,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 130.43,
+      "usage": {
+        "prompt_tokens": 5838,
+        "completion_tokens": 2411,
+        "total_tokens": 8249
+      },
+      "mapped_questions": 8,
+      "records": 19,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 59,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 113.76,
+      "usage": {
+        "prompt_tokens": 5271,
+        "completion_tokens": 2064,
+        "total_tokens": 7335
+      },
+      "mapped_questions": 7,
+      "records": 13,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 60,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 145.58,
+      "usage": {
+        "prompt_tokens": 6206,
+        "completion_tokens": 1997,
+        "total_tokens": 8203
+      },
+      "mapped_questions": 5,
+      "records": 11,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 61,
+      "questions": 10,
+      "requests": 6,
+      "retries": 0,
+      "latency_seconds": 113.04,
+      "usage": {
+        "prompt_tokens": 6299,
+        "completion_tokens": 2200,
+        "total_tokens": 8499
+      },
+      "mapped_questions": 4,
+      "records": 11,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 62,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 160.89,
+      "usage": {
+        "prompt_tokens": 6912,
+        "completion_tokens": 2947,
+        "total_tokens": 9859
+      },
+      "mapped_questions": 9,
+      "records": 23,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 63,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 164.78,
+      "usage": {
+        "prompt_tokens": 7773,
+        "completion_tokens": 3090,
+        "total_tokens": 10863
+      },
+      "mapped_questions": 8,
+      "records": 20,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 64,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 126.77,
+      "usage": {
+        "prompt_tokens": 5532,
+        "completion_tokens": 2043,
+        "total_tokens": 7575
+      },
+      "mapped_questions": 7,
+      "records": 16,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 65,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 153.23,
+      "usage": {
+        "prompt_tokens": 6176,
+        "completion_tokens": 2808,
+        "total_tokens": 8984
+      },
+      "mapped_questions": 9,
+      "records": 22,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 66,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 141.34,
+      "usage": {
+        "prompt_tokens": 6688,
+        "completion_tokens": 3117,
+        "total_tokens": 9805
+      },
+      "mapped_questions": 6,
+      "records": 19,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 67,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 178.01,
+      "usage": {
+        "prompt_tokens": 7710,
+        "completion_tokens": 3248,
+        "total_tokens": 10958
+      },
+      "mapped_questions": 6,
+      "records": 17,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 68,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 118.98,
+      "usage": {
+        "prompt_tokens": 5487,
+        "completion_tokens": 2001,
+        "total_tokens": 7488
+      },
+      "mapped_questions": 4,
+      "records": 8,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 69,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 105.68,
+      "usage": {
+        "prompt_tokens": 5830,
+        "completion_tokens": 1545,
+        "total_tokens": 7375
+      },
+      "mapped_questions": 3,
+      "records": 8,
+      "failures": 7,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 70,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 118.54,
+      "usage": {
+        "prompt_tokens": 6572,
+        "completion_tokens": 2505,
+        "total_tokens": 9077
+      },
+      "mapped_questions": 8,
+      "records": 18,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 71,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 159.96,
+      "usage": {
+        "prompt_tokens": 7053,
+        "completion_tokens": 3325,
+        "total_tokens": 10378
+      },
+      "mapped_questions": 8,
+      "records": 25,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 72,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 145.67,
+      "usage": {
+        "prompt_tokens": 6869,
+        "completion_tokens": 2909,
+        "total_tokens": 9778
+      },
+      "mapped_questions": 8,
+      "records": 21,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 73,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 147.11,
+      "usage": {
+        "prompt_tokens": 7819,
+        "completion_tokens": 2298,
+        "total_tokens": 10117
+      },
+      "mapped_questions": 4,
+      "records": 12,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 74,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 120.55,
+      "usage": {
+        "prompt_tokens": 4257,
+        "completion_tokens": 1571,
+        "total_tokens": 5828
+      },
+      "mapped_questions": 4,
+      "records": 8,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 75,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 146.33,
+      "usage": {
+        "prompt_tokens": 8484,
+        "completion_tokens": 2233,
+        "total_tokens": 10717
+      },
+      "mapped_questions": 5,
+      "records": 13,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 76,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 150.27,
+      "usage": {
+        "prompt_tokens": 6868,
+        "completion_tokens": 3355,
+        "total_tokens": 10223
+      },
+      "mapped_questions": 8,
+      "records": 20,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 77,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 165.81,
+      "usage": {
+        "prompt_tokens": 8899,
+        "completion_tokens": 3130,
+        "total_tokens": 12029
+      },
+      "mapped_questions": 9,
+      "records": 23,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 78,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 143.01,
+      "usage": {
+        "prompt_tokens": 5655,
+        "completion_tokens": 2294,
+        "total_tokens": 7949
+      },
+      "mapped_questions": 7,
+      "records": 16,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 79,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 131.17,
+      "usage": {
+        "prompt_tokens": 7679,
+        "completion_tokens": 2775,
+        "total_tokens": 10454
+      },
+      "mapped_questions": 4,
+      "records": 9,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 80,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 144.24,
+      "usage": {
+        "prompt_tokens": 5524,
+        "completion_tokens": 2046,
+        "total_tokens": 7570
+      },
+      "mapped_questions": 7,
+      "records": 14,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 81,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 134.69,
+      "usage": {
+        "prompt_tokens": 5863,
+        "completion_tokens": 2089,
+        "total_tokens": 7952
+      },
+      "mapped_questions": 7,
+      "records": 17,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 82,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 142.24,
+      "usage": {
+        "prompt_tokens": 5857,
+        "completion_tokens": 2558,
+        "total_tokens": 8415
+      },
+      "mapped_questions": 7,
+      "records": 18,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 83,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 167.23,
+      "usage": {
+        "prompt_tokens": 6689,
+        "completion_tokens": 2954,
+        "total_tokens": 9643
+      },
+      "mapped_questions": 8,
+      "records": 18,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 84,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 171.62,
+      "usage": {
+        "prompt_tokens": 6666,
+        "completion_tokens": 3531,
+        "total_tokens": 10197
+      },
+      "mapped_questions": 7,
+      "records": 13,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 85,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 170.71,
+      "usage": {
+        "prompt_tokens": 6449,
+        "completion_tokens": 3036,
+        "total_tokens": 9485
+      },
+      "mapped_questions": 8,
+      "records": 18,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 86,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 155.52,
+      "usage": {
+        "prompt_tokens": 7756,
+        "completion_tokens": 3169,
+        "total_tokens": 10925
+      },
+      "mapped_questions": 8,
+      "records": 19,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 87,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 164.74,
+      "usage": {
+        "prompt_tokens": 8075,
+        "completion_tokens": 2592,
+        "total_tokens": 10667
+      },
+      "mapped_questions": 9,
+      "records": 19,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 88,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 118.87,
+      "usage": {
+        "prompt_tokens": 6050,
+        "completion_tokens": 2469,
+        "total_tokens": 8519
+      },
+      "mapped_questions": 7,
+      "records": 17,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 89,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 147.01,
+      "usage": {
+        "prompt_tokens": 8345,
+        "completion_tokens": 3001,
+        "total_tokens": 11346
+      },
+      "mapped_questions": 8,
+      "records": 21,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 90,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 162.6,
+      "usage": {
+        "prompt_tokens": 7182,
+        "completion_tokens": 2802,
+        "total_tokens": 9984
+      },
+      "mapped_questions": 9,
+      "records": 19,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 91,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 168.89,
+      "usage": {
+        "prompt_tokens": 6584,
+        "completion_tokens": 1788,
+        "total_tokens": 8372
+      },
+      "mapped_questions": 8,
+      "records": 14,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 92,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 154.67,
+      "usage": {
+        "prompt_tokens": 7692,
+        "completion_tokens": 2479,
+        "total_tokens": 10171
+      },
+      "mapped_questions": 8,
+      "records": 21,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 93,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 186.43,
+      "usage": {
+        "prompt_tokens": 9745,
+        "completion_tokens": 3447,
+        "total_tokens": 13192
+      },
+      "mapped_questions": 9,
+      "records": 26,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 94,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 151.99,
+      "usage": {
+        "prompt_tokens": 8267,
+        "completion_tokens": 3995,
+        "total_tokens": 12262
+      },
+      "mapped_questions": 8,
+      "records": 32,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 95,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 135.14,
+      "usage": {
+        "prompt_tokens": 7016,
+        "completion_tokens": 2885,
+        "total_tokens": 9901
+      },
+      "mapped_questions": 4,
+      "records": 9,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 96,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 172.62,
+      "usage": {
+        "prompt_tokens": 7359,
+        "completion_tokens": 2582,
+        "total_tokens": 9941
+      },
+      "mapped_questions": 7,
+      "records": 16,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 97,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 150.72,
+      "usage": {
+        "prompt_tokens": 6564,
+        "completion_tokens": 2997,
+        "total_tokens": 9561
+      },
+      "mapped_questions": 7,
+      "records": 18,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 98,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 154.75,
+      "usage": {
+        "prompt_tokens": 6635,
+        "completion_tokens": 2846,
+        "total_tokens": 9481
+      },
+      "mapped_questions": 10,
+      "records": 21,
+      "failures": 0,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    {
+      "index": 99,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 99.09,
+      "usage": {
+        "prompt_tokens": 6294,
+        "completion_tokens": 2707,
+        "total_tokens": 9001
+      },
+      "mapped_questions": 9,
+      "records": 22,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "D:\\AI-Models\\unsloth__Qwen3.5-4B-GGUF\\Qwen3.5-4B-Q4_K_M.gguf"
+    }
+  ]
+}

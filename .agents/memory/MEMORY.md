@@ -2,7 +2,7 @@
 
 > 定位：跨会话的**经验与索引**，不是事实源。
 > 与 `AGENTS.md` 冲突时以 `AGENTS.md` 为准；涉及试卷内容时以原始 PDF 为准。
-> 维护协议见同目录 `README.md`。最后整理：2026-12-05（OCR token 获取方式固化）。
+> 维护协议见同目录 `README.md`。最后整理：2026-12-25（真实学习接续与历史状态恢复）。
 
 ## 1. 开工先读
 
@@ -56,6 +56,7 @@
 - P1 Git：Root `fbf18c86e`（origin 同，0/0 于验收时）；DeepTutor `68d9c5e74`（root gitlink 同）；验收记录 docs-only `806b3ea76` 因代理不可达尚未 push。—— 证据：报告 §8/§11
 - 教辅资料库 P3（2026-12-04 final closure，待 MIMO/Owner）：MIMO REVOKE_TRUST p30/p33 已落库，扫描 trusted=0、全库 eligible=100；C/H 真实重跑，H strict 明确证据不足；P3-20 查明实际 OCR 是 Windows OCR（非 PaddleOCR-VL，Paddle NOT_REPRODUCIBLE），p30 reading-order、p33 公式识别、mapping printed_page 错误已修。Root `75567c7`、DeepTutor `b474be4b`，ahead 9 未 push。—— 证据：P3 报告 §14 + `Retrieval/p3_*.json`
 - KR-0.3/QKM-0.3 锚定式证据增量（2026-12-03）：只重审 43 条 v0.2 未通过记录；模型只选 anchor id、程序还原逐字引文。KR-0.3 = 7 accepted prereq / 3 related / 8 needs_review；QKM-0.3 = 22 accepted / 2 needs_review / 1 no_match；合计 32 accepted。旧 v0.2 逐字节未变；Root 提交 `45359b8c8`、`a04f79b16` 本地未 push。—— 证据：`AITUTORS-KR-QKM-ANCHORED-EVIDENCE-QUALITY-IMPROVEMENT-01.md`
+- Notebook 投影同步（2026-12-16，MIMO PASS / Owner `ACCEPTED WITH DOCUMENTED LIMITATIONS`）：权威源为 `mastery_paths` 的 `student-papers` `state_json`；`StudentPaperStore(notebook_store=...)` 在 record_paper / resolve_paper / grade_pending / apply_visual_result 写后自动同步，`sync-notebook --user <id>` 幂等恢复；投影以 `assessment_status` 为准（非 graded 一律 ungraded），`practice_capture_update` 在 correct/ungraded/voided 时回落 `is_mistake=0`；live 834 条投影与权威零差异（仅修正 id=2691 旧答案/置信度），权威记录与 QCore 未变。—— 证据：`docs/reports/jojo_notebook_production_sync_integrity_fix_01/REPORT.md`、`Question Core/runs/jojo_notebook_production_sync_integrity_fix_01/`
 
 ## 5. 坑与反模式
 
@@ -78,3 +79,18 @@
 ## 7. 运行中任务
 
 - （无）
+
+## 8. 2026-12-25 当前状态（C-08 候选基线；与上文历史条目并用）
+
+- 条目按日期解释；上文较早的基础设施/P1/基线条目是历史证据，不应覆盖本节当前候选状态。
+- 当前候选基线：Root `ee1c2cc3c135882e117c5d5e6ad37fa2247bb93b`；DeepTutor `0f40be3973025603a9b199a1c363cbafea75cdf9`；Preprocessing `dca741f83e960a5c23fa30948f134a4e5f219a13`；branch `candidate/deployment-readiness-2026-12`。C-02 candidate Stack 使用 `c02-ee1c2cc3`；C-07 候选阶段 `READY WITH DOCUMENTED LIMITATIONS`；Production Cutover NOT AUTHORIZED。证据 `.workspaces/c08-remediation/evidence/`。
+- 当前 Windows 生产 8668 未被 C-08 更新，仍是历史工作树；以下为只读当前状态；只读计数：QCore 228,506 questions / 246,164 revisions；LML 159 materials / 12,973 units / 19,225 chunks。NAS 历史 production 8/8 healthy，QCore 229,004 / 246,662，LML 193 / 13,817 / 20,440；两者环境不同。
+- Mastery Path：LML 原生接入已实现并有真实数据；3 个 teaching-material topic 路径，21/36/39 KPs，26 topic sources（23 teaching_material + 3 goal）。这 3 个路径当前 0 attempts/evidence；`student-papers` 路径有 1,870 evidence / 1,821 attempts，但所有 `knowledge_point_id` 为空；当前 4 个 mastery paths。
+- QCore knowledge map：`Question Core/data/knowledge_map/question_knowledge_v1.jsonl` 仅 169 行（162 mapped / 7 no_match），是 2026-12-01 词面派生；QCore Student API 详情返回 `knowledge_mappings`，DeepTutor QCore practice 会消费；Mastery Path 使用 `topic_..._kpN` 本地 KP，未与 QCore `kfch` 节点或当前 22 万题映射。完整 LML/Mastery KP → QCore question → error/mastery 链 **未实现**；见 OI-029。
+- 图片业务需区分：Jojo「学生练习卷 JPG → Preprocessing/Manifest → DeepTutor 学习记录/错题」历史与当前数据存在（834 notebook entries、86 review states、1,870 evidence、1,821 attempts、187 errors（101 legacy + 86 current：80 active + 6 review））；`practice` 的拍照识题/搜题接口存在，但明确 `created_learning_record=false`，不是图片题目直接进入 practice/错题本的通用导入；后者未实现。注意 `/api/question-notebook/practice/import/*` 目前只支持文本表格。
+- Composite：Standard A/B 在 `composite.py`；LLM `llm_understanding.build_prompt` 接收完整 line plane；C-03 `dca741f8` 修复目标样本（19/19 standalone），但 deterministic `segment.py` 的 admin 前缀 anchor 仍有误伤正文的残余（OI-030）；不能把 C-03 目标成功说成普遍 Standard A/B 保证。
+- 六格式（当前范围 DOC/DOCX/PDF/JPG/JPEG/PNG）：PDF/DOCX/JPG/PNG 有真实样本或代码路径但完整同一样本链仍 PARTIAL；DOC 依赖既有 DOC→DOCX 转换；TIFF/BMP 不是本轮目标（TSC HTTP 415；direct OCR 可用）。`exam_import/inventory.py` 当前候选仍只登记 DOC/DOCX/PDF；已提交 Preprocessing `fd26663f...`（JPG/JPEG/PNG inventory + batch 消费 + synthetic parse/Manifest 证据），未进 C-02 镜像。
+- 历史题库质量：身份/Revision/Instance/occurrence 代码与历史治理存在；本轮未重跑 228k 全量审计。T8 498 保护仍有效、Owner 签认未完成（OI-007）。当前正式 QCore/LML 计数见上；NAS 历史与 Windows 不同。
+- 本轮文档：`docs/operations/ENVIRONMENT_BASELINE.md`、`docs/operations/RUNTIME_AND_DEPLOYMENT_OVERVIEW.md`、`docs/history/OPEN_ISSUES_REGISTER.md`（新增 OI-029/030/031）、`docs/history/HISTORICAL_RECORD_INDEX.md`、本文件及 `docs/architecture/AITUTORS-REAL-LEARNING-CONTINUATION-AND-HISTORICAL-STATE-RECOVERY-01-REPORT.md`。
+
+- 2026-12-25 文档/记忆更新为**主工作树未提交状态**，未进入 C-08 候选基线；候选基线的 docs 仍为 2026-12-23 状态；大量历史 Jojo/qcore 报告仍是 untracked。不要把这些文档当作已固化的候选基线。

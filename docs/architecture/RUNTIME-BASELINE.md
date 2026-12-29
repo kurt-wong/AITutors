@@ -5,6 +5,13 @@
 - Test runtime: `D:\Project\AITutors\DeepTutor\.venv\Scripts\python.exe`
 - Do not use the partially repaired system Python for verification.
 
+> **Status 2026-12-13 (Owner decision).** The runtime now has exactly two entries:
+> LAN is the daily entry over the formal home (`DeepTutor`, auth on) and
+> `scripts/start-aitutors-runtime.ps1` is the automated-verification entry over
+> `data_e2e` (auth off). Sections below that describe `data_e2e` +
+> `AUTH_ENABLED=false` are the **test profile**, not the daily one. Details:
+> [AITUTORS-DEEPTUTOR-RUNTIME-LAYOUT-01.md](<AITUTORS-DEEPTUTOR-RUNTIME-LAYOUT-01.md>).
+
 ## 1. Required services
 
 | Service | Repository | Port | Required |
@@ -65,27 +72,48 @@ $env:NEXT_PUBLIC_QCORE_ASSET_BASE = 'http://127.0.0.1:8812'
 - The Next config also resolves `data/user/settings` from `DEEPTUTOR_HOME`, not from the checkout root, so frontend and backend read the same settings.
 - Stale builds are archived as `web/.next.legacy-20261201`, `web/.next-deeptutor.legacy-20261201` and `web/.next_run.legacy-20261202`; the canonical dist is `web/.next_run`.
 
-## 3. Canonical start
+## 3. Start
 
-Use the single AITutors launcher. It pins the runtime home, ports, Next dist,
-API base and writable temp directory, so old `.next` builds and the old `:8002`
-setting cannot leak into the active process.
+There are two launchers and each has one job (2026-12-13 Owner decision):
+
+| Role | Command | Runtime home | Auth | Ports |
+|---|---|---|---|---|
+| **Daily use** | `Infrastructure\scripts\start-aitutors-lan.ps1` | `D:\Project\AITutors\DeepTutor` | on (`data/user/settings/auth.json`) | 18010 / 3782 |
+| **Automated verification** | `scripts\start-aitutors-runtime.ps1` | `D:\Project\AITutors\DeepTutor\data_e2e` | off | 18010 / 3782 |
+
+Both pin their own runtime home, Next dist, API base and writable temp directory,
+so old `.next` builds and the old `:8002` setting cannot leak into the active
+process. They share ports and therefore **must not run at the same time**; the
+test launcher refuses to start when a port is busy.
+
+Daily:
 
 ```powershell
 $env:QCORE_DATABASE_URL = '<qcore postgres url with dbname>'
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File Infrastructure\scripts\start-aitutors-lan.ps1
 ```
 
-The launcher starts the four Python and two Node processes hidden; do not close
-their windows as a way to stop the stack. Use `-Stop` instead.
-
-Stop:
+Automated verification:
 
 ```powershell
+$env:QCORE_DATABASE_URL = '<qcore postgres url with dbname>'
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1 -Preflight   # check only
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1              # test stack
+```
+
+The launchers start the Python and Node processes hidden; do not close their
+windows as a way to stop the stack. Stop:
+
+```powershell
+# daily stack
+deeptutor stop --home "D:\Project\AITutors\DeepTutor"
+
+# automated-verification stack
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start-aitutors-runtime.ps1 -Stop
 ```
 
-Details: `docs/architecture/RUNTIME-ISOLATION-AUDIT.md`.
+Details: `docs/architecture/RUNTIME-ISOLATION-AUDIT.md` (historical audit) and
+`docs/architecture/AITUTORS-DEEPTUTOR-RUNTIME-LAYOUT-01.md` (current layout).
 
 The manual commands below are **reference only**; do not use them as a second
 startup path.

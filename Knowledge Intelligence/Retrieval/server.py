@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import sys
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -12,4 +13,6 @@ from Retrieval.service import app  # noqa: E402
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run(app(), host="127.0.0.1", port=8810)
+    host = os.environ.get("AITUTORS_RETRIEVAL_HOST", "127.0.0.1")
+    port = int(os.environ.get("AITUTORS_RETRIEVAL_PORT", "8810"))
+    uvicorn.run(app(), host=host, port=port)

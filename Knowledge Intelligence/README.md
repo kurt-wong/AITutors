@@ -20,8 +20,8 @@ Knowledge Intelligence/
 ├── Knowledge Relations/         # 关系判定 Rulebook 与 KR-0.2 结果
 ├── Question Mapping/            # 题目映射 Rulebook 与 QKM-0.2 结果
 ├── NLP/                         # PLANNED
-├── Teaching Materials/          # PLANNED
-├── Retrieval/                   # PLANNED
+├── Teaching Materials/          # IMPLEMENTED (Learning Material Library integration)
+├── Retrieval/                   # IMPLEMENTED
 ├── Learning Analytics/          # PLANNED
 ├── contracts/                   # 资产元数据/消费端契约
 ├── manifests/                   # 资产索引与版本清单
@@ -47,7 +47,8 @@ V0.1-usable 已由 Preprocessing 版本库固化（commit `5c3f4d3`），KI 通�
 | Knowledge Canonical | `KFC-0.1` | KI | 查询 API/CLI |
 | Knowledge Relations | `KR-0.2` | KI（Rulebook + LLM + 程序校验） | 指定版本 + fail-closed |
 | Question Mapping | `QKM-0.2` | KI（Rulebook + LLM + 程序校验） | 指定版本 + fail-closed |
-| Teaching Materials / Retrieval / Learning Analytics | `PLANNED` | — | 未实现 |
+| Teaching Materials / Retrieval | `IMPLEMENTED` | KI / Retrieval | Learning Material Library + retrieval adapters |
+| Learning Analytics | `PLANNED` | — | 未实现 |
 
 ## 版本与消费规则
 
@@ -62,4 +63,5 @@ V0.1-usable 已由 Preprocessing 版本库固化（commit `5c3f4d3`），KI 通�
 
 - KFC-0.1：已迁移至 `Knowledge Canonical/`，build/check/validate/29 tests 通过。
 - KR-0.2 / QKM-0.2：Rulebook 与生产脚本见对应目录；结果与哈希以 `manifests/asset_index.json` 为准。
-- NLP / Teaching Materials / Retrieval / Learning Analytics：仅目录与职责说明，`PLANNED`。
+- NLP / Learning Analytics：仅目录与职责说明，`PLANNED`。
+- Teaching Materials / Retrieval：已实现；教辅资料库与检索适配器见 `Retrieval/`。

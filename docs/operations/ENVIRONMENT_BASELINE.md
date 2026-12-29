@@ -78,3 +78,25 @@ Windows production currently runs the working tree, not the committed SHAs. Fixe
 This document intentionally remains incomplete until P2 and is not a substitute for the formal baseline report.
 
 Note: P2 is not an absolute prerequisite for low-risk read-only investigation of the Windows production-reliability issue from P0/P1; any implementation still requires separate explicit authorization.
+
+## 8. 2026-12-25 current candidate baseline addendum (P0 snapshot above is preserved)
+
+This addendum supplements the P0 seed; it does not replace the P0 snapshot or establish a P2/P3 production switch.
+
+- C-08 candidate baseline, branch `candidate/deployment-readiness-2026-12`:
+  - Root `ee1c2cc3c135882e117c5d5e6ad37fa2247bb93b`
+  - DeepTutor `0f40be3973025603a9b199a1c363cbafea75cdf9` (unchanged)
+  - Preprocessing `dca741f83e960a5c23fa30948f134a4e5f219a13`
+  - Root Gitlinks point exactly to the DeepTutor/Preprocessing SHAs above.
+- Existing `aitutor-c02` candidate Stack was updated in place to image version `c02-ee1c2cc3`:
+  - Core built from the C-08 baseline: `aitutor-core:c02-ee1c2cc3` / `sha256:c39d491c61d3...`
+  - DeepTutor/Runner unchanged digests, promoted tags: `sha256:6e08309a...`, `sha256:640993d1...`
+  - Eight containers healthy; C02 QCore 7/8, LML 2/3/3; previous candidate tags retained for rollback.
+- C-08 candidate readout: `C-07 READY WITH DOCUMENTED LIMITATIONS` for candidate-stage readiness; **Production Cutover remains NOT AUTHORIZED**.
+- Current Windows production entry `8668` was not updated or restarted by C-08; it remains the sole authoritative production entry and still runs its historical working tree. Current read-only counts (2026-12-25):
+  - QCore `qcore_six_subject_accept_01`: 228,506 questions / 246,164 revisions.
+  - LML `qcore_dev_test.learning_materials`: 159 materials / 12,973 units / 19,225 chunks.
+  - Jojo DeepTutor data: 834 notebook entries, 86 practice review states, 1,870 mastery learning-evidence rows, 1,821 quiz attempts; 4 mastery paths (3 topic paths + `student-papers`), 26 topic sources.
+- NAS historical `aitutor-production` remains 8/8 healthy on `baseline-e502`, 18687; QCore 229,004 / 246,662; LML 193 / 13,817 / 20,440; protected, not updated.
+- C-08 evidence: `.workspaces/c08-remediation/evidence/`; C-08 completion report: `C08_FINAL_COMPLETION_REPORT.md`.
+- Remaining production-relevant limitations: C-04 full same-sample chain partial, TSC HTTP TIFF/BMP unsupported, R01 unverified, C-06 cleanup inventory-only, C-03 heuristic residual, T8 498 sign-off/RW items open.

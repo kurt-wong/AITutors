@@ -1,0 +1,1720 @@
+{
+  "provider": "local_qwen",
+  "model": "qwen4-35b-a3b-compact",
+  "base_url": "http://127.0.0.1:18080/v1",
+  "same_question_set_as_mimo": true,
+  "questions": 1000,
+  "mapped_questions": 606,
+  "failed_or_unmapped_questions": 394,
+  "records": 2274,
+  "requests": 867,
+  "retries": 0,
+  "usage": {
+    "prompt_tokens": 693572,
+    "completion_tokens": 630250,
+    "total_tokens": 1323822
+  },
+  "elapsed_seconds": 17756.8,
+  "chunks": [
+    {
+      "index": 0,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 727.46,
+      "usage": {
+        "prompt_tokens": 7241,
+        "completion_tokens": 6311,
+        "total_tokens": 13552
+      },
+      "mapped_questions": 5,
+      "records": 22,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 1,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 656.49,
+      "usage": {
+        "prompt_tokens": 7459,
+        "completion_tokens": 6011,
+        "total_tokens": 13470
+      },
+      "mapped_questions": 6,
+      "records": 23,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 2,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 629.2,
+      "usage": {
+        "prompt_tokens": 5750,
+        "completion_tokens": 6161,
+        "total_tokens": 11911
+      },
+      "mapped_questions": 5,
+      "records": 16,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 3,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 672.37,
+      "usage": {
+        "prompt_tokens": 6449,
+        "completion_tokens": 5901,
+        "total_tokens": 12350
+      },
+      "mapped_questions": 7,
+      "records": 32,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 4,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 715.58,
+      "usage": {
+        "prompt_tokens": 7347,
+        "completion_tokens": 8220,
+        "total_tokens": 15567
+      },
+      "mapped_questions": 6,
+      "records": 21,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 5,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 477.99,
+      "usage": {
+        "prompt_tokens": 7279,
+        "completion_tokens": 4325,
+        "total_tokens": 11604
+      },
+      "mapped_questions": 5,
+      "records": 18,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 6,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 521.03,
+      "usage": {
+        "prompt_tokens": 5523,
+        "completion_tokens": 4856,
+        "total_tokens": 10379
+      },
+      "mapped_questions": 7,
+      "records": 20,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 7,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 821.28,
+      "usage": {
+        "prompt_tokens": 7126,
+        "completion_tokens": 6311,
+        "total_tokens": 13437
+      },
+      "mapped_questions": 5,
+      "records": 23,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 8,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 979.34,
+      "usage": {
+        "prompt_tokens": 7366,
+        "completion_tokens": 7416,
+        "total_tokens": 14782
+      },
+      "mapped_questions": 2,
+      "records": 7,
+      "failures": 8,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 9,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 599.1,
+      "usage": {
+        "prompt_tokens": 8215,
+        "completion_tokens": 6915,
+        "total_tokens": 15130
+      },
+      "mapped_questions": 7,
+      "records": 31,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 10,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 807.38,
+      "usage": {
+        "prompt_tokens": 7038,
+        "completion_tokens": 5406,
+        "total_tokens": 12444
+      },
+      "mapped_questions": 5,
+      "records": 20,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 11,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 587.91,
+      "usage": {
+        "prompt_tokens": 6318,
+        "completion_tokens": 4833,
+        "total_tokens": 11151
+      },
+      "mapped_questions": 5,
+      "records": 20,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 12,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 835.2,
+      "usage": {
+        "prompt_tokens": 6304,
+        "completion_tokens": 6854,
+        "total_tokens": 13158
+      },
+      "mapped_questions": 5,
+      "records": 24,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 13,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 822.62,
+      "usage": {
+        "prompt_tokens": 8535,
+        "completion_tokens": 6955,
+        "total_tokens": 15490
+      },
+      "mapped_questions": 8,
+      "records": 29,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 14,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 699.22,
+      "usage": {
+        "prompt_tokens": 6800,
+        "completion_tokens": 6508,
+        "total_tokens": 13308
+      },
+      "mapped_questions": 7,
+      "records": 23,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 15,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 580.05,
+      "usage": {
+        "prompt_tokens": 6507,
+        "completion_tokens": 6146,
+        "total_tokens": 12653
+      },
+      "mapped_questions": 7,
+      "records": 25,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 16,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 468.2,
+      "usage": {
+        "prompt_tokens": 6503,
+        "completion_tokens": 4244,
+        "total_tokens": 10747
+      },
+      "mapped_questions": 5,
+      "records": 19,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 17,
+      "questions": 10,
+      "requests": 6,
+      "retries": 0,
+      "latency_seconds": 421.54,
+      "usage": {
+        "prompt_tokens": 4621,
+        "completion_tokens": 3424,
+        "total_tokens": 8045
+      },
+      "mapped_questions": 4,
+      "records": 17,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 18,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 688.6,
+      "usage": {
+        "prompt_tokens": 6762,
+        "completion_tokens": 6772,
+        "total_tokens": 13534
+      },
+      "mapped_questions": 8,
+      "records": 27,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 19,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 729.03,
+      "usage": {
+        "prompt_tokens": 7537,
+        "completion_tokens": 4514,
+        "total_tokens": 12051
+      },
+      "mapped_questions": 4,
+      "records": 12,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 20,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 619.24,
+      "usage": {
+        "prompt_tokens": 6380,
+        "completion_tokens": 7321,
+        "total_tokens": 13701
+      },
+      "mapped_questions": 7,
+      "records": 22,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 21,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 699.19,
+      "usage": {
+        "prompt_tokens": 7617,
+        "completion_tokens": 5803,
+        "total_tokens": 13420
+      },
+      "mapped_questions": 5,
+      "records": 18,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 22,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 650.64,
+      "usage": {
+        "prompt_tokens": 5636,
+        "completion_tokens": 3764,
+        "total_tokens": 9400
+      },
+      "mapped_questions": 2,
+      "records": 4,
+      "failures": 8,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 23,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 691.2,
+      "usage": {
+        "prompt_tokens": 6931,
+        "completion_tokens": 5484,
+        "total_tokens": 12415
+      },
+      "mapped_questions": 6,
+      "records": 23,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 24,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 914.48,
+      "usage": {
+        "prompt_tokens": 8813,
+        "completion_tokens": 7932,
+        "total_tokens": 16745
+      },
+      "mapped_questions": 7,
+      "records": 31,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 25,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 815.69,
+      "usage": {
+        "prompt_tokens": 7473,
+        "completion_tokens": 8300,
+        "total_tokens": 15773
+      },
+      "mapped_questions": 8,
+      "records": 29,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 26,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 610.5,
+      "usage": {
+        "prompt_tokens": 5550,
+        "completion_tokens": 5502,
+        "total_tokens": 11052
+      },
+      "mapped_questions": 6,
+      "records": 28,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 27,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 803.23,
+      "usage": {
+        "prompt_tokens": 7608,
+        "completion_tokens": 9817,
+        "total_tokens": 17425
+      },
+      "mapped_questions": 8,
+      "records": 33,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 28,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 661.35,
+      "usage": {
+        "prompt_tokens": 6074,
+        "completion_tokens": 6561,
+        "total_tokens": 12635
+      },
+      "mapped_questions": 5,
+      "records": 24,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 29,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 637.14,
+      "usage": {
+        "prompt_tokens": 7219,
+        "completion_tokens": 5421,
+        "total_tokens": 12640
+      },
+      "mapped_questions": 6,
+      "records": 27,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 30,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 701.53,
+      "usage": {
+        "prompt_tokens": 5596,
+        "completion_tokens": 4778,
+        "total_tokens": 10374
+      },
+      "mapped_questions": 5,
+      "records": 16,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 31,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 1033.65,
+      "usage": {
+        "prompt_tokens": 6487,
+        "completion_tokens": 6418,
+        "total_tokens": 12905
+      },
+      "mapped_questions": 6,
+      "records": 20,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 32,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 544.77,
+      "usage": {
+        "prompt_tokens": 5772,
+        "completion_tokens": 4557,
+        "total_tokens": 10329
+      },
+      "mapped_questions": 4,
+      "records": 12,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 33,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 779.07,
+      "usage": {
+        "prompt_tokens": 7227,
+        "completion_tokens": 7236,
+        "total_tokens": 14463
+      },
+      "mapped_questions": 9,
+      "records": 30,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 34,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 582.55,
+      "usage": {
+        "prompt_tokens": 6097,
+        "completion_tokens": 3911,
+        "total_tokens": 10008
+      },
+      "mapped_questions": 5,
+      "records": 21,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 35,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 675.29,
+      "usage": {
+        "prompt_tokens": 8344,
+        "completion_tokens": 9782,
+        "total_tokens": 18126
+      },
+      "mapped_questions": 8,
+      "records": 27,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 36,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 594.14,
+      "usage": {
+        "prompt_tokens": 5952,
+        "completion_tokens": 3949,
+        "total_tokens": 9901
+      },
+      "mapped_questions": 4,
+      "records": 14,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 37,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 450.26,
+      "usage": {
+        "prompt_tokens": 5283,
+        "completion_tokens": 4268,
+        "total_tokens": 9551
+      },
+      "mapped_questions": 4,
+      "records": 8,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 38,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 930.84,
+      "usage": {
+        "prompt_tokens": 7133,
+        "completion_tokens": 7358,
+        "total_tokens": 14491
+      },
+      "mapped_questions": 6,
+      "records": 25,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 39,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 917.01,
+      "usage": {
+        "prompt_tokens": 6446,
+        "completion_tokens": 6842,
+        "total_tokens": 13288
+      },
+      "mapped_questions": 6,
+      "records": 22,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 40,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 720.02,
+      "usage": {
+        "prompt_tokens": 6878,
+        "completion_tokens": 8730,
+        "total_tokens": 15608
+      },
+      "mapped_questions": 8,
+      "records": 39,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 41,
+      "questions": 10,
+      "requests": 6,
+      "retries": 0,
+      "latency_seconds": 539.31,
+      "usage": {
+        "prompt_tokens": 4697,
+        "completion_tokens": 4502,
+        "total_tokens": 9199
+      },
+      "mapped_questions": 4,
+      "records": 16,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 42,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 805.24,
+      "usage": {
+        "prompt_tokens": 6085,
+        "completion_tokens": 6801,
+        "total_tokens": 12886
+      },
+      "mapped_questions": 6,
+      "records": 22,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 43,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 566.64,
+      "usage": {
+        "prompt_tokens": 5726,
+        "completion_tokens": 4548,
+        "total_tokens": 10274
+      },
+      "mapped_questions": 6,
+      "records": 18,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 44,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 1032.96,
+      "usage": {
+        "prompt_tokens": 9691,
+        "completion_tokens": 11801,
+        "total_tokens": 21492
+      },
+      "mapped_questions": 4,
+      "records": 14,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 45,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 759.35,
+      "usage": {
+        "prompt_tokens": 7902,
+        "completion_tokens": 6106,
+        "total_tokens": 14008
+      },
+      "mapped_questions": 6,
+      "records": 17,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 46,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 781.98,
+      "usage": {
+        "prompt_tokens": 9538,
+        "completion_tokens": 5999,
+        "total_tokens": 15537
+      },
+      "mapped_questions": 9,
+      "records": 40,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 47,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 1037.41,
+      "usage": {
+        "prompt_tokens": 7673,
+        "completion_tokens": 6892,
+        "total_tokens": 14565
+      },
+      "mapped_questions": 5,
+      "records": 20,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 48,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 774.02,
+      "usage": {
+        "prompt_tokens": 11764,
+        "completion_tokens": 11038,
+        "total_tokens": 22802
+      },
+      "mapped_questions": 8,
+      "records": 45,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 49,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 832.58,
+      "usage": {
+        "prompt_tokens": 8841,
+        "completion_tokens": 7780,
+        "total_tokens": 16621
+      },
+      "mapped_questions": 7,
+      "records": 26,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 50,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 754.2,
+      "usage": {
+        "prompt_tokens": 7735,
+        "completion_tokens": 6248,
+        "total_tokens": 13983
+      },
+      "mapped_questions": 6,
+      "records": 28,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 51,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 687.67,
+      "usage": {
+        "prompt_tokens": 6260,
+        "completion_tokens": 8114,
+        "total_tokens": 14374
+      },
+      "mapped_questions": 7,
+      "records": 27,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 52,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 878.79,
+      "usage": {
+        "prompt_tokens": 7465,
+        "completion_tokens": 7492,
+        "total_tokens": 14957
+      },
+      "mapped_questions": 7,
+      "records": 27,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 53,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 1162.78,
+      "usage": {
+        "prompt_tokens": 7252,
+        "completion_tokens": 8670,
+        "total_tokens": 15922
+      },
+      "mapped_questions": 8,
+      "records": 27,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 54,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 777.84,
+      "usage": {
+        "prompt_tokens": 6270,
+        "completion_tokens": 5334,
+        "total_tokens": 11604
+      },
+      "mapped_questions": 4,
+      "records": 12,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 55,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 815.59,
+      "usage": {
+        "prompt_tokens": 6748,
+        "completion_tokens": 7745,
+        "total_tokens": 14493
+      },
+      "mapped_questions": 5,
+      "records": 21,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 56,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 648.6,
+      "usage": {
+        "prompt_tokens": 6824,
+        "completion_tokens": 6193,
+        "total_tokens": 13017
+      },
+      "mapped_questions": 8,
+      "records": 24,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 57,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 645.1,
+      "usage": {
+        "prompt_tokens": 5806,
+        "completion_tokens": 5453,
+        "total_tokens": 11259
+      },
+      "mapped_questions": 5,
+      "records": 18,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 58,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 712.12,
+      "usage": {
+        "prompt_tokens": 5928,
+        "completion_tokens": 5444,
+        "total_tokens": 11372
+      },
+      "mapped_questions": 5,
+      "records": 14,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 59,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 481.52,
+      "usage": {
+        "prompt_tokens": 5351,
+        "completion_tokens": 5964,
+        "total_tokens": 11315
+      },
+      "mapped_questions": 7,
+      "records": 15,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 60,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 749.84,
+      "usage": {
+        "prompt_tokens": 6286,
+        "completion_tokens": 4505,
+        "total_tokens": 10791
+      },
+      "mapped_questions": 5,
+      "records": 12,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 61,
+      "questions": 10,
+      "requests": 6,
+      "retries": 0,
+      "latency_seconds": 498.59,
+      "usage": {
+        "prompt_tokens": 6359,
+        "completion_tokens": 4039,
+        "total_tokens": 10398
+      },
+      "mapped_questions": 5,
+      "records": 21,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 62,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 836.35,
+      "usage": {
+        "prompt_tokens": 7002,
+        "completion_tokens": 5400,
+        "total_tokens": 12402
+      },
+      "mapped_questions": 9,
+      "records": 33,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 63,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 625.19,
+      "usage": {
+        "prompt_tokens": 7873,
+        "completion_tokens": 7963,
+        "total_tokens": 15836
+      },
+      "mapped_questions": 8,
+      "records": 35,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 64,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 456.86,
+      "usage": {
+        "prompt_tokens": 5612,
+        "completion_tokens": 5404,
+        "total_tokens": 11016
+      },
+      "mapped_questions": 3,
+      "records": 9,
+      "failures": 7,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 65,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 649.47,
+      "usage": {
+        "prompt_tokens": 6266,
+        "completion_tokens": 6495,
+        "total_tokens": 12761
+      },
+      "mapped_questions": 6,
+      "records": 22,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 66,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 716.29,
+      "usage": {
+        "prompt_tokens": 6768,
+        "completion_tokens": 9242,
+        "total_tokens": 16010
+      },
+      "mapped_questions": 6,
+      "records": 28,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 67,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 1083.64,
+      "usage": {
+        "prompt_tokens": 7810,
+        "completion_tokens": 7199,
+        "total_tokens": 15009
+      },
+      "mapped_questions": 8,
+      "records": 28,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 68,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 447.32,
+      "usage": {
+        "prompt_tokens": 5557,
+        "completion_tokens": 3769,
+        "total_tokens": 9326
+      },
+      "mapped_questions": 4,
+      "records": 13,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 69,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 631.96,
+      "usage": {
+        "prompt_tokens": 5900,
+        "completion_tokens": 6848,
+        "total_tokens": 12748
+      },
+      "mapped_questions": 2,
+      "records": 10,
+      "failures": 8,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 70,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 668.54,
+      "usage": {
+        "prompt_tokens": 6652,
+        "completion_tokens": 6204,
+        "total_tokens": 12856
+      },
+      "mapped_questions": 8,
+      "records": 26,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 71,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 848.9,
+      "usage": {
+        "prompt_tokens": 7153,
+        "completion_tokens": 5921,
+        "total_tokens": 13074
+      },
+      "mapped_questions": 8,
+      "records": 28,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 72,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 707.78,
+      "usage": {
+        "prompt_tokens": 6959,
+        "completion_tokens": 6508,
+        "total_tokens": 13467
+      },
+      "mapped_questions": 6,
+      "records": 18,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 73,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 470.71,
+      "usage": {
+        "prompt_tokens": 7909,
+        "completion_tokens": 4275,
+        "total_tokens": 12184
+      },
+      "mapped_questions": 3,
+      "records": 17,
+      "failures": 7,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 74,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 438.83,
+      "usage": {
+        "prompt_tokens": 4327,
+        "completion_tokens": 2876,
+        "total_tokens": 7203
+      },
+      "mapped_questions": 4,
+      "records": 13,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 75,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 761.88,
+      "usage": {
+        "prompt_tokens": 8574,
+        "completion_tokens": 5552,
+        "total_tokens": 14126
+      },
+      "mapped_questions": 6,
+      "records": 29,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 76,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 705.45,
+      "usage": {
+        "prompt_tokens": 6958,
+        "completion_tokens": 8559,
+        "total_tokens": 15517
+      },
+      "mapped_questions": 9,
+      "records": 32,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 77,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 794.8,
+      "usage": {
+        "prompt_tokens": 8989,
+        "completion_tokens": 7661,
+        "total_tokens": 16650
+      },
+      "mapped_questions": 7,
+      "records": 26,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 78,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 794.28,
+      "usage": {
+        "prompt_tokens": 5735,
+        "completion_tokens": 5636,
+        "total_tokens": 11371
+      },
+      "mapped_questions": 7,
+      "records": 31,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 79,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 607.2,
+      "usage": {
+        "prompt_tokens": 7749,
+        "completion_tokens": 6126,
+        "total_tokens": 13875
+      },
+      "mapped_questions": 4,
+      "records": 14,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 80,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 615.83,
+      "usage": {
+        "prompt_tokens": 5604,
+        "completion_tokens": 4301,
+        "total_tokens": 9905
+      },
+      "mapped_questions": 7,
+      "records": 17,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 81,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 788.53,
+      "usage": {
+        "prompt_tokens": 5943,
+        "completion_tokens": 4440,
+        "total_tokens": 10383
+      },
+      "mapped_questions": 4,
+      "records": 20,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 82,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 503.84,
+      "usage": {
+        "prompt_tokens": 5937,
+        "completion_tokens": 6610,
+        "total_tokens": 12547
+      },
+      "mapped_questions": 7,
+      "records": 25,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 83,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 649.99,
+      "usage": {
+        "prompt_tokens": 6779,
+        "completion_tokens": 5905,
+        "total_tokens": 12684
+      },
+      "mapped_questions": 9,
+      "records": 27,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 84,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 651.81,
+      "usage": {
+        "prompt_tokens": 6756,
+        "completion_tokens": 6328,
+        "total_tokens": 13084
+      },
+      "mapped_questions": 4,
+      "records": 12,
+      "failures": 6,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 85,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 781.77,
+      "usage": {
+        "prompt_tokens": 6539,
+        "completion_tokens": 6738,
+        "total_tokens": 13277
+      },
+      "mapped_questions": 9,
+      "records": 35,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 86,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 844.02,
+      "usage": {
+        "prompt_tokens": 7846,
+        "completion_tokens": 8093,
+        "total_tokens": 15939
+      },
+      "mapped_questions": 8,
+      "records": 29,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 87,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 761.92,
+      "usage": {
+        "prompt_tokens": 8175,
+        "completion_tokens": 6527,
+        "total_tokens": 14702
+      },
+      "mapped_questions": 7,
+      "records": 26,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 88,
+      "questions": 10,
+      "requests": 7,
+      "retries": 0,
+      "latency_seconds": 430.09,
+      "usage": {
+        "prompt_tokens": 6120,
+        "completion_tokens": 5112,
+        "total_tokens": 11232
+      },
+      "mapped_questions": 6,
+      "records": 24,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 89,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 619.42,
+      "usage": {
+        "prompt_tokens": 8435,
+        "completion_tokens": 6511,
+        "total_tokens": 14946
+      },
+      "mapped_questions": 6,
+      "records": 27,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 90,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 890.25,
+      "usage": {
+        "prompt_tokens": 7282,
+        "completion_tokens": 6513,
+        "total_tokens": 13795
+      },
+      "mapped_questions": 7,
+      "records": 29,
+      "failures": 3,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 91,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 587.38,
+      "usage": {
+        "prompt_tokens": 6674,
+        "completion_tokens": 3793,
+        "total_tokens": 10467
+      },
+      "mapped_questions": 5,
+      "records": 13,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 92,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 785.69,
+      "usage": {
+        "prompt_tokens": 7772,
+        "completion_tokens": 6002,
+        "total_tokens": 13774
+      },
+      "mapped_questions": 5,
+      "records": 22,
+      "failures": 5,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 93,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 1051.4,
+      "usage": {
+        "prompt_tokens": 9845,
+        "completion_tokens": 6785,
+        "total_tokens": 16630
+      },
+      "mapped_questions": 8,
+      "records": 31,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 94,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 598.37,
+      "usage": {
+        "prompt_tokens": 8347,
+        "completion_tokens": 10617,
+        "total_tokens": 18964
+      },
+      "mapped_questions": 6,
+      "records": 28,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 95,
+      "questions": 10,
+      "requests": 8,
+      "retries": 0,
+      "latency_seconds": 601.56,
+      "usage": {
+        "prompt_tokens": 7096,
+        "completion_tokens": 4798,
+        "total_tokens": 11894
+      },
+      "mapped_questions": 6,
+      "records": 23,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 96,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 705.12,
+      "usage": {
+        "prompt_tokens": 7459,
+        "completion_tokens": 5680,
+        "total_tokens": 13139
+      },
+      "mapped_questions": 6,
+      "records": 27,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 97,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 622.03,
+      "usage": {
+        "prompt_tokens": 6654,
+        "completion_tokens": 6018,
+        "total_tokens": 12672
+      },
+      "mapped_questions": 6,
+      "records": 27,
+      "failures": 4,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 98,
+      "questions": 10,
+      "requests": 10,
+      "retries": 0,
+      "latency_seconds": 668.22,
+      "usage": {
+        "prompt_tokens": 6735,
+        "completion_tokens": 6101,
+        "total_tokens": 12836
+      },
+      "mapped_questions": 9,
+      "records": 26,
+      "failures": 1,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    },
+    {
+      "index": 99,
+      "questions": 10,
+      "requests": 9,
+      "retries": 0,
+      "latency_seconds": 597.66,
+      "usage": {
+        "prompt_tokens": 6384,
+        "completion_tokens": 9255,
+        "total_tokens": 15639
+      },
+      "mapped_questions": 8,
+      "records": 28,
+      "failures": 2,
+      "provider": "local_qwen",
+      "model": "qwen4-35b-a3b-compact"
+    }
+  ]
+}
