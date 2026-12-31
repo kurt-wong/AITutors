@@ -188,6 +188,7 @@ def main() -> int:
         create_db_engine,
     )
     from strict_adapter.student_api import create_student_app
+    from strict_adapter.source_document_projection import make_summary_reader
 
     settings = DatabaseSettings.from_env()
     engine = create_db_engine(settings)
@@ -206,6 +207,7 @@ def main() -> int:
     formal_mapping_reader = make_formal_mapping_reader()
     identity_reader = make_identity_reader(engine)
     frequency_reader = make_frequency_reader(engine)
+    summary_reader = make_summary_reader(engine)
 
     app = create_student_app(
         reader,
@@ -215,6 +217,7 @@ def main() -> int:
         frequency_reader,
         knowledge_question_finder=knowledge_question_finder,
         formal_mapping_reader=formal_mapping_reader,
+        summary_reader=summary_reader,
     )
 
     # Internal Paper Library metadata API for DeepTutor (server-to-server; the

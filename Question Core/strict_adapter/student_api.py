@@ -22,6 +22,12 @@ import time
 from typing import Callable
 
 from fastapi import FastAPI, Header, HTTPException, Query
+from fastapi.responses import JSONResponse
+
+from .source_document_projection import (
+    SUMMARY_SCHEMA_VERSION,
+    SummaryProjectionError,
+)
 
 VISIBILITY_RANK = {"review_only": 0, "student_after_submit": 1, "public": 2}
 
@@ -417,6 +423,7 @@ def create_student_app(
     frequency_reader: Callable[[int], list] | None = None,
     knowledge_question_finder: Callable[[str], list[str]] | None = None,
     formal_mapping_reader: Callable[..., dict] | None = None,
+    summary_reader: Callable[[], dict] | None = None,
 ) -> FastAPI:
     """reader(limit, offset) → page of aggregates; one_reader(id) → one aggregate."""
     app = FastAPI(title="qcore-student-api", version="0.1.0")
@@ -606,5 +613,37 @@ def create_student_app(
                     )
                 return bundle
         raise HTTPException(status_code=404, detail="question not published")
+
+    @app.get("/student/summary")
+    def student_summary():
+        """QCore-owned read-only aggregate of currently published questions.
+
+        Reads the validated Source Document projection plus a cheap QCore state-history
+        watermark check; never scans runs/source.md or Question rows per request.
+        """
+        if summary_reader is None:
+            return JSONResponse(
+                status_code=503,
+                content={"detail": "projection unavailable", "code": "projection_unavailable"},
+                headers={"Cache-Control": "no-store"},
+            )
+        try:
+            return JSONResponse(
+                content=summary_reader(),
+                headers={"Cache-Control": "no-store"},
+            )
+        except SummaryProjectionError as exc:
+            status = 503
+            return JSONResponse(
+                status_code=status,
+                content={"detail": exc.detail, "code": exc.code},
+                headers={"Cache-Control": "no-store"},
+            )
+        except Exception:
+            return JSONResponse(
+                status_code=500,
+                content={"detail": "summary unavailable"},
+                headers={"Cache-Control": "no-store"},
+            )
 
     return app
