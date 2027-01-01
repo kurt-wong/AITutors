@@ -44,3 +44,11 @@ def test_explicit_env_proxy_is_preserved(monkeypatch) -> None:
         "http": "http://proxy.example:8080",
         "https": "http://proxy.example:8080",
     }
+
+
+def test_direct_sentinel_env_proxy_is_no_proxy(monkeypatch) -> None:
+    monkeypatch.setenv("TSC_OCR_PROXY", "direct")
+    monkeypatch.setattr(config, "_LOCAL", {})
+    settings = load_settings()
+    assert settings.ocr_proxy == ""
+    assert _session(settings).proxies == {}

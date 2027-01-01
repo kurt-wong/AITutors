@@ -72,7 +72,7 @@ class Settings:
     # deployment requires an egress proxy; never fall back to a loopback
     # proxy that only exists on a developer workstation.
     ocr_proxy: str = ""
-    ocr_timeout_s: float = 120.0
+    ocr_timeout_s: float = 240.0
     ocr_max_attempts: int = 3
     ocr_ca_bundle: str = ""
     service_token: str = ""
@@ -113,8 +113,15 @@ def load_settings() -> Settings:
             "TSC_OCR_JOB_URL", "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
         ),
         ocr_model=_env("TSC_OCR_MODEL", "PaddleOCR-VL-1.6"),
-        ocr_proxy=_env("TSC_OCR_PROXY", ""),
-        ocr_timeout_s=float(_env("TSC_OCR_TIMEOUT", "120") or 120),
+        # Historical C-02 deployments used the sentinel "direct" for
+        # direct/no-proxy mode. Treat direct/none/off as empty instead of
+        # handing the literal word to requests as a proxy URL.
+        ocr_proxy=(
+            ""
+            if _env("TSC_OCR_PROXY", "").strip().lower() in {"direct", "none", "off"}
+            else _env("TSC_OCR_PROXY", "").strip()
+        ),
+        ocr_timeout_s=float(_env("TSC_OCR_TIMEOUT", "240") or 240),
         ocr_max_attempts=int(_env("TSC_OCR_ATTEMPTS", "3") or 3),
         ocr_ca_bundle=_env("TSC_OCR_CA_BUNDLE"),
         service_token=_env("TSC_SERVICE_TOKEN"),

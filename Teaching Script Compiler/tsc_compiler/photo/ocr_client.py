@@ -148,12 +148,15 @@ def ocr_bytes(
                     json_url = poll.json()["data"]["resultUrl"]["jsonUrl"]
                     break
                 if state == "failed":
-                    last_error = "job state=failed"
+                    data = poll.json().get("data", {})
+                    last_error = "job state=failed: " + str(data.get("errorMsg", ""))[:300]
                     break
                 time.sleep(poll_seconds)
             if not json_url:
                 last_error = last_error if last_error != "unknown" else "no result url"
-                time.sleep(3)
+                # Service-side 500/transient failures are intermittent; use
+                # bounded exponential backoff before resubmitting the job.
+                time.sleep(min(30.0, 2.0 ** attempt))
                 continue
             download = session.get(json_url, timeout=120)
             if download.status_code != 200:
