@@ -85,8 +85,37 @@ AITutors 是本地/LAN AI 教学与学习系统，主要组件及边界：
 - 诊断/调查默认只读；仅明确授权范围实施；最小改动并保留证据、历史版本、回滚依据；不得把中间状态报告为最终完成。
 - DSH 执行，MIMO 独立只读复核，Owner 最终裁决；DSH 不得以自检代替 MIMO、不得代签 MIMO 结论；MIMO 报告不是 Owner 裁决。
 - 工程执行细则（Agent 职责/报告模板、Git/版本控制、测试与验收、数据/数据库、构建/部署、清理/资产处置、安全/secret、项目记忆、根目录清洁）统一以 `docs/engineering/ENGINEERING_WORKFLOW.md` 为准。
-- 项目记忆是索引/经验，不是事实源：开工读 `.agents/memory/MEMORY.md`，收尾按 `.agents/memory/README.md` 整理；与权威文档冲突时以权威文档为准。
+- 项目记忆是索引/经验，不是事实源：开工读 `.agents/memory/MEMORY.md`，收尾按 `.agents/memory/README.md` 整理；与权威文档冲突时以权威文档为准。所有 AITutor 工程任务还必须执行 §7.1 的工程记忆强制入口；工程记忆读取是强制前置条件，不是可选建议。
 - 未获授权不得启动后续阶段（包括 P2 及 P3–P8）；文档确认不构成阶段授权、代码基线确认或生产切换。
+
+### 7.1 工程记忆强制入口（DSH 与 MIMO）
+
+**优先级**：当前 Owner 任务指令 > Owner-approved Charter/Decision Register > 本文件 > Owner-approved domain/architecture/data/preprocessing/operations rules > `docs/engineering/ENGINEERING_WORKFLOW.md` > 工程记忆索引/历史证据。历史报告是证据，不是当前规则；工程记忆不是事实源。
+
+**DSH 开工（必须先于设计/实施）**
+
+1. 读取本 `AGENTS.md`，再读 `.agents/memory/ENGINEERING-MEMORY-INDEX.md`；如索引缺失/读取失败，暂停并报告，不得静默跳过。
+2. 执行：
+   `python scripts/engineering-memory/memory_tool.py context --task "<任务名称和目标>" --keywords "<技术/模块/历史 Task ID/问题编号>" --out artifacts/ENGINEERING-CONTEXT-MANIFEST.md`。
+3. 检查 Manifest 是否覆盖：相关架构决策、历史已完成成果、既有代码/补丁、历史问题和修复、相关回归测试、当前集成状态、禁止操作与生产边界；同时确认历史成果与 EM 问题都被检索到。
+4. 设计/编码前先核对既有实现和历史决策；可复用则优先复用，不重写。历史已有调查结论不得重新包装成新发现。提出新增实现前必须说明既有方案为什么不能满足当前需求。
+5. 在实施前执行 `python scripts/engineering-memory/memory_tool.py gate --manifest artifacts/ENGINEERING-CONTEXT-MANIFEST.md`；无 Manifest、gate 失败、工具失败或上下文异常时，暂停实施并报告，不得用自行编写的摘要冒充正式检索。
+6. 不得把隔离 Workspace、未提交补丁或仅设计记录描述为主线已集成；不得把 `UNKNOWN`、未验证或仅设计记录描述为已完成。证据不足时保留 `UNKNOWN`/`NOT_INTEGRATED`。
+7. 实施中遵守当前任务授权范围；不得擅自修改生产数据、执行生产切换、commit/push/reset/clean/stash、部署或清理受保护资源；发现超范围问题只登记/报告，不擅自扩展任务。
+8. 明显与 AITutor 无关的任务，只有工具返回 `NO RELEVANT HISTORICAL ISSUE` 并记录后才可跳过本入口；不得由 Agent 自行随意判断跳过。
+
+**DSH 收尾**
+
+1. 更新 `.agents/memory/ENGINEERING-MEMORY-INDEX.md`：本轮新决策、已完成成果/修复、Commit/Workspace、验证证据、MIMO 结论、集成状态、未解决问题及后续约束；普通代码修改不新增治理报告。
+2. 历史问题复发只更新原 `EM-###` 的 Regression/证据，不新建重复 ID；新问题才分配下一个唯一 ID。
+3. 关键成果必须能通过既有工程记忆入口检索（Task ID、模块/技术名、EM ID）；不得只写入聊天或旧 Workspace。
+
+**MIMO 独立审查（只读）**
+
+1. 审查前必须独立读取本 `AGENTS.md` 和 `.agents/memory/ENGINEERING-MEMORY-INDEX.md`，独立执行或核实 `memory_tool.py context`（或等价检索）；不得只依赖 DSH 提供的 Context Manifest 或历史恢复报告。
+2. 必须核查：DSH 是否继承相关历史架构决策；是否遗漏既有代码/能力；是否重复调查已有结论；是否重复开发已有功能；是否违反历史接口/数据边界；是否混淆主线、隔离、未提交补丁和设计记录；是否把历史验证错误扩大到当前环境；是否更新了本轮新成果/问题。
+3. 如 DSH 未执行工程记忆检索：列为流程缺陷；如影响实现正确性，阻止 PASS。如工程记忆遗漏重要历史成果：指出具体遗漏和原始证据，核实是否导致重复开发或违反既有决策。
+4. MIMO 保持独立、只读，不修改业务代码、不替 DSH 实施、不修改事实记录；MIMO 结论不是 Owner 决策，也不得由 DSH 代签。
 
 ## 8. 权威文档索引
 

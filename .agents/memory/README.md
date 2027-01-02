@@ -16,6 +16,7 @@
 ## 三个触发点
 
 1. **开工**：读 `MEMORY.md`（预算 ≤ 4K token）；只取相关章节，需要细节再 grep 文件或 `runs/`。不要一次读完所有 checkpoint。
+   涉及工程历史、复用判断或回归验证时，同时读 `ENGINEERING-MEMORY-INDEX.md`，用 `scripts/engineering-memory/memory_tool.py context` 生成任务上下文，并在实施前用 `memory_tool.py gate --manifest ...` 校验。
 2. **过程中**：只往 `notes.md` append。格式：
    `- [YYYY-MM-DD] 观察 | 证据(path:line / run-id / 命令) | 待确认|可提升|已提升|丢弃`
    长任务（工具步数 > 10 或明显进入后半程）写一份 checkpoint，再继续。
@@ -23,6 +24,7 @@
    - 更新/新建 checkpoint；
    - 只把满足“提升标准”的条目写进 `MEMORY.md`；
    - 清空 `notes.md`（已提升的删，没价值的删）。
+   - 涉及工程历史问题时，更新 `ENGINEERING-MEMORY-INDEX.md` 的 `EM-###` 行、当前主线状态和测试证据；历史报告 PASS 不能直接标为 VERIFIED。
    长任务可 `subagent_fork` 一个只读 writer 做整理，避免占用主线程注意力；短任务自己做。
 
 ## 手动 rebuild（上下文接近上限时）

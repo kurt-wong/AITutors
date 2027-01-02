@@ -122,3 +122,19 @@ This table records relationships; it does not mark any historical evidence as de
 - **Closure status:** **P1 ACCEPTED — OWNER AUTHORITY BASELINE ESTABLISHED**.
 - **Boundary:** P1 closure establishes the authority/documentation and governance baseline only. It does not establish or unify code, data, six-dimensional, environment or production baselines; it does not authorize code merge, data migration or production changes; P2 remains NOT AUTHORIZED; P3 remains BLOCKED; Windows 8668 remains the sole authoritative production entry.
 - **Record note:** As OD-25 was recorded in this working tree during the inventory/planning phase, the current task's no-Git-write constraint applies; the committed P1 baseline remains `5f892dd98a406db31b0d1da95181bb0290a9d276`.
+
+## 9. Engineering memory enforcement (OD-26)
+
+- **Owner decision source:** `AITUTOR-ENGINEERING-MEMORY-ENFORCEMENT-AND-HISTORICAL-CONTINUITY-01` (Owner direct instruction, 2027-01-02).
+- **Scope:** add the mandatory DSH/MIMO engineering-memory entry to `AGENTS.md` §7.1 and `docs/engineering/ENGINEERING_WORKFLOW.md` §2.1/§2.2/§9; extend the existing `.agents/memory/ENGINEERING-MEMORY-INDEX.md` with historical deliverables and Owner 2026-12-29 deferred direction; extend the existing `scripts/engineering-memory/memory_tool.py` and tests. Modify only existing memory, Agent rule, tool and test files; no business code or production data.
+- **Effective:** 2027-01-02.
+- **Basis:** current Owner task instruction; prior mechanism MIMO review `PASS WITH DOCUMENTED LIMITATIONS`; historical evidence cited in the index. This record is made under the Owner direct instruction; it is not a P2/P3 or production authorization.
+- **Boundary:** no QCore/DeepTutor/Preprocessing business logic, formal data, NAS, 18687/8668 or commit/push authorization. Agent-rule loading remains subject to the task's verification and MIMO review.
+
+## 10. Engineering memory construction closeout (OD-27)
+
+- **Owner decision source:** Owner acceptance of `AITUTOR-ENGINEERING-MEMORY-ENFORCEMENT-AND-HISTORICAL-CONTINUITY-01` and MIMO final review, 2027-01-02.
+- **Decision:** Accept `PASS WITH DOCUMENTED LIMITATIONS` and **formally close engineering-memory mechanism construction**. No Round 4, new memory index/database/tool, independent long-term memory audit, or further governance round is scheduled.
+- **Accepted limitations:** MIMO fresh-session rule-load probe not available outside its session; 17 historical deliverables are a high-impact index, not an exhaustive archive; T2.4 original report remains UNKNOWN; changes remain uncommitted pending separate Owner authorization.
+- **Ongoing use:** The mechanism remains active for future AITutor tasks through root `AGENTS.md` §7.1 and `.agents/memory/ENGINEERING-MEMORY-INDEX.md`; tasks continue to update it as part of normal engineering closeout.
+- **Boundary:** This closeout does not authorize business fixes, production changes, NAS/deployment, or reuse of isolated candidate work as mainline integration. Commit/push was separately authorized by Owner on 2027-01-02 for the engineering-memory mechanism change.

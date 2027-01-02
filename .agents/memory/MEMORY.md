@@ -4,6 +4,12 @@
 > 与 `AGENTS.md` 冲突时以 `AGENTS.md` 为准；涉及试卷内容时以原始 PDF 为准。
 > 维护协议见同目录 `README.md`。最后整理：2026-12-25（真实学习接续与历史状态恢复）。
 
+## 0. 工程记忆连续性入口（2027-01-02）
+
+- 新任务开工先读同目录 `ENGINEERING-MEMORY-INDEX.md`，用 `scripts/engineering-memory/memory_tool.py context --task "<任务>" --keywords "<词>" --out artifacts/ENGINEERING-CONTEXT-MANIFEST.md` 只加载相关历史，并用 `memory_tool.py gate --manifest ...` 通过后才可实施。
+- 历史问题统一按 `EM-###` 追踪；当前主线状态必须由当前代码和测试证据核验，历史报告 PASS 不能直接当作 VERIFIED。
+- MIMO 必须按索引入口独立核对历史继承；未完成相关检查不得给完整 PASS。更新规则见索引 §8。
+
 ## 1. 开工先读
 
 - 硬规则：`AGENTS.md`（P0 原则、根因词表、四层职责、禁止清单）

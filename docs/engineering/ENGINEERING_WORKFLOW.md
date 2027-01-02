@@ -21,6 +21,8 @@
 ### 2.1 DSH — executor
 
 - Investigate the actual current state; read the task instruction and relevant authority documents; record repository/branch/HEAD/working-tree state and protected assets before changing anything.
+- Before design or implementation in AITutor, read `.agents/memory/ENGINEERING-MEMORY-INDEX.md` and run the engineering-memory `context` command; validate the generated `ENGINEERING-CONTEXT-MANIFEST.md` with `python scripts/engineering-memory/memory_tool.py gate --manifest ...`. A missing index, failed tool, failed gate or missing manifest is a stop-and-report condition; do not replace the formal context with a self-written history summary. Only the tool's explicit `NO RELEVANT HISTORICAL ISSUE` result may be used to skip the history entry for an unrelated task.
+- Reuse existing implementations and decisions when they satisfy the task; do not re-investigate known conclusions or re-develop existing capabilities. If proposing new work, state why the existing solution is insufficient. Never describe an isolated workspace, uncommitted patch or design record as mainline-integrated, and never turn UNKNOWN/unverified work into completed fact.
 - Execute only the authorized scope; make the minimal necessary changes; preserve evidence, history, original assets and rollback paths.
 - Test and self-check the changed behavior with concrete, reproducible evidence. Do not report intermediate/incomplete work as final completion.
 - Produce the unified final report (see §8) with scope, changes, evidence, limitations, Git result (when applicable), MIMO conclusion and final status.
@@ -29,6 +31,7 @@
 ### 2.2 MIMO — independent read-only reviewer
 
 - Review the final working tree and, where applicable, the staged content before commit; do not rely only on DSH's report.
+- Independently read `AGENTS.md` and `.agents/memory/ENGINEERING-MEMORY-INDEX.md`; run or independently verify the relevant `memory_tool.py context` and `verify` checks. Do not rely solely on DSH's Context Manifest or historical recovery report. Check whether DSH inherited relevant historical decisions, missed reusable implementations, repeated known investigations/features, broke existing interface/data boundaries, conflated mainline/isolated/uncommitted/design states, or failed to update the engineering memory. Missing DSH history retrieval is a process defect and must block PASS if it affects correctness; missing historical memory must be reported with original evidence.
 - Independently verify facts, counts, boundaries, references and changes relevant to the task; check whether DSH respected authorization and protected assets.
 - Use the task-required verdict vocabulary. For this governance task the allowed verdicts are `PASS`, `PASS WITH DOCUMENTED LIMITATIONS`, `FAIL`; other tasks may use the verdict vocabulary set by their Owner instructions.
 - MIMO is read-only: do not modify files, stage/commit/push, execute production changes, or replace Owner's decision.
@@ -130,8 +133,10 @@ Every final report must at least include:
 ## 9. Project memory protocol
 
 - At start, read `.agents/memory/MEMORY.md` and relevant checkpoints where useful; do not treat memory as a fact source.
+- For AITutor engineering work, also read `.agents/memory/ENGINEERING-MEMORY-INDEX.md`; run `python scripts/engineering-memory/memory_tool.py context ...`, and gate the resulting manifest before design/implementation. The index, task context, historical-deliverables table and regression entry are mandatory continuity inputs, not optional background.
 - During work, append only evidence-backed candidate observations to `.agents/memory/notes.md` with evidence paths.
 - At task close, follow `.agents/memory/README.md`: notes → checkpoint → only stable entries promoted to `MEMORY.md`, then clear notes as required.
+- Update `.agents/memory/ENGINEERING-MEMORY-INDEX.md` at close for new engineering decisions/results, affected `EM-###` states, tests/evidence, commit/workspace, MIMO conclusion, integration state and constraints. A historical PASS is not current `VERIFIED` evidence; state is decided by current code + executed tests/evidence.
 - Memory is an index/experience layer; `AGENTS.md` and Owner-approved authority documents take precedence. Do not delete memory/checkpoints as cleanup without authorization.
 
 ## 10. Security and secret handling
